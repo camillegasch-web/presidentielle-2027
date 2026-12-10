@@ -1,15 +1,35 @@
 {
- "updated_at": "2026-12-10T13:43:14.893420+00:00",
- "sources_ok": 85,
+ "updated_at": "2026-12-10T13:50:11.466374+00:00",
+ "sources_ok": 80,
  "sources_total": 86,
- "new_count": 14,
+ "new_count": 7,
  "source_errors": [
+  {
+   "source": "présidentielle 2027 calendrier date premier tour",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "source": "\"Raphaël Glucksmann\" présidentielle",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "source": "\"Nicolas Dupont-Aignan\" présidentielle",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "source": "Le Figaro",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "source": "franceinfo",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
   {
    "source": "Public Sénat",
    "error": "HTTP Error 404: Not Found"
   }
  ],
- "source_count": 223,
+ "source_count": 224,
  "sections": [
   "Candidatures",
   "Sondages",
@@ -172,6 +192,45 @@
     "gauche-radicale"
    ],
    "score": 78
+  },
+  {
+   "title": "EN DIRECT, présidentielle 2027 : s’allier à Jean-Luc Mélenchon ou garder une candidature autonome ? Les adhérents écologistes doivent voter jusqu’à dimanche",
+   "url": "https://www.lemonde.fr/politique/live/2026/12/10/en-direct-presidentielle-2027-les-adherents-ecologistes-votent-jusqu-a-dimanche-sur-l-accord-de-coalition-avec-lfi_6819389_823448.html",
+   "source": "Le Monde",
+   "date": "2026-12-10T13:29:19+00:00",
+   "hint": "Analyses & débats",
+   "query": "Flux Le Monde",
+   "channel": "RSS direct",
+   "sections": [
+    "Candidatures",
+    "Programmes",
+    "Partis & alliances"
+   ],
+   "section": "Candidatures",
+   "people": [
+    "melenchon"
+   ],
+   "bords": [
+    "gauche-radicale",
+    "ecologistes"
+   ],
+   "score": 78
+  },
+  {
+   "title": "Climat : 2027 sera \"très probablement\" l'année la plus chaude jamais enregistrée dans le monde",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQMDI4X3MwaFB3bFRvQ0h4X2NiaGxYaEpwRWg5YkxEYk5FOFJiMVNGbDJZd0Y2NjNJb3NPbzc2X2s2RjNZR1E5d0xsWExxLW4zbndyeEtvVThpTTRhVF9KNk92b0RNbzdoRjkyZHdXejM3TTZVZFhhRjcwVG9nZklxTFZsaXZ2RGN2T0d2QmNjSkszSGpDNzM0Y1dma1ZKMnRMMEFfVWRXS3JTbFZQQi13anotSXBRMVFRYlNPQzRuTkMyUk1McS1yZnh4TVhhYmJqa0lfWEhqVkFRQkt6VlZha1o5RQ",
+   "source": "TF1 Info",
+   "date": "2026-12-10T13:25:42+00:00",
+   "hint": "Programmes",
+   "query": "présidentielle 2027 écologie climat",
+   "channel": "Google Actualités",
+   "sections": [
+    "Programmes"
+   ],
+   "section": "Programmes",
+   "people": [],
+   "bords": [],
+   "score": 54
   },
   {
    "title": "Les révélations de Mediapart sur Mélenchon replongent LFI dans les soupçons d’antisémitisme juste avant 2027",
@@ -2207,6 +2266,22 @@
    "people": [],
    "bords": [],
    "score": 54
+  },
+  {
+   "title": "Résultats élection présidentielle 2027 à Gaillon-sur-Montcient (78250)",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPS0pQcHBsb0FSZzV1ZDBPT2VNSWpNZEhuTXpaS01tanlyUXVlVkg2X3pSNjYyVGpubzRkLW5sblVTcGQtZDNzNG14WWNtMl84S1dlZkQtanZmN1ZKZEZIZXZiWFYtRHRuOXUzMk1wMEh5cGxfVkZIdmRkQUMxcFROcmRnQVFTTVFwTWdUNnF3TktWcEZsdEE",
+   "source": "Le Parisien",
+   "date": "2026-12-10T03:19:41+00:00",
+   "hint": "Analyses & débats",
+   "query": "site:leparisien.fr présidentielle 2027",
+   "channel": "Google Actualités",
+   "sections": [
+    "Analyses & débats"
+   ],
+   "section": "Analyses & débats",
+   "people": [],
+   "bords": [],
+   "score": 42
   },
   {
    "title": "Résultats élection présidentielle 2027 à Saint-Vert (43440)",
@@ -5082,13 +5157,12 @@
    "query": "présidentielle 2027 investiture",
    "channel": "Google Actualités",
    "sections": [
-    "Analyses & débats",
-    "Règles & calendrier"
+    "Analyses & débats"
    ],
    "section": "Analyses & débats",
    "people": [],
    "bords": [],
-   "score": 56
+   "score": 42
   },
   {
    "title": "Macron a demandé à Nuñez de « nouvelles consultations » sur les dates de la présidentielle (porte-parole du gouvernement)",
@@ -6788,6 +6862,26 @@
    "score": 66
   },
   {
+   "title": "Présidentielle 2027 : Edouard Philippe, une campagne avec le vent de face",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRnpJQ1Q3QUwtcVFJaEtvanZaNk5McVFTNGVxUUh0bTBXTHJNaGY4NTF0TVZ2SmZ0WmFEcW82M0N0YWZkX1Yya0pMc3N6NDNHaGNtVm1fTmNEdmJQVDZETlQxS0Y2bzhNdjl4bDk0by1LWWQzZXVtbW1XbDVudEFPMEJ3TThoWFVyd1Z1YVlaSjd3RzhUaUE0OFYtR29Sbzg",
+   "source": "Le Canard enchaîné",
+   "date": "2026-12-08T20:00:00+00:00",
+   "hint": "Personnalités",
+   "query": "\"Édouard Philippe\" présidentielle",
+   "channel": "Google Actualités",
+   "sections": [
+    "Analyses & débats"
+   ],
+   "section": "Analyses & débats",
+   "people": [
+    "philippe"
+   ],
+   "bords": [
+    "centre"
+   ],
+   "score": 48
+  },
+  {
    "title": "Résultats élection présidentielle 2027 à Colombier (21360)",
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcWlHN2Z4b244M3Rub2NlLTQ4bFNrel82RVpLbXRBcnhDVnlncW9sMlREa3hjM1pna09PTjVEbFJaZy11WFRodXI2UkVVYWlEXzBGZHFqUUFJQWRTVW9JV0xkQ1JuUlItVlgxVVBKaXZRMmo5cGtJaGxQRnBOWmdhTzRJZXprVlU",
    "source": "Le Parisien",
@@ -7177,8 +7271,7 @@
    "query": "sondage Ipsos présidentielle",
    "channel": "Google Actualités",
    "sections": [
-    "Sondages",
-    "Analyses & débats"
+    "Sondages"
    ],
    "section": "Sondages",
    "people": [
@@ -7421,7 +7514,7 @@
     "villepin"
    ],
    "bords": [],
-   "score": 48
+   "score": 42
   },
   {
    "title": "Nouveaux réacteurs EPR : ce que disent les candidats à la présidentielle sur le nucléaire",
@@ -7439,7 +7532,7 @@
    "section": "Analyses & débats",
    "people": [],
    "bords": [],
-   "score": 72
+   "score": 66
   },
   {
    "title": "Présidentielle 2027 : peut-on se fier à l’IA pour s’informer sur le programme des candidats ?",
@@ -17421,7 +17514,7 @@
    "section": "Programmes",
    "people": [],
    "bords": [],
-   "score": 66
+   "score": 60
   },
   {
    "title": "Présidentielle: Le Pen mise sur une future « minorité de blocage » pour réorienter l’UE",
@@ -19090,6 +19183,26 @@
     "centre"
    ],
    "score": 48
+  },
+  {
+   "title": "Politique. Élection présidentielle : Fabien Roussel en visite en Isère le 15 décembre",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWUo2aFhrM3Y4UWZnOTQ4enBad0UxUVNCRTlyZUNzTTlISWVFa1ZqMDUzMDA3eTJjOUtwWXQtNkRCMEh1dWItcTB5VTlicGRETE1vVk1wXzFnYTNoZWJjV2pRczZORzB4Vl96Z2hvZ1JOSG9jbk5VSFlVOVhiMmdBbWZCeEJkWG1lWDBnT3d2VGVNTXRPT2Z1VGVGVmI1bWFQblE3eDdBMFRZb0c5MFNxeXgxV1AyTVp2QkllajhkYjNJYk9VamNMeUhn",
+   "source": "Le Dauphiné Libéré",
+   "date": "2026-12-02T14:13:00+00:00",
+   "hint": "Personnalités",
+   "query": "\"Fabien Roussel\" présidentielle",
+   "channel": "Google Actualités",
+   "sections": [
+    "Analyses & débats"
+   ],
+   "section": "Analyses & débats",
+   "people": [
+    "roussel"
+   ],
+   "bords": [
+    "communiste"
+   ],
+   "score": 36
   },
   {
    "title": "Présidentielle 2027 : l’équipe de campagne de Dominique de Villepin à la rencontre des Tourangeaux",
@@ -21570,7 +21683,8 @@
    "query": "présidentielle 2027 candidature",
    "channel": "Google Actualités",
    "sections": [
-    "Analyses & débats"
+    "Analyses & débats",
+    "Sondages"
    ],
    "section": "Analyses & débats",
    "people": [
@@ -21582,7 +21696,7 @@
     "centre",
     "droite"
    ],
-   "score": 36
+   "score": 50
   },
   {
    "title": "Présidentielle 2027 : \"Une très bonne nouvelle pour notre pays et notre peuple\", déclare Jean-Luc Mélenchon, après l'annonce d'un accord entre les Ecologistes et La France insoumise",
@@ -30387,13 +30501,12 @@
    "query": "présidentielle 2027 candidat déclaré",
    "channel": "Google Actualités",
    "sections": [
-    "Candidatures",
-    "Règles & calendrier"
+    "Candidatures"
    ],
    "section": "Candidatures",
    "people": [],
    "bords": [],
-   "score": 62
+   "score": 48
   },
   {
    "title": "Présidentielle 2027: Dominique de Villepin sur le point d'officialiser sa candidature à l'Élysée",
@@ -31581,6 +31694,26 @@
    "people": [],
    "bords": [],
    "score": 44
+  },
+  {
+   "title": "Immigration et présidentielle 2027 : les propositions LFI et RN",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNa29reWg1SWU1Uzh1ZGVQOGpJYmhULUx0MzA3T3hiMTRMdVc3eFRBdUR5bkNCVlA4Y0ROcEgxcUVwcnp0X0hqc0xyelQxR2prUUhGZTNfYVM2NGc4cmdHdzc1X3VLV0cwaEpaNUNQVl9ENXUtbVMxU2RsYlk5Tm0xM2RESGVMak40Q3paQw",
+   "source": "Voyage France Algerie",
+   "date": "2026-11-20T08:00:00+00:00",
+   "hint": "Programmes",
+   "query": "présidentielle 2027 immigration",
+   "channel": "Google Actualités",
+   "sections": [
+    "Programmes",
+    "Partis & alliances"
+   ],
+   "section": "Programmes",
+   "people": [],
+   "bords": [
+    "gauche-radicale",
+    "extreme-droite"
+   ],
+   "score": 42
   },
   {
    "title": "Anasse 2027 : 28 heures sans baisse de salaire, travailler moins et travailler tous",
@@ -32960,12 +33093,13 @@
    "query": "intentions de vote présidentielle 2027",
    "channel": "Google Actualités",
    "sections": [
-    "Sondages"
+    "Sondages",
+    "Règles & calendrier"
    ],
    "section": "Sondages",
    "people": [],
    "bords": [],
-   "score": 40
+   "score": 54
   },
   {
    "title": "Présidentielle 2027 : un second tour Mélenchon-Le Pen ferait-il fuir les électeurs ? Ce que révèle un nouveau sondage",
@@ -34305,13 +34439,12 @@
    "channel": "Google Actualités",
    "sections": [
     "Candidatures",
-    "Programmes",
-    "Règles & calendrier"
+    "Programmes"
    ],
    "section": "Candidatures",
    "people": [],
    "bords": [],
-   "score": 70
+   "score": 56
   },
   {
    "title": "Lékié : le RDPC appelle ses responsables à faciliter l'investiture des candidats pour les élections de 2027",
@@ -36287,6 +36420,22 @@
     "extreme-droite"
    ],
    "score": 44
+  },
+  {
+   "title": "Présidentielle 2027 : Teddy Riner découvre le combat politique, entre popularité et agacement",
+   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQYjVacTZXX3JUN0ptM1lZSFNDdVYxWXlIalEyOG54czlrQTlLZXJSdjlmd002SDBrR0tOYVFaTkZJNFFOaVhISG9ENUtkMy1lbjFoZkI2NXEwdW43TDlmTEtnX0RuRHV6aGlqd1lSM3VMczlOSVV0ZEN3djY4ZVhtall4X2J0MzNibHVCRWVFdkNDbmxCbHFqNFVZbFhQaVJyc2RobDNGMlVyZE5TSDR3TDk3SmtLSGhSVGdFRmE0TzkxQ1FvOUkzdGU5OVp2YlBjQjF2aml5MzZlcjhqZGk5aS1naWdvRG9NaUNCeDFaOEpveGs4bmRlNXNZRjIzTFBhS1U2S1p5VmJsMTBoRnpJ",
+   "source": "Le Monde.fr",
+   "date": "2026-11-15T08:00:00+00:00",
+   "hint": "Candidatures",
+   "query": "présidentielle 2027 candidat déclaré",
+   "channel": "Google Actualités",
+   "sections": [
+    "Sondages"
+   ],
+   "section": "Sondages",
+   "people": [],
+   "bords": [],
+   "score": 40
   },
   {
    "title": "Présidentielle : il manque encore 100 parrainages à Marine Le Pen, où en sont ses concurrents ?",

@@ -1,6 +1,19 @@
 {
- "updated_at": "2026-12-10T13:43:14.893420+00:00",
+ "updated_at": "2026-12-10T13:50:11.466374+00:00",
  "items": [
+  {
+   "title": "Présidentielle 2027 : David Lisnard peut-il vraiment devenir président ?",
+   "url": "https://www.youtube.com/watch?v=GCK1EZEngHk",
+   "date": "2026-12-10T13:43:10+00:00",
+   "type": "video",
+   "show": "Le Figaro",
+   "people": [
+    "lisnard"
+   ],
+   "bords": [
+    "droite"
+   ]
+  },
   {
    "title": "Mélenchon accusé d'antisémitisme après avoir relayé des messages polémiques sur ses réseaux sociaux",
    "url": "https://www.youtube.com/watch?v=MD7HxZMXr9Y",
@@ -415,6 +428,20 @@
    ]
   },
   {
+   "title": "Dominique de Villepin, populaire mais pas présidentiable ? Il répond, avec @TF1INFO",
+   "url": "https://www.youtube.com/shorts/m4FrFAq6ArU",
+   "date": "2026-12-03T16:00:22+00:00",
+   "type": "video",
+   "show": "Gaspard G",
+   "people": [
+    "villepin"
+   ],
+   "bords": [],
+   "speakers": [
+    "villepin"
+   ]
+  },
+  {
    "title": "Présidentielle : tout comprendre à l'accord de coalition entre Les Ecologistes et LFI",
    "url": "https://shows.acast.com/le-monde-heure-du-monde/episodes/presidentielle-a-quoi-jouent-les-ecolos",
    "date": "2026-12-03T03:00:00+00:00",
@@ -427,6 +454,28 @@
    ]
   },
   {
+   "title": "Dominique de Villepin revient sur ses années à l’Élysée, avec @TF1INFO",
+   "url": "https://www.youtube.com/shorts/ULs10fM0G7E",
+   "date": "2026-12-02T16:00:34+00:00",
+   "type": "video",
+   "show": "Gaspard G",
+   "people": [
+    "villepin"
+   ],
+   "bords": []
+  },
+  {
+   "title": "Dominique de Villepin et la Chine : « Je n’ai rien à cacher », avec @TF1INFO",
+   "url": "https://www.youtube.com/shorts/lidAN0RCglE",
+   "date": "2026-12-01T16:00:39+00:00",
+   "type": "video",
+   "show": "Gaspard G",
+   "people": [
+    "villepin"
+   ],
+   "bords": []
+  },
+  {
    "title": "Qui est David Lisnard, le candidat de droite qui chamboule la campagne ?",
    "url": "https://shows.acast.com/code-source/episodes/qui-est-david-lisnard-le-candidat-de-droite-qui-chamboule-la",
    "date": "2026-12-01T15:51:51+00:00",
@@ -437,6 +486,31 @@
    ],
    "bords": [
     "droite"
+   ]
+  },
+  {
+   "title": "Pourquoi Dominique de Villepin a dit non à la guerre en Irak, avec￼ @TF1INFO",
+   "url": "https://www.youtube.com/shorts/jmT6OrtjWEM",
+   "date": "2026-11-30T17:52:25+00:00",
+   "type": "video",
+   "show": "Gaspard G",
+   "people": [
+    "villepin"
+   ],
+   "bords": []
+  },
+  {
+   "title": "Dominique de Villepin face à ses dossiers",
+   "url": "https://www.youtube.com/watch?v=VNbJQD9J8qY",
+   "date": "2026-11-30T17:30:13+00:00",
+   "type": "video",
+   "show": "Gaspard G",
+   "people": [
+    "villepin"
+   ],
+   "bords": [],
+   "speakers": [
+    "villepin"
    ]
   },
   {
@@ -634,6 +708,28 @@
    "bords": []
   },
   {
+   "title": "🇫🇷 Elle fut la première femme à se présenter à une élection présidentielle en France.",
+   "url": "https://www.youtube.com/shorts/deZO2kRqI3Y",
+   "date": "2026-11-06T16:56:54+00:00",
+   "type": "video",
+   "show": "Gaspard G",
+   "people": [],
+   "bords": []
+  },
+  {
+   "title": "Bruno Retailleau expose sa vision de l’identité française, avec @TF1INFO",
+   "url": "https://www.youtube.com/shorts/hiRTW5tYfks",
+   "date": "2026-11-05T16:00:12+00:00",
+   "type": "video",
+   "show": "Gaspard G",
+   "people": [
+    "retailleau"
+   ],
+   "bords": [
+    "droite"
+   ]
+  },
+  {
    "title": "Les enjeux de la présidentielle vus par des experts : à l'école, « on confond l’excellence et la sélection »",
    "url": "https://shows.acast.com/la-story/episodes/les-enjeux-de-la-presidentielle-vus-par-des-experts-a-lecole",
    "date": "2026-11-05T15:50:00+00:00",
@@ -641,6 +737,63 @@
    "show": "La Story",
    "people": [],
    "bords": []
+  },
+  {
+   "title": "Pourquoi Bruno Retailleau veut interdire le voile dans le sport, avec @TF1INFO",
+   "url": "https://www.youtube.com/shorts/mCvuJYEH7yA",
+   "date": "2026-11-04T16:00:34+00:00",
+   "type": "video",
+   "show": "Gaspard G",
+   "people": [
+    "retailleau"
+   ],
+   "bords": [
+    "droite"
+   ]
+  },
+  {
+   "title": "Mariage pour tous : Bruno Retailleau revient sur son opposition de 2013, avec @TF1INFO",
+   "url": "https://www.youtube.com/shorts/yVrrrYolhPE",
+   "date": "2026-11-03T16:00:01+00:00",
+   "type": "video",
+   "show": "Gaspard G",
+   "people": [
+    "retailleau"
+   ],
+   "bords": [
+    "droite"
+   ]
+  },
+  {
+   "title": "Pourquoi Bruno Retailleau refuse de s’allier avec Marine Le Pen, avec @TF1INFO",
+   "url": "https://www.youtube.com/shorts/V_b0En7ceyo",
+   "date": "2026-11-02T17:33:25+00:00",
+   "type": "video",
+   "show": "Gaspard G",
+   "people": [
+    "retailleau",
+    "le-pen"
+   ],
+   "bords": [
+    "droite",
+    "extreme-droite"
+   ]
+  },
+  {
+   "title": "Bruno Retailleau face à ses dossiers",
+   "url": "https://www.youtube.com/watch?v=BruJBhcIdKI",
+   "date": "2026-11-02T17:31:16+00:00",
+   "type": "video",
+   "show": "Gaspard G",
+   "people": [
+    "retailleau"
+   ],
+   "bords": [
+    "droite"
+   ],
+   "speakers": [
+    "retailleau"
+   ]
   },
   {
    "title": "[BONUS] - Les mots éco. Présidentielle 2027 : c’est quoi le pouvoir d’achat ?",
@@ -795,6 +948,26 @@
   {
    "name": "Le Parisien",
    "url": "https://www.youtube.com/@leparisien",
+   "ok": true
+  },
+  {
+   "name": "HugoDécrypte – Grands formats",
+   "url": "https://www.youtube.com/@HugoDecrypteGrandsFormats",
+   "ok": true
+  },
+  {
+   "name": "Gaspard G",
+   "url": "https://www.youtube.com/@GaspardG",
+   "ok": true
+  },
+  {
+   "name": "LEGEND",
+   "url": "https://www.youtube.com/@LEGEND",
+   "ok": true
+  },
+  {
+   "name": "Konbini",
+   "url": "https://www.youtube.com/@konbini",
    "ok": true
   }
  ],
