@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T14:27:23.666410+00:00",
+ "updated_at": "2026-12-10T14:36:49.831070+00:00",
  "method": "Nombre de titres d'articles collectés citant la personnalité. Mesure d'exposition dans les titres collectés, pas une intention de vote.",
  "people": [
   {
@@ -154,8 +154,8 @@
     11,
     4,
     9,
-    8,
-    21,
+    9,
+    20,
     9,
     10,
     3,
@@ -334,12 +334,12 @@
     0,
     8,
     4,
-    8,
-    5,
+    9,
+    4,
     23,
     4,
-    6,
-    7
+    7,
+    6
    ],
    "latest": [
     {
@@ -398,8 +398,8 @@
     2,
     2,
     0,
-    2,
-    2
+    3,
+    1
    ],
    "latest": [
     {
@@ -637,8 +637,8 @@
     4,
     17,
     18,
-    29,
-    23,
+    30,
+    22,
     19
    ],
    "latest": [
@@ -757,8 +757,8 @@
     7,
     15,
     15,
-    29,
-    17,
+    30,
+    16,
     13
    ],
    "latest": [
@@ -813,8 +813,8 @@
     2,
     3,
     4,
-    6,
     7,
+    6,
     0,
     0,
     1,
@@ -847,8 +847,8 @@
    "name": "Éric Zemmour",
    "family": "Reconquête",
    "bord": "extreme-droite",
-   "d7": 5,
-   "d30": 43,
+   "d7": 6,
+   "d30": 44,
    "daily30": [
     3,
     1,
@@ -875,7 +875,7 @@
     2,
     1,
     0,
-    3,
+    4,
     0,
     0,
     0,
@@ -895,10 +895,10 @@
      "date": "2026-12-05T18:46:03+00:00"
     },
     {
-     "title": "Présidentielle 2027 : le candidat d’extrême droite Éric Zemmour, chahuté lors d’un déplacement à Amiens, se réfugie dans la cathédrale",
-     "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxNbG42ZlRkSUE4cmtWMUFoWEp4eXJmNFQ2QzQyMkc3OWliQUNNOFowOTFyUm5aNTU2MGVzdUQyaWVHLVpsbDVqcHFmOEFXN3dMcUl5RmI0cV9tYnJ6S2Y1aXFvSkdkUzBfMFU0LTRCV2twNWRFeU1Fand3aTdOb3dicVgzZ09na3ZQUEk0TXM4OGVqNTlVcEMzY3QzYWZhandPbDctQkpSY0pweVhJLXNZQ1BBOVV0dEQtZ0RsREtTTWRsdDk4cVJQUC1vblpnTVR4bVotS1hmelM0b3RBLUVGR25CblVyNlFfVkZhSE03a0N1Y2diMXZLMksxdXFmNVQyMjRuYW9TbW5wMjQ0emJndlliVWJ5M21HWldrc0xVOUZ5eDNRaGFDTHl2dnFYaVQwTHk1OEUyZWNtMzFJU2JZ",
-     "source": "Ouest-France",
-     "date": "2026-12-05T16:59:46+00:00"
+     "title": "Présidentielle 2027 : ciblé par des jets d'œufs, de projectiles et des slogans hostiles, Éric Zemmour se réfugie dans une cathédrale",
+     "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQNlBVX2E1LUtPbWdCNkw4R0dnSjJMX0M1V2ZaV092MFJ3YmZwcmZZLU1xTC15OURQZjFmX2dDNzZ4TFNwLXcxVEF4dDRRLVhFU2ctdkVWTkRpRDNfMk5PbnZyRTZTRGpkb2xTRUNDRnR3X3J0bzRNc19FWk5HSmRPR0xoeHFyaXhkYXE3MmJ6ajc3eWEyU3dDZkNTVWJBbUxqNWstX1lXT2dZQUJEMGNzWFl6aUxJN2tFMVRBNS14MXJGaWU4aHpNTkpOc3ZHZ3JOZW1UX0N1NzNIWVNiS3JwTmljMXZrUEhvS0NRMmZWNFFMcFpUeXUtUXlOZkxHN0YyUzd4OFRTanI",
+     "source": "ladepeche.fr",
+     "date": "2026-12-05T18:39:00+00:00"
     }
    ]
   },

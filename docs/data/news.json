@@ -1,17 +1,9 @@
 {
- "updated_at": "2026-12-10T14:27:23.666410+00:00",
- "sources_ok": 83,
+ "updated_at": "2026-12-10T14:36:49.831070+00:00",
+ "sources_ok": 85,
  "sources_total": 86,
- "new_count": 1,
+ "new_count": 4,
  "source_errors": [
-  {
-   "source": "présidentielle 2027 investiture",
-   "error": "HTTP Error 429: Too Many Requests"
-  },
-  {
-   "source": "présidentielle 2027 parrainages",
-   "error": "HTTP Error 429: Too Many Requests"
-  },
   {
    "source": "Public Sénat",
    "error": "HTTP Error 404: Not Found"
@@ -7661,7 +7653,7 @@
     "droite",
     "extreme-droite"
    ],
-   "score": 48
+   "score": 42
   },
   {
    "title": "Mouvement lycéen : après les miettes lâchées par le gouvernement, que proposent les candidats de gauche à la présidentielle",
@@ -14037,6 +14029,26 @@
    "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPSC1nYlBGN3JKc3NjQ28zbmlvR2FtQkdiQnNMQ0VlQzlhb3Jvc3V4T0t6eURDYmJMd05Rd3RLM3Vwb0Q5Mmxpc1dMcnk1bC1aeEl1VXhDaE9JQjlhSkUtaHA1SEYycXo3QlFtTTdlcHRCUTAzcklWbUVRd2d0WWk4RFVadnBxVmx3bnRHREpuZjM2cngwMnJsd05EV2NwQ2ZuemFOQmlETmwySlNJd0p6UnNqTW52Ti1XNkdkakxJZHZVemZRX2w1NUpnMzJkd2NJZU1qZV9Rc05XWWpKMWtHNmhQTDZYZFllMTUwY3QzWUdjT1ZIRm1mbjA4eWNxN3Jr",
    "source": "BFM",
    "date": "2026-12-05T18:46:03+00:00",
+   "hint": "Personnalités",
+   "query": "\"Éric Zemmour\" présidentielle",
+   "channel": "Google Actualités",
+   "sections": [
+    "Analyses & débats"
+   ],
+   "section": "Analyses & débats",
+   "people": [
+    "zemmour"
+   ],
+   "bords": [
+    "extreme-droite"
+   ],
+   "score": 42
+  },
+  {
+   "title": "Présidentielle 2027 : ciblé par des jets d'œufs, de projectiles et des slogans hostiles, Éric Zemmour se réfugie dans une cathédrale",
+   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQNlBVX2E1LUtPbWdCNkw4R0dnSjJMX0M1V2ZaV092MFJ3YmZwcmZZLU1xTC15OURQZjFmX2dDNzZ4TFNwLXcxVEF4dDRRLVhFU2ctdkVWTkRpRDNfMk5PbnZyRTZTRGpkb2xTRUNDRnR3X3J0bzRNc19FWk5HSmRPR0xoeHFyaXhkYXE3MmJ6ajc3eWEyU3dDZkNTVWJBbUxqNWstX1lXT2dZQUJEMGNzWFl6aUxJN2tFMVRBNS14MXJGaWU4aHpNTkpOc3ZHZ3JOZW1UX0N1NzNIWVNiS3JwTmljMXZrUEhvS0NRMmZWNFFMcFpUeXUtUXlOZkxHN0YyUzd4OFRTanI",
+   "source": "ladepeche.fr",
+   "date": "2026-12-05T18:39:00+00:00",
    "hint": "Personnalités",
    "query": "\"Éric Zemmour\" présidentielle",
    "channel": "Google Actualités",
@@ -29565,6 +29577,22 @@
    "score": 48
   },
   {
+   "title": "Dette et retraites : la France vers un crash en 2027 ?",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOV1c2MjZiaWFZcHVPV0J4NFNBTHBSaDVSU2hVZkpLOWs3S0ZfT294eThuVHNzYkxVVWNmQ0l4cVljOWxMVWxnaGRqNWJlUE5fRnBsaVFVbDlKOFdVeHdqUWt2bGNyWnJwbVpndXJBQ01VbzVnelc2VllHMDdfa3VQVkZpV2pub2hzYlJaaWhDYy1sbHkwYmJYWUk3VGpGYUYz",
+   "source": "Le Revenu",
+   "date": "2026-11-23T08:00:00+00:00",
+   "hint": "Programmes",
+   "query": "présidentielle 2027 dette impôts",
+   "channel": "Google Actualités",
+   "sections": [
+    "Programmes"
+   ],
+   "section": "Programmes",
+   "people": [],
+   "bords": [],
+   "score": 42
+  },
+  {
    "title": "Présidentielle 2027 : Balle au Centre",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZFdKMzFFbVF0M1FReVFDY2U0bDNSS08xX1N1aGYzWnBxZ3dTdDVBTTVIb2tQM1doMjRVQXNGZ1pfNjNzSGVCUlI5RzZKWmtBNFVCN2xtbFRHZU5WMHdVVnZwT0ZQMlI2UXVfYTgxcTNJYWtvRkw2aVZPYU1paDh3RFV3N245ZDhvT2tQcTFMNFFTazYxR2p5ajFTRmpvQQ",
    "source": "Le Club de Mediapart",
@@ -30768,6 +30796,23 @@
    "score": 30
   },
   {
+   "title": "Le retrait de François Ruffin laisse la gauche sans stratégie commune pour affronter la présidentielle de 2027",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOMkFYX3pTamZuOEdXS1BxaFFuS1hUZVFKQWdfOGtZcTFHTWlWR0duUW9XTHVQZTBVWVVicVZpZFY2bWtfeDVOc19zNXVUc3hCa2VpTG5pMTNQSEQ0VWhZc1owNXpzNzFkNEpoSlM1TXYxb3BZMkxyNGMybUQwTktjcTZmN1cxcm92LXVaUnZfMlFrTHdIY252R0lZT2I1R0hvTFlkeC04dkFTUGh6VjcxcGNQSlR4QlZna3pBZlFhYk5IRzBLakxDeE5ram5BS2g5QW9UNDBudjRUd3ExeDJkTUdIS0NYUHVuLVJtdGlremtoZw",
+   "source": "https://www.parlons-politique.fr/",
+   "date": "2026-11-21T08:00:00+00:00",
+   "hint": "Partis & alliances",
+   "query": "présidentielle 2027 union de la gauche",
+   "channel": "Google Actualités",
+   "sections": [
+    "Partis & alliances",
+    "Analyses & débats"
+   ],
+   "section": "Partis & alliances",
+   "people": [],
+   "bords": [],
+   "score": 30
+  },
+  {
    "title": "Présidentielle 2027 : d’Asselineau à Villepin, quels sont les 29 candidats actuellement déclarés ?",
    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOdkdUUlR2bU1jdk9zdW4xMFl4cE5Ebm5sbzBVc1RIQy1Tc09yOXVnMU1XQVlKNmp4ZjR0RUhTclJUYUFpbWRkcGY1Nk9FSzV3N21BQ0lYX1BuOENOU1JMNzFVakpkQXFpLS02YmtZTlNXQnJBYjF5YzExMzhDTlBxY0FhYnRsYW1YZlBfUTZfckE1OGtkRmZoc1RwTUNGQzJzbW1KYmZxZUVIejUyVGUwUGtTaTZHSmFSSktSY251WEp1LW1CZGEzTnAwMEhKRUZ4Y092TVBoanNZSUo5Vjg3ZmdEVUl2eGtp",
    "source": "Le Nouvel Obs",
@@ -30908,13 +30953,12 @@
    "query": "présidentielle 2027 candidat déclaré",
    "channel": "Google Actualités",
    "sections": [
-    "Candidatures",
-    "Règles & calendrier"
+    "Candidatures"
    ],
    "section": "Candidatures",
    "people": [],
    "bords": [],
-   "score": 62
+   "score": 48
   },
   {
    "title": "Présidentielle 2027: Dominique de Villepin sur le point d'officialiser sa candidature à l'Élysée",
@@ -32122,6 +32166,22 @@
     "extreme-droite"
    ],
    "score": 42
+  },
+  {
+   "title": "Présidentielle 2027 : \"Une atteinte aux libertés fondamentales\"... Le streamer politique Jean Massiet appelle les influenceurs à ne pas respecter les nouvelles règles de pluralisme de l'Arcom",
+   "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOeGRYQ3YwdWJHZnlqeVRWZ2dpZUFiUU9rME80bkowcmZBV0I3LWVfSjVWQTNMRGZvZFJpb09ZZlNSZ3ltSGhLNUZMWnJtMFpIS2tCMjJkSHNyaFJXNHJ6NWNyQ3dHSmFhRE1rN0xIbk5mTi1USnk1dkxvbzhiM3ZiLTRSdWtkOGdZdm1Qd0lMNzFhMjZsM2xYS242Njk5TGtPTGtpamw5RllGUTAyVG1KQmhnVXNHREU5ZEVhWFNRazZpdnRfWkctQW9hbzN5UklZNl8waWtfSkdBZjdVcndndHhmVGtyUkJYRFlaRy0xaG9uRlFtRG1INjV6TF9vdkM3eDlEZFNIbW5hQXJna2ZsLVNwQ1J4WWV1VFNuMWdLSQ",
+   "source": "L'Indépendant",
+   "date": "2026-11-20T08:00:00+00:00",
+   "hint": "Règles & calendrier",
+   "query": "Arcom temps de parole présidentielle",
+   "channel": "Google Actualités",
+   "sections": [
+    "Règles & calendrier"
+   ],
+   "section": "Règles & calendrier",
+   "people": [],
+   "bords": [],
+   "score": 44
   },
   {
    "title": "Anasse 2027 : 28 heures sans baisse de salaire, travailler moins et travailler tous",
@@ -33501,12 +33561,13 @@
    "query": "intentions de vote présidentielle 2027",
    "channel": "Google Actualités",
    "sections": [
-    "Sondages"
+    "Sondages",
+    "Règles & calendrier"
    ],
    "section": "Sondages",
    "people": [],
    "bords": [],
-   "score": 40
+   "score": 54
   },
   {
    "title": "Présidentielle 2027 : un second tour Mélenchon-Le Pen ferait-il fuir les électeurs ? Ce que révèle un nouveau sondage",
