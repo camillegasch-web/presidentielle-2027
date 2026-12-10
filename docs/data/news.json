@@ -1,15 +1,23 @@
 {
- "updated_at": "2026-12-10T09:09:21.859132+00:00",
- "sources_ok": 85,
+ "updated_at": "2026-12-10T11:17:57.111364+00:00",
+ "sources_ok": 83,
  "sources_total": 86,
- "new_count": 23,
+ "new_count": 53,
  "source_errors": [
+  {
+   "source": "présidentielle 2027 sécurité",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "source": "franceinfo",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
   {
    "source": "Public Sénat",
    "error": "HTTP Error 404: Not Found"
   }
  ],
- "source_count": 213,
+ "source_count": 215,
  "sections": [
   "Candidatures",
   "Sondages",
@@ -132,6 +140,290 @@
  "method": "Classement automatique sur le titre, la source et la date ; aucune lecture du texte intégral.",
  "articles": [
   {
+   "title": "Présidentielle 2027 : « il pourrait être mon Premier ministre », Bruno Retailleau pas contre un « tandem » avec David Lisnard",
+   "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxQeVd0ZER1MDkzZEVtRVVwZGtVazhJcjdoem94Tmx5MVlqSGdNRzV1ZFdnRlFsTzUyemRBdzNBLWxLOWlNLWJsNjdpaFZlWjJ2TWV0T3Q3QWpXRWFBV2ktVVVaRkM2dXN6WDRQcm5aeGpXWXBIbi1uNmRDVFpISGtQcnFNaGZwZnJ4YkdEVnc5ck9jNWpqc1JLNE1lSkJhdEZzRlRTUXZFaUtsX2U1MlVEQWdzUE9KbzBoVl9XZWxub0NTdExzbXJkYjJJZzY0NDhGNVpvQ1dqczRlRUotR1p0cWd0QW1VN2E4UjVEVThTUk9IZ1VXck5uQXF1QktGUTNzb3JSZFNMd0FKWW5JUDIzemNTbmY5ejBDaFc2VzFWX3pmZ18yeWdya19vcHpGQXd4",
+   "source": "Le Parisien",
+   "date": "2026-12-10T11:01:34+00:00",
+   "hint": "Analyses & débats",
+   "query": "site:leparisien.fr présidentielle 2027",
+   "channel": "Google Actualités",
+   "sections": [
+    "Analyses & débats"
+   ],
+   "section": "Analyses & débats",
+   "people": [
+    "retailleau",
+    "lisnard"
+   ],
+   "bords": [
+    "droite"
+   ],
+   "score": 48
+  },
+  {
+   "title": "Sondage présidentielle : le potentiel électoral de Lisnard se confirme et s’amplifie",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWGZCTWZrV0ZaTktGUlBUb3RSaGZEMXRzTHpHYjVmckg3c2JaSEpBdFJSWmhYa0thbzQtTHdkdHVBc0NpVDVrblZGRGJZVFZGVmJkazRVaFd2c0pBSXFsSlpFUUVzb1RlTF9zUVRUNFk2YkpnbnExSGwzVlhxRTZpVkdNWElUMXU1WDRVeE8yOFFjb0dGU3VzaGRqem5fY0x2RF9oaUxnc0dGc2FWUHlaMkdJclBHUQ",
+   "source": "l'Opinion",
+   "date": "2026-12-10T10:51:05+00:00",
+   "hint": "Analyses & débats",
+   "query": "site:lopinion.fr présidentielle 2027",
+   "channel": "Google Actualités",
+   "sections": [
+    "Sondages"
+   ],
+   "section": "Sondages",
+   "people": [
+    "lisnard"
+   ],
+   "bords": [
+    "droite"
+   ],
+   "score": 62
+  },
+  {
+   "title": "Présidentielle 2027. « Le seul ultralibéral qui souhaite augmenter les impôts » : face à David Lisnard qui escalade, le RN cherche la parade",
+   "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxQRmVPVnEzZXVJUHVKcUlwZE9yOFBLbzFpSWIyU085VkRQVEkwQm9DRFNYZkhFVkUwWEx3V2g1SGxtUlVBaW8zNEVUU3lQbGgwX0Q5WUZ5OHhRZk9TRERtXzZBZmkwbzFQUnZlRnlKckRWNG1tM0MxcVZuTk9kaVdFU3FROWQwNE85T2w5a2xUTEpYWndSUm1EcUhHMjF2ZTYyZ3hUNktmLW02Xzg2cnR5WVRSYVB3Q1VtWFB2dnU5YXB2RlNyZDdFSENwaHcxcXNmczM5bmtsMEFYVjY0V2w2eS1hNlhOMVo3aHI3OVJBckZUcHAwU2N0dGlVOFF6QXdvX19XTlM0cC1YZDJRamFxUl9fSnVLWHJpT05ma0J4NEdrQ2c3WHc4UV9WUnpRTTYyekw5b0V3R3dQVVJ1bktzNUd4c0k",
+   "source": "Ouest-France",
+   "date": "2026-12-10T10:47:33+00:00",
+   "hint": "Analyses & débats",
+   "query": "site:ouest-france.fr présidentielle 2027",
+   "channel": "Google Actualités",
+   "sections": [
+    "Programmes",
+    "Partis & alliances"
+   ],
+   "section": "Programmes",
+   "people": [
+    "lisnard"
+   ],
+   "bords": [
+    "droite",
+    "extreme-droite"
+   ],
+   "score": 60
+  },
+  {
+   "title": "Présidentielle : Jean-Luc Mélenchon révèle toucher «plus de 4 000 euros de retraite»",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNaVUxM01YYURSc055X2VwUTZKOFNzQXlEYWxNSUFCeXBZRGZ3WlFUSHFhT2JyVmdhRVVNWW52RlZQcTdFWXhnelI1NE1NNDBLNjFBZWFYVENpZ0FpVVBoTzcyMDB3STJ5TmJZVzZmUWZGOTFjbVJYeDh1Y1A0ZDdMdW1RNU5UOGZmZ0JKSXV6cTZZTzdUUDZwU1dKQnlhZjFTVE1HZENGRkZMOXVxYVgxQmdET3BXY1ZnV1E",
+   "source": "lejdd.fr",
+   "date": "2026-12-10T10:40:18+00:00",
+   "hint": "Analyses & débats",
+   "query": "site:lejdd.fr présidentielle 2027",
+   "channel": "Google Actualités",
+   "sections": [
+    "Programmes"
+   ],
+   "section": "Programmes",
+   "people": [
+    "melenchon"
+   ],
+   "bords": [
+    "gauche-radicale"
+   ],
+   "score": 60
+  },
+  {
+   "title": "Présidentielle 2027: jusqu'à quand les dates de l'élection peuvent-elles être modifiées?",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObzZWWTNLcHgtYUtlMi1XTEdTUE02SFRORnNWaUlFMV9vcWlFaWlBdElWelZibXpQaDB5WXViQk13SnhkRXRzeG5BLS1SMk9qVnZuQU0tMDhXTktMWUZuRmVpNkVKcTVqTW11ZjhZZGdxVmhXMWxtUEFEX0JoYXcwR3BlVEJWdFRJM0c2ejZwLTU0MDlfQ3Z6Vlk1bVFrZE1ZbU82YkpFQ0JqYTVXeTVFbDZn",
+   "source": "LCP-Assemblée nationale",
+   "date": "2026-12-10T10:38:11+00:00",
+   "hint": "Règles & calendrier",
+   "query": "présidentielle 2027 calendrier date premier tour",
+   "channel": "Google Actualités",
+   "sections": [
+    "Règles & calendrier"
+   ],
+   "section": "Règles & calendrier",
+   "people": [],
+   "bords": [],
+   "score": 56
+  },
+  {
+   "title": "DÉCRYPTAGE. Présidentielle 2027 : en cas d’élection de Marine Le Pen, y a-t-il un risque d’une dérive autoritaire à la hongroise",
+   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNZlRNTHZDekxPTU9NVHg3MDJBT2xvTXpJRWpLR1ZXel9pbEt3d1E5VEVCNFg3di1wcUVWa3ExeV9uejdiNE94enVQc1I5aDVTYlhHdHlrLWI2eEk1Tl9CdURKa2daTWlXclRfY3l2RTdFVmlEdC1KN1ZuTzE5U2hVbnBvSlM2eGpzN0ZyeFc3N0tXTHhkMDFsUEE1aVlCMVY3UGhHYjVxTjBKa1pmaF8wVXFINDR1VVhKVDFXbjc2enNGLTJ1MUJOSE9neFo0OGxlbW5vaFVMTkxTODkybFhFYWpjb3JqNEZVeHNIc3E3SHlwbWxiQ2ZYYnVHODlKYkRH",
+   "source": "ladepeche.fr",
+   "date": "2026-12-10T10:31:00+00:00",
+   "hint": "Analyses & débats",
+   "query": "présidentielle 2027 décryptage",
+   "channel": "Google Actualités",
+   "sections": [
+    "Analyses & débats"
+   ],
+   "section": "Analyses & débats",
+   "people": [
+    "le-pen"
+   ],
+   "bords": [
+    "extreme-droite"
+   ],
+   "score": 48
+  },
+  {
+   "title": "\"Bon courage\" : les sympathisants d'Edouard Philippe profitent d'une séance de dédicaces pour soutenir leur candidat",
+   "url": "https://www.franceinfo.fr/politique/edouard-philippe/bon-courage-les-sympathisants-d-edouard-philippe-profitent-d-une-seance-de-dedicaces-pour-soutenir-leur-candidat_8323209.html#xtor=RSS-3-%5Bpolitique%5D",
+   "source": "franceinfo",
+   "date": "2026-12-10T10:06:50+00:00",
+   "hint": "Analyses & débats",
+   "query": "Flux franceinfo",
+   "channel": "RSS direct",
+   "sections": [
+    "Candidatures"
+   ],
+   "section": "Candidatures",
+   "people": [
+    "philippe"
+   ],
+   "bords": [
+    "centre"
+   ],
+   "score": 60
+  },
+  {
+   "title": "Présidentielle 2027 : « Tout était dans les tuyaux et toc toc, qui c’est qui arrive ? » David Lisnard promet de « continuer à déranger »",
+   "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxPWWFpX21mTWpEcFp0Qk1FTjFjX3BRZ0hqcVFqc2lRWkdUU3JHdW1KVnFlMUhUVTVnY1pYY21ZcGs3WWd1aGFMZjVRaDdjd1lUQ09VYU05MGoydnkzNFNzbUhuVG9vLXZoOG5uckJobzc1bGdlVXV5ZXVMVW9BamlvYWo3WXh4Zmk5eVlfYlpERTlQUmFCYjd5Rm84dWFOTkVLeWtNQ25hWUlWTktjbEp6R2RKX0w2VzA5dkdUa0JmREFnR3R0WDJtOXUtX3UtQzJOUHpSRmVQNUY3NVBtcW5UQVJJUmtYQ3lKcWN4dkpmZk9vQjJNclBQRmdxa2ZOUnlQRjNqbnFtRDE2V3RTN2lDdTQ2aFZEaFlJUXRPN1JWYUpoZk83eFZMNkNIcWtIR29yTUlPaXBxMA",
+   "source": "Ouest-France",
+   "date": "2026-12-10T10:06:49+00:00",
+   "hint": "Analyses & débats",
+   "query": "site:ouest-france.fr présidentielle 2027",
+   "channel": "Google Actualités",
+   "sections": [
+    "Programmes"
+   ],
+   "section": "Programmes",
+   "people": [
+    "lisnard"
+   ],
+   "bords": [
+    "droite"
+   ],
+   "score": 60
+  },
+  {
+   "title": "Droits TV, paris sur 2027 et grand quiz : 20 minutes Arena #30",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPR2pCNzVsU0xWbXRVdmxyWDNwZlZwY1BEVEVZNG12VzVzUGl6ZGw0ZllLUHkxRVdNVlRFcEg3QkhiVUZhZGtzUWU3TUNLMDdvNDNQNEFoaWZXZnZVZlZJQ2w0OTVlZ1Q3d0l2QUFueVFIU0xQMFUycTIxWDVMQkk2bDNCbkZBekE0UWV5ZTVzMkMtNXZQQ1pLbDR1bEpqZEJCamRHMVdB",
+   "source": "20 Minutes",
+   "date": "2026-12-10T10:02:00+00:00",
+   "hint": "Analyses & débats",
+   "query": "site:20minutes.fr présidentielle 2027",
+   "channel": "Google Actualités",
+   "sections": [
+    "Analyses & débats"
+   ],
+   "section": "Analyses & débats",
+   "people": [],
+   "bords": [],
+   "score": 42
+  },
+  {
+   "title": "Présidentielle 2027: Robert Ménard n'a \"aucune nouvelle\" de Teddy Riner après avoir conditionné son parrainage à un déplacement en Ukraine",
+   "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPZUc3TnBfRDkxQ2ZjUWhWNzB1cEY2VW5LRldmNllaeXptdUZhZnBqS2VRSFp4bVVZQXFDSEtCbVBiRVF4U3FzLVNrbjJIYzhqdDBiOE5Qa3JQYmRWNjlWT0doXzJrQnFEa3ZBR3J3WDFvdUtVMmlGZkdpV1ZKbHJQT0QyNGVZRE1IMlBTZm1GVEJZUy1SRDl6SHlrOTR0aVFENk1KTlNtOV91X1YtSjBLa2RHRjVsOEh5WW5pbC1fWGZlMzhseGJHemxobnpLZ01IaWo3TDMtMDZ1bEdrWW5YcVo3enFGbWZ2SjRxU0hOT3FQTERiblNhSnN3VFZlTjZpM2ZFN2xaNkVzTy1hQ3ZIOHl2N3ZZbldhS2lTLVJ4ckhFRGRqZkthMnBpbXg3NUtkQTNQbHo5eEg",
+   "source": "BFM",
+   "date": "2026-12-10T10:00:47+00:00",
+   "hint": "Analyses & débats",
+   "query": "site:bfmtv.com présidentielle 2027",
+   "channel": "Google Actualités",
+   "sections": [
+    "Candidatures"
+   ],
+   "section": "Candidatures",
+   "people": [],
+   "bords": [],
+   "score": 60
+  },
+  {
+   "title": "Présidentielle 2027 : Les Écologistes appelés à se prononcer sur l'accord de coalition avec LFI",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPX1Q4NVBLS0l2UGI5M1pIR0I0aHdIQVBfd2NIblBYYTlzUUhRbkU4RjJwcWZyYThzaGNzNkpYaUhRZzJRLUJsdTRCZnQwM0dQeFRCOTBCdjJ2YTVFX3VWX1gtTjZrY2ZzemNHZ2lXTWNQa21sM1haT0pHSWVDVVlSRFhUN1RRZDVvMTI3Q3RDVmJjcWdSZDJCc2JJNFBBVTBSQkNtNlpvcTliSnVMOUx0cVRDWW95R2FOMnY3X0FuS2t4ZGtzcnFZSlpUZHFUSmd0YzVMOWNpT3dVbGhaQWh6Mk4wSTY5MndNSS1pc2dB",
+   "source": "France 24",
+   "date": "2026-12-10T09:57:21+00:00",
+   "hint": "Programmes",
+   "query": "présidentielle 2027 écologie climat",
+   "channel": "Google Actualités",
+   "sections": [
+    "Programmes",
+    "Partis & alliances"
+   ],
+   "section": "Programmes",
+   "people": [],
+   "bords": [
+    "gauche-radicale",
+    "ecologistes"
+   ],
+   "score": 54
+  },
+  {
+   "title": "Présidentielle 2027 : Robert Ménard dit n’avoir « aucune nouvelle » de Teddy Riner, qu’il a invité en Ukraine après ses propos polémiques",
+   "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxONnY3Tlpabmo4QUstZEc4ajl6dDczTkFSUnVXWUN3YjJyMGE2WWJCNFlySndQalJKUkRCT0wxRTJSMVZhNGQ3cjA2ekJQMVJNb0cycUtsMll3QkpWN3p5a1VlaGtjM2xCXzdQV1RLcWZ0RW14Z05maV9JaFlNVlEwS1Q5d0VxazhCU1k3TTNtYkFTY1FVMU54dC1SbVVOOHdZUVZub2tSNml4R1RCdTB0dU9TSmVKQl94ZC1oRlZFRzBoMENoWV84ZE9Mb2N2OE9IN3NJU1F6UHVWdzdpYTF3NlVvZ1lLWE0zaXk1bTJXVWpXbzNRVGM4cFFUWldVaUd4SFZpUkV4NVZXbnJZTzdWTnpDaFVQRFdWWFVuTmkzREdOSkc1WHFWTmhSUzdTZnEwMGxYRGJzU1hDa2xr",
+   "source": "Le Parisien",
+   "date": "2026-12-10T09:56:47+00:00",
+   "hint": "Analyses & débats",
+   "query": "site:leparisien.fr présidentielle 2027",
+   "channel": "Google Actualités",
+   "sections": [
+    "Analyses & débats"
+   ],
+   "section": "Analyses & débats",
+   "people": [],
+   "bords": [],
+   "score": 42
+  },
+  {
+   "title": "Présidentielle 2027 : David Lisnard, décryptage du phénomène politique de l’automne",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQemJXVVhmdzdhRFROcEZINXpUN2NVQ2NWQXQzZEdNU1RTOVNOVEIwdnlqS0pKWllHdFplS0VyQjFoY3BuRml3aVJsV1pfOG5wZGQxOWZxLUtKaW8xU3FnVHIxX1Vqb241MzVoQ3JaMTFjQTc4ZVRCM1ZRdHVkMmZTU2xIbWRUNV9tVjVzel92TlY2eVI3Qy02WHpieEdBTElRa21BZUROaFotYWZ1VzBkamdUZ3hYbTdkTTNlVFcwZzRJQQ",
+   "source": "La Croix",
+   "date": "2026-12-10T09:56:01+00:00",
+   "hint": "Analyses & débats",
+   "query": "présidentielle 2027 analyse",
+   "channel": "Google Actualités",
+   "sections": [
+    "Analyses & débats"
+   ],
+   "section": "Analyses & débats",
+   "people": [
+    "lisnard"
+   ],
+   "bords": [
+    "droite"
+   ],
+   "score": 48
+  },
+  {
+   "title": "Présidentielle 2027. Marine Le Pen toujours pour le « référendum d’initiative populaire », mais à partir de 2 millions de signatures",
+   "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxQWGs3LUEyY2xxSVNyWFFIVV9iNVRhcU1NQXhJcXM2LUVCOXdoLVFrR05Pdm9ld3hFSGZtaEZQVDRBOWlEOWRteW5ERTZhbDQ1ZmUzTWNHRWVnWHNNdk5COW16X0VsQWFXOXNJZUVBQ3BJVDlKZ0hzNDUzdnRKRFN3WVE4TUlYSktLT2RzNnI3aXE0QmV4cEVMMjdYMEcycDREYkExZ1RtWXVmWjV6YXVxNzByb3hTOU5hOGw4Rk50VklnM2k0dy1SbWVuVGI5U05ybkFaQ3FubnlYQVRzbWlJRGtZdV9WMGxiN0g4YUUzcVNVX29vSU5SN19EVUdZZVg4eF9fdlpFNFNJdWJ0c3V5S1NvcndZQ2IybGJmcTFDWXRlVUxwMlpFelJwRTY2RGpMaVNCdEM4cy1jaUE",
+   "source": "Ouest-France",
+   "date": "2026-12-10T09:49:37+00:00",
+   "hint": "Règles & calendrier",
+   "query": "Conseil constitutionnel présidentielle 2027",
+   "channel": "Google Actualités",
+   "sections": [
+    "Programmes",
+    "Règles & calendrier"
+   ],
+   "section": "Règles & calendrier",
+   "people": [
+    "le-pen"
+   ],
+   "bords": [
+    "extreme-droite"
+   ],
+   "score": 74
+  },
+  {
+   "title": "Présidentielle 2027 : « Les sondages sont un outil qui sert à détourner l’attention et à orienter les votes »",
+   "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPTUVBYW5aOFhrMkRZYUl2ZXR6RDNNYTR2T3pEdEw1QjJVLXNwUUp2eXA3cDc1M0hkMENXamNoX0t2eDdLZzlNZ2xJWUZHSDhtbnl4LWRQYnhuTGtMUUd2Qm4yYUNIb3pBX1V5YlBCbmZMZnU3TElXTVNOaFFiMWs0SGxXRXBIZ2xOUGZObkRyTnJPQlFVMUhCd1lGTlhSWFdPZHZVWlZlbGhhaVdTOGdpNXFnM0VvanJtXzZBRWJGVWpvdzFKbU9wbG9mazd5cVdsVmg3bGJOSnd2cmJkVlFJZlQ3UlJtTWF5NUFfTnVUTjVRTmNoTkxNZEg3NXp2R0hsbUVaWFBtT3F4RFZUTnYzRlVmWTJjdXFYSExMYw",
+   "source": "Ouest-France",
+   "date": "2026-12-10T09:12:03+00:00",
+   "hint": "Analyses & débats",
+   "query": "site:ouest-france.fr présidentielle 2027",
+   "channel": "Google Actualités",
+   "sections": [
+    "Sondages"
+   ],
+   "section": "Sondages",
+   "people": [],
+   "bords": [],
+   "score": 56
+  },
+  {
    "title": "EN DIRECT, présidentielle 2027 : Emmanuel Macron prononcera jeudi matin un « discours stratégique » sur la défense",
    "url": "https://www.lemonde.fr/politique/live/2026/12/10/en-direct-presidentielle-2027-emmanuel-macron-prononcera-jeudi-matin-un-discours-strategique-sur-la-defense_6819389_823448.html",
    "source": "Le Monde",
@@ -145,6 +437,84 @@
    "section": "Programmes",
    "people": [],
    "bords": [],
+   "score": 54
+  },
+  {
+   "title": "EN DIRECT, présidentielle 2027 : après le discours d’Emmanuel Macron sur la défense, retrouvez les dernières informations politiques",
+   "url": "https://www.lemonde.fr/politique/live/2026/12/10/en-direct-presidentielle-2027-emmanuel-macron-prononcera-jeudi-matin-un-discours-strategique-sur-la-defense_6819389_823448.html",
+   "source": "Le Monde",
+   "date": "2026-12-10T09:08:25+00:00",
+   "hint": "Analyses & débats",
+   "query": "Flux Le Monde",
+   "channel": "RSS direct",
+   "sections": [
+    "Programmes"
+   ],
+   "section": "Programmes",
+   "people": [],
+   "bords": [],
+   "score": 54
+  },
+  {
+   "title": "Mediapart accuse Jean-Luc Mélenchon d’avoir diffusé des messages antisémites sur Facebook, le candidat à l’élection présidentielle se défend",
+   "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxQUG9GRjRtVVVjR1dJQmI2QVBkcFBub05XR3NldGU1Q1NFd1gydU8yckN4bGgxUFdfejRmTG5LZFAwdGhMNktfT1ZPdFVUNkpMQ0d3b2VVRDdKU0VERm9ic0lSWkwxWW5BQUxDdzEwd1ptV2ZJSVhKQmg3ZVpNMVFtWV9vRmg3QU9haklvSkNBenRSRFdlS1NEemY1M1k5N2JkeUFVZWtJbGJfMkNOV2MxXzdfUHI3WGdtZWQ2dnJqNS1QVkVVRzlaUmpoN3RXMlBEUVN5S0tBZWJIV0xtalY4ZmwzVE5wTDBySWZwWTJsVG9iRkNmVXdURjBfLVZVeEpud3ljOHdpaE5YemZLXzV2akJyTUVwTXBNWjBPVkZoN2pLVlplVnRQOS1ObklpN2pFODFjSV9sYTJhZWJXUF9jdUY4dW9jTGhBbVJhLVZ1b3I",
+   "source": "Ouest-France",
+   "date": "2026-12-10T09:05:23+00:00",
+   "hint": "Personnalités",
+   "query": "\"François Asselineau\" présidentielle",
+   "channel": "Google Actualités",
+   "sections": [
+    "Candidatures"
+   ],
+   "section": "Candidatures",
+   "people": [
+    "melenchon"
+   ],
+   "bords": [
+    "gauche-radicale"
+   ],
+   "score": 66
+  },
+  {
+   "title": "« Prendre acte de la dynamique autour de Mélenchon » : les militants écologistes appelés à se prononcer sur l’accord de coalition avec LFI pour la présidentielle",
+   "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxQaU5IT1ZyY2hfeXY5clJOeFIwaGtzSjVjN1BLWWJSMUZCYm5XRG5GUV93NTE5Y0NndDI3WFdMaUFHMm5KTmNWLWFscFI3azNCTkVGdnR1TTUtZlp3ajd2bURXRjVSV0FqdFRJbFZkMlMtdGRxX2kwMXlNUWlwM0d5Z0tLUE1ZQXVMWXhnOTgwN043eGZzZmdQa2V0eEdVMVc3Vmc2WW5wX3lQU1M3T1QzWmVKaFRXaHhDd3Btc19mRzhXQUhBWW4tbXhNS2ZncDRtdFg4bFpZa2k3UFhBV2F6M3BNeS1zLXQzSWtEc2pFV0dUWWhDV29sWlVsc2xMVHJ0WS1GSG9HLUFnR0VFZGJsTFNDaDFZQXdtV3NsWHpacE5NTWgxSWsw",
+   "source": "L'Humanité",
+   "date": "2026-12-10T09:02:23+00:00",
+   "hint": "Analyses & débats",
+   "query": "site:humanite.fr présidentielle 2027",
+   "channel": "Google Actualités",
+   "sections": [
+    "Programmes",
+    "Partis & alliances"
+   ],
+   "section": "Programmes",
+   "people": [
+    "melenchon"
+   ],
+   "bords": [
+    "gauche-radicale",
+    "ecologistes"
+   ],
+   "score": 60
+  },
+  {
+   "title": "Présidentielle 2027: Les Écologistes votent jusqu'à dimanche pour valider l'accord avec La France insoumise",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNURVaE5MZXZrWDV5QkVqakJkNGgybC1oQXpHaFZNdUxpdnljbFZYTWhQb0twY3d3VkYyeGhwRWZtUFVFUUU2M0pOMjZZYnJCN3NlLXFGZnFCNXRaVWFBTmdPRUJVa05wdkx6T09IVWRJM0h0QUhBMlRWTmZUOGJ5THRtMmV3NzlwbzBQZVNzbGZEMEtDYlZsNmdBem5GMFNfajdLX1kxSXMycWJXV0xwdkZB",
+   "source": "LCP-Assemblée nationale",
+   "date": "2026-12-10T09:00:20+00:00",
+   "hint": "Personnalités",
+   "query": "\"Marine Tondelier\" présidentielle",
+   "channel": "Google Actualités",
+   "sections": [
+    "Programmes",
+    "Partis & alliances"
+   ],
+   "section": "Programmes",
+   "people": [],
+   "bords": [
+    "gauche-radicale",
+    "ecologistes"
+   ],
    "score": 54
   },
   {
@@ -191,6 +561,77 @@
    "score": 60
   },
   {
+   "title": "Présidentielle 2027 : les Écologistes votent sur la coalition avec LFI ; Édouard Philippe à Berlin",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOOV9MbFdNTDBYZlpMYWwwcGp2LUt1dEE1YkdKR280akVBbGVrZHVjZ2IweEFVSFVJTU5WYkR6djZVWk1PRUdraFNWdXhFSXhPWnZCZWdENUt1MXhyQnA4Ml9IeDVsak5vZHZjWHF6d3l0UExpZTJJekJGNDM4dDNSZnEwS016X010MXo4SjhGRmR2dllDUmhfYVJBN2xtcmxhZTV2ZkFhLTFNZkZhUDE1V2ExUkFVWFhDc2RYYmNyQXdMaGJs",
+   "source": "La Croix",
+   "date": "2026-12-10T08:54:04+00:00",
+   "hint": "Analyses & débats",
+   "query": "site:la-croix.com présidentielle 2027",
+   "channel": "Google Actualités",
+   "sections": [
+    "Programmes",
+    "Partis & alliances"
+   ],
+   "section": "Programmes",
+   "people": [
+    "philippe"
+   ],
+   "bords": [
+    "centre",
+    "gauche-radicale",
+    "ecologistes"
+   ],
+   "score": 60
+  },
+  {
+   "title": "Résultats élection présidentielle 2027 à Saint-Brieuc (22000)",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSXVhcVMwcXc5YXFvbVZjWWRNZU9oWWhWbURRTEdXSmp1ajEtbkxMQnhmZVFtaEhNcXBqdkZnNjNOTFdOR2hXVGRfY3FiNFlKR2t4VDdJd2hHWGx1Tng3ZEFWYVl1WjF3SkI5VVJJY29DaW1HajhiZW9vVC01Uzg1SlNQUUJHZEtmaEZyR0RkMlM",
+   "source": "Le Parisien",
+   "date": "2026-12-10T08:51:17+00:00",
+   "hint": "Analyses & débats",
+   "query": "site:leparisien.fr présidentielle 2027",
+   "channel": "Google Actualités",
+   "sections": [
+    "Analyses & débats"
+   ],
+   "section": "Analyses & débats",
+   "people": [],
+   "bords": [],
+   "score": 42
+  },
+  {
+   "title": "Résultats élection présidentielle 2027 au Mans (72000)",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTUJPSkhqdE1UMjBmUGhyLU1rWkotR0VnZFdpTVd0WjkzR2FRNnRlSnhXUkc3aEE2MnFqRUFNSWlMS0ZvNk5zQnR5cHZHZ0c4YWRnbEFuenhTMzVsQUN1akhUeS1TdkJMLVNORFlzOTJzZ2Zwa2QwUVBVQzNNdWxKQg",
+   "source": "Le Parisien",
+   "date": "2026-12-10T08:50:03+00:00",
+   "hint": "Analyses & débats",
+   "query": "site:leparisien.fr présidentielle 2027",
+   "channel": "Google Actualités",
+   "sections": [
+    "Analyses & débats"
+   ],
+   "section": "Analyses & débats",
+   "people": [],
+   "bords": [],
+   "score": 42
+  },
+  {
+   "title": "Résultats élection présidentielle 2027 à Corte (20250)",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNelp4TmZOMndjT2tTOHZKbXMzQzl0T0djVmxHS2VzejEwVkJIX2REbW01d0VqNTJmalE2MUFCejNIcE1GZl93TXBXWGlaWnRHd0NEN2dQTnJoV2E0ZTNicEFVTDRhamVPbnMwa2ZWUzhNOFhNQTFxcmlGY21Ya2VKbWwyWFM",
+   "source": "Le Parisien",
+   "date": "2026-12-10T08:47:43+00:00",
+   "hint": "Analyses & débats",
+   "query": "site:leparisien.fr présidentielle 2027",
+   "channel": "Google Actualités",
+   "sections": [
+    "Analyses & débats"
+   ],
+   "section": "Analyses & débats",
+   "people": [],
+   "bords": [],
+   "score": 42
+  },
+  {
    "title": "Présidentielle 2027 : qui se cache derrière Grogneur, l'ours en peluche généré par IA fan de David Lisnard sur les réseaux sociaux ?",
    "url": "https://www.franceinfo.fr/internet/reseaux-sociaux/presidentielle-2027-qui-se-cache-derriere-grogneur-l-ours-en-peluche-genere-par-ia-fan-de-david-lisnard-sur-les-reseaux-sociaux_8322327.html#xtor=RSS-3-%5Bpolitique%5D",
    "source": "franceinfo",
@@ -229,6 +670,22 @@
     "ecologistes"
    ],
    "score": 54
+  },
+  {
+   "title": "Aggravée par El Niño, 2027 sera «très probablement» l’année la plus chaude sur la planète, selon la météo britannique",
+   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQUjZtVG1XbzJ6VXBkc0IyVEhxZHFTVGhyUHRMYmY1YWM5TjdHLWRWaGl6d282SC1BbnJfRFpUWjNxdGpPUlo3b0hWbHVzWW5STFRlZWlGc3N5ZE01V2ZnLW1IdEZ2RXVKZDNXVWIxMDVwU0tnYTJZNExZS3F2VjVmZ08xWTQyUzZwWmI1ZkY2dWxJSmVDNHBvY0pxNF9wdlNQQk5iMjRlR1htcHRNVGQ2MkpfeFdFdXh3R1g1Tm12NUZuQ1BNei05S2lGVTlEUGE3Z0M0NUNuT0tNUlk4akZfSVFYX1p1MjkwaWZQV1BmT1BlTlBPbXBGR0lmMXR1MXctUThPRy13",
+   "source": "Libération",
+   "date": "2026-12-10T08:36:00+00:00",
+   "hint": "Analyses & débats",
+   "query": "site:liberation.fr présidentielle 2027",
+   "channel": "Google Actualités",
+   "sections": [
+    "Analyses & débats"
+   ],
+   "section": "Analyses & débats",
+   "people": [],
+   "bords": [],
+   "score": 42
   },
   {
    "title": "Miss France 2027 : « Elle ne fait pas de politique »… Comment la future reine de beauté va gérer l’année présidentielle",
@@ -1102,6 +1559,42 @@
    "people": [],
    "bords": [],
    "score": 42
+  },
+  {
+   "title": "Vers un changement de dates de la présidentielle ? - 09/12",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOODBhS0tOUjUtVkxzZVdBS09PSHAza1VibFR1UU9ubklaS1M5UDZQbWljQWtldTcwR1BrY2pmd3RudzlXd3JWU2hOcFpSTm9Db3hNSTFvQUpsa1RteURSX1NDOTFPU2phVU16QkFlZENrY1B6QnFLNTR3T3ZWVEY3S2FXcTg3VFdkbkxIWDByMlBmLXVIVkdXRTJpMkViOVNkVTg2dHFEOTlnMmdrM1JBc09zbGtHaEppdlJ1WFBqX3NvY1haa1FqZDk5ei1wdEFB",
+   "source": "BFM",
+   "date": "2026-12-09T23:46:21+00:00",
+   "hint": "Analyses & débats",
+   "query": "site:bfmtv.com présidentielle 2027",
+   "channel": "Google Actualités",
+   "sections": [
+    "Analyses & débats"
+   ],
+   "section": "Analyses & débats",
+   "people": [],
+   "bords": [],
+   "score": 42
+  },
+  {
+   "title": "Dates de la présidentielle : \"Avec Raphaël Glucksmann, on est favorable à l'idée d'avancer l'élection\", explique Arthur Delaporte, porte-parole du groupe \"Parti Socialiste\" à l'Assemblée nationale",
+   "url": "https://news.google.com/rss/articles/CBMihgNBVV95cUxOd2ZSWThLdGRJSG1NbWhZc3FlTWQ3UTdTYU0zNHlqV3hnR0FtT1FPUUJXWm4wbnhDQ20xMnVCbVo0UmdYa3NHaEZKaGZzQUlyWkxYcDdyRW5tZjE5VUMwWloyNHZLeHpPVDlqN05oQlBkVTFWck9iN2tsQ29BbkV2WnhlZXdZTlMySmswcU4xWlctcHdwT2JkUXdNTW51dmJTa2FSYWoza0VuaTUtblc0TGZoR2ZNZ04yR3pqWkVTbU5XVjkzTVY4b1kxWjZmbkNYa1VvVjlVOXhCbWdOMWVocU9nWHZiaG1VdWE0RmlibndXSUUtSExuUlNjQ1gxakdVdlJUcG1RUWhHQ21pRG5HTjFNRy1fSDZ5SkRtMzBiY2V3SEIwWnlwdzBmNTdiRVMyZTBidUZfZURoM2d3TkhYNVVFbVhqTnRWbGxLVzBzMkpXenlPTnJPSHp5dFNsOGVkdVE0THllMndEMUlXM1RCM0x5dXFtMzU2ZW9MYjllTmJQeFlKZFE",
+   "source": "BFM",
+   "date": "2026-12-09T23:02:19+00:00",
+   "hint": "Analyses & débats",
+   "query": "site:bfmtv.com présidentielle 2027",
+   "channel": "Google Actualités",
+   "sections": [
+    "Partis & alliances"
+   ],
+   "section": "Partis & alliances",
+   "people": [
+    "glucksmann"
+   ],
+   "bords": [
+    "sociale-democratie"
+   ],
+   "score": 48
   },
   {
    "title": "Budget 2027 : pas d’accord entre députés et sénateurs, un nouveau 49.3 se profile à l’Assemblée",
@@ -2257,6 +2750,22 @@
    "score": 54
   },
   {
+   "title": "Locquirec (29241) - Résultats de l'élection présidentielle 2027",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQW5sc3RLajBIMU1wejNwajFPNWVLMFVxNFlnWHZhb3dCaklqeThkT1ZlY0ZvNDVpQVB5cS1hTy02T1hYX1lNZEx5ck1mWEJmakNTMXVIZU9WQTBNRFd1QnQ5UW1QMDFfYU5LQzhyUjl6ZFlyYnhfQ1FmeXNpTDFvRFNLVm9QMmRkQUYybjQzal8zbXRHN3ZvN2ZubTN1ZUUx",
+   "source": "Le Figaro",
+   "date": "2026-12-09T16:28:13+00:00",
+   "hint": "Analyses & débats",
+   "query": "site:lefigaro.fr présidentielle 2027",
+   "channel": "Google Actualités",
+   "sections": [
+    "Analyses & débats"
+   ],
+   "section": "Analyses & débats",
+   "people": [],
+   "bords": [],
+   "score": 42
+  },
+  {
    "title": "Budget 2027: \"On n'est pas du tout au niveau\", estime Guillaume Roubaud-Quashie (PCF)",
    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNOGxZRjNWY3RSZWpJVG1hRFpSbDZqd0ZIV1FZRkRMelB0eEtubnpmQ0RQTlhDT3RBOGJJaC1HUWxZaFpzMGxhQkFyX1NIbDYyUWxBbWNiSjdyQTRSTGxGYkZ1bmhLZVJvMnlNcDgyck9xdjYxOGRCOEZqaVl3b1VPdEVCWEYxeTJWR2JQRno0YXBJTWtDWTNYRnltR1VOc0VYNXJ5c2VRVllpU2hmdUN6RHVFRHBsYUlFUEJNYmtZa1dOVUJCWHM2aG9pUng4azhKYlpUTg",
    "source": "BFM",
@@ -2957,6 +3466,22 @@
    "people": [],
    "bords": [],
    "score": 72
+  },
+  {
+   "title": "Résultats élection présidentielle 2027 à Fleury-la-Vallée (89113)",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQ2VHZjhLc0NucWxBeUZQZ1FMNjdPemFZYUo4bzhZTk5wdV9UalI1QVJJMnQ5cmRMUnh5WUVDVnRhVG5lV0g1aElYaktBZkI5Q0JnZHVaejdRMHRhaVFRbVBkamdMME9WV19QYW9oSG9HaF9DV3VPUTI1RDlHN2xrN3VNSjVGamtYN2dV",
+   "source": "Le Parisien",
+   "date": "2026-12-09T14:00:32+00:00",
+   "hint": "Analyses & débats",
+   "query": "site:leparisien.fr présidentielle 2027",
+   "channel": "Google Actualités",
+   "sections": [
+    "Analyses & débats"
+   ],
+   "section": "Analyses & débats",
+   "people": [],
+   "bords": [],
+   "score": 42
   },
   {
    "title": "Des candidats à la présidentielle ciblés par une campagne de désinformation russe sur leur soutien à l'Ukraine, selon une étude",
@@ -4226,6 +4751,22 @@
    "score": 60
   },
   {
+   "title": "Le gouvernement français divise par deux sa prévision de croissance pour 2027, à 0,5 %, contre 1 % prévu initialement",
+   "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNTmtLcHZkVDRGbFFTbVVVbURVd2ljWXdnMUEwdXh2dHZ0RmxzcnV5dkREdHVMWE1oRDQ3OG90aG1ycENDRVVFR2ZXOXRTZW9sektVcVBNeWFSYUVPcVlycVFqZW82UmZicWlvRy1SZ2FMMTZHR1NiZE1QcmQwdlRFX0tRa2k3S3JNUE1uSzBsLWpLVVk1UWJBT2V5R2JyQU9vYkN1VU5PbnlQd0VNbm40WWRuX1ZiVzR1UFYwTlNxNzdvQTF5TGpVWWU0RV9JZm85RFNDWWFjeFhDeUFnZDFNUjJMRlBiSUZDRGtxSnFLZEo3NWxaSTN0T1prYTRSajZ4OWNfRjV4NjFNRkV1",
+   "source": "Le Monde.fr",
+   "date": "2026-12-09T09:11:27+00:00",
+   "hint": "Analyses & débats",
+   "query": "site:lemonde.fr présidentielle 2027",
+   "channel": "Google Actualités",
+   "sections": [
+    "Analyses & débats"
+   ],
+   "section": "Analyses & débats",
+   "people": [],
+   "bords": [],
+   "score": 42
+  },
+  {
    "title": "Budget de la sécurité sociale 2027 : Sébastien Lecornu déclenche le 49.3",
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTGNfaE9EbFVZcjMyWFhEZ0lwYnZCM2cyc2h2OHdHbUM0eHp6VTZoUnE3VVI5aFQxYjI5YktYU1dldERKTFFHTUQxTEpfbkEwSzBFRGhZSmpBR05QSDJJaDFCa002WC1HYUNPLWdtbHQzSHVpZTlUZl9DWkdmQmJwM1o2c3ZnOXF3eTVIVGpHZ1M0RTBoUUUtQ0RUNU5sanFQaHcw",
    "source": "Le Club des Juristes",
@@ -5182,6 +5723,22 @@
    "score": 42
   },
   {
+   "title": "Afrique économie - La Tunisie tire les leçons des coupures d'électricité de l'été et prépare 2027",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQS2JFUHR1c1ZfWEtkQVhydno1YldEZnFRUVphaF9vQzlGNEdsM1BoUS0wQ2pTSWR4Q3cyd1VoUndVZnlYV0dMQ0pMbEMydk9yY1RlS2EyS09VcFV3ZjVDWEVlZWtwbElMUWl0bVJ1emdsODU3Sm1kTFFIbi1pRWhLZFZfUUxGeDZMd3ZaU09ON01nSzhWSm9UR3dJc3o4d1NFcmxGbXFYTjkxVFZ3RkhIMHFMR0lzZG00YktGQk9aTXAxUjJ2OVNDMWJmMEw4Rml6TDR4X3lOd1BnMVdldlo5YnVGdWRnaXdCZ1JQQ01FaHUzNXUxbEdhakxMSVF6azg",
+   "source": "RFI",
+   "date": "2026-12-08T23:02:00+00:00",
+   "hint": "Analyses & débats",
+   "query": "site:rfi.fr présidentielle 2027",
+   "channel": "Google Actualités",
+   "sections": [
+    "Programmes"
+   ],
+   "section": "Programmes",
+   "people": [],
+   "bords": [],
+   "score": 54
+  },
+  {
    "title": "Budget 2027, 49.3: \"Tout faire porter sur la fiscalité c'est mentir\", estime Guillaume Lacroix, président du Parti radical de gauche",
    "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQZldSM2hva2hNNVNJdHBLbk5Bc2VlaTlKa3BiRU5pZGw0ZGRHUG92Unc3amlibmpJSEttYnFtaGtVWEQ5ajRydG0tU3JFZ0Jhek0teVNHU1ZGRDdTdnIyTnhVemliRHdGd3FEdHBTV05na0piNGRkS2t5R0xTZGhaUGZaZUhsTnlqWDIybGUtZmpFNVVnaFp2RWpfZEhNckxTS214ZFRTM0k0Z2xOUGVVckEyZm9Cc1lNYUxlaVR0U1dJOVJPUkZVRF8xQ25ZdmtKbF96ckg4bEdQTndEYXdySlRyT2tJdV91TnhsYW5VUS1fdmo5LXZaZ1VDUndseTdNYWJMeHNLdDl1blo2OGFlbzY2TQ",
    "source": "BFM",
@@ -6049,6 +6606,22 @@
    "score": 62
   },
   {
+   "title": "Calendrier RH 2027 : dates clés, échéances et jours fériés",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9zLVF6d2pmQWROelc3N0cydDE2TElaXzNyRHp3b3NtYlZzRUdFNnczOUtTY1pFUnpDTVJ3bHVJeHJFd293LUl0b1d0ZlZYdk1hblZlXw",
+   "source": "Culture RH",
+   "date": "2026-12-08T13:10:25+00:00",
+   "hint": "Règles & calendrier",
+   "query": "présidentielle 2027 calendrier date premier tour",
+   "channel": "Google Actualités",
+   "sections": [
+    "Règles & calendrier"
+   ],
+   "section": "Règles & calendrier",
+   "people": [],
+   "bords": [],
+   "score": 56
+  },
+  {
    "title": "« Nous ne réclamons pas de budget pharaonique » : Pour la présidentielle de 2027, la filière cyber veut que l’État applique ses propres règles de sécurité",
    "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxOVFRoSllXUkQ3aUswZGFaRDFjMU9Td0xKMGpXMnBiU3JXRmFmM1NPelVoeE41ZDU2empoM3hxQXpuak1XZi10MjJjY09TZGZhc0IxdUlMZ2RDbGJwaWRlUC1hUjUzeUE0alQ5S0FsSjRoWkd1eXJwTkR1cU9tbTdHSEFMaDBJVzVVYkt5Q1NSU3pGZHItTlNDUTAtMHVCN1ZzTEUwS09MelhnekppbjhUSUlFNVpOU3RDR1pmbXBKVFlZWFlkYXpyRXdKQldZT0JSblZLa1BVM1FZLXFkM25KWXBJRFRKSTVJSTNCaGc4US1YZGk4SUpZZHBmdkVMTm9OVFFndzJ4OVN3VWVUcUNRdlVnVDZsX0Y5S2dpNkljYkMxMlQ5bjhReFF5Nk11YkgxQXNJMHFmX3ZSVTFuS1FRNHVvNFY",
    "source": "L'Usine Digitale",
@@ -6208,7 +6781,7 @@
    "section": "Analyses & débats",
    "people": [],
    "bords": [],
-   "score": 42
+   "score": 36
   },
   {
    "title": "Présidentielle 2027 : Mathieu Kassovitz va voter pour la première fois de sa vie, pour Dominique de Villepin",
@@ -6226,7 +6799,7 @@
     "villepin"
    ],
    "bords": [],
-   "score": 48
+   "score": 42
   },
   {
    "title": "Présidentielle 2027 : le projet économique de Natacha Polony",
@@ -6242,7 +6815,7 @@
    "section": "Programmes",
    "people": [],
    "bords": [],
-   "score": 54
+   "score": 48
   },
   {
    "title": "Élection présidentielle 2027 : des Français en quête de modération et de compromis",
@@ -6258,7 +6831,7 @@
    "section": "Analyses & débats",
    "people": [],
    "bords": [],
-   "score": 42
+   "score": 36
   },
   {
    "title": "Présidentielle 2027 : le grand débat de la FNAIM sur le logement",
@@ -6275,7 +6848,7 @@
    "section": "Analyses & débats",
    "people": [],
    "bords": [],
-   "score": 54
+   "score": 48
   },
   {
    "title": "Risque de 49.3 sur le budget de la Sécurité sociale, colère lycéenne, présidentielle 2027 : les infos à retenir ce midi",
@@ -6291,7 +6864,7 @@
    "section": "Programmes",
    "people": [],
    "bords": [],
-   "score": 54
+   "score": 48
   },
   {
    "title": "Présidentielle 2027 : Raphaël Glucksmann a-t-il enfin trouvé le costume pour concurrencer Mélenchon",
@@ -6313,7 +6886,7 @@
     "gauche-radicale",
     "sociale-democratie"
    ],
-   "score": 48
+   "score": 42
   },
   {
    "title": "Nice : la monnaie locale nissart présente ses billets 2027, signés Ben Vautier",
@@ -6329,7 +6902,7 @@
    "section": "Analyses & débats",
    "people": [],
    "bords": [],
-   "score": 42
+   "score": 36
   },
   {
    "title": "Élections 2027 : pensez à vérifier votre adresse avant la refonte des listes électorales",
@@ -6346,7 +6919,7 @@
    "section": "Règles & calendrier",
    "people": [],
    "bords": [],
-   "score": 68
+   "score": 62
   },
   {
    "title": "\"La marche est peut-être un peu haute\": le Rassemblement national n'est \"pas inquiet\" de la montée de David Lisnard dans les sondages pour la présidentielle",
@@ -6368,7 +6941,7 @@
     "droite",
     "extreme-droite"
    ],
-   "score": 62
+   "score": 56
   },
   {
    "title": "«Ça paraît assez compliqué» : Attal regrette le blocage de la primaire de la droite et du centre",
@@ -6389,7 +6962,7 @@
    "bords": [
     "centre"
    ],
-   "score": 60
+   "score": 54
   },
   {
    "title": "Présidentielle 2027. « Je ne vais pas forcer ma nature, je suis qui je suis », déclare Edouard Philippe en baisse dans les sondages",
@@ -6409,7 +6982,7 @@
    "bords": [
     "centre"
    ],
-   "score": 62
+   "score": 56
   },
   {
    "title": "Budget 2027 : Sécurité sociale, impôts, retraites… Sébastien Lecornu à l’heure des choix",
@@ -6425,7 +6998,7 @@
    "section": "Programmes",
    "people": [],
    "bords": [],
-   "score": 54
+   "score": 48
   },
   {
    "title": "Budget 2027 : Sébastien Lecornu s’apprête à dégainer le 49.3, avec le soutien tacite du RN",
@@ -8223,6 +8796,22 @@
    "score": 54
   },
   {
+   "title": "Présidentielles 2027",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5SZnUzYzlncVlfc25qdmc1alBDTjl6SnVkamxNVEtreURobmZxcmJtSlEtLVJmTjdSems2ZVJpWTRCV3JoUFF5RDdaRjVHSk1BYk9BdlFHUy1ZVEZTMHJobVlGZFVuZVE3NU5aWTZkd05BZ3BDRGp1aUVJdU4",
+   "source": "Le Club de Mediapart",
+   "date": "2026-12-07T16:26:51+00:00",
+   "hint": "Analyses & débats",
+   "query": "site:mediapart.fr présidentielle 2027",
+   "channel": "Google Actualités",
+   "sections": [
+    "Analyses & débats"
+   ],
+   "section": "Analyses & débats",
+   "people": [],
+   "bords": [],
+   "score": 36
+  },
+  {
    "title": "Présidentielle 2027 : Le Pen et Mélenchon en tête des intentions de vote, la santé et le pouvoir d’achat au premier plan",
    "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNaEhfSG1IOG5BNFJJSXBKcU0telZta2dYM3pGTXRtNll5UmZIVWFIcV9GSGVnRGhaam5aaFUyUk8xc1NKUDdJWmI4SXc3OGZ1eDFVWERYc0xZMmFnWkJzS0lDZkxaVlpPNURJNF83V292Tjd3SHREeWRHa1dVdjhIYjV2UUFIN284b0ozc2dZLU1aakJwQkFTOW5mOUYxOGUzUkxST0Nod3VLa2tPbVFLTG5ZUzVPdER0YWN5eWF3aHNzUHU3RmE5VUpDMDlUVVRZZm5oOGtWZ1UxVjZQUjZtN3RvT0VlcmNQYzhXb2VBTlRzdDBUNUtz",
    "source": "L'Humanité",
@@ -8800,6 +9389,28 @@
    "people": [],
    "bords": [],
    "score": 54
+  },
+  {
+   "title": "Présidentielle : Le Pen et Mélenchon revendiquent le droit à la critique dans un oral sur la presse",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOakF5UDl4T2h6Tnh2QTlTZks2UklaYWNzMHR5MFY5SUJWVWxNRFhJVDR4SFpWQjA2RTNVNHlCRWhUX3ctRzZEcTdNOHdaTkI1NnFEalVUODl2NmZmM3NpZUIwV0YxNkc0UWJtYlZ0dlR1OW03dW0wNGFMZ1N1anpVQUR0TVBidnNpMEtvTGpWdV8xdEhDRG95RVJGSjdwRG5JVGxDUzRHdk5QVzBid0E5dVNWZHdWd211dW11MWhDY2Nvd0ZoNWd5dl9uZGN2R0NGMWV2NkZaNU9idldpLWtNZDZVQnRBblQ5cFR2cA",
+   "source": "France 24",
+   "date": "2026-12-07T11:27:32+00:00",
+   "hint": "Analyses & débats",
+   "query": "site:france24.com présidentielle 2027",
+   "channel": "Google Actualités",
+   "sections": [
+    "Analyses & débats"
+   ],
+   "section": "Analyses & débats",
+   "people": [
+    "melenchon",
+    "le-pen"
+   ],
+   "bords": [
+    "gauche-radicale",
+    "extreme-droite"
+   ],
+   "score": 42
   },
   {
    "title": "Présidentielle 2027 : premier meeting pour Raphaël Glucksmann",
@@ -9862,6 +10473,22 @@
    "score": 50
   },
   {
+   "title": "Présidentielle 2027 : les effets de l’émiettement des candidatures et des mouvements sociaux observés dans la ...",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQV2c1VkVjOE5ZQ1ItNUhmZUZWY09IRHpQcFFCSFZKN2dsM1BTd1J1S192R3lkR196S3l1bkRHVnRlb3RjUTBHemZIS1E3MXBudkNtOGxnRTZZSGlKWFhXQUxySlpfaXhzd0pYaUM5clFya2hEYUVBNENjb29yVmFKTDltcE5IZmllMlpYNEpNS0lhcElOcmhZUVRoVURBN1kzODgzbi1qTGZrSjJWb0I4MHk4Tzk3WGJW",
+   "source": "Le Monde.fr",
+   "date": "2026-12-07T04:04:37+00:00",
+   "hint": "Analyses & débats",
+   "query": "site:lemonde.fr présidentielle 2027",
+   "channel": "Google Actualités",
+   "sections": [
+    "Candidatures"
+   ],
+   "section": "Candidatures",
+   "people": [],
+   "bords": [],
+   "score": 54
+  },
+  {
    "title": "Présidentielle 2027 : les effets de l’émiettement des candidatures et des mouvements sociaux observés dans la grande enquête électorale du « Monde »",
    "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxPc3FOU0dRRTBLZTVuM0J0RWh6NFk3Ylg1dnpPVUpwV0FHNU5TelMzek9waG04eEJrTnJYb0JuV2VsN3MyeHhxQ1hFX3dKNGJVc1IyOHVuNXNySHY3eFZfdXFwTDdLZWxzeFBxSG1najlMc21oTzhuUTVzSmdESVNCWERIX0E1WlJHN0ZlcDFlOGtid2dKckI3OUotTDBDYlR6WU10WGYtMUtydjJpSTZhbkxndEFMLWVwd0JvWnFYVjBETDlIc0NfaGhYc01aQkFBdzhJSndQTEN6Z1hLU29mMnRtM2hVOGJKQkNycVY1d29yZHNQNGUwQU5sODh1UzFocExVLTkwRVJaT1RzcjBybXh3MS11eC10Q1RRY281TFhfMl9va2w3V0hiRkYtazRseDFvNnFDQnBHZw",
    "source": "Le Monde.fr",
@@ -10855,6 +11482,26 @@
    "score": 54
   },
   {
+   "title": "Présidentielle: \"Il y a une chose que je peux vous dire avec certitude, c'est que j'y serai\", lance Fabien Roussel, candidat PCF",
+   "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxOeWhlQlJTaVA5Mlh0cUczTTQzdmIxbDJRU0psZjFHUEVCNk04TWtyanJLQkt5SjByU241aUdlQ3lMX25qbm1XN3lGYzY3aXp4enZiRDNNTHhDNDZTSU9lM3MteU1ZZklOSDNxSW1sMHZscnFLYUhLMUktSlBxSkRQTmpDRGRwd2RuWGtod1R0T19waHJiWl9wN0ZwQTVCcGdWWnFFYnlPcDRoeEJaR190aE9BZHBOWmJLSjRGclEtMmJTNm8zQjNhR3B1bFVKcVB3R2hjVkZDdlk4YWRwYlY5Q2FfYkpjajRFR2lzTmlTd250VFlwZnAyNHc2YnQxVjZlejZqenBBMEtwQk1IeXBZU3pGbUZ2aVo4T3kxX2xzUDZDcGIyMUg0RHFKc0hNUW8",
+   "source": "BFM",
+   "date": "2026-12-06T14:15:22+00:00",
+   "hint": "Personnalités",
+   "query": "\"Fabien Roussel\" présidentielle",
+   "channel": "Google Actualités",
+   "sections": [
+    "Candidatures"
+   ],
+   "section": "Candidatures",
+   "people": [
+    "roussel"
+   ],
+   "bords": [
+    "communiste"
+   ],
+   "score": 60
+  },
+  {
    "title": "Budget 2027 : la piste d'un nouveau geste pour soutenir le pouvoir d'achat des fonctionnaires",
    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPQVY1UTJ3SkdFdmEwN25CTmkzTDNrNFUwbTg5akl5OVZNQWhtZUZiek5vcGdEZHpzVEluV3BwLWNWcTZDM093X0Z2cDJXMl84bnk4a1RrQ19hd3p2NXMtVG0wdTN4R1RnX2poaTRZUk9lTWxESlk4MUZxWElTZ2d3UzBiX25wWlA3TjFjZjlUZDYzNXd3cmhtMEhXSXVqZTZKSk1sOTFjM0c0RTNnMTJvQUlrbmk2eE5acDVPQjNxeW15YWU0TDViV1B3VEp3VkgycGpUdHhvS1hCNVpQWHRHb1lWY29mZHhkMnc",
    "source": "Les Echos",
@@ -11108,6 +11755,25 @@
     "droite"
    ],
    "score": 42
+  },
+  {
+   "title": "DECRYPTAGE. Présidentielle 2027 : la vente de foie gras interdite par un maire RN... le parti est-il en train de changer sa ligne sur le bien-être animal",
+   "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNUHFVMS05LTV4ejhLMTBZVl9fcU9uemNFWWFKRnB0LWc4Wnlad1VaVkM2R3pUSUZiSzhxdUlfNldmbS1aM2pHeGFJU3hNYkNlZzhZbFM0djBKWmlhM1hLX0tUckYzZ09lOExoREp2R0hpbGRxNTgycGoxYlRuVlZWazJ3YlI5U2VReVJsV1FHbGhzV0o0aW1IcHJSMno4QmpJNFhfSURLM3JPWHRWYkVxclFITTY4TXp0SUljTThxSno2ZUxtQjJ6eHpwNVVOYkN4Z0piSDVFbVVua2ZXdlg5Z0p2NWFtbTF3TU14eU5pY0VaYXB4SkNPVnRQczdnN1ptYV9XUm9acjl6VW9qckhJSnBRaHota0dDeWx6RVh0WnRCQQ",
+   "source": "ladepeche.fr",
+   "date": "2026-12-06T11:01:00+00:00",
+   "hint": "Analyses & débats",
+   "query": "présidentielle 2027 décryptage",
+   "channel": "Google Actualités",
+   "sections": [
+    "Partis & alliances",
+    "Analyses & débats"
+   ],
+   "section": "Analyses & débats",
+   "people": [],
+   "bords": [
+    "extreme-droite"
+   ],
+   "score": 36
   },
   {
    "title": "Présidentielle 2027: la droite parlementaire réclame un débat réunissant Lisnard, Retailleau, Attal et Philippe",
@@ -13413,6 +14079,27 @@
    "score": 36
   },
   {
+   "title": "Attentat de Trappes: \"Un hommage national, lorsqu\"il est proposé par le président de la République, et qu'il est accepté par la famille, il est accepté dans son intégralité\", estime Jordan Bardella, président du RN",
+   "url": "https://news.google.com/rss/articles/CBMinwNBVV95cUxQMFRwWFhaVXMydEFKS0dZcFVjcTlMb0xBZWFsUVBvb1hNQVZTMjF0UGtRem5hZWNLU09mbDN1ZkhLRU1IeEtjWlFPcTQ4LTJQY19tbG9xa1IzMWtpb1ZNVHdhWXRwOHJyZndFZlFLMm11bjFPVW4wdnZLaF9wSTNuUzBYanNRYW9rUlhNeUE3aEJ5dUhVMlJQTGFCTW5MdTJtOUdYaUZBN2YyTW9UNVVEOEs5TFZzMmduLUE5b1g4Tlp2T1FvMXVyX2Y0cXR4cjFaQ0FmaTlqZVE0dmEyZ25EY01BWFA5QlJWVjZBRGcwLW1jOGV1TlVuaTEwYVlSZ3FYb2NVbnF1Zk9xREVMRHZRZ1dpSmI0b2ZiNVF5Wnp3ZkpYazVfcnd2bmxYT3lRTXZESGpvdTNZYUV1bnJoS2Y2bVo0ZXAwakVfa0RBcUJCMjhoOTJQVGhLS1piWkpSWjBwcFFreGNMN3ROenlCNjBxSmNqUVVPdWJUdDVzbFRVbjN5ZU43MExHNy1LQlpSbkRVTS1CdjFOUGlKU1g4VExv",
+   "source": "BFM",
+   "date": "2026-12-04T18:44:51+00:00",
+   "hint": "Personnalités",
+   "query": "\"Jordan Bardella\" présidentielle",
+   "channel": "Google Actualités",
+   "sections": [
+    "Programmes",
+    "Partis & alliances"
+   ],
+   "section": "Programmes",
+   "people": [
+    "bardella"
+   ],
+   "bords": [
+    "extreme-droite"
+   ],
+   "score": 48
+  },
+  {
    "title": "Jordan Bardella, président du RN, souhaite \"rétablir la sécurité dans nos territoires d'Outre-mer\"",
    "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPNjE5QTlxXzlxZzdoMGFnWlcyRmQtcVNTS3N3eFVhU2lTcEJUa3BNcVVscjF2RjI1VWlEUHBaTXRtckhwS0dfQ2wxdEZ0U292SUIteVRJWDYzUEt6eHpyVml4YWljeDcyOG1lNnJmYnFjenhYZWJNMEJJaEhMN3lBSkppa0tpM2lQeVJBMGp3YjVJeDR3d01tbmY1NjN5UjVhZ1FsVEktejhyTmtRYkI5VTlYZEwtZTljTy1NcUc5Ym1id0xKWHNlVnZBVEtnWDlJUGp6Qi1VQ1VFcjgtUW4tRW1tdllDSTFETW1nR2FfR21pVzVoeFVTS3RkR21OczRJQXRyckt0eG4xUQ",
    "source": "BFM",
@@ -14139,6 +14826,29 @@
    "people": [],
    "bords": [],
    "score": 54
+  },
+  {
+   "title": "Présidentielle 2027. Marine Le Pen dénonce une stratégie de la tension de LFI après le chahutage de Jordan Bardella en Guadeloupe",
+   "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxPRHhUZWNOLWVkWEN3bE1SaVRQcDJfanZYMFB6cklUM0NWZF9lMUxPYUd6NWpWZHNSWHhjM2NzS3FGTFB1WVJtbUQwUXpnVzNZM3NBam9MM2oxNHZrZVoyT2FJejZpajdnNF9RVVVaa3dVbTYwNmIyU29nMFZSZllWNDZzQnFWWk5fRlJ3djlmRzhud2V3RG4zVzF4RFQtTXpOQzUzY1FLZlJmbXNMajQwWTg2VzgybTFjbEVDb2JqWmFJOVdEdlJhZWlITlJZRUE2TndPb0ZGS0VmNGNtUjd6bEJFblNOcTVLSlNjTngyYVgwV3dVVkI5REs3R3dRUkNMcXJPRW1lNmE4UjlNcUZBamxxRkk5c2dienRCNmdjRVF5WWkzRmFqTUZjMHh1X1FFSE92ZDA2QjJxQ2drd3dz",
+   "source": "Ouest-France",
+   "date": "2026-12-04T10:05:51+00:00",
+   "hint": "Personnalités",
+   "query": "\"Jordan Bardella\" présidentielle",
+   "channel": "Google Actualités",
+   "sections": [
+    "Partis & alliances",
+    "Analyses & débats"
+   ],
+   "section": "Partis & alliances",
+   "people": [
+    "le-pen",
+    "bardella"
+   ],
+   "bords": [
+    "extreme-droite",
+    "gauche-radicale"
+   ],
+   "score": 42
   },
   {
    "title": "SONDAGE EXCLUSIF - Mélenchon se renforce encore à gauche, mais reste ultra-clivant auprès des Français",
@@ -15288,6 +15998,22 @@
    "score": 48
   },
   {
+   "title": "Budget 2027 : les pistes du gouvernement pour trouver les milliards manquants",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSkdpd2MxN09fX1diM0xqOS1pWm1aaUFKOEF1eDNTelNtcVhZb0pENHgzTkdVd3V1LXdOckt6czIxWnZDTnFOdDFiM3p3QUJkN1lYN0d5Tlo5cXFPb1BRSXhEMnJIX3RNUGtUZE4xODlrc1VrOFF0Qjh6UzZkbGtDWGtTajhOTnlLV2pQbl9iSzctLXdWZEFoVDloRWZjR2lTOXZCYk1LbFBpSlhiSXlZRTlVRDFmaHFJcXZLQ184RFhoaktPRzBZZkVfTnoxdTN5N0E3aTAxRQ",
+   "source": "Les Echos",
+   "date": "2026-12-03T16:28:42+00:00",
+   "hint": "Analyses & débats",
+   "query": "site:lesechos.fr présidentielle 2027",
+   "channel": "Google Actualités",
+   "sections": [
+    "Analyses & débats"
+   ],
+   "section": "Analyses & débats",
+   "people": [],
+   "bords": [],
+   "score": 36
+  },
+  {
    "title": "SONDAGE EXCLUSIF. Présidentielle 2027 : ce que les Français attendent de l’école",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcUhieWk0WXZYUlRhMXpFeHVtaGdPMURFRGYyRHBHWGRUazU4aUFwSnpCMkUzd24xN0lDZmkxRTJDZGJtc1lwWWRUMkZwcFc5elJwd0k3Wi1YRl9NbVFRYU93aUFqdWZUR0x4NF94WkRuemJpa0o0b0VKbk42b3hibmR0VVVoR3RLcmxYZkFidXNwRXNrVTFOQ3BtdXhTZG1ybHVkam14MHJFdHRfR0hUUw",
    "source": "La Croix",
@@ -15560,6 +16286,26 @@
    "score": 66
   },
   {
+   "title": "Présidentielle: Le Pen mise sur une future « minorité de blocage » pour réorienter l’UE",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPY3RvUm9QbVpqWTJoSTh1ZmhrWEJqcEZRQm5YTVE2Vy1LUzQ0MDJCMjZXYmd5RUJuNEVoUkhPSkdyTkVOdUVHVXZkZy1jQnRvZ2hrdVpHRWhQeHdNalQzbjBvcGhKWHdPeTRkRm1aLTFMWXdxeW40SXU0NWZDZF85Y2REZEt5bDJubEpqOFdBRE5FdGJORWo5NzQxd3gxd3E5YWRVMEFqTkNMUm8zLUNNWEktUm5iVEdXdGtyYmpLcExhSnU5N2xiM3h4MUZHM0dDZGVscQ",
+   "source": "Mediapart",
+   "date": "2026-12-03T13:35:10+00:00",
+   "hint": "Analyses & débats",
+   "query": "site:mediapart.fr présidentielle 2027",
+   "channel": "Google Actualités",
+   "sections": [
+    "Analyses & débats"
+   ],
+   "section": "Analyses & débats",
+   "people": [
+    "le-pen"
+   ],
+   "bords": [
+    "extreme-droite"
+   ],
+   "score": 42
+  },
+  {
    "title": "Les taux français reculent avec la percée de David Lisnard à la présidentielle 2027",
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVUdpc0dVWmVXTEhXSUl4dlF3b2JKX3ZlMUl3Q3FjSklEVWxxSjI4c1NNYllIOUx2bXRZTHREUzFieTR0OTIyalE1Z1ZrSVZsVjlPeXVYdVJvN01xX2Y0RHVac2J0LVBhdWU2a2tIUEJYczY2MktzZWMyOXZZenBUWVdVSUtzU3YwZmdpZm5aUFZzOTc4QjU1a0pmVkhZaXNGc2NrTDhudjFBbjJLNGRrOHJLVmxQR3lZSXc",
    "source": "Euronews.com",
@@ -15804,7 +16550,7 @@
    "section": "Sondages",
    "people": [],
    "bords": [],
-   "score": 50
+   "score": 44
   },
   {
    "title": "Présidentielle 2027 : Marine Le Pen affirme qu’elle dénoncera la reconnaissance d’un Etat de Palestine si elle est élue",
@@ -15824,7 +16570,7 @@
    "bords": [
     "extreme-droite"
    ],
-   "score": 42
+   "score": 36
   },
   {
    "title": "Raphaël Glucksmann : résultat du dernier sondage, popularité... Le tableau de bord de la présidentielle 2027",
@@ -15844,7 +16590,7 @@
    "bords": [
     "sociale-democratie"
    ],
-   "score": 56
+   "score": 50
   },
   {
    "title": "Présidentielle 2027 : qui est Nathalie Arthaud ? Parcours politique, prises de position, programme, soutiens… tout ce qu’il faut savoir sur la candidate Lutte ouvrière",
@@ -15865,7 +16611,7 @@
    "bords": [
     "revolutionnaire"
    ],
-   "score": 72
+   "score": 66
   },
   {
    "title": "Les Français et les violences dans la campagne présidentielle et dans la rue",
@@ -15881,7 +16627,7 @@
    "section": "Sondages",
    "people": [],
    "bords": [],
-   "score": 50
+   "score": 44
   },
   {
    "title": "Marine Le Pen promet de dénoncer la reconnaissance de l'État palestinien si elle est élue en 2027",
@@ -15902,7 +16648,7 @@
    "bords": [
     "extreme-droite"
    ],
-   "score": 66
+   "score": 60
   },
   {
    "title": "Présidentielle 2027 : Pourquoi les casseroles de Bardella (et des autres) ne plombent pas la popularité du RN",
@@ -15924,7 +16670,7 @@
    "bords": [
     "extreme-droite"
    ],
-   "score": 56
+   "score": 50
   },
   {
    "title": "Présidentielle 2027 : Karim Bouamrane retire sa candidature et rallie Raphaël Glucksmann",
@@ -15944,7 +16690,7 @@
    "bords": [
     "sociale-democratie"
    ],
-   "score": 60
+   "score": 54
   },
   {
    "title": "N’ayant pas réussi à convaincre, Karim Bouamrane retire sa candidature à l’élection présidentielle et se rallie à Raphaël Glucksmann",
@@ -15964,7 +16710,7 @@
    "bords": [
     "sociale-democratie"
    ],
-   "score": 60
+   "score": 54
   },
   {
    "title": "Présidentielle 2027 : qui est Éric Zemmour ? tout ce qu’il faut savoir sur le candidat Reconquête",
@@ -15985,7 +16731,7 @@
    "bords": [
     "extreme-droite"
    ],
-   "score": 60
+   "score": 54
   },
   {
    "title": "Immigration : le candidat David Lisnard peut-il contourner l’Europe en modifiant la Constitution",
@@ -16007,7 +16753,7 @@
    "bords": [
     "droite"
    ],
-   "score": 78
+   "score": 72
   },
   {
    "title": "Présidentielle : la percée de David Lisnard se confirme, Édouard Philippe recule encore, selon un nouveau sondage",
@@ -16029,7 +16775,7 @@
     "centre",
     "droite"
    ],
-   "score": 56
+   "score": 50
   },
   {
    "title": "Présidentielle 2027 : après un dîner infructueux entre les candidats de la droite et du centre, Larcher réunit les ténors LR pour sortir de l’impasse",
@@ -16048,7 +16794,7 @@
    "bords": [
     "droite"
    ],
-   "score": 54
+   "score": 48
   },
   {
    "title": "Le débat - Présidentielle 2027 : qui pour se hisser au second tour ?",
@@ -16064,7 +16810,7 @@
    "section": "Analyses & débats",
    "people": [],
    "bords": [],
-   "score": 36
+   "score": 30
   },
   {
    "title": "Présidentielle 2027 : En Guadeloupe, Jordan Bardella fait campagne sur l'eau, la vie chère et l'insécurité",
@@ -16953,6 +17699,26 @@
    "score": 36
   },
   {
+   "title": "Présidentielle 2027 : Gabriel Attal veut donner \"un temps d'avance\" à la France et justifie les raisons de sa candidature",
+   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPMk9pRTEtVHRET2VlOUlmQWY5Ui1ycy1rY2Z0YzR4RW9SVy03NkgtdjdSeGYtbkhKVEUzSTdtenZ0b01MMzJSS01hdWRTWWk1UUd6bDZvMFUyZXpSUFlfMnpJOHVQdThHSkpfS0J4RmgxX3B2eEJacHNHYlh4UURKS1RreXRyNkZxTHJJallXem5TenN2VTVaUGdLODVkQUVRVVl5cXhHQUx3V29aUXI4ZzFybkh5MnFFTnpCU0Vqc2xHVDlMOGhYazY3aFR1eXdRQ0tVdU5XVUM5MmNVcmZtbkg1V2c0S0lrWUhDeG5raWczZkRUVEJ3ZklDUWZYV1ZDQllXTmxPUlc",
+   "source": "La Provence",
+   "date": "2026-12-02T16:30:39+00:00",
+   "hint": "Personnalités",
+   "query": "\"Gabriel Attal\" présidentielle",
+   "channel": "Google Actualités",
+   "sections": [
+    "Candidatures"
+   ],
+   "section": "Candidatures",
+   "people": [
+    "attal"
+   ],
+   "bords": [
+    "centre"
+   ],
+   "score": 54
+  },
+  {
    "title": "Présidentielle : pourquoi Christelle Morançais bouscule Edouard Philippe",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUW16Sms5emJKVDN5OENlV250UzNMNDAxMnRuOGFIemtvUjdSU0ViOGVMZmlPc3VwUnJRQVlSUmNLTnlDaWVvaF9yWVpkRWg0S01hWFJEaHNoY3BpQVdSaEJwa3hvSE1GNVhETmJTZGJpdHluT0F4TXVOXzdWdzFlc2VJY0xwc3ZyaW44cjdpRU91VEhSenlRODJYZ3BIdF9tRGxkYkV4WQ",
    "source": "l'Opinion",
@@ -17111,6 +17877,22 @@
    "people": [],
    "bords": [],
    "score": 60
+  },
+  {
+   "title": "Le vainqueur des législatives espagnoles Alberto Feijóo ira en Ukraine début 2027",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVGVIN1E3aWZ3WVpfZUhfem1CVXQ5NXhIb2xBTXRwb25zLTgtRjdKODVIT2p3dy1RTlFnR0QtMmFSLWlLaVhqOFd5M05yS0hMU2VKa1dnRzJkbzd4ZXNsUFViTEtZM0ZVRVBrNTFXZkRnZHdHdEJiSERDUTUyMW9TNXFxdFZkd0Y2elZOQ2xfSDFFUUo0TnVlcDFHZzVySFBiWHQ4VmRZZlN0aGZtdW10cDNIdG9hWFE",
+   "source": "Euronews.com",
+   "date": "2026-12-02T14:41:21+00:00",
+   "hint": "Candidatures",
+   "query": "présidentielle 2027 investiture",
+   "channel": "Google Actualités",
+   "sections": [
+    "Analyses & débats"
+   ],
+   "section": "Analyses & débats",
+   "people": [],
+   "bords": [],
+   "score": 30
   },
   {
    "title": "Présidentielle : François-Henri Briard, l’avocat de Marine Le Pen qui oeuvre dans l’ombre pour l’union des droites",
@@ -17500,6 +18282,24 @@
     "centre"
    ],
    "score": 54
+  },
+  {
+   "title": "Présidentielle 2027 : « Qui a payé ? »… Le RN saisit la justice après le repas au Sénat, autour de Gérard Larcher",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdWtZeWQwU29DMXV5amJJN0hiRzRERFpJSlpkVlhpTWVmQ0xva0RLRjVXbEVUQ0VvSGVCMjRlLXlzZDQxaVJ6M042SzZsOEJTSTk1SVI5QnZJSDNuaU9MUWpyM1hUMERseUlMRnd6ZGlTTEVRTENCR25hUHRKb0RadzhaTlI5N0F0V1BCYUZB",
+   "source": "Yahoo Actualités",
+   "date": "2026-12-02T09:43:16+00:00",
+   "hint": "Partis & alliances",
+   "query": "présidentielle 2027 Rassemblement national",
+   "channel": "Google Actualités",
+   "sections": [
+    "Partis & alliances"
+   ],
+   "section": "Partis & alliances",
+   "people": [],
+   "bords": [
+    "extreme-droite"
+   ],
+   "score": 30
   },
   {
    "title": "Présidentielle française de 2027 : Marine Tondelier estime que Jean-Luc Mélenchon peut porter la gauche au second tour",
@@ -19074,6 +19874,26 @@
    "score": 48
   },
   {
+   "title": "Programmes de la présidentielle 2027 : l'Europe combative d'Édouard Philippe",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPM3ROcVotVGxDU0p3aEZodmJMV2o4QzFxcW1LcmVJRFFpU1ptaHpiRjNWX0hFbHBkQlNmRm1IS3hULVRDenhXWVBjbGZETUhuVFlKUktNRmFLR1RSYmxXdXEwSnJWVnF1OTdwOE93aEx3cTFZU1NhRThKVFRmQWNQdWdLekIxSHpPVnpBY3lCQi1ZdjR0NUlHUW93MkpMUkVnM1lXME9obG0yQWo3eUcxeGtwb3BFamlJR2dZc1FOZkd3dW9wWDNzXzJIbHJ2TWEz",
+   "source": "Touteleurope.eu",
+   "date": "2026-12-01T08:00:00+00:00",
+   "hint": "Programmes",
+   "query": "présidentielle 2027 programme",
+   "channel": "Google Actualités",
+   "sections": [
+    "Programmes"
+   ],
+   "section": "Programmes",
+   "people": [
+    "philippe"
+   ],
+   "bords": [
+    "centre"
+   ],
+   "score": 48
+  },
+  {
    "title": "Présidentielle 2027 : quelles propositions autour de l’eau dans les programmes des candidats ?",
    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPbUY0RUhLdXhfMDVlU2U3M1RoR0dSVjh5VzNDbUktUnNyYnU4MWRGV3JCcDJyNHAxMHdzYW53dnYwbXFWZUVDWTZ4S3RhN2s3UDRmdkQxb3VHQ0gzTDFuRjFEN3BDbUpPRF9aVGNOOGRtY3NyYk5EVjYwYWdSQVZQYnBYZVRyN29ncm5XNlZQQzFTV3EtUlMtU2Q0NmJTU3U3Mm10RS1jdEpUQjBPUnlzYmJDWlZtRFhRTVRIRmVFNjBveUUxcHp4NXc3RXJuRUMwSGFRM0l4V3VjS1l3ODBsaW1Jem9QNUt5M2pEM0NacDM",
    "source": "Sud Ouest",
@@ -20485,6 +21305,26 @@
    "score": 30
   },
   {
+   "title": "« Une coalition gouvernementale, programmatique, législative » : LFI et les Écologistes scellent leur accord pour la présidentielle",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNQ1QtZ0RPNi1oY2xrSlN6Qll2WGJlR2xnbEZsMjhEUHlCT3hHeDRwNUJ6S3JXM1JjRmpnNnJzaGt4bTFHYmJZeE9GSThZenROZjlXYmJkUkNCV1pIYmhfVUxVa2JyaGxIM1VXcnNzX2JFYVlxR05ZRXRMVTZwM2JIVktCNlozUXpxNXc3U3VkRUZxZE15dG5RZ1cwWTdybXpGckFURlBicXdPM3hUMVpwLUN4eU1wTHB0WkY5NGhFS1BoMHJkOHRmMWJqemVvOGx2YUZjSFVDWDRTWkEyRVJUaXhvcmR6RDVndzlsWF9oTmF1dHc",
+   "source": "Le Point",
+   "date": "2026-11-30T08:00:00+00:00",
+   "hint": "Partis & alliances",
+   "query": "présidentielle 2027 alliance accord",
+   "channel": "Google Actualités",
+   "sections": [
+    "Programmes",
+    "Partis & alliances"
+   ],
+   "section": "Partis & alliances",
+   "people": [],
+   "bords": [
+    "gauche-radicale",
+    "ecologistes"
+   ],
+   "score": 42
+  },
+  {
    "title": "Présidentielle 2027 : un Français sur trois revoit son projet immobilier",
    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSTJrY2JlcUxDSjBMMEt4MEJzZ0VxVnVQQXpPMms1bk81R2drS3VoOWFZWjREQmp5QUt6WDNoZFZRVTNUUEpack1PTUNLUnZNUldYYzZZV085VlpuMUNJTUxtMDkxWkVhcmd5a2xvd1hfeVJNT0t6WFdyazV4c1JITGJ1em00OUloMVlMTlNUYlFmd3dCZVVZaGJ1SmZpNTh1S1dpbldMMjJzQ1JOc040aEg3eFZFQUF1VzZtRlNzeXZ1clM1MXlyYVdodWdBUQ",
    "source": "Le Revenu",
@@ -20984,6 +21824,22 @@
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQOC1CWm5zRFQzNERhVTFTVXNfeFVOdnVtalZVQ1g1T0xyaFgxelZQaUU2ZHJkNlc4aGpWU0lESE5OUVEzM0V1SDUtcTctQkV0MjFkckF2RHRuOWlqdlFmVWRFcWRJSXZYVE1VN2sxUGJrbEVOUVY3LXYtM0pZdXhYeTE4YmFZMmNKTzhydlBxLUhxWXFxak9tQmpfSFRSM3RIQU1sU1p3",
    "source": "leglob-journal",
    "date": "2026-11-28T17:27:43+00:00",
+   "hint": "Règles & calendrier",
+   "query": "inscription listes électorales 2027",
+   "channel": "Google Actualités",
+   "sections": [
+    "Règles & calendrier"
+   ],
+   "section": "Règles & calendrier",
+   "people": [],
+   "bords": [],
+   "score": 44
+  },
+  {
+   "title": "Résultats Présidentielle 2027 : Marmande-2, 1er et 2nd tour",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPT1NvT2ZIeUwxU01sZ1lSN25pbi1vbF80SjJsUHdMNTRZOUxWeXotMUZ4MmxUWmUyckNKazg2Z1Q2ZFRvdHlhXzlvU1pYNHR0YWNoV1IyT1hQY0puTzl6RGJzOC0xMzJSTy1nUEQ1a1VaYUQ0b0ZYandnc0NLSHZfOXh4YzVHLWJEN3JuclMzVE1NektCRGp3WW5TR3I",
+   "source": "20 Minutes",
+   "date": "2026-11-28T08:23:56+00:00",
    "hint": "Règles & calendrier",
    "query": "inscription listes électorales 2027",
    "channel": "Google Actualités",
@@ -21562,6 +22418,22 @@
     "extreme-droite"
    ],
    "score": 36
+  },
+  {
+   "title": "Les outre-mer, passage obligé à quelques mois du premier tour de la présidentielle",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOVnNvNHRXVDdZdEJ1SDBfWHVqUFZ4dmVmUVFfeHlmel9HdXR1MjN1Vk5mZWZMMFJSa3JTRlI0Zjl1R0NrLThRM3oxV3NfNHMtdjNmUG1oelM4dzAwVXFOVEFTRU5VNWljbTNubXI0TUFmRHhRWEJMak1uZEo4UHhTcUg5bm8zS2FuZEd1aUMtYldsbWJuRGd1VndMRU96SEw2dFNuSW5WQmdaNVhZcC1LRS1IVkR6TlluV2VaeGJlT1VQS3dTcnVEZGxhYlcyLUw3Yl8wNkgwZ25JeTRBaGhOVmhhRUx4VGs",
+   "source": "franceinfo",
+   "date": "2026-11-28T08:00:00+00:00",
+   "hint": "Personnalités",
+   "query": "\"Jordan Bardella\" présidentielle",
+   "channel": "Google Actualités",
+   "sections": [
+    "Analyses & débats"
+   ],
+   "section": "Analyses & débats",
+   "people": [],
+   "bords": [],
+   "score": 30
   },
   {
    "title": "« Vaincre le grand patronat ou capituler » : Anasse Kazib présente sa candidature au meeting de RP",
@@ -22484,6 +23356,26 @@
    "people": [],
    "bords": [],
    "score": 42
+  },
+  {
+   "title": "Présidentielle 2027 : Jean-Luc Mélenchon à 50 % chez les 18-24 ans, contre 5 % chez les plus de 65 ans",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQOEd5RFJ1SnJ5REhaQk0xcWo3eWhyenc3eVhfcmE4dUpHcGZpTFU2ZC1PUUY4WEpRd0txTENpTkRDRFFvSEs4c0s3YVg2S2xRc25xNnAtbDM4cTZfSm85UmF3WUhnUU9CWS1sRVBrZ1EyVnZ4eENKREE1UkZjQVoxbFpBbzlRMGZOd09tMVg4ZWc0TXJUdEtQck4yS0N2MkhTeUxJVlE2aC1SYzRyZHQzZWhSNXNwODlOWndoeV92ZjVVNElhckJvSTFpRkJ2UQ",
+   "source": "lejdd.fr",
+   "date": "2026-11-27T08:00:00+00:00",
+   "hint": "Sondages",
+   "query": "intentions de vote présidentielle 2027",
+   "channel": "Google Actualités",
+   "sections": [
+    "Sondages"
+   ],
+   "section": "Sondages",
+   "people": [
+    "melenchon"
+   ],
+   "bords": [
+    "gauche-radicale"
+   ],
+   "score": 50
   },
   {
    "title": "2nd tour présidentielle 2017 : sociologie des électorats et profil des abstentionnistes",
@@ -24804,6 +25696,22 @@
    "score": 30
   },
   {
+   "title": "Présidentielle 2027 : l'une veut gagner, l'autre veut cliver",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZnNOdG5hd2VPNXlmWVBxMEtwNUdKYlVXWHZMOWYwbWkzUkN3a0gwWlROZm8zRGU5ODlpNDhvcVh3UDlFUXN5MjBoU1AyaDVkQVZnRWI0NlZ5RUJyVklGZHpZS1dQaWpwdmVJeWNXcmU3X3FkSVg1Q0xzMHFjOHA1YXdwWm5qQnVOaEZlQTVOYjdoNWQ1Ry1sM0JLSnJzSzRodkU3eU9SMnVVcFpJQnY3SGVnalVXck0",
+   "source": "Les Echos",
+   "date": "2026-11-25T08:00:00+00:00",
+   "hint": "Analyses & débats",
+   "query": "présidentielle 2027 analyse",
+   "channel": "Google Actualités",
+   "sections": [
+    "Analyses & débats"
+   ],
+   "section": "Analyses & débats",
+   "people": [],
+   "bords": [],
+   "score": 30
+  },
+  {
    "title": "Présidentielle 2027 : Dominique de Villepin, Villepince-fesses au faubourg Saint-Germain",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTEpfNWJ4X1BDaFhrUTFHbHFkUVBhOWZmYlFuai1hLWdKMXcwRUN5bldmbHpzVEdET1MxTWhpOEhuLTZLdFBsczN5bnRFRW5SMVduUGdEcjhORVlkM1FTMUR2cUZTV1lGX1pyZkFud2FHWF9YcXktd1hlRk1seFQ2dUs0ZmxtX3lYcV84TzhXSGtOd0Z4MXRDQTZpellWSTFnNVJHSHF2aEF5eEhxMXF4Yk1jNA",
    "source": "Le Canard enchaîné",
@@ -26689,6 +27597,23 @@
     "extreme-droite"
    ],
    "score": 54
+  },
+  {
+   "title": "ENTRETIEN. Présidentielle : « Je ne compte même plus les demandes de parrainage » constate ce maire de Maine-et-Loire",
+   "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxQNWU4bU9aa0JJNnhMWlMtUzhJSFllZFNvNHRnZEg5LWdkSWhxMnhULS1XcjdSeERpOURyekdJNE95VmR5Q3FReEdkMmMtczF3eWJYZ19mTGxoRk1KOXc0eV9mdnRnWGFnbU5KSks5ZmRrMXgwRnlyQWZKOFZ5TjM4SnFWQXkwcktGRUZycjV1Z1V2ZG1jcmQ5aVcxWDlzaUI4TW56MmUxcDEzamh0SENYOGVtV0cyTWZHTi0yUFFJZEJTbXBWM2dXV3FkZ1U2ODVNQzdld2ZHczlRTTlaZWhlZ242TGVwajVzZm9kRGdHbFVHdmt2VThSZzEtaW5rRUE5MmNtbFVFbkdxMDJGNEdVWkRSOUk3UXh1TE1YMmVrY0pva3VCbk1Z",
+   "source": "Ouest-France",
+   "date": "2026-11-23T08:00:00+00:00",
+   "hint": "Analyses & débats",
+   "query": "présidentielle 2027 entretien",
+   "channel": "Google Actualités",
+   "sections": [
+    "Candidatures",
+    "Analyses & débats"
+   ],
+   "section": "Analyses & débats",
+   "people": [],
+   "bords": [],
+   "score": 48
   },
   {
    "title": "Présidentielle 2027 : Balle au Centre",
@@ -31866,6 +32791,29 @@
    "score": 32
   },
   {
+   "title": "Présidentielle 2027 : David Lisnard et Bruno Retailleau appellent Édouard Philippe à rejoindre la primaire",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOMTc0YnBDTE1fU3dCQldKZkRRYkhIN3I0YkhTV0ZpV3NfQWkyTFllX2Jzd0llRDFpSWc4NHo0U1h5WGZnY1pVMm14LV9MbU44OVFyaGhEM0hyV2N5QWdzeE5JRFNXX1RRNzFCU29LTE1vamwzdl8zd1podm83VFpXaWNlRmRPeDNUZWlJUUhkYzZRYXJ3TjBCR3lXTnA4UXVtWlZOdnQ4Zk42Wnl4bnlxTUlKZXlmekR0LVpxQUZQZWI3dUZTNHBEczF3Y1R6cXNZNkRwN3lIQUpfY0NDc2ZwNXlJVDVBUXRNVmc5d0V2T0ZLZw",
+   "source": "lanouvellerepublique.fr",
+   "date": "2026-11-18T08:00:00+00:00",
+   "hint": "Personnalités",
+   "query": "\"Nicolas Dupont-Aignan\" présidentielle",
+   "channel": "Google Actualités",
+   "sections": [
+    "Candidatures"
+   ],
+   "section": "Candidatures",
+   "people": [
+    "philippe",
+    "retailleau",
+    "lisnard"
+   ],
+   "bords": [
+    "centre",
+    "droite"
+   ],
+   "score": 50
+  },
+  {
    "title": "Présidentielle 2027 : une prise de parole \"exceptionnelle\" bientôt prévue... Dominique de Villepin, bientôt candidat déclaré à l'élection",
    "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNSUItdmpXQTNubmNXejR6YVZ3OU4yQmRUU3ZBdWNtaTRBb1NNVGxPMEV6NDJONFpjY2FGQkhHVE4wVktJdE4wU0lmVDZ1MFUxOWY2UnR4RTNVSzN0QlRHQno4WnV1bTVlMHNUV0xJVWtsUzNwTlM3WXdicjM1aEllWnJVYUV1c0NvVlJHblVRRlpjR0R3b0V1THpkdTlWVl9LVl9GLXVxX3BqYnI5UWFraHBISm1JVHhNWHVEVkNTWGlydTRJdGp3MThPcTY3Mnk1NURtWnk5MnZPaF95MHJ2YXNMT1RSNzg2dWl5czlUXzNMNl82U1UzU2g3ejRoYWlya1M3dTBnX3A",
    "source": "ladepeche.fr",
@@ -32803,12 +33751,13 @@
    "channel": "Google Actualités",
    "sections": [
     "Programmes",
-    "Analyses & débats"
+    "Analyses & débats",
+    "Fact-checking"
    ],
    "section": "Programmes",
    "people": [],
    "bords": [],
-   "score": 38
+   "score": 50
   },
   {
    "title": "Ce qu’il faut retenir du débat présidentiel sur le pouvoir d’achat",
@@ -33753,6 +34702,22 @@
    "people": [],
    "bords": [],
    "score": 56
+  },
+  {
+   "title": "Présidentielle 2027 : Teddy Riner ne recueille que 2% à 4,5 % des intentions de vote dans les premiers sondages, très loin des 22 % de Français qui se disaient prêts à voter pour lui",
+   "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxPaUVBdjFHU3c5cDhVcV9EUHZWRjVzTDAwTXh2bjMwM3pUeUJoNGZUcnoxN0xtTW96NEVDYzBYNGV6TXNCRGdwMzBOaTRZd2J2ZmtybEhqSGFpejEzWGQ3eFIwODNqRzc3ek1qNEgwYmdXOGZGYV9JR3lrQ2JLOXhzdXozYXBoSTRVQ19oU3hFOXFZTmlQZ09UYnlOdDNYSFFBUTdLTmJHcmVndFB2dEJEc2dfLTNIUXM2dzFPdFIxWVlzZGNaM1RQczRQZ3JzRFgtRlZ5ZjNjTl8xZGRoNHRBT2R0dlJVS3BaQ0puMWtNOTZSaUNQYUFPelRXdDJ5OWgyaTA4TlZSSk9Sa0taTlhvbUxsWEh2alZERWtvamJDbFFIQkR0RFJ3MEFRY2hqVzdZOEVwRVd2VTVvelZrVmJEZUFuaFJIclhFZlJR",
+   "source": "Jean-Marc Morandini",
+   "date": "2026-11-15T08:00:00+00:00",
+   "hint": "Sondages",
+   "query": "sondage Elabe présidentielle",
+   "channel": "Google Actualités",
+   "sections": [
+    "Sondages"
+   ],
+   "section": "Sondages",
+   "people": [],
+   "bords": [],
+   "score": 40
   },
   {
    "title": "Présidentielle : il manque encore 100 parrainages à Marine Le Pen, où en sont ses concurrents ?",
@@ -35663,6 +36628,26 @@
     "gauche-radicale"
    ],
    "score": 44
+  },
+  {
+   "title": "Présidentielle 2027 : les territoires d’outre-mer, pièces maîtresses de la stratégie de Jean-Luc Mélenchon",
+   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPaXQxQ3RMV2J6M3RFczRORG9BenE5UTlxUlhfQkRiZUloZldVNVFfM0VnVVFYTkRsZFhNMXk5YXZXMzlZYk54VEdEbjlSTFRHWFJCQkZObllRYzNqTFU2Y0oxSE1hN0hwN00tVzNMbEhHTHYtS0hndk95a0FtVHpaSXR3OUYtQ1VrV0pVZnJ2a0pxZlBOb3NieU9ZWnQ5b05YVjQ5OUZYZ1pVVjVPVkg1dXZUTWlncWh0VUtvbC1pWWZnZlYwUUlzRGRwYWRTZUhOekN3aGZUd2JOeWxEcGF4TTBpeG1kUzAyM0dTTGF4VlFNRnFTbHJxcm9DMUhubWZOOHJJS3R3",
+   "source": "Le Monde.fr",
+   "date": "2026-11-12T08:00:00+00:00",
+   "hint": "Personnalités",
+   "query": "\"Jean-Luc Mélenchon\" présidentielle",
+   "channel": "Google Actualités",
+   "sections": [
+    "Analyses & débats"
+   ],
+   "section": "Analyses & débats",
+   "people": [
+    "melenchon"
+   ],
+   "bords": [
+    "gauche-radicale"
+   ],
+   "score": 32
   },
   {
    "title": "[Présidentielle 2027] Le lobby français de la chimie fait part de ses doléances avant la présidentielle",

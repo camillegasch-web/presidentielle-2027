@@ -1,6 +1,37 @@
 {
- "updated_at": "2026-12-10T09:09:21.859132+00:00",
+ "updated_at": "2026-12-10T11:17:57.111364+00:00",
  "items": [
+  {
+   "title": "France : Le gouvernement ouvre la voie à une modification des dates de l'élection présidentielle",
+   "url": "https://www.youtube.com/watch?v=0dpd19P0g6w",
+   "date": "2026-12-10T10:14:25+00:00",
+   "type": "video",
+   "show": "France 24",
+   "people": [],
+   "bords": []
+  },
+  {
+   "title": "2027台灣燈會在苗栗！《動物方城市》主燈曝光 13大燈區搶先看【CNEWS】",
+   "url": "https://www.youtube.com/watch?v=O62BVB5O9cI",
+   "date": "2026-12-10T10:11:55+00:00",
+   "type": "video",
+   "show": "CNEWS",
+   "people": [],
+   "bords": []
+  },
+  {
+   "title": "Messages antisémites repérés par Mediapart de J-L Mélenchon",
+   "url": "https://www.youtube.com/shorts/IXdktZdZ4AA",
+   "date": "2026-12-10T09:26:39+00:00",
+   "type": "video",
+   "show": "franceinfo",
+   "people": [
+    "melenchon"
+   ],
+   "bords": [
+    "gauche-radicale"
+   ]
+  },
   {
    "title": "\"David Lisnard ? Je ne vois pas de cohérence dans son programme\" (Laure Lavalette)",
    "url": "https://www.youtube.com/watch?v=_6OnUuObq-c",
