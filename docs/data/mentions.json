@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T14:46:30.895572+00:00",
+ "updated_at": "2026-12-10T14:48:07.970998+00:00",
  "method": "Nombre de titres d'articles collectés citant la personnalité. Mesure d'exposition dans les titres collectés, pas une intention de vote.",
  "people": [
   {
@@ -487,8 +487,8 @@
    "name": "Édouard Philippe",
    "family": "Horizons",
    "bord": "centre",
-   "d7": 56,
-   "d30": 158,
+   "d7": 57,
+   "d30": 159,
    "daily30": [
     3,
     7,
@@ -519,7 +519,7 @@
     6,
     5,
     18,
-    17
+    18
    ],
    "latest": [
     {

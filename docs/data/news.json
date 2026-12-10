@@ -1,23 +1,19 @@
 {
- "updated_at": "2026-12-10T14:46:30.895572+00:00",
- "sources_ok": 81,
+ "updated_at": "2026-12-10T14:48:07.970998+00:00",
+ "sources_ok": 82,
  "sources_total": 86,
- "new_count": 6,
+ "new_count": 1,
  "source_errors": [
   {
-   "source": "sondage présidentielle 2027",
+   "source": "présidentielle 2027 fact-checking",
    "error": "HTTP Error 429: Too Many Requests"
   },
   {
-   "source": "présidentielle 2027 retraites",
+   "source": "\"Raphaël Glucksmann\" présidentielle",
    "error": "HTTP Error 429: Too Many Requests"
   },
   {
-   "source": "L'Opinion",
-   "error": "HTTP Error 429: Too Many Requests"
-  },
-  {
-   "source": "Libération CheckNews",
+   "source": "Contexte",
    "error": "HTTP Error 429: Too Many Requests"
   },
   {
@@ -2816,6 +2812,26 @@
    "people": [],
    "bords": [],
    "score": 60
+  },
+  {
+   "title": "Pas de « trash » ni de « clash » : Édouard Philippe, le pari de la stature présidentielle pour tenter de rebondir",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQVnUzTnBFQjg4bTF0YTNjNm90X1ROOWhPRDVkS3BPQzRJRHA1UTJmdHhsRU02dGlNMmNwNkF4Y3RHMDJ5V1R1RHNKbnpaWktLSmUxTl9xbzRUUTVtbGV1bXZLUlh6dEJVWHE1b21kZTJjNk10ZFprVlJSM1VXMFo5TnN1Y2k4TkJFU3AtQkFhOGNKYlJTT2NvMmk3Vk1kRG5JR2xka1hxMXN2NVpHUDBGZEV0ZnduMjQ3Q01SeE1mTUE3NG4yUGdpVjRvSHZEd3N3cW1Ed0RjdDIwYzhkZzU0V1habnh4VWs5S2xyd2N6WDVrajg",
+   "source": "Le Figaro",
+   "date": "2026-12-09T19:31:10+00:00",
+   "hint": "Analyses & débats",
+   "query": "site:lefigaro.fr présidentielle 2027",
+   "channel": "Google Actualités",
+   "sections": [
+    "Analyses & débats"
+   ],
+   "section": "Analyses & débats",
+   "people": [
+    "philippe"
+   ],
+   "bords": [
+    "centre"
+   ],
+   "score": 48
   },
   {
    "title": "Présidentielle : Bruno Retailleau droit dans ses bottes gaulliennes",
@@ -18017,8 +18033,7 @@
    "query": "intentions de vote présidentielle 2027",
    "channel": "Google Actualités",
    "sections": [
-    "Sondages",
-    "Analyses & débats"
+    "Sondages"
    ],
    "section": "Sondages",
    "people": [
@@ -31257,15 +31272,14 @@
    "query": "présidentielle 2027 candidat déclaré",
    "channel": "Google Actualités",
    "sections": [
-    "Candidatures",
-    "Fact-checking"
+    "Candidatures"
    ],
    "section": "Candidatures",
    "people": [
     "villepin"
    ],
    "bords": [],
-   "score": 66
+   "score": 54
   },
   {
    "title": "Primaire de la droite et du centre, institutions en crise, enjeux pour 2027",
@@ -35336,13 +35350,12 @@
    "sections": [
     "Candidatures",
     "Programmes",
-    "Analyses & débats",
-    "Fact-checking"
+    "Analyses & débats"
    ],
    "section": "Programmes",
    "people": [],
    "bords": [],
-   "score": 68
+   "score": 56
   },
   {
    "title": "Impôts et pouvoir d’achat : les mesures fiscales proposées par 5 candidats à la présidentielle 2027",
@@ -36110,13 +36123,12 @@
    "channel": "Google Actualités",
    "sections": [
     "Programmes",
-    "Analyses & débats",
-    "Fact-checking"
+    "Analyses & débats"
    ],
    "section": "Programmes",
    "people": [],
    "bords": [],
-   "score": 50
+   "score": 38
   },
   {
    "title": "Ce qu’il faut retenir du débat présidentiel sur le pouvoir d’achat",
@@ -36128,13 +36140,12 @@
    "channel": "Google Actualités",
    "sections": [
     "Programmes",
-    "Analyses & débats",
-    "Fact-checking"
+    "Analyses & débats"
    ],
    "section": "Programmes",
    "people": [],
    "bords": [],
-   "score": 50
+   "score": 38
   },
   {
    "title": "Enfin un vrai débat sur l’écologie pour 2027... et personne n’est d’accord",
