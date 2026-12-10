@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T13:51:42.069627+00:00",
+ "updated_at": "2026-12-10T13:55:28.864965+00:00",
  "method": "Nombre de titres d'articles collectés citant la personnalité. Mesure d'exposition dans les titres collectés, pas une intention de vote.",
  "people": [
   {
@@ -607,8 +607,8 @@
    "name": "David Lisnard",
    "family": "Nouvelle Énergie",
    "bord": "droite",
-   "d7": 123,
-   "d30": 261,
+   "d7": 124,
+   "d30": 262,
    "daily30": [
     3,
     3,
@@ -638,7 +638,7 @@
     15,
     19,
     30,
-    21,
+    22,
     20
    ],
    "latest": [
@@ -728,7 +728,7 @@
    "family": "Rassemblement national",
    "bord": "extreme-droite",
    "d7": 106,
-   "d30": 215,
+   "d30": 216,
    "daily30": [
     1,
     3,
@@ -746,7 +746,7 @@
     5,
     7,
     5,
-    11,
+    12,
     2,
     2,
     4,
@@ -788,7 +788,7 @@
    "family": "Rassemblement national",
    "bord": "extreme-droite",
    "d7": 15,
-   "d30": 35,
+   "d30": 36,
    "daily30": [
     0,
     0,
@@ -806,7 +806,7 @@
     0,
     0,
     0,
-    5,
+    6,
     2,
     0,
     4,

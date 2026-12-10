@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-10T13:51:42.069627+00:00",
+ "updated_at": "2026-12-10T13:55:28.864965+00:00",
  "sources_ok": 85,
  "sources_total": 86,
- "new_count": 7,
+ "new_count": 3,
  "source_errors": [
   {
    "source": "Public Sénat",
@@ -4747,6 +4747,27 @@
    "score": 48
   },
   {
+   "title": "\"On attend le vrai programme de David Lisnard sur ce sujet\" : le nucléaire, thème majeur de la présidentielle ? L'analyse de Christophe Barbier",
+   "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPRFNIVTd1a0cwOFB5VndCQlNzd25ncUxZTDZhZDRscEhoSVlNTW5QYlRlUC1TWmdNUmNwRkFvdy1QSDdNUkp4OUVtMkctVlRkcmtpZmJkX19oSklUazJ0X3ZhampTLUUtR2l6cTBZQmNNdHpSTGlJdEdzeDBrdjdQTkR5X19ia1cyQjhTbFYwcFE2SGN6ZDlWdlVRczlpN243TnkwSVU5VUR0MEdzU0NnRnZ5ZnJoNmttSjg5UkU1VUVpZV9XdU5rRV9TXzNqQ19vZ2VrR2lmYVd3X1dXLWtCOUNNdUJzbElpWU95X0N0S0V6YnhiREQ1YW1NZUNMdUlsZjUwMnV2Z1dHZFdiY0xQNXRESEdGNFVseXRHOWxnTVUtVG9yUFQ2S0xOSThTMjJPYjkzN1hHZEc",
+   "source": "TF1 Info",
+   "date": "2026-12-09T12:41:10+00:00",
+   "hint": "Analyses & débats",
+   "query": "présidentielle 2027 analyse",
+   "channel": "Google Actualités",
+   "sections": [
+    "Programmes",
+    "Analyses & débats"
+   ],
+   "section": "Analyses & débats",
+   "people": [
+    "lisnard"
+   ],
+   "bords": [
+    "droite"
+   ],
+   "score": 60
+  },
+  {
    "title": "Wissous (91320) - Résultats de l'élection présidentielle 2027",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPS2JpNGlmWGFUeGZBQThrWm5HTnhTZUFXMktvaUJzLWFfOTRTMDZJV18zdFpKb1Fma1ppTmVIY1ZrT3g2TVp4YTVTXzVkQ0lRWVRUWmVpZzVqWXNzakhNYVJvRjZKUGZ2VVJsUl9pTkpKUnY5M09JYWh4bmZUcmpwbWIxVkpGX1VGWk1ZbldxRzVzUGJQYnRrcUlMN0tWLVJXYlE",
    "source": "Le Figaro",
@@ -7300,7 +7321,8 @@
    "query": "sondage Ipsos présidentielle",
    "channel": "Google Actualités",
    "sections": [
-    "Sondages"
+    "Sondages",
+    "Analyses & débats"
    ],
    "section": "Sondages",
    "people": [
@@ -7469,6 +7491,24 @@
    "people": [],
    "bords": [],
    "score": 54
+  },
+  {
+   "title": "Crise du logement : « écouter » le marché à droite, le réguler à gauche… Les propositions des candidats à la présidentielle",
+   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOeTI5a3BSQXZIYjhqcDhLMWRXX2tWUkJyZkwxZGdUSVJqSTdVVVl5ek9hb3JxT0g5ejl2MERRbk9fS2VwZ18zZ1NqU1diRXVNS1JfT05TSVgxMVBzUklWNTVkVlJDV1NjS3dpdEdQX05ERmJFVHBteGMzaC1zNHpBSGFncHdxSVQ4NGpkUjRqeXNMWWF2NFhOOVNuNVdhZWwyUkFfdkVFeFFkZFI3NnFiNmNBNTh0Zk1pZ0hKSTlrRXM1X213WDMzbWdkc0l3RW0zZlpCZW9feFNpOHctWEhlU3Jscnh0bUZkNXktUkRiSXptUHRiNVJXR1VOUQ",
+   "source": "L'Humanité",
+   "date": "2026-12-08T15:26:46+00:00",
+   "hint": "Analyses & débats",
+   "query": "site:humanite.fr présidentielle 2027",
+   "channel": "Google Actualités",
+   "sections": [
+    "Candidatures",
+    "Programmes",
+    "Partis & alliances"
+   ],
+   "section": "Candidatures",
+   "people": [],
+   "bords": [],
+   "score": 72
   },
   {
    "title": "Saxe-Anhalt : Ulrich Siegmund, candidat du parti d’extrême droite AfD, élu à la tête du Land ; une première en Allemagne depuis 1945",
@@ -17526,7 +17566,7 @@
    "section": "Sondages",
    "people": [],
    "bords": [],
-   "score": 62
+   "score": 56
   },
   {
    "title": "Présidentielle 2027 : \"Faire sauter le tabou\", dans le sillage de plusieurs candidats, les assureurs veulent rendre obligatoire la retraite par capitalisation",
@@ -24819,6 +24859,27 @@
    "score": 30
   },
   {
+   "title": "Marine Le Pen réitère sa confiance à Jordan Bardella après de nouveaux éléments sur des écrits antisémites attribués au président du RN",
+   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNRGlhZi1UalY1c0pLLU1Ca3dUa044UmMtVTdaWEt4NXVFcGdCSGFxRjJpWWRRaEtjSzBYM1hEUnJNanBxNUZSZ1haQ0g2QzFGQjBYTXl0ZnlndlozYkNLcXBnRHhVbXg5cUt1WnRSbzBYc3JteDNhWnFuVEcwRWV1YjNYLTBlcU5TbzU0X2d4eW1HUUpVMFNKYlVmOUplLU5MYWY2aXVBdGMxN2ZCcUVxc3JpVDZuM1pnZUwyWDlfcXhkRlQ3dzZrbXhhYW00ZXJoWkQzdWY4UzRMVWtfYW9BUTloR29KSThuTWJyUTlBOEZ4SzJUcDQybUx4OXFpckxRd055Xw",
+   "source": "BFM",
+   "date": "2026-11-27T08:00:00+00:00",
+   "hint": "Personnalités",
+   "query": "\"Jordan Bardella\" présidentielle",
+   "channel": "Google Actualités",
+   "sections": [
+    "Partis & alliances"
+   ],
+   "section": "Partis & alliances",
+   "people": [
+    "le-pen",
+    "bardella"
+   ],
+   "bords": [
+    "extreme-droite"
+   ],
+   "score": 30
+  },
+  {
    "title": "2nd tour présidentielle 2017 : sociologie des électorats et profil des abstentionnistes",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOc1NEWkJLTFowcWlfYTJ5c2ZBVkQxLW1NN1paZEJfMkhmbUYzckg1ZGl3QjJnUS1PS0RiZFh2aXJEUEJsbkRsQ1VsdzhNd1RRVlVMNVlaQ2RIMUxsdlR1ang0Y3I2ckxKY1Z1UkRRX0pmcFRGYkJUYWg1SFBxLTdvNnNNQWdybHpiZ3Rlc1dTTDVMT3hIY1pxOXgxUlBhSnpmdS0xdW91MG4yenhtcEhKa1ozcw",
    "source": "Ipsos",
@@ -30583,13 +30644,12 @@
    "query": "présidentielle 2027 candidat déclaré",
    "channel": "Google Actualités",
    "sections": [
-    "Candidatures",
-    "Règles & calendrier"
+    "Candidatures"
    ],
    "section": "Candidatures",
    "people": [],
    "bords": [],
-   "score": 62
+   "score": 48
   },
   {
    "title": "Présidentielle 2027: Dominique de Villepin sur le point d'officialiser sa candidature à l'Élysée",
@@ -36606,8 +36666,7 @@
    "query": "intentions de vote présidentielle 2027",
    "channel": "Google Actualités",
    "sections": [
-    "Sondages",
-    "Règles & calendrier"
+    "Sondages"
    ],
    "section": "Sondages",
    "people": [
@@ -36618,7 +36677,7 @@
     "gauche-radicale",
     "centre"
    ],
-   "score": 60
+   "score": 46
   },
   {
    "title": "Présidentielle 2027: dans un sondage Elabe / BFMTV / La Tribune Dimanche, Teddy Riner est crédité de 4,5% des intentions de vote",
