@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T14:12:48.674179+00:00",
+ "updated_at": "2026-12-10T14:14:00.801265+00:00",
  "method": "Nombre de titres d'articles collectés citant la personnalité. Mesure d'exposition dans les titres collectés, pas une intention de vote.",
  "people": [
   {
@@ -211,8 +211,8 @@
     1,
     0,
     2,
-    0,
-    2,
+    1,
+    1,
     6,
     2,
     1,
@@ -487,7 +487,7 @@
    "name": "Édouard Philippe",
    "family": "Horizons",
    "bord": "centre",
-   "d7": 56,
+   "d7": 55,
    "d30": 156,
    "daily30": [
     3,
@@ -512,8 +512,8 @@
     2,
     2,
     2,
-    8,
-    6,
+    9,
+    5,
     1,
     4,
     5,
@@ -547,7 +547,7 @@
    "name": "Bruno Retailleau",
    "family": "Les Républicains",
    "bord": "droite",
-   "d7": 49,
+   "d7": 48,
    "d30": 95,
    "daily30": [
     3,
@@ -572,8 +572,8 @@
     4,
     0,
     3,
-    4,
-    6,
+    5,
+    5,
     19,
     8,
     3,

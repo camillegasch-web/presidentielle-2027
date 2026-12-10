@@ -1,9 +1,13 @@
 {
- "updated_at": "2026-12-10T14:12:48.674179+00:00",
- "sources_ok": 85,
+ "updated_at": "2026-12-10T14:14:00.801265+00:00",
+ "sources_ok": 84,
  "sources_total": 86,
- "new_count": 4,
+ "new_count": 2,
  "source_errors": [
+  {
+   "source": "présidentielle 2027 analyse",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
   {
    "source": "Public Sénat",
    "error": "HTTP Error 404: Not Found"
@@ -1913,6 +1917,22 @@
     "droite"
    ],
    "score": 66
+  },
+  {
+   "title": "Résultats élection présidentielle 2027 à Quaëdypre (59380)",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObVFVLWJacHlCYmwzS19sTEpNQVpSYWhOWS1nRzhPazZWTHg1YzBYMVgyN09ZbGdfMXpUUnZkYVlYOWUydWZqek5aMk0zV0RwS3R5c09SbHg0VHhBUXdFNXAwZ25PU1FXMGhqQjlkTlJhMnZIU0VPYng4TUtxUjNfQw",
+   "source": "Le Parisien",
+   "date": "2026-12-10T06:08:01+00:00",
+   "hint": "Analyses & débats",
+   "query": "site:leparisien.fr présidentielle 2027",
+   "channel": "Google Actualités",
+   "sections": [
+    "Analyses & débats"
+   ],
+   "section": "Analyses & débats",
+   "people": [],
+   "bords": [],
+   "score": 42
   },
   {
    "title": "Présidentielle 2027: début de trois jours de votes pour les Écologistes, appelés à se prononcer sur l'accord de coalition avec LFI",
@@ -7389,8 +7409,7 @@
    "query": "sondage Ipsos présidentielle",
    "channel": "Google Actualités",
    "sections": [
-    "Sondages",
-    "Analyses & débats"
+    "Sondages"
    ],
    "section": "Sondages",
    "people": [
@@ -11707,6 +11726,22 @@
    "people": [],
    "bords": [],
    "score": 54
+  },
+  {
+   "title": "Résultats Présidentielle 2027 : Livernon, 1er et 2nd tour",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxONEpET2pSSXIyQnBjMWltemJBVjloeTlyWGNaWllkVWlYSFItS2w5Ry02Y21FdmFkRGxRYzZsVjdjQU02dXFlbTRUdUxjZnpkT252ZWE1UHdlbFYtalNjNjY5QVRwbnF4bU9WZkhvZ0pNaGc4ek0xRk9HMzAtcnNSWU9IV2k3UlNnekRSb1p4eWRmRzdYeERFeVdoTkRfZw",
+   "source": "20 Minutes",
+   "date": "2026-12-07T01:11:21+00:00",
+   "hint": "Analyses & débats",
+   "query": "site:20minutes.fr présidentielle 2027",
+   "channel": "Google Actualités",
+   "sections": [
+    "Analyses & débats"
+   ],
+   "section": "Analyses & débats",
+   "people": [],
+   "bords": [],
+   "score": 36
   },
   {
    "title": "Présidentielle 2027: à Rome, Marine Le Pen se cherche une alliance France-Italie-Espagne pour une réforme de l'UE",
@@ -17632,7 +17667,7 @@
     "centre",
     "droite"
    ],
-   "score": 42
+   "score": 36
   },
   {
    "title": "Dominique de Villepin : résultat du dernier sondage, popularité... Le tableau de bord de la présidentielle 2027",
