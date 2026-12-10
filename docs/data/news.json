@@ -1,51 +1,11 @@
 {
- "updated_at": "2026-12-10T11:37:07.657151+00:00",
- "sources_ok": 74,
+ "updated_at": "2026-12-10T11:54:49.720013+00:00",
+ "sources_ok": 84,
  "sources_total": 86,
- "new_count": 9,
+ "new_count": 13,
  "source_errors": [
   {
-   "source": "présidentielle 2027 programme",
-   "error": "HTTP Error 429: Too Many Requests"
-  },
-  {
-   "source": "présidentielle 2027 alliance accord",
-   "error": "HTTP Error 429: Too Many Requests"
-  },
-  {
-   "source": "Conseil constitutionnel présidentielle 2027",
-   "error": "HTTP Error 429: Too Many Requests"
-  },
-  {
-   "source": "présidentielle 2027 décryptage",
-   "error": "HTTP Error 429: Too Many Requests"
-  },
-  {
-   "source": "\"Bruno Retailleau\" présidentielle",
-   "error": "HTTP Error 429: Too Many Requests"
-  },
-  {
-   "source": "LCP",
-   "error": "HTTP Error 429: Too Many Requests"
-  },
-  {
-   "source": "Ouest-France",
-   "error": "HTTP Error 429: Too Many Requests"
-  },
-  {
-   "source": "Le Parisien",
-   "error": "HTTP Error 429: Too Many Requests"
-  },
-  {
-   "source": "L'Express",
-   "error": "HTTP Error 429: Too Many Requests"
-  },
-  {
-   "source": "Le JDD",
-   "error": "HTTP Error 429: Too Many Requests"
-  },
-  {
-   "source": "Contexte",
+   "source": "20 Minutes",
    "error": "HTTP Error 429: Too Many Requests"
   },
   {
@@ -175,6 +135,147 @@
  ],
  "method": "Classement automatique sur le titre, la source et la date ; aucune lecture du texte intégral.",
  "articles": [
+  {
+   "title": "Présidentielle 2027 : la Russie multiplie les attaques contre Philippe, Attal et Glucksmann",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxORUN4YVNEa2dSUkNVVWI5MDRmaGFzbWY2RS1wVy1uZFRkWW4zdEkzMld6UnRTSy04ZzAxMXFwTElDaDRKeFE3LU1DNS15MnZITGw5eVktU0NRT0l2czR3WnozSFhwalB6YlNhQW82Z0ctYlNLeHo4UGpqN29iNGV4OXZBQTFaT2VpMmM3NExOVlh0UXhkRnFOYURoaHZVdzdGYy1hS1BWSTQxYXA1N0dIVGlVWGpkWUYtSXg3d2JKcw",
+   "source": "Sud Radio",
+   "date": "2026-12-10T11:50:52+00:00",
+   "hint": "Fact-checking",
+   "query": "présidentielle 2027 désinformation",
+   "channel": "Google Actualités",
+   "sections": [
+    "Fact-checking"
+   ],
+   "section": "Fact-checking",
+   "people": [
+    "glucksmann",
+    "attal"
+   ],
+   "bords": [
+    "sociale-democratie",
+    "centre"
+   ],
+   "score": 60
+  },
+  {
+   "title": "Présidentielle 2027: Vladimir Poutine évoque l'élection en France et dénonce une \"rethorique anti-russe\" pendant sa conférence annuelle",
+   "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNM3F5TmFXbmFtUkgwRmU4R1V5cnZXMTcwdUtNdVhTRDdJN0lweFhkN2ZjMEhWeUFiamQtVWtSeG83MUF4V2h1bklLRFpZSm85Zk5hMllQLXhveGo4SS1fTktqQ1ZaQ3R0c0JveTAwUDNpRVFzN0hiUUNwM2thUnhLNzhYdE9fVzRtdHZVVFcyMU9HQ19iWFVCVUFBUS1yNFg2OEVLQlQyaUt4WXZCNnJTX1owMTRtZkYzUHRFbTV2OUl0MFBDalZlMWU0RUlhNzVzVjR3blBQbVhnUm1CNnRDYk1PT3ZFa1hiWWNTelJGeTI4djFtVWpYdVkxN1NuLXk5UmNFS1lSY1BWNjBXM1ZxUEllSmYxcUNJME9mWHlzMXRlTHJqVlZrdm10UkNOU3BtV3N0Yw",
+   "source": "BFM",
+   "date": "2026-12-10T11:49:50+00:00",
+   "hint": "Analyses & débats",
+   "query": "site:bfmtv.com présidentielle 2027",
+   "channel": "Google Actualités",
+   "sections": [
+    "Analyses & débats"
+   ],
+   "section": "Analyses & débats",
+   "people": [],
+   "bords": [],
+   "score": 42
+  },
+  {
+   "title": "Présidentielle 2027 : Vladimir Poutine se dit prêt à renouer des «relations pleines et entières» avec la France",
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOQVBZeFNtV2NZWExDUHJYNzJIaVNMUXZlMkhZSW1NbVBQdTdGQjVSOEd6Wktlb2FYbUF6UWZfRC1NbFZzZnJ6QkhBZFlsS19yeUJiTEhSSV9xYnVNUGRTdFBFbU5fZ0dpeWEzMFdrUDNUZ2FNYXZTUnk4M3pCWW8yVEt6T1ZJT2thVHFXalJvV25IZGt5QVQya0F6NzlhemJURXBVVkRMOFZYRnFaOWVDNktsLUdrM1ZjUWxWZEZObktJdEl6b1hpMzhrUFRhdXAtNXVTRFM2WDFKZ1RYRjkzVjlmMGtmVXZmUy1oTWhQY1ZPeXRzLUF5UGZn",
+   "source": "Le Figaro",
+   "date": "2026-12-10T11:40:18+00:00",
+   "hint": "Analyses & débats",
+   "query": "site:lefigaro.fr présidentielle 2027",
+   "channel": "Google Actualités",
+   "sections": [
+    "Analyses & débats"
+   ],
+   "section": "Analyses & débats",
+   "people": [],
+   "bords": [],
+   "score": 42
+  },
+  {
+   "title": "Présidentielle 2027 : ce que contient l’accord entre LFI et Les Ecologistes",
+   "url": "https://www.lemonde.fr/politique/video/2026/12/10/presidentielle-2027-ce-que-contient-l-accord-entre-lfi-et-les-ecologistes_6820316_823448.html",
+   "source": "Le Monde",
+   "date": "2026-12-10T11:39:49+00:00",
+   "hint": "Analyses & débats",
+   "query": "Flux Le Monde",
+   "channel": "RSS direct",
+   "sections": [
+    "Programmes",
+    "Partis & alliances",
+    "Analyses & débats"
+   ],
+   "section": "Analyses & débats",
+   "people": [],
+   "bords": [
+    "gauche-radicale",
+    "ecologistes"
+   ],
+   "score": 54
+  },
+  {
+   "title": "Présidentielle : les candidats pro-Ukraine ciblés par plus de 200 fake news en cinq mois par la Russie",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOeGV6TW40WVo1VERoVGpvVWhYc19fdi1NTFotbFdTQnJ2WDZkNU1FQmZGUUVWTXNwYmtudUcyQ0FkcHJGMmhiSGdMTmJ0Tm9QMDl0dE9UWmJDMjIzTVRMdDc2TjQwYmtZQWtKR2NmQVoyVllqSEwtS0E3cHpzbUZEYURreGc3c2VXUThEWE5udENBTUxaZHBnYkN3MUhhQV9yVmpOb04wdk5vWGk3b1FncFF1RzdldzhVMDZFM09nV3pzYnRKTHZsWlNwUnZVZVo0Yk5ma21QTUpaRnE3akQzSXBB",
+   "source": "Public Sénat",
+   "date": "2026-12-10T11:38:18+00:00",
+   "hint": "Fact-checking",
+   "query": "présidentielle 2027 fact-checking",
+   "channel": "Google Actualités",
+   "sections": [
+    "Candidatures",
+    "Fact-checking"
+   ],
+   "section": "Fact-checking",
+   "people": [],
+   "bords": [],
+   "score": 72
+  },
+  {
+   "title": "Présidentielle 2027 : près d’un Français sur deux pourrait utiliser l’IA pour choisir leur candidat, les jeunes en tête",
+   "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNRXBCQld1a3VMQ05ZQVMwTVl2OVZyeEhXeS1tWE9iWVpva2FNS0c3enpVcE1wNzZfbmVxY1U2VUdDSHJYdTRuVXpockZGVnVsd2kzN3FxOHBvWThlaFVUSmtnNFBSRmpRSkRmeWZIMTU1RW5PMV9FcWlhVEN6M3dQUVpLUmlFc1ZsZzlBSDVkckVYRDlZQVlsVTVVcnRpTmM4Z3ItaGR1aTNOaGJMS0doMGtzaC1aT2JpUEQwajdMdlVraFNvZlJ6WHMwcUlYNkRCNEdmcFhkNHk0VWhHQmxmRzFOMC00ZkZEejgydERoYjYzRzNaX1M1alVxY0xKQzg2NnlKTUZDY21fdGE3T2JPREFINnhvclUwRW83YnNWOGNFNUd2OTZBdW1pU2Q",
+   "source": "Ouest-France",
+   "date": "2026-12-10T11:37:45+00:00",
+   "hint": "Analyses & débats",
+   "query": "site:ouest-france.fr présidentielle 2027",
+   "channel": "Google Actualités",
+   "sections": [
+    "Candidatures"
+   ],
+   "section": "Candidatures",
+   "people": [],
+   "bords": [],
+   "score": 60
+  },
+  {
+   "title": "Présidentielle 2027 : 230 fausses informations attribuées à la Russie pour fragiliser trois candidats",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQM0RjcTlLWTAySmdyaWVQYUZzR3REbUFfd01tdkJqM05FYzRZYnJIdUhUQVZ6Ul9KOEl6RkR1QVBZUG5hX1Rvd2JrRTVhSmJkbHEzOGZlZUw1M0ktYmFoVzFwdVRDZ0hfa0FBTjFoMFlZNnhJRER3ckVwSDNmT19BS1ZqNHhZX3ZQZ3VwTnV0OEpIVjBwS0g0STZIY3A0dnQ1TVdFNXRZMUpEeXh2MDJERWlQVUY2NUx6VDdFc2tSRzAwcHpqbWtrTmFWOFAza3FsYUE",
+   "source": "TIME France",
+   "date": "2026-12-10T11:37:28+00:00",
+   "hint": "Fact-checking",
+   "query": "présidentielle 2027 désinformation",
+   "channel": "Google Actualités",
+   "sections": [
+    "Candidatures",
+    "Fact-checking"
+   ],
+   "section": "Fact-checking",
+   "people": [],
+   "bords": [],
+   "score": 72
+  },
+  {
+   "title": "Présidentielle 2027 : Vladimir Poutine affirme être prêt à « rétablir des relations pleines et entières » avec la France",
+   "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxOamQ5WEFFS1FXMjBPWEZSN3V0eVlQaVVhUGpkX3lOcjk3UFZWMlB0Qy0wbXRmNFVqa0dtOENiZkFNRjNtQ1ZWeGo3ay03OTlNbHp4TGlNaFFodGRhbzJiZjNUTGdFYTcwbldISWRZX0QtdEhDTE4tLWJ2N1hvZWprMGJIdHZKU1d3WlNoa29yZzlLY29IdjVyYXE5RTNFZC1rWExQM2xHbFdsMkg5cXkzb3ozMk00ckFacGJRUWNuZWt1c2F2UXJBakZjdC1fQjNHaEEweVBNOVZ6TkJ5d2Z6RmlONGtXS0pYeTNSTUdFUDJFVlFDOHdEbER3QURkWFhuZWN0RG9wOENGWU9RWW1GU3FXR0xQeUkxZEh5aTdDdzVJMlFxaUxJNkwxenhRbHY5",
+   "source": "Le Parisien",
+   "date": "2026-12-10T11:34:19+00:00",
+   "hint": "Analyses & débats",
+   "query": "site:leparisien.fr présidentielle 2027",
+   "channel": "Google Actualités",
+   "sections": [
+    "Analyses & débats"
+   ],
+   "section": "Analyses & débats",
+   "people": [],
+   "bords": [],
+   "score": 42
+  },
   {
    "title": "Présidentielle 2027 : Vladimir Poutine se dit prêt à \"rétablir des relations pleines et entières\"",
    "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNZ1BiblMxVlVESzIxX0w2ZzdOVGN6R0NjX2xmcTZKM0NwNXZnQmx0d2dxZno5MWZBdndGQ19kNkY1dWdlM2dwNDZyV3lBVFViN0xTRm81WmFFM2EwQzhRZEpSMkRNNHdyakNKQ01DN2QxOFNzMmRkbXd4YnFyV2dhdGZMTzMtNm51bTB0cXpNU05MYUx1SzNCc2JiM2ZPVmVjUUpKZEJBTjVQOTRDUTBfOHVMMWdOYmV4dW5KdW1LdC1tVnNINjlIcnNpdHFZdnFKMldzb2huTm41MERXdWhIWUN4d0JDT0wzZ0F1c0lZLUZfODFhc08tU0FoODU",
@@ -365,6 +466,22 @@
     "droite"
    ],
    "score": 60
+  },
+  {
+   "title": "France : Le gouvernement ouvre la voie à une modification des dates de l'élection présidentielle",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxORjNBODlKSmdySnZ3ckhTWWxqckdwVEVCa2lGQWtRazBHT1RjSDlEcW8ybkxodW9nRktYYThvdTZ0WkU3cXBPaFQ0bzFHLWlNNnQzYUtDWmJ6enp3UGZYM0VZc0pQRTNidzZvRGhHMUdNSlhJZF9ja3ZnYkRYN0IxWkxPZmY4aWJjeWJYREw3ZDRnS21GRjg5U3FwOXJLX1ZnU0lOWXRHM0RBa3hXNThSQzBMQ2dwMmdrV3hQZTdxVzRzVFhlYWZzZ29LeHlXUzlSZE81bEZaZ3R5Y1AwejYxVzJXZjRWcWYzY1JnUEl3",
+   "source": "France 24",
+   "date": "2026-12-10T10:03:21+00:00",
+   "hint": "Analyses & débats",
+   "query": "site:france24.com présidentielle 2027",
+   "channel": "Google Actualités",
+   "sections": [
+    "Analyses & débats"
+   ],
+   "section": "Analyses & débats",
+   "people": [],
+   "bords": [],
+   "score": 42
   },
   {
    "title": "Droits TV, paris sur 2027 et grand quiz : 20 minutes Arena #30",
@@ -688,6 +805,22 @@
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTUJPSkhqdE1UMjBmUGhyLU1rWkotR0VnZFdpTVd0WjkzR2FRNnRlSnhXUkc3aEE2MnFqRUFNSWlMS0ZvNk5zQnR5cHZHZ0c4YWRnbEFuenhTMzVsQUN1akhUeS1TdkJMLVNORFlzOTJzZ2Zwa2QwUVBVQzNNdWxKQg",
    "source": "Le Parisien",
    "date": "2026-12-10T08:50:03+00:00",
+   "hint": "Analyses & débats",
+   "query": "site:leparisien.fr présidentielle 2027",
+   "channel": "Google Actualités",
+   "sections": [
+    "Analyses & débats"
+   ],
+   "section": "Analyses & débats",
+   "people": [],
+   "bords": [],
+   "score": 42
+  },
+  {
+   "title": "Résultats élection présidentielle 2027 à Tarbes (65000)",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVk43aHB2RG1tTTUtQXZNZHp2S0ktRzhoLTZqbElGUGt2ZFJwVU9CaE5KZU0ycURuMUFYTGxYMWk0dllaVjJNdzVvRGxoZFluWDRDa0JSVFcyMWlRMkcwT0hkNDRQcVZkcUVXM2FzMmpiVnh6RU44a1VERld2T2JWcnhUa2I1QmI0TEZj",
+   "source": "Le Parisien",
+   "date": "2026-12-10T08:48:17+00:00",
    "hint": "Analyses & débats",
    "query": "site:leparisien.fr présidentielle 2027",
    "channel": "Google Actualités",
@@ -3298,7 +3431,8 @@
    "query": "présidentielle 2027 calendrier date premier tour",
    "channel": "Google Actualités",
    "sections": [
-    "Règles & calendrier"
+    "Règles & calendrier",
+    "Analyses & débats"
    ],
    "section": "Règles & calendrier",
    "people": [],
@@ -5077,7 +5211,8 @@
    "query": "inscription listes électorales 2027",
    "channel": "Google Actualités",
    "sections": [
-    "Règles & calendrier"
+    "Règles & calendrier",
+    "Analyses & débats"
    ],
    "section": "Règles & calendrier",
    "people": [
@@ -16800,7 +16935,7 @@
    "section": "Candidatures",
    "people": [],
    "bords": [],
-   "score": 48
+   "score": 42
   },
   {
    "title": "François Hollande refuse d’être un candidat de plus à la présidentielle de 2027... mais pas d’être candidat",
@@ -16820,7 +16955,7 @@
    "bords": [
     "sociale-democratie"
    ],
-   "score": 60
+   "score": 54
   },
   {
    "title": "Élection présidentielle : Yannick Ohanessian est porte-parole sur la sécurité et la justice de Raphaël Glucksmann",
@@ -26153,6 +26288,26 @@
    "score": 30
   },
   {
+   "title": "Présidentielle 2027 : \"Il faut une compétition, il faut une sélection\", défend le candidat David Lisnard, partisan d'une primaire",
+   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOQkRYQlZwaTR2WVJ5cXY2NU1DWThIU2J2TUNXRTl5VlRobXhZcmlzdlNsUUVuNGZEYUdEZ1l3S0FIbktOSV92RW9UT0Y4a1VFQ0N6MXVFX1FBQ2laeS1sc2RrTG95Y1I2Sk9FTGVqNG9HZW1qemhBejRTTEZQeUItU2dRX3BuYVp4UmtwZThUOGdYMHpLNnA1bldPeHc0WFZkeVVqMjcxUzczdVV1ZlU1Y3BxMFdwblBlTllmN2dMcWtfNGdNWjExR3c4eExhSDV0WXRLRDJ4MG5VSUdzT0wtNHdlbl9VM3ZsVUplQWdQMzk4R3dTcTdiX3BnaFgtUjBQ",
+   "source": "franceinfo",
+   "date": "2026-11-25T08:00:00+00:00",
+   "hint": "Candidatures",
+   "query": "présidentielle 2027 primaire",
+   "channel": "Google Actualités",
+   "sections": [
+    "Candidatures"
+   ],
+   "section": "Candidatures",
+   "people": [
+    "lisnard"
+   ],
+   "bords": [
+    "droite"
+   ],
+   "score": 54
+  },
+  {
    "title": "Présidentielle 2027 : Dominique de Villepin, Villepince-fesses au faubourg Saint-Germain",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTEpfNWJ4X1BDaFhrUTFHbHFkUVBhOWZmYlFuai1hLWdKMXcwRUN5bldmbHpzVEdET1MxTWhpOEhuLTZLdFBsczN5bnRFRW5SMVduUGdEcjhORVlkM1FTMUR2cUZTV1lGX1pyZkFud2FHWF9YcXktd1hlRk1seFQ2dUs0ZmxtX3lYcV84TzhXSGtOd0Z4MXRDQTZpellWSTFnNVJHSHF2aEF5eEhxMXF4Yk1jNA",
    "source": "Le Canard enchaîné",
@@ -27215,6 +27370,26 @@
    "section": "Analyses & débats",
    "people": [
     "villepin",
+    "zemmour"
+   ],
+   "bords": [
+    "extreme-droite"
+   ],
+   "score": 36
+  },
+  {
+   "title": "Présidentielle : Éric Zemmour à la reconquête de ses propres troupes",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMDNuV1lNMXMwbFZSaUlvRHBXc19TRC1Sd2lSQ1AtT3VZektmb0NtYkUtdW0wSEk0amhBVzVIZHVKbVJSQU5zd05ZQVYxc0JWZ2k4bmxvYkZKWDQxZ1RDU1BwS05TbVNpYTdHTFpDUG1UQlFlUDdsS1FyR1BCdTJiZHo0NjJ0NEt6QUhoSEpCSTdiYUlwZ1RkSnJ6bnFtRjRsS1NV",
+   "source": "Marianne",
+   "date": "2026-11-24T08:00:00+00:00",
+   "hint": "Personnalités",
+   "query": "\"Éric Zemmour\" présidentielle",
+   "channel": "Google Actualités",
+   "sections": [
+    "Partis & alliances"
+   ],
+   "section": "Partis & alliances",
+   "people": [
     "zemmour"
    ],
    "bords": [
@@ -28902,12 +29077,13 @@
    "query": "présidentielle 2027 parrainages",
    "channel": "Google Actualités",
    "sections": [
-    "Candidatures"
+    "Candidatures",
+    "Règles & calendrier"
    ],
    "section": "Candidatures",
    "people": [],
    "bords": [],
-   "score": 48
+   "score": 62
   },
   {
    "title": "Présidentielle 2027 : près d’un maire sur deux refuse de parrainer un candidat",
@@ -33322,6 +33498,26 @@
     "droite"
    ],
    "score": 50
+  },
+  {
+   "title": "Présidentielle 2027 : ce que les patrons et Jean-Luc Mélenchon se sont dit mardi soir",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxORGVmZ0pZMk82ZHZuWFFBdGx2c3dtYzZlTVlmSTdJV1ZLamh0Nk0wZzRndTZHOHJaRmZJd1BVQzhhNzNtSm1jZm5KYUltYXljbGc2VGx0cnBtbVdVSWZKek9RR2VxTV9JZkZWc013SVZ1TlpWc2xPbTVjU2RKb2NNWHBFLTJwQVFnMjBfbEEtZGI4YU9rZUlRc2QydlcyQ2FLamh4RlQ1eDAxM004WFEtWEFvN0htNHduN2p6THpfZlFLdVllRlhoaEV2UTZUZnFvdkpnaHQ1MlNWQQ",
+   "source": "Le Figaro",
+   "date": "2026-11-18T08:00:00+00:00",
+   "hint": "Personnalités",
+   "query": "\"Jean-Luc Mélenchon\" présidentielle",
+   "channel": "Google Actualités",
+   "sections": [
+    "Analyses & débats"
+   ],
+   "section": "Analyses & débats",
+   "people": [
+    "melenchon"
+   ],
+   "bords": [
+    "gauche-radicale"
+   ],
+   "score": 32
   },
   {
    "title": "Présidentielle 2027 : une prise de parole \"exceptionnelle\" bientôt prévue... Dominique de Villepin, bientôt candidat déclaré à l'élection",

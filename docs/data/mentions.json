@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T11:37:07.657151+00:00",
+ "updated_at": "2026-12-10T11:54:49.720013+00:00",
  "method": "Nombre de titres d'articles collectés citant la personnalité. Mesure d'exposition dans les titres collectés, pas une intention de vote.",
  "people": [
   {
@@ -128,7 +128,7 @@
    "family": "La France insoumise",
    "bord": "gauche-radicale",
    "d7": 71,
-   "d30": 209,
+   "d30": 210,
    "daily30": [
     2,
     6,
@@ -137,7 +137,7 @@
     5,
     4,
     3,
-    21,
+    22,
     13,
     14,
     3,
@@ -307,8 +307,8 @@
    "name": "Raphaël Glucksmann",
    "family": "Place publique / PS",
    "bord": "sociale-democratie",
-   "d7": 56,
-   "d30": 104,
+   "d7": 57,
+   "d30": 105,
    "daily30": [
     1,
     0,
@@ -339,9 +339,15 @@
     24,
     4,
     4,
-    8
+    9
    ],
    "latest": [
+    {
+     "title": "Présidentielle 2027 : la Russie multiplie les attaques contre Philippe, Attal et Glucksmann",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxORUN4YVNEa2dSUkNVVWI5MDRmaGFzbWY2RS1wVy1uZFRkWW4zdEkzMld6UnRTSy04ZzAxMXFwTElDaDRKeFE3LU1DNS15MnZITGw5eVktU0NRT0l2czR3WnozSFhwalB6YlNhQW82Z0ctYlNLeHo4UGpqN29iNGV4OXZBQTFaT2VpMmM3NExOVlh0UXhkRnFOYURoaHZVdzdGYy1hS1BWSTQxYXA1N0dIVGlVWGpkWUYtSXg3d2JKcw",
+     "source": "Sud Radio",
+     "date": "2026-12-10T11:50:52+00:00"
+    },
     {
      "title": "Mélenchon, Roussel, Glucksmann : à gauche, trois candidats, trois stratégies pour la présidentielle",
      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNMXVHa0pjOE1oempBSERvaFpMbTN6WnlWTDJIZlV2VUFMaW1mR3RlOFMzSnRxdW9IVmxTeXZFMXJCY014NTEyelZnX0IwaEF6SXR2VmdlTHJIbGp6NEJoM0p0anFMcHFITmdBRVBUMmY0RU1HY0hMMEhwMHMtLVV6a2sxSVdFOFZvVVlDYzUxdkZpS3hPcU9tYzVkX2tlNUY3OVZGZDdIaUFMVGNKOHNFblpkM3VUYzdqSU1lRFB6Z3U5aG1QNFVmX1c0X2VPV2lqbzczcEZGMmhtdw",
@@ -353,12 +359,6 @@
      "url": "https://news.google.com/rss/articles/CBMihgNBVV95cUxOd2ZSWThLdGRJSG1NbWhZc3FlTWQ3UTdTYU0zNHlqV3hnR0FtT1FPUUJXWm4wbnhDQ20xMnVCbVo0UmdYa3NHaEZKaGZzQUlyWkxYcDdyRW5tZjE5VUMwWloyNHZLeHpPVDlqN05oQlBkVTFWck9iN2tsQ29BbkV2WnhlZXdZTlMySmswcU4xWlctcHdwT2JkUXdNTW51dmJTa2FSYWoza0VuaTUtblc0TGZoR2ZNZ04yR3pqWkVTbU5XVjkzTVY4b1kxWjZmbkNYa1VvVjlVOXhCbWdOMWVocU9nWHZiaG1VdWE0RmlibndXSUUtSExuUlNjQ1gxakdVdlJUcG1RUWhHQ21pRG5HTjFNRy1fSDZ5SkRtMzBiY2V3SEIwWnlwdzBmNTdiRVMyZTBidUZfZURoM2d3TkhYNVVFbVhqTnRWbGxLVzBzMkpXenlPTnJPSHp5dFNsOGVkdVE0THllMndEMUlXM1RCM0x5dXFtMzU2ZW9MYjllTmJQeFlKZFE",
      "source": "BFM",
      "date": "2026-12-09T23:02:19+00:00"
-    },
-    {
-     "title": "Présidentielle 2027: et si la vraie primaire se jouait entre Édouard Philippe, Gabriel Attal et Raphaël Glucksmann?",
-     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNaTE1aVBCUFBXdFNhMmdvMFZGai1XX2MwcXJsZC00NnBpeUNySklIenlCNHFSbk9CTzZQR3IyZmFhemhjb0dWTWRVamw2UHdpMHFwVTQtdV9hUVhIdlBWVlZudy0xWDJheW5QemJGa09tRGZrSFJPV1d0NTV1cW9TcVM1bXZVUng1ZXN4YnRzN1o2UEFPel9IQUZqc2F6STR3RnpVWlJDczU3RVpHLUV5ZEgyOUtNV2VtdGFXZWJMeWc4NDhaMkFDSVpPZWlLQXZnTkJxZEZCdlJTeXJVT0RoTDVOZmhLQVVyeThjekl3R0Z5aXRwMWfSAfsBQVVfeXFMUFdNWk9sTktJVTZYZnhLcjZTcTdfVFNYUXhZRklaWkhJMkpKTDJnYzVwX0o0LVAwazR0RlFXSGpfNmVHLUZWYVhtNzdDM0dNSWdTYlVMZVB3RV93d3RWQkNlWGJmd1FaWEZvdUR1RmtKMXBrUG4xczhGMnNRZEp5UjJSMFJtT0htc0piV0JOaG9LekN6N0wwa1FWYTQxTkUzajJhSWZvcTNxWGQxS1dVTUNJS040MG9fUTRwakxrODFZOG1tQk1UVmM5TTEyYXdvdi04LVlDT0NpMldUelBwQ1Rudi1xRlozaTZkejB5S2ZsdHZuNTRuU1FSems",
-     "source": "Slate.fr",
-     "date": "2026-12-09T18:55:00+00:00"
     }
    ]
   },
@@ -367,7 +367,7 @@
    "name": "François Hollande",
    "family": "Parti socialiste",
    "bord": "sociale-democratie",
-   "d7": 16,
+   "d7": 15,
    "d30": 49,
    "daily30": [
     0,
@@ -392,8 +392,8 @@
     6,
     3,
     0,
-    1,
-    3,
+    2,
+    2,
     5,
     2,
     2,
@@ -427,8 +427,8 @@
    "name": "Gabriel Attal",
    "family": "Renaissance",
    "bord": "centre",
-   "d7": 31,
-   "d30": 79,
+   "d7": 32,
+   "d30": 80,
    "daily30": [
     2,
     0,
@@ -455,13 +455,19 @@
     11,
     0,
     4,
-    6,
-    8,
+    7,
+    7,
     1,
     4,
-    8
+    9
    ],
    "latest": [
+    {
+     "title": "Présidentielle 2027 : la Russie multiplie les attaques contre Philippe, Attal et Glucksmann",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxORUN4YVNEa2dSUkNVVWI5MDRmaGFzbWY2RS1wVy1uZFRkWW4zdEkzMld6UnRTSy04ZzAxMXFwTElDaDRKeFE3LU1DNS15MnZITGw5eVktU0NRT0l2czR3WnozSFhwalB6YlNhQW82Z0ctYlNLeHo4UGpqN29iNGV4OXZBQTFaT2VpMmM3NExOVlh0UXhkRnFOYURoaHZVdzdGYy1hS1BWSTQxYXA1N0dIVGlVWGpkWUYtSXg3d2JKcw",
+     "source": "Sud Radio",
+     "date": "2026-12-10T11:50:52+00:00"
+    },
     {
      "title": "Présidentielle 2027: et si la vraie primaire se jouait entre Édouard Philippe, Gabriel Attal et Raphaël Glucksmann?",
      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNaTE1aVBCUFBXdFNhMmdvMFZGai1XX2MwcXJsZC00NnBpeUNySklIenlCNHFSbk9CTzZQR3IyZmFhemhjb0dWTWRVamw2UHdpMHFwVTQtdV9hUVhIdlBWVlZudy0xWDJheW5QemJGa09tRGZrSFJPV1d0NTV1cW9TcVM1bXZVUng1ZXN4YnRzN1o2UEFPel9IQUZqc2F6STR3RnpVWlJDczU3RVpHLUV5ZEgyOUtNV2VtdGFXZWJMeWc4NDhaMkFDSVpPZWlLQXZnTkJxZEZCdlJTeXJVT0RoTDVOZmhLQVVyeThjekl3R0Z5aXRwMWfSAfsBQVVfeXFMUFdNWk9sTktJVTZYZnhLcjZTcTdfVFNYUXhZRklaWkhJMkpKTDJnYzVwX0o0LVAwazR0RlFXSGpfNmVHLUZWYVhtNzdDM0dNSWdTYlVMZVB3RV93d3RWQkNlWGJmd1FaWEZvdUR1RmtKMXBrUG4xczhGMnNRZEp5UjJSMFJtT0htc0piV0JOaG9LekN6N0wwa1FWYTQxTkUzajJhSWZvcTNxWGQxS1dVTUNJS040MG9fUTRwakxrODFZOG1tQk1UVmM5TTEyYXdvdi04LVlDT0NpMldUelBwQ1Rudi1xRlozaTZkejB5S2ZsdHZuNTRuU1FSems",
@@ -473,12 +479,6 @@
      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNVGRtZGV0TmNNdi1iaXJ4dGxuZzBjNVhaVVZ4MThyRWxlV2hKZ2dRd3dCdEpoY1kxWl9LTW1FeUVyWnMtWU5rNzZvZm9nRFhJVzd2UFRYb1ZTRG4zcFN0UVpaZjVaS1hhOENVRzQxbE9fa2g4clhfdlR1NkpZQ2FndXE3dDJ4SmxKdkFyWldWeWNXWHpjbjJXUU95ZE5jZElNZXJMelpPeWpTZ0JleHRvbXRJWlgyZnY3SHRQMnlZVjhGVURZRmhnc2ZVWjBheDFIZC1oaklfRVh6VTdFOGRTaGdsOUUxc3I0T0xWWXZ4b1N6cndxNGJQdTdFb2dDU3E4SXVKMQ",
      "source": "BFM",
      "date": "2026-12-09T18:11:58+00:00"
-    },
-    {
-     "title": "Présidentielle 2027. Après Granville, le candidat Gabriel Attal se rendra à Gouville-sur-Mer ce vendredi 11 décembre",
-     "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxPQjV3MnhaZkQtTXZza2IxM3ZPYUNSYkJnNndDNi16ZzdWYzhXbWdxOXRBQktVbG9RLVlCWXZCRUJWR3QzR3RxMUNWWEYtZUZOczQwajA3ZkVXeGlyZVVST2Y4QmRPekhOdzVVVWRxQno0QXVWWlFOUXV4TFlYV093Q2Y4OFV1MVJoQmRYR2xlWEhoZ1h1UUt0aGJfRXk1SktEVnZxVHZtMEVpcWtWQXNaSl9fZ19IRE1wb09ORHNLanN3eHZtYTdTTjNvMWdpdU1Ccmx1dENuRGp2VlVqNGIxRGJnN3hjYVQ5UzJKVDdjM09NSFhuYS1HdHdZbmNHeTZWVG9uSHYtdXFzWlpwSDBTc3RPaWxVU0NldGpQZ21qM1Q1WFNoVGZ0NmdrZWE5SEVHR3FEcDFLeW1HLXFhX0E",
-     "source": "Ouest-France",
-     "date": "2026-12-09T16:46:27+00:00"
     }
    ]
   },
@@ -515,8 +515,8 @@
     8,
     4,
     3,
-    2,
-    7,
+    3,
+    6,
     5,
     13,
     18
@@ -608,7 +608,7 @@
    "family": "Nouvelle Énergie",
    "bord": "droite",
    "d7": 122,
-   "d30": 255,
+   "d30": 256,
    "daily30": [
     3,
     3,
@@ -624,7 +624,7 @@
     8,
     5,
     8,
-    7,
+    8,
     20,
     9,
     2,
@@ -848,7 +848,7 @@
    "family": "Reconquête",
    "bord": "extreme-droite",
    "d7": 6,
-   "d30": 40,
+   "d30": 41,
    "daily30": [
     3,
     1,
@@ -863,7 +863,7 @@
     2,
     6,
     4,
-    2,
+    3,
     0,
     5,
     4,
