@@ -291,7 +291,7 @@ FAMILIES: [
       }},
      {id:"becht", name:"Olivier Becht", party:"Sans étiquette (« extrême centre »)", status:"Candidat déclaré (24 septembre 2026)", src:["liste_ps"]},
    ]},
-  {id:"hors-blocs", name:"Hors des grands blocs", short:"Hors des blocs",
+  {id:"hors-blocs", name:"Hors des grands blocs", short:"Hors des grands blocs",
    simple:"Des candidats qui refusent de choisir entre la gauche, le macronisme, la droite et le RN, et se présentent comme une autre voie.",
    concret:["Dominique de Villepin : retraite à points tranchée par référendum, « big bang » fiscal, référendums réguliers", "Teddy Riner : garder la retraite par répartition avec un peu de capitalisation possible, hausse du salaire net, la santé comme priorité"],
    concret_note:'Résumé des mesures sourcées ci-dessous. Ces candidats ne forment pas un camp : ils ont surtout en commun de se placer en dehors des blocs.',

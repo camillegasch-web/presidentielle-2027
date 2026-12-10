@@ -509,11 +509,89 @@ button.qt{cursor:pointer}button.qt:hover{border-color:var(--ink);background:var(
 .mo{display:grid;grid-template-columns:210px 1fr;gap:4px 16px;width:100%;text-align:left;font-size:16px;color:var(--ink);background:none;border:0;border-bottom:1px solid var(--line);padding:10px 0}
 .mo:hover b{color:var(--accent);text-decoration:underline}
 @media (max-width:700px){.mo{grid-template-columns:1fr}}
+
+/* ---------- DA v3 : journal civique ---------- */
+.nw{white-space:nowrap}
+.week .linkish{text-align:left}
+:root{--sun:#ffe066;--on-ink:#c9ccf5}
+.mast{gap:18px;padding-block:14px}
+.brand{gap:12px;align-items:baseline}
+.brand .wm{font:600 22px/1 Fraunces,Georgia,serif;letter-spacing:-.01em;color:#fff;white-space:nowrap}
+.brand .wm b,.foot-wm b{font-weight:700;background:var(--sun);color:#14163a;border-radius:7px;padding:1px 8px 2px;margin-left:3px}
+.brand .tagline{font:italic 400 17px/1 Fraunces,Georgia,serif;color:#b9bdf0}
+.mast-date{margin-left:auto;font-size:13.5px;font-weight:600;color:var(--on-ink)}
+@media (max-width:860px){.mast-date{display:none}}
+@media (max-width:560px){.brand .tagline{display:none}.brand .wm{font-size:20px}}
+nav.tabs .tabs-in button.active{box-shadow:0 1px 0 rgb(0 0 0/.04)}
+/* rubriques en filets de journal */
+.kick{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:6px 16px;border-top:2px solid var(--ink);padding-top:12px;margin:60px 0 20px}
+.kick h2{font-size:clamp(24px,2.6vw,30px)}
+.kick>span{font-size:14px;font-weight:600;color:var(--muted)}
+/* accueil */
+.acc-hero{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:clamp(24px,4vw,56px);align-items:start}
+.acc-hero .search{max-width:none}
+.camp-tl{background:var(--ink-band);color:#fff;border-radius:22px;padding:24px 26px 20px;position:relative;overflow:hidden}
+.camp-tl:after{content:"";position:absolute;right:-40px;top:-40px;width:140px;height:140px;border-radius:50%;background:radial-gradient(circle,rgb(255 224 102/.22),transparent 70%)}
+.tl-j{margin:0 0 16px;display:flex;align-items:baseline;gap:10px}
+.tl-j b{font:600 58px/.9 Fraunces,Georgia,serif;color:var(--sun);letter-spacing:-.03em}
+.tl-j span{color:var(--on-ink);font-size:14px;font-weight:600}
+.camp-tl ol{list-style:none;margin:0;padding:0;position:relative}
+.camp-tl ol:before{content:"";position:absolute;left:5px;top:14px;bottom:34px;width:2px;background:rgb(255 255 255/.2)}
+.camp-tl li{position:relative;padding:7px 0 7px 26px;display:grid;grid-template-columns:62px minmax(0,1fr);gap:0 10px;align-items:baseline}
+.camp-tl li:before{content:"";position:absolute;left:0;top:12px;width:12px;height:12px;border-radius:50%;background:var(--ink-band);border:2px solid rgb(255 255 255/.6)}
+.camp-tl li.key:before{background:var(--sun);border-color:var(--sun)}
+.camp-tl .d{font-weight:700;font-size:14px;white-space:nowrap}
+.camp-tl .t{font-size:14.5px;color:#e8eaff;line-height:1.35}
+.camp-tl li.key .t{color:#fff;font-weight:700}
+.camp-tl .n{grid-column:2;font-size:12.5px;color:#a9addf}
+.camp-tl .linkish{color:var(--sun);margin-top:12px;font-size:14.5px}
+.weeks{margin-top:0}
+.mesw{background:var(--accent-soft);border-color:var(--accent);box-shadow:6px 6px 0 color-mix(in srgb,var(--accent) 22%,transparent)}
+.mesw-facts{margin-top:14px;background:var(--card);border-radius:12px;padding:10px 14px}
+.qgrid{margin-top:0}
+.qt{display:grid;grid-template-columns:44px minmax(0,1fr);column-gap:16px;align-content:start;padding:20px 52px 20px 20px}
+.qt>b{grid-column:2}.qt>.qd{grid-column:2;color:var(--muted);font-size:15.5px;margin-top:4px}
+.qt .qi{grid-row:span 2;width:44px;height:44px;border-radius:12px;background:var(--accent-soft);display:grid;place-items:center}
+.qt .qi svg{width:24px;height:24px;fill:none;stroke:var(--accent);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+button.qt:hover .qi{background:var(--accent)}button.qt:hover .qi svg{stroke:#fff}
+.qt>.chips,.qt>.qaxis{grid-column:2;margin-top:14px}
+.qt.wide{padding-right:22px}.qt.wide[data-tab]{padding-right:52px}
+.qaxis-ends{display:flex;justify-content:space-between;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);padding-bottom:8px;margin-bottom:10px;border-bottom:2px solid;border-image:linear-gradient(90deg,var(--line),var(--ink) 50%,var(--line)) 1}
+.qaxis-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(76px,1fr));gap:12px 4px}
+.qa{display:flex;flex-direction:column;align-items:center;gap:5px;background:none;border:0;padding:4px 0;color:var(--ink)}
+.qa .mono{width:46px;height:46px;background:var(--card);transition:transform .15s,background .15s,color .15s}
+.qa:hover .mono{transform:translateY(-3px);background:var(--accent);color:#fff}
+.qa small{font-size:12.5px;font-weight:600;line-height:1.15;text-align:center}
+@media (max-width:900px){.acc-hero{grid-template-columns:1fr}.camp-tl{order:2}}
+@media (max-width:700px){.qt{grid-template-columns:40px minmax(0,1fr);padding:18px 44px 18px 16px;column-gap:12px}.qt .qi{width:40px;height:40px}.qt>.chips,.qt>.qaxis{grid-column:1/-1}.qaxis-row{grid-template-columns:repeat(4,1fr)}.qa .mono{width:42px;height:42px;font-size:16px}.kick{margin-top:44px}}
+/* candidats regroupés */
+.cgrp{margin-top:22px}
+.cgrp-h{display:flex;align-items:baseline;gap:10px;font:700 12.5px/1 "Public Sans",sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--ink);padding-bottom:9px;border-bottom:1px solid var(--line);margin:0 0 14px}
+.cgrp-h span{font-weight:600;letter-spacing:0;text-transform:none;color:var(--muted)}
+/* pied de page */
+footer.foot{background:var(--ink-band);color:var(--on-ink);border:0;padding:52px 0 60px;margin-top:72px;font-size:14.5px;line-height:1.6}
+.foot-in{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1fr);gap:36px}
+.foot-wm{font:600 22px/1.2 Fraunces,Georgia,serif;color:#fff;margin:0 0 12px}
+.foot-wm em{font-weight:400;color:#b9bdf0}
+.foot p{max-width:520px}
+.foot h4{font:700 12.5px/1 "Public Sans",sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#fff;margin:4px 0 12px}
+.foot nav a{display:block;color:#dfe1ff;text-decoration:none;padding:3px 0}
+.foot nav a:hover{color:#fff;text-decoration:underline}
+@media (max-width:700px){.foot-in{grid-template-columns:1fr 1fr;gap:26px}.foot-in>div:first-child{grid-column:1/-1}}
+
+.cgrps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:26px 14px}
+.cgrp{grid-column:span var(--n);margin-top:0}
+.cgrp .cands{grid-template-columns:repeat(var(--n),minmax(0,1fr))}
+.mesw .mep-quoi{display:none}
+.nx{border:1px solid var(--line)}.nx:hover{border-color:var(--ink)}
+@media (max-width:900px){.cgrps{grid-template-columns:repeat(2,minmax(0,1fr))}.cgrp{grid-column:span var(--n2)}.cgrp .cands{grid-template-columns:repeat(var(--n2),minmax(0,1fr))}}
+@media (max-width:560px){.cgrps{grid-template-columns:1fr}.cgrp{grid-column:auto}.cgrp .cands{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
 <header class="masthead"><div class="wrap mast">
-  <a class="brand" href="#accueil"><i>2027</i> Présidentielle, enfin claire</a>
+  <a class="brand" href="#accueil" aria-label="Présidentielle 2027, enfin claire : accueil"><span class="wm">Présidentielle <b>2027</b></span><span class="tagline">enfin claire</span></a>
+  <span class="mast-date">1er tour dimanche 18 avril · 2nd tour dimanche 2 mai</span>
   <a class="nb-link" href="#carnet">Mon carnet<span id="nbc"></span></a>
 </div></header>
 
@@ -521,7 +599,12 @@ button.qt{cursor:pointer}button.qt:hover{border-color:var(--ink);background:var(
 <main id="main"></main>
 <div id="tip" role="tooltip"></div>
 <div id="gtip" role="note" hidden></div>
-<footer><div class="wrap">Guide indépendant et non partisan. Aucune consigne de vote. Les fiches sont rédigées à partir de la presse nationale, chaque mesure avec sa source ; l'actualité est collectée automatiquement chaque jour. Vérifiez toujours à la source. <a href="#methode">Méthode et sources</a> · <a href="#barometre">Baromètre médiatique</a></div></footer>
+<footer class="foot"><div class="wrap foot-in">
+  <div><p class="foot-wm">Présidentielle <b>2027</b> <em>enfin claire</em></p>
+  <p>Un site indépendant et non partisan, sans consigne de vote. Les fiches sont rédigées à partir de la presse nationale, chaque mesure avec sa source ; l'actualité est collectée automatiquement chaque jour. Vérifiez toujours à la source.</p></div>
+  <nav aria-label="Rubriques"><h4>Rubriques</h4><a href="#accueil">Accueil</a><a href="#candidats">Les candidats</a><a href="#comparer">Qui veut quoi ?</a><a href="#course">L'actu de la campagne</a><a href="#comprendre">Comprendre l'élection</a></nav>
+  <nav aria-label="À propos"><h4>À propos</h4><a href="#methode">Méthode et sources</a><a href="#barometre">Baromètre médiatique</a><a href="#carnet">Mon carnet</a></nav>
+</div></footer>
 
 <script src="data/guide.js"></script>
 <script src="data/news.js"></script>
@@ -664,12 +747,12 @@ function showSub(id){
 
 /* ---------- Les candidats ---------- */
 function renderHome(){
-  const ccard = id => { const c=CAND[id], f=FICHE(id), n=(f.mesures||[]).length;
+  const ccard = (id,tag=true) => { const c=CAND[id], f=FICHE(id), n=(f.mesures||[]).length;
     return `<button class="ccard" data-cand="${esc(id)}">
       ${mono(id)}
       <span class="ctop"><span class="cname">${esc(c.name)}</span>
       <span class="cparty">${esc(c.party)}</span></span>
-      <span class="camp-tag">${esc(c.fam.short)}</span>
+      ${tag?`<span class="camp-tag">${esc(c.fam.short)}</span>`:""}
       <span class="cqui">${esc(f.qui)}</span>
       <span class="cgo">${n>=3?`Ses ${n} mesures clés`:"Voir la fiche"} →</span></button>`; };
   $("#main").innerHTML = `
@@ -684,10 +767,10 @@ function renderHome(){
   </section>
   <div id="h-cands">
   <section class="wrap" style="margin-top:10px">
-    <div class="row-h"><h2 class="sub-title" style="margin:0">Les principaux candidats</h2><span class="meta">rangés de la gauche à la droite</span></div>
-    <div class="cands">${PRINC.map(ccard).join("")}</div>
-    <h2 class="sub-title">Autres candidatures</h2>
-    <p class="meta" style="margin:-6px 0 12px">Rangées de la gauche à la droite. Touchez un nom pour sa fiche.</p>
+    <div class="kick" style="margin-top:34px"><h2>Les principaux candidats</h2><span>Regroupés de la gauche à la droite</span></div>
+    ${(()=>{ const gr=[]; PRINC.forEach(id=>{ const b=BLOC[CAND[id].fam.id]||CAND[id].fam.short, g=gr[gr.length-1]; if(g&&g.b===b) g.ids.push(id); else gr.push({b,ids:[id]}); });
+      return `<div class="cgrps">${gr.map(g=>{ const n=Math.min(4,g.ids.length); return `<div class="cgrp" style="--n:${n};--n2:${Math.min(2,n)}"><h3 class="cgrp-h">${esc(g.b)}<span>${g.ids.length} candidat${g.ids.length>1?"s":""}</span></h3><div class="cands">${g.ids.map(id=>ccard(id,fold(CAND[id].fam.short)!==fold(g.b))).join("")}</div></div>`; }).join("")}</div>`; })()}
+    <div class="kick"><h2>Autres candidatures</h2><span>Rangées de la gauche à la droite</span></div>
     <div class="autres">${AUTRES.map(id=>{ const c=CAND[id]; return `<button class="autre" data-cand="${esc(id)}"><b>${esc(c.name)}</b><span>${esc(c.party)} · ${esc(c.fam.short)}</span><small>${esc(c.status)}</small></button>`; }).join("")}</div>
     <div class="note read" style="margin-top:22px"><b>Pourquoi deux listes ?</b> Aucun candidat n'a encore officiellement ses 500 parrainages d'élus : ils peuvent être envoyés jusqu'au 12 mars 2027, puis le Conseil constitutionnel publie la liste officielle. En attendant, on appelle « principaux » les candidats qui ont au moins 2 % environ dans les sondages récents ou qui sont présentés par un grand parti. Les autres candidatures annoncées dans la presse nationale sont listées ici ; beaucoup risquent de ne pas réunir leurs parrainages. ${srcLinks(["liste_of","liste_ps"])}</div>
   </section>
@@ -704,30 +787,57 @@ function renderHome(){
 }
 
 /* ---------- Accueil : que voulez-vous savoir ? ---------- */
+const TICON = {
+  candidats:'<circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.5 2.7-6 6-6s6 2.5 6 6"/><circle cx="17" cy="9" r="2.6"/><path d="M16 14.2c2.9.3 5 2.6 5 5.8"/>',
+  paysage:'<path d="M3 20h18M5.5 20v-7M10 20V6M14 20v-9M18.5 20V9"/>',
+  cand:'<circle cx="12" cy="8" r="3.6"/><path d="M5 20.5c0-4 3.1-7 7-7s7 3 7 7"/>',
+  sujet:'<path d="M12 4v16M5 20h14M4 8h16M7 8l-3 7h6zM17 8l-3 7h6z"/>',
+  course:'<path d="M5 21V4M5 4.5h12l-2.5 4 2.5 4H5"/>',
+  comprendre:'<path d="M3 6c3-1.5 6-1.5 9 0 3-1.5 6-1.5 9 0v13c-3-1.5-6-1.5-9 0-3-1.5-6-1.5-9 0zM12 6v13"/>',
+  interviews:'<rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21"/>',
+};
+const ticon = k => `<span class="qi" aria-hidden="true"><svg viewBox="0 0 24 24">${TICON[k]||""}</svg></span>`;
+const fmtShort = d => { const [y,m,j]=d.split("-").map(Number); return new Date(y,m-1,j).toLocaleDateString("fr-FR",{day:"numeric",month:"long"}); };
+function campaignHtml(){
+  const t=todayStr(), days=Math.ceil((TOUR1-Date.now())/864e5);
+  const SHORT={"2027-03-10":"Dernier jour pour s'inscrire sur les listes (en ligne)","2027-03-12":"Fin des parrainages","2027-03-26":"Liste officielle des candidats","2027-04-18":"1er tour","2027-05-02":"2nd tour"};
+  const L=G.CALENDAR.filter(c=>SHORT[c.d]&&c.d>=t);
+  const dd = d => Math.round((new Date(d+"T12:00")-new Date(t+"T12:00"))/864e5);
+  return `<aside class="camp-tl" aria-label="Les grandes dates jusqu'au vote">
+    ${days>0?`<p class="tl-j"><b>J-${days}</b><span>avant le 1er tour</span></p>`:""}
+    <ol>${L.map(c=>`<li class="${c.key?"key":""}"><span class="d">${fmtShort(c.d)}</span><span class="t">${esc(SHORT[c.d])}</span><span class="n">${dd(c.d)<=1?"demain":`dans ${dd(c.d)} jours`}</span></li>`).join("")}</ol>
+    <button class="linkish" data-anchor-go="c-cal">Tout le calendrier →</button>
+  </aside>`;
+}
 function renderAccueil(){
-  const days = Math.ceil((TOUR1-Date.now())/864e5);
-  const qt = (tab,t,d) => `<button class="qt" data-tab="${tab}"><b>${t}</b><span>${d}</span><i aria-hidden="true">→</i></button>`;
+  const qt = (tab,k,t,d,wide="") => `<button class="qt ${wide}" data-tab="${tab}">${ticon(k)}<b>${t}</b><span class="qd">${d}</span><i aria-hidden="true">→</i></button>`;
+  const last = id => { const w=CAND[id].name.split(" "); return w.slice(1).join(" ")||w[0]; };
   $("#main").innerHTML = `
   <section class="wrap page-top">
-    <div class="home-hero"><div>
-      <p class="label">Présidentielle 2027 · 1er tour le 18 avril, 2nd tour le 2 mai</p>
-      <h1 class="page-title home-t">Que voulez-vous savoir ?</h1>
-      <p class="lede">Un site neutre pour comprendre l'élection et vous faire votre propre avis. Tapez un mot, ou choisissez une question ci-dessous.</p>
-    </div>${days>0?`<div class="countdown"><b>${days}</b><span>jours avant le 1er tour</span></div>`:""}</div>
-    <div class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
-      <input id="s-q" type="search" placeholder="Un nom, un sujet, un mot : Attal, retraite, 49.3…" aria-label="Rechercher dans le site" autocomplete="off" value="${esc(state.sq||"")}"></div>
-    <div id="s-res" aria-live="polite"></div>
+    <div class="acc-hero"><div>
+      <p class="label">Présidentielle 2027 · un site neutre, sans consigne de vote</p>
+      <h1 class="page-title home-t">Que <span class="nw">voulez-vous</span> savoir ?</h1>
+      <p class="lede">Pour comprendre l'élection et vous faire votre propre avis. Tapez un mot, ou choisissez une question ci-dessous.</p>
+      <div class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+        <input id="s-q" type="search" placeholder="Un nom, un sujet, un mot : Attal, retraite, 49.3…" aria-label="Rechercher dans le site" autocomplete="off" value="${esc(state.sq||"")}"></div>
+      <div id="s-res" aria-live="polite"></div>
+    </div>${campaignHtml()}</div>
+
+    <div class="kick"><h2>Cette semaine</h2><span>Mis à jour le ${esc((G.WEEK||{}).date||G.RACE.date)}</span></div>
     <div class="weeks">${weekHtml(false)}${mesWeekHtml(false)}</div>
+
+    <div class="kick"><h2>Trouver une réponse</h2><span>Choisissez une question</span></div>
     <div class="qgrid">
-      ${qt("candidats","Qui sont les candidats ?","Les principaux, rangés de la gauche à la droite, et toutes les autres candidatures.")}
-      ${qt("paysage","Les camps politiques","Ce que veut chaque famille politique, ce qu'en disent ses partisans et ses critiques.")}
-      <div class="qt wide"><b>Que propose un candidat ?</b><span>Touchez un nom : ses mesures clés, ce qu'elles changeraient pour vous, et pourquoi elles font débat.</span>
-        <div class="qcands">${PRINC.map(id=>`<button class="qc" data-cand="${esc(id)}">${mono(id)}<small>${esc(CAND[id].name)}</small></button>`).join("")}</div></div>
-      <div class="qt wide"><b>Qui propose quoi sur un sujet ?</b><span>Choisissez une question : la réponse de chaque candidat, côte à côte.</span>
-        <div class="chips" style="margin-top:12px">${(AP.QUESTIONS||[]).map(q=>`<button class="chip big" data-aqgo="${esc(q.id)}">${icon(q.theme)}${esc(q.q)}</button>`).join("")}</div></div>
-      ${qt("course","Où en est la course ?",`Sondages, alliances et prochaines dates. Mis à jour le ${esc(G.RACE.date)}.`)}
-      ${qt("comprendre","Comment marche l'élection ?","Gauche et droite, le vote, les pouvoirs du président, le calendrier, les mots compliqués.")}
-      ${qt("interviews","Les entendre eux-mêmes","Leurs interviews récentes à la radio et à la télé.").replace('class="qt"','class="qt wide"')}
+      <div class="qt wide">${ticon("cand")}<b>Que propose un candidat ?</b><span class="qd">Touchez un nom : ses mesures clés, ce qu'elles changeraient pour vous, et pourquoi elles font débat.</span>
+        <div class="qaxis"><div class="qaxis-ends"><span>← Gauche</span><span>Droite →</span></div>
+        <div class="qaxis-row">${PRINC.map(id=>`<button class="qa" data-cand="${esc(id)}" title="${esc(CAND[id].name)}">${mono(id)}<small>${esc(last(id))}</small></button>`).join("")}</div></div></div>
+      <div class="qt wide">${ticon("sujet")}<b>Qui propose quoi sur un sujet ?</b><span class="qd">Choisissez une question : la réponse de chaque candidat, côte à côte.</span>
+        <div class="chips">${(AP.QUESTIONS||[]).map(q=>`<button class="chip big" data-aqgo="${esc(q.id)}">${icon(q.theme)}${esc(q.q)}</button>`).join("")}</div></div>
+      ${qt("candidats","candidats","Qui sont les candidats ?","Les principaux, rangés de la gauche à la droite, et toutes les autres candidatures.")}
+      ${qt("paysage","paysage","Les camps politiques","Ce que veut chaque famille politique, ce qu'en disent ses partisans et ses critiques.")}
+      ${qt("course","course","Où en est la course ?",`Sondages, alliances et prochaines dates. Mis à jour le ${esc(G.RACE.date)}.`)}
+      ${qt("comprendre","comprendre","Comment marche l'élection ?","Gauche et droite, le vote, les pouvoirs du président, le calendrier, les mots compliqués.")}
+      ${qt("interviews","interviews","Les entendre eux-mêmes","Leurs interviews récentes à la radio et à la télé.","wide")}
     </div>
   </section>`;
   const inp=$("#s-q"); inp.addEventListener("input",e=>{state.sq=e.target.value;searchRender()});
@@ -792,6 +902,7 @@ function mesWeekHtml(full){
     <h2>${esc(m.titre)}</h2>
     <p class="mesw-who">${mono(m.cand)}<span><b>${esc(c.name)}</b> · ${esc(c.party)}</span></p>
     <p style="margin:12px 0 0;font-size:16.5px">${esc(m.quoi)}</p>
+    <div class="mep-facts mesw-facts"><div><span class="k">Difficulté à appliquer</span>${meter(niveau(m))} <b>${esc(((M.NIVEAUX||{})[niveau(m)]||[""])[0])}</b></div><div><span class="k">Délai probable</span><b>${esc(m.quand)}</b></div></div>
     <p style="margin:14px 0 0"><button class="linkish" data-goanchor="course|mesure-semaine">Comment l'appliquer, ce qui peut bloquer, le débat →</button></p>
   </article>`;
   return `<article class="week mesw" id="mesure-semaine">
@@ -812,13 +923,15 @@ function renderCourse(){
   $("#main").innerHTML = `
   <section class="wrap page-top">
     ${subnav("course")}
+    <h1 class="page-title" style="margin-top:22px">L'actu de la campagne</h1>
+    <p class="lede">L'info et la mesure de la semaine, expliquées ; puis où en est la course et les prochaines dates.</p>
     ${weekHtml(true)}
     ${mesWeekHtml(true)}
-    <h1 class="page-title" style="margin-top:44px">Où en est la course ?</h1>
-    <p class="lede">Ce qu'il faut savoir aujourd'hui (au ${esc(G.RACE.date)}), puis les prochaines dates. Chaque point renvoie à sa source.</p>
+    <div class="kick"><h2>Où en est la course ?</h2><span>Au ${esc(G.RACE.date)}</span></div>
+    <p class="lede" style="margin-top:0">Ce qu'il faut savoir aujourd'hui (au ${esc(G.RACE.date)}), puis les prochaines dates. Chaque point renvoie à sa source.</p>
     <ul class="read race" style="padding-left:20px;margin-top:22px">${G.RACE.points.map(([x,s])=>`<li>${esc(x)} ${srcLinks(s)}</li>`).join("")}</ul>
     <p class="note read" style="margin-top:12px">${esc(G.RACE.caveat)}</p>
-    <h2 class="sub-title">À venir</h2>
+    <div class="kick"><h2>À venir</h2><span>Les trois prochaines dates</span></div>
     <div class="grid">${G.CALENDAR.filter(c=>c.d>=todayStr()).slice(0,3).map(c=>`<div class="card"><span class="meta">${fmtDay(c.d)}${c.soft?" · annoncé":""}</span><h3>${esc(c.t)}</h3><p class="muted small" style="margin:0">${esc(c.p)}</p></div>`).join("")}</div>
     <p style="margin-top:16px"><button class="btn sm" data-anchor-go="c-cal">Tout le calendrier</button></p>
   </section>`;
