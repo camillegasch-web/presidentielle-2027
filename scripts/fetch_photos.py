@@ -23,7 +23,10 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "docs", "data")
 IMG = os.path.join(ROOT, "docs", "img", "cand")
 UA = "Presidentielle2027StaticSite/1.0 (build script; photos with attribution)"
-OK_LICENCES = re.compile(r"^(cc[ -]|cc0|public domain|domaine public|pd\b|gfdl|attribution)", re.I)
+OK_LICENCES = re.compile(r"^(cc[ -]|cc0|public domain|domaine public|pd\b|gfdl|attribution|copyrighted free use)", re.I)
+
+# Quand l'image principale de Wikipédia n'est pas sous licence libre : un autre fichier libre de Commons.
+OVERRIDE = {"glucksmann": "Raphaël Glucksmann-1040795 (cropped).jpg"}
 
 # Candidats sans champ « wiki » dans fiches.js.
 EXTRA = {
@@ -80,8 +83,8 @@ def page_image(lang, title):
     return pages and pages[0].get("pageimage")
 
 
-def photo(title):
-    name = page_image("fr", title) or page_image("en", title)
+def photo(title, cid=""):
+    name = OVERRIDE.get(cid) or page_image("fr", title) or page_image("en", title)
     if not name:
         return None
     q = urllib.parse.urlencode({"action": "query", "format": "json", "formatversion": 2,
@@ -115,7 +118,7 @@ def main():
         if not refresh and cid in known and os.path.exists(file):
             continue
         try:
-            p = photo(title)
+            p = photo(title, cid)
             if not p:
                 errors.append(f"{cid} : pas de photo libre trouvée")
                 continue
