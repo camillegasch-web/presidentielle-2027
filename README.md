@@ -1,4 +1,4 @@
-# Présidentielle 2027, enfin claire
+# Présidentielle 2027
 
 Guide non partisan de l'élection présidentielle française de 2027, écrit simplement, avec une veille d'actualité mise à jour chaque matin.
 
