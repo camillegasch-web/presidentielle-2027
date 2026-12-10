@@ -721,7 +721,7 @@ a.chip{text-decoration:none;color:var(--ink)}
 .ti{display:none}
 .tabs-in.more{-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);mask-image:linear-gradient(90deg,#000 88%,transparent)}
 .home-ic{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;vertical-align:-4px}
-@media (max-width:560px){.tabs-in button{padding:8px 5px;font-size:12.2px}.tabs-in{gap:1px}}
+@media (max-width:560px){.tabs-in button{padding:8px 8px;font-size:13.5px}}
 
 /* le programme */
 .pg-now{margin:0 0 14px;font:600 30px/1.1 Fraunces,Georgia,serif;color:var(--sun)}
@@ -759,6 +759,13 @@ a.chip{text-decoration:none;color:var(--ink)}
 .qv-vous{margin:14px 0 0;font-size:16px;background:var(--hl);border-radius:12px;padding:10px 14px}
 .qv-rh{font-size:clamp(22px,2.4vw,26px);margin:34px 0 0;border-top:2px solid var(--ink);padding-top:12px}
 @media (max-width:700px){.qv-cols{grid-template-columns:1fr}.qv-quoi{font-size:17px}}
+.qrow-det{margin:0 0 8px;font-size:16.5px;line-height:1.55;max-width:70ch}
+.qr-body{min-width:0}
+.qr-h{font:700 12.5px/1.2 "Public Sans",sans-serif;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);margin:12px 0 6px}
+.qr-mes{margin-top:14px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px}
+.qr-mes h4{font:600 20px/1.25 Fraunces,Georgia,serif;margin:2px 0 0}
+.qr-k{margin:0;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}
+.qr-mes .mq{font-size:16px}
 </style>
 </head>
 <body>
@@ -776,7 +783,7 @@ a.chip{text-decoration:none;color:var(--ink)}
 <footer class="foot"><div class="wrap foot-in">
   <div><p class="foot-wm">Présidentielle <b>2027</b> <em>enfin claire</em></p>
   <p>Un site indépendant et non partisan, sans consigne de vote. Les fiches sont rédigées à partir de la presse nationale, chaque mesure avec sa source ; l'actualité est collectée automatiquement chaque jour. Vérifiez toujours à la source.</p></div>
-  <nav aria-label="Rubriques"><h4>Rubriques</h4><a href="#accueil">Accueil</a><a href="#candidats">Les candidats</a><a href="#comparer">Qui veut quoi ?</a><a href="#semaine">L'actu de la campagne</a><a href="#comprendre">Comprendre l'élection</a><a href="#programme">Le programme</a></nav>
+  <nav aria-label="Rubriques"><h4>Rubriques</h4><a href="#accueil">Accueil</a><a href="#candidats">Les candidats</a><a href="#comparer">Qui veut quoi ?</a><a href="#semaine">L'actu de la campagne</a><a href="#comprendre">Comprendre l'élection</a></nav>
   <nav aria-label="À propos"><h4>À propos</h4><a href="#methode">Méthode et sources</a><a href="#barometre">Baromètre médiatique</a><a href="#carnet">Mon carnet</a></nav>
 </div></footer>
 
@@ -788,7 +795,6 @@ a.chip{text-decoration:none;color:var(--ink)}
 <script src="data/fiches.js"></script>
 <script src="data/apercu.js"></script>
 <script src="data/photos.js"></script>
-<script src="data/programme.js"></script>
 <script>
 {
 const G = window.PRESI_GUIDE || {SOURCES:{},THEMES:[],FAMILIES:[],RACE:{points:[]},CALENDAR:[],STEPS:[],GLOSSARY:[],MEDIA_GUIDE:[],LISTEN:[],RETRAITE_AGES:[]};
@@ -871,7 +877,6 @@ const TABS = [
   ["comparer","Qui veut quoi ?",renderCompare,"Qui veut quoi"],
   ["semaine","L'actu de la campagne",renderSemaine,"Actu"],
   ["comprendre","Comprendre l'élection",renderComprendre,"Élection"],
-  ["programme","Le programme",renderProgramme,"Programme"],
 ];
 const HIDDEN = {course:renderCourse, interviews:renderInterviews, paysage:renderPaysage, actu:renderActus, ecouter:renderListen, carnet:renderNotebook, barometre:renderBarometre, methode:renderMethod};
 const SUIVRE = [["semaine","Cette semaine"],["course","Où en est la course"],["interviews","Interviews"],["actu","L'actu de la semaine"],["ecouter","Podcasts & émissions"]];
@@ -879,7 +884,7 @@ const CANDNAV = [["candidats","Les candidats"],["paysage","Les camps politiques"
 const routeNav = (list,a) => `<div class="subnav" style="margin-top:20px">${list.map(([id,l])=>`<button class="chip big ${id===a?"on":""}" data-tab="${id}" aria-pressed="${id===a}">${l}</button>`).join("")}</div>`;
 const subnav = a => `<div class="subnav">${SUIVRE.map(([id,l])=>`<button class="chip big ${id===a?"on":""}" data-tab="${id}">${l}</button>`).join("")}</div>`;
 const TAB_LIST = TABS;
-const OLD = {reviser:"programme",guide:"accueil",start:"candidats",essentiel:"candidats",bords:"paysage",camps:"paysage",questions:"comparer",actus:"actu",mesures:"candidats"};
+const OLD = {reviser:"accueil",programme:"accueil",guide:"accueil",start:"candidats",essentiel:"candidats",bords:"paysage",camps:"paysage",questions:"comparer",actus:"actu",mesures:"candidats"};
 const state = {sq:"", theme:"retraites", q:"", sec:"", person:"", bord:"", source:"", period:"30", limit:24, window:"d7", mtype:"", mbord:"", mlimit:18, gq:"", mcand:"", mtheme:"", icand:"", cmode:"apercu", aq:"retraite", sub:{}, pcamp:"",
   cmpA:(FI.COMPARE_DEFAUT||[])[0]||PRINC[0]||"", cmpB:(FI.COMPARE_DEFAUT||[])[1]||PRINC[1]||""};
 const valid = id => TAB_LIST.some(t=>t[0]===id) || HIDDEN[id] || FAM[id] || (id.startsWith("c-") && CAND[id.slice(2)]);
@@ -1035,7 +1040,6 @@ function renderAccueil(){
 
     <div class="kick"><h2>Cette semaine</h2><span>Mis à jour le ${esc((G.WEEK||{}).date||G.RACE.date)}</span></div>
     <div class="weeks">${weekHtml(false)}${mesWeekHtml(false)}</div>
-    ${pgBanner()}
 
     <div class="kick"><h2>Trouver une réponse</h2><span>Choisissez une question</span></div>
     <div class="qgrid">
@@ -1049,8 +1053,7 @@ function renderAccueil(){
       ${qt("paysage","paysage","Les camps politiques","Ce que veut chaque famille politique, ce qu'en disent ses partisans et ses critiques.")}
       ${qt("course","course","Où en est la course ?",`Sondages, alliances et prochaines dates. Mis à jour le ${esc(G.RACE.date)}.`)}
       ${qt("comprendre","comprendre","Comment marche l'élection ?","Gauche et droite, le vote, les pouvoirs du président, le calendrier, les mots compliqués.")}
-      ${qt("interviews","interviews","Les entendre eux-mêmes","Leurs interviews récentes à la radio et à la télé.")}
-      ${qt("programme","reviser","Le programme, semaine après semaine","Un thème par semaine jusqu'au vote : quoi lire, regarder, écouter, et un petit test.")}
+      ${qt("interviews","interviews","Les entendre eux-mêmes","Leurs interviews récentes à la radio et à la télé.","wide")}
     </div>
   </section>`;
   const inp=$("#s-q"); inp.addEventListener("input",e=>{state.sq=e.target.value;searchRender()});
@@ -1076,7 +1079,6 @@ function searchIndex(){
    ["Comment on vote","Les deux tours, l'inscription sur les listes","data-anchor-go=\"c-vote\"","voter inscription inscrire tour bureau"],
    ["Le calendrier","Toutes les dates jusqu'au 2 mai 2027","data-anchor-go=\"c-cal\"","dates quand avril mai"],
    ["Un président ne décide pas seul","Ses pouvoirs, l'Assemblée, le Conseil constitutionnel","data-anchor-go=\"c-pouvoir\"","pouvoirs president assemblee loi"],
-   ["Le programme","Une thématique par semaine jusqu'au vote","data-tab=\"programme\"","programme semaine theme apprendre reviser incollable quiz test"],
    ["Où en est la course","Sondages, alliances, primaires","data-tab=\"course\"","sondage sondages primaire alliance favori"],
    ["Interviews des candidats","Radio et télé, repérées chaque matin","data-tab=\"interviews\"","interview emission radio tele video"],
    ["Podcasts & émissions","Pour approfondir","data-tab=\"ecouter\"","podcast ecouter"],
@@ -1374,9 +1376,11 @@ function renderCompare(){ return state.cmode==="duel" ? renderDuel() : state.cmo
 function renderQuestions(){
   const th = G.THEMES.find(t=>t.id===state.theme) || G.THEMES[0];
   const rows=[], without=[];
-  G.FAMILIES.forEach(f=>f.candidates.forEach(c=>{ const p=(c.positions||{})[th.id]; if(p) rows.push([f,c,p]); else if(c.positions) without.push(c.name); }));
+  G.FAMILIES.forEach(f=>f.candidates.forEach(c=>{ const p=(c.positions||{})[th.id]||[], ms=MES.filter(m=>m.cand===c.id&&m.theme===th.id); if(p.length||ms.length) rows.push([f,c,p,ms]); else if(c.positions) without.push(c.name); }));
   const cmp = ({retraites:["retraites_cmp"], ecologie:["nucleaire_cmp"], ecole:["ecole_ps"], immigration:["immig_f24"]}[th.id]||[]).filter(id=>G.SOURCES[id]);
   const det = MES.filter(m=>m.theme===th.id).sort((a,b)=>PRINC.indexOf(a.cand)-PRINC.indexOf(b.cand));
+  const QID = {retraites:"retraite",salaires:"salaire",finances:"budget",immigration:"immigration",securite:"securite",ecole:"ecole",ecologie:"energie",institutions:"institutions",social:"social"}[th.id];
+  const it = (AP.INTROS||{})[QID], DT = id => ((AP.DETAILS||{})[id]||{})[QID];
   $("#main").innerHTML = `
   <section class="wrap page-top">
     ${cmpnav("sujet")}
@@ -1386,22 +1390,32 @@ function renderQuestions(){
   </section>
   <section class="band tint" style="margin-top:22px"><div class="wrap">
     <h2 class="sec-title">${icon(th.id)}${esc(th.label)} : de quoi parle-t-on ?</h2>
-    <p class="lede read" style="color:var(--ink)">${esc(th.enjeu)}</p>
+    ${it?`<div class="qv-intro">
+      <p class="qv-quoi">${esc(it.quoi)}</p>
+      <div class="qv-cols">
+        <div><h4>Où en est-on aujourd'hui ?</h4><ul>${it.auj.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div>
+        <div><h4>Ce qui divise les candidats</h4><ul>${it.div.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div>
+      </div>
+      <div class="qv-ev"><h4>L'éventail des réponses, en bref</h4><p>${esc(it.ev)}</p></div>
+      <div class="qv-mots"><span>Les mots à connaître</span>${it.mots.map(m=>`<button class="chip" data-gloss="${esc(m)}">${esc(m)}</button>`).join("")}</div>
+      <div class="qv-vous"><b>Et vous ?</b> ${th.questions.map(x=>esc(x)).join(" ")} <button class="linkish" data-tab="carnet">Noter mon avis</button></div>
+    </div>`:`<p class="lede read" style="color:var(--ink)">${esc(th.enjeu)}</p>
     <div class="two">
       <div class="box" style="background:var(--card)"><h4>Ce qui fait débat</h4><ul>${th.debats.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div>
       <div class="box" style="background:var(--card)"><h4>Et vous ?</h4><ul>${th.questions.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>
         <button class="btn sm" style="margin-top:8px" data-tab="carnet">Noter mon avis</button></div>
-    </div>
+    </div>`}
   </div></section>
   <section class="band"><div class="wrap">
     ${th.id==="retraites"&&RET.length?`<div style="margin-bottom:30px">${retraiteFig()}</div>`:""}
     <h2 class="sec-title">Qui propose quoi ?</h2>
-    <p class="lede">Les mesures rapportées par la presse nationale, avec leur source. Un candidat absent n'a pas forcément rien proposé : son programme peut ne pas être encore publié.</p>
-    <div style="margin-top:18px">${rows.length?rows.map(([f,c,p])=>`<div class="qrow"><div><button class="linkish" data-cand="${esc(c.id)}" style="display:flex;align-items:center;gap:10px">${PRINC.includes(c.id)?mono(c.id):""}<b>${esc(c.name)}</b></button><span class="meta">${esc(c.party)}</span><div style="margin-top:6px">${posMark(f.id)}</div></div>
-      <ul>${p.map(([m,s])=>`<li>${esc(m)} ${srcLinks(s)}</li>`).join("")}</ul></div>`).join(""):empty("Aucune mesure sourcée sur ce sujet pour l'instant.")}</div>
+    <p class="lede">Pour chaque candidat, de la gauche à la droite : sa position expliquée, ses propositions avec leur source, et ses mesures détaillées (comment les appliquer, ce qui peut bloquer, le débat). Un candidat absent n'a pas forcément rien proposé : son programme peut ne pas être encore publié.</p>
+    <div style="margin-top:18px">${rows.length?rows.map(([f,c,p,ms])=>`<div class="qrow"><div><button class="linkish" data-cand="${esc(c.id)}" style="display:flex;align-items:center;gap:10px">${PRINC.includes(c.id)?mono(c.id):""}<b>${esc(c.name)}</b></button><span class="meta">${esc(c.party)}</span><div style="margin-top:6px">${posMark(f.id)}</div></div>
+      <div class="qr-body">${DT(c.id)?`<p class="qrow-det">${esc(DT(c.id))}</p>`:""}
+        ${p.length?`<h4 class="qr-h">Ses propositions sur ce sujet</h4><ul>${p.map(([m,s])=>`<li>${esc(m)} ${srcLinks(s)}</li>`).join("")}</ul>`:""}
+        ${ms.map(m=>`<div class="qr-mes"><p class="qr-k">Sa mesure expliquée</p><h4>${esc(m.titre)}</h4>${mesHead(m)}${(m.quotidien||[]).length?`<p class="qr-h" style="margin-top:4px">Ce que ça changerait concrètement</p><ul class="mq-list">${m.quotidien.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`:""}${mesBlock(m,true)}</div>`).join("")}
+      </div></div>`).join(""):empty("Aucune mesure sourcée sur ce sujet pour l'instant.")}</div>
     ${without.length?`<p class="none">Rien de précis dans nos sources pour : ${esc(without.join(", "))}.</p>`:""}
-    ${det.length?`<h3 class="sub-title">Les mesures de ce sujet expliquées en détail</h3>
-      <div class="kmes-plain">${det.map(m=>`<div class="qdet"><p style="margin:0"><button class="linkish" data-cand="${esc(m.cand)}"><b>${esc((CAND[m.cand]||{}).name||m.cand)}</b></button> · <b>${esc(m.titre)}</b></p>${mesBlock(m)}</div>`).join("")}</div>`:""}
     ${cmp.length?`<p class="small muted" style="margin-top:16px">Pour aller plus loin : ${cmp.map(id=>`<a href="${esc(G.SOURCES[id].u)}" target="_blank" rel="noopener">${esc(G.SOURCES[id].t)} (${esc(G.SOURCES[id].m)})</a>`).join(" · ")}</p>`:""}
   </div></section>`;
 }
@@ -1594,21 +1608,7 @@ function matrixHtml(){
     <div class="qv-main" id="qv-main">
       <p class="label">Question ${k+1} sur ${Q.length}</p>
       <h2 class="qv-title">${icon(aq.theme)}${esc(aq.q)}</h2>
-      ${(()=>{ const it=(AP.INTROS||{})[aq.id]; if(!it) return `<p class="meta" style="margin:6px 0 0">De la gauche à la droite. Touchez un nom pour ouvrir sa fiche.</p>`;
-        const th=G.THEMES.find(t=>t.id===aq.theme)||{};
-        return `<div class="qv-intro">
-          <p class="qv-quoi">${esc(it.quoi)}</p>
-          <div class="qv-cols">
-            <div><h4>Où en est-on aujourd'hui ?</h4><ul>${it.auj.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div>
-            <div><h4>Ce qui divise les candidats</h4><ul>${it.div.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div>
-          </div>
-          ${aq.id==="retraite"&&RET.length?`<div class="qv-fig">${retraiteFig()}</div>`:""}
-          <div class="qv-ev"><h4>L'éventail des réponses, en bref</h4><p>${esc(it.ev)}</p></div>
-          <div class="qv-mots"><span>Les mots à connaître</span>${it.mots.map(m=>`<button class="chip" data-gloss="${esc(m)}">${esc(m)}</button>`).join("")}</div>
-          ${(th.questions||[]).length?`<p class="qv-vous"><b>Et vous ?</b> ${esc(th.questions[0])} <button class="linkish" data-tab="carnet">Noter mon avis</button></p>`:""}
-        </div>
-        <h3 class="qv-rh">La réponse de chaque candidat</h3>
-        <p class="meta" style="margin:4px 0 0">De la gauche à la droite. Touchez un nom pour ouvrir sa fiche.</p>`; })()}
+      <p class="meta" style="margin:6px 0 0">De la gauche à la droite. Touchez un nom pour ouvrir sa fiche. <button class="linkish" data-theme="${esc(aq.theme)}">Comprendre ce sujet en détail →</button></p>
       ${groups.map(g=>`<section class="qv-grp"><h3>${esc(g.b)}</h3>${g.ids.map(row).join("")}</section>`).join("")}
       <div class="pn">${k>0?`<button class="btn sm" data-aq="${esc(Q[k-1].id)}">← ${esc(Q[k-1].q)}</button>`:"<span></span>"}${k<Q.length-1?`<button class="btn sm main" data-aq="${esc(Q[k+1].id)}">${esc(Q[k+1].q)} →</button>`:""}</div>
     </div>

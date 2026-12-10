@@ -133,6 +133,7 @@ window.PRESI_APERCU = {
     "institutions": "Une assemblée élue écrirait une nouvelle Constitution, qui serait ensuite soumise à référendum. Le projet vise à réduire les pouvoirs du président au profit du Parlement et des citoyens."
    },
    "roussel": {
+    "social": "Il veut recruter 500 000 fonctionnaires, dont 90 000 enseignants, pour renforcer les services publics partout sur le territoire. Le calendrier et le financement ne sont pas détaillés dans nos sources.",
     "retraite": "Il veut ramener l'âge légal à 60 ans, avec une retraite complète, sans décote. Ce départ plus tôt serait financé par des cotisations ou d'autres recettes en hausse.",
     "salaire": "Le salaire minimum passerait à 2 200 € bruts par mois, soit près de 400 € bruts de plus, et les salaires suivraient automatiquement les prix. Il propose aussi +5 % pour les salaires et pensions sous 2 500 € nets, et un blocage du prix des carburants.",
     "energie": "Il veut relancer massivement le nucléaire, en complément des énergies renouvelables. Le groupe TotalEnergies passerait sous le contrôle de l'État, pour peser sur les prix de l'énergie et des carburants.",
@@ -141,6 +142,7 @@ window.PRESI_APERCU = {
     "ecole": "Il propose de recruter 90 000 enseignants supplémentaires. Le calendrier et le coût ne sont pas encore précisés dans nos sources."
    },
    "tondelier": {
+    "social": "Elle veut ouvrir 2 000 centres de santé d'ici 2030 pour faciliter l'accès aux soins. Dans ces centres, les soignants sont salariés et pratiquent en général le tiers payant, sans dépassement d'honoraires.",
     "retraite": "Elle veut revenir sur la réforme de 2023, avec un départ à 62 ans en général. Ceux qui ont un métier pénible ou ont commencé à travailler avant 20 ans pourraient partir dès 60 ans.",
     "salaire": "Le salaire minimum passerait à 2 000 € bruts par mois dès 2027, soit environ 7 % de plus. Les aides publiques aux entreprises seraient accordées seulement en échange de hausses de salaires.",
     "energie": "Elle propose un plan pour sortir du pétrole, du gaz et du charbon, et pour adapter les territoires aux canicules et aux sécheresses. Sur le nucléaire, elle rejoint LFI : ce n'est « pas une solution d'avenir » selon elle.",
@@ -168,6 +170,7 @@ window.PRESI_APERCU = {
     "institutions": "Il propose de réformer la Constitution pour « mieux partager le pouvoir », en donnant plus de décisions et de moyens aux régions et aux villes. Les services publics pourraient alors varier davantage d'une région à l'autre."
    },
    "philippe": {
+    "social": "Il prévoit 4 millions de logements supplémentaires en dix ans pour répondre à la crise du logement. Les moins de 35 ans ne paieraient plus de « frais de notaire » (surtout des taxes) pour acheter leur logement.",
     "retraite": "L'âge de départ passerait à 65 ans. Une partie des cotisations serait placée en épargne, dont le rendement dépendrait des marchés financiers (capitalisation).",
     "salaire": "Il veut supprimer la durée légale de 35 heures : au-delà, les heures ne seraient plus forcément payées en heures supplémentaires, et les accords d'entreprise fixeraient davantage les règles. L'indemnisation chômage serait limitée à 12 mois pour les moins de 50 ans.",
     "immigration": "Il veut diviser par deux le nombre d'étrangers admis chaque année en France. Cela passerait par des conditions plus strictes pour obtenir un visa ou un titre de séjour.",
@@ -183,6 +186,7 @@ window.PRESI_APERCU = {
     "institutions": "Des référendums seraient organisés régulièrement, chacun préparé pendant un an. Les jeunes pourraient voter dès 16 ans, ce qui demanderait de modifier la Constitution."
    },
    "riner": {
+    "social": "Il veut mettre la santé au centre des priorités nationales, un volet préparé avec l'ancien ministre de la Santé François Braun. Les mesures précises ne sont pas encore publiées.",
     "retraite": "Il veut garder le système par répartition (les actifs paient les pensions des retraités), réformé selon la démographie et la pénibilité des métiers. Une petite part de capitalisation (épargne) n'est pas exclue ; son programme est encore en cours d'écriture.",
     "salaire": "Il veut augmenter le salaire net en baissant les charges sociales prélevées sur la fiche de paie, pour réduire l'écart entre brut et net. Comment compenser cette baisse n'est pas encore précisé dans nos sources."
    },
@@ -195,6 +199,7 @@ window.PRESI_APERCU = {
     "institutions": "Il veut réviser la Constitution par référendum dès la rentrée 2027, et permettre des référendums sur tous les sujets de loi. Des juristes y voient un affaiblissement de la protection des droits fondamentaux."
    },
    "lisnard": {
+    "social": "Il veut mettre l'assurance maladie en concurrence, sur le modèle néerlandais où chacun choisit son assureur dans un cadre réglementé ; ses opposants y voient une privatisation, ce qu'il conteste. Il veut aussi supprimer les quotas de logements sociaux imposés aux communes par la loi SRU.",
     "retraite": "L'âge de départ passerait à 65 ans, avec 45 ans de cotisation pour une retraite complète. Une part d'épargne retraite (capitalisation) deviendrait obligatoire.",
     "salaire": "Il veut baisser fortement les cotisations prélevées sur le salaire, notamment la CSG, pour que le net se rapproche du brut. À salaire brut égal, le salarié toucherait donc plus.",
     "immigration": "Les entrées légales d'étrangers seraient ramenées à 100 000 par an, avec un référendum sur le sujet. L'aide médicale d'État (AME), qui prend en charge les soins des sans-papiers, serait supprimée et les aides non contributives aux étrangers restreintes.",
@@ -396,6 +401,7 @@ window.PRESI_APERCU = {
      "Révision de la Constitution",
      "49.3"
     ]
-   }
+   },
+   "social": {"quoi": "Ce sujet regroupe ce qui touche le quotidien : l'accès aux soins (médecins, hôpital, déserts médicaux), le logement (construction, loyers, logement social) et la présence des services publics près de chez soi. Une grande partie se joue dans le budget de la Sécurité sociale et avec les collectivités locales.", "auj": ["La santé et les retraites sont financées par le budget de la Sécurité sociale (PLFSS), voté chaque automne par le Parlement.", "Dans les grandes agglomérations, de nombreuses communes doivent compter au moins 20 à 25 % de logements sociaux (loi SRU), sous peine de pénalités.", "Les services publics de proximité dépendent à la fois de l'État et des collectivités (communes, départements, régions)."], "div": ["Plus de fonctionnaires et de services publics, ou plus d'efficacité et de concurrence ?", "Construire massivement : par l'État, par les communes, ou en assouplissant les règles ?", "Garder l'assurance maladie publique unique, ou l'ouvrir à la concurrence ?"], "ev": "À gauche, plus de services publics : 500 000 postes de fonctionnaires, dont 90 000 enseignants (Fabien Roussel), 2 000 centres de santé d'ici 2030 (Marine Tondelier). Au centre, 4 millions de logements en dix ans et plus de frais de notaire avant 35 ans (Édouard Philippe). À droite, la mise en concurrence de l'assurance maladie et la fin des quotas de logements sociaux (David Lisnard). Hors des grands blocs, Teddy Riner veut mettre la santé au centre des priorités.", "mots": ["Budget de l'État et de la Sécu (PLF, PLFSS)", "Collectivités territoriales", "AME", "Cotisations sociales"]}
   },
 };
