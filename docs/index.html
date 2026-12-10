@@ -586,6 +586,46 @@ footer.foot{background:var(--ink-band);color:var(--on-ink);border:0;padding:52px
 .nx{border:1px solid var(--line)}.nx:hover{border-color:var(--ink)}
 @media (max-width:900px){.cgrps{grid-template-columns:repeat(2,minmax(0,1fr))}.cgrp{grid-column:span var(--n2)}.cgrp .cands{grid-template-columns:repeat(var(--n2),minmax(0,1fr))}}
 @media (max-width:560px){.cgrps{grid-template-columns:1fr}.cgrp{grid-column:auto}.cgrp .cands{grid-template-columns:1fr}}
+
+/* fil d'Ariane */
+nav.crumbs{padding-top:16px}
+nav.crumbs ol{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;align-items:center;row-gap:2px;font-size:13.5px;color:var(--muted)}
+nav.crumbs li{display:flex;align-items:center}
+nav.crumbs li+li:before{content:"›";margin:0 9px;font-size:15px;line-height:1;opacity:.7}
+nav.crumbs .cr{background:none;border:0;padding:3px 0;color:var(--muted);font-weight:600;text-decoration:underline;text-decoration-color:transparent;text-underline-offset:3px}
+nav.crumbs .cr:hover{color:var(--accent);text-decoration-color:currentColor}
+nav.crumbs li[aria-current]{color:var(--ink);font-weight:650}
+body.has-crumbs .page-top{padding-top:clamp(14px,2.2vw,26px)}
+/* une seule rangée, de la gauche à la droite, qui défile si l'écran est étroit */
+.qaxis-row{display:flex;gap:4px;overflow-x:auto;scrollbar-width:thin;padding-bottom:6px;scroll-snap-type:x proximity}
+.qa{flex:1 0 76px;scroll-snap-align:start}
+@media (max-width:700px){.qaxis-row{gap:2px;-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);mask-image:linear-gradient(90deg,#000 88%,transparent)}.qa{flex:0 0 68px}}
+.qaxis-hint{font-size:12.5px;color:var(--muted);margin:2px 0 0}
+
+/* hors des grands blocs, à part */
+.pos.off span{font-style:italic}
+.spec-off{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;margin-top:14px;padding-top:12px;border-top:1px dashed var(--line)}
+.spec-off .k,.qoff .k{font-size:12.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.who-off{display:flex;align-items:center;gap:8px;background:none;border:0;padding:0;color:var(--ink);font-weight:600;font-size:14px}
+.who-off .mono{width:36px;height:36px;font-size:14px;background:var(--card)}
+.who-off:hover small{color:var(--accent);text-decoration:underline}
+.who-off small{font-size:14px}
+.qoff{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin-top:14px;padding-top:12px;border-top:1px dashed var(--line)}
+.qoff .qc .mono{width:34px;height:34px;font-size:13px}
+/* tableau : réponse courte puis explication */
+.qv-ans .qv-short{font-size:18px;font-weight:600;line-height:1.4}
+.qv-ans .qv-det{margin:6px 0 0;font-size:16px;line-height:1.55;color:var(--ink);opacity:.86;max-width:68ch}
+@media (max-width:900px){.qv-ans .qv-short{font-size:17px}.qv-ans .qv-det{font-size:15.5px}}
+/* fiches : mesures développées */
+.mq{margin:8px 0 0;font-size:17px;line-height:1.55;max-width:70ch}
+.mfacts{margin:12px 0 12px}
+.mq-list{margin:8px 0 4px;padding-left:20px;font-size:16px;max-width:70ch}.mq-list li{margin-bottom:4px}
+.allpos{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:14px}
+.ap{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px}
+.ap h3{display:flex;align-items:center;gap:10px;font-size:20px;margin:0 0 8px}
+.ap h3 .ic{width:22px;height:22px}
+.ap ul{margin:0 0 10px;padding-left:18px;font-size:15.5px}.ap li{margin-bottom:6px}
+.ap .linkish{font-size:14px}
 </style>
 </head>
 <body>
@@ -596,6 +636,7 @@ footer.foot{background:var(--ink-band);color:var(--on-ink);border:0;padding:52px
 </div></header>
 
 <nav class="tabs" aria-label="Rubriques"><div class="wrap"><div class="tabs-in" role="tablist" id="tabs"></div></div></nav>
+<nav class="crumbs" aria-label="Fil d'Ariane" hidden><div class="wrap"><ol id="crumbs"></ol></div></nav>
 <main id="main"></main>
 <div id="tip" role="tooltip"></div>
 <div id="gtip" role="note" hidden></div>
@@ -661,17 +702,21 @@ const ICON = {
 };
 const icon = t => ICON[t]?`<svg class="ic" viewBox="0 0 24 24" aria-hidden="true">${ICON[t]}</svg>`:"";
 function spectrum(){
-  const ids=PRINC, slots={}, pos=[];
+  const ids=PRINC.filter(onAxis), off=PRINC.filter(id=>!onAxis(id)), slots={}, pos=[];
   ids.forEach(id=>{ const k=CAND[id].fam.id; const n=slots[k]=(slots[k]||0)+1; pos.push([id,posPct(k),n-1]); });
   const rows=Math.max(...Object.values(slots));
   return `<div class="spectrum" aria-label="Les principaux candidats, de la gauche à la droite">
     <div class="ends"><span>← Gauche</span><span>Droite →</span></div>
     <div class="line"></div>
     <div class="rail" style="--rows:${rows}">${pos.map(([id,p,r])=>`<button class="who" data-cand="${esc(id)}" style="left:${p.toFixed(1)}%;--r:${r}" title="${esc(CAND[id].name)}">${mono(id)}<small>${esc(CAND[id].name.split(" ").slice(1).join(" "))}</small></button>`).join("")}</div>
+  ${off.length?`<div class="spec-off"><span class="k">Hors des grands blocs</span>${off.map(id=>`<button class="who-off" data-cand="${esc(id)}">${mono(id)}<small>${esc(CAND[id].name)}</small></button>`).join("")}</div>`:""}
   </div>`;
 }
-const posPct = id => { const i=G.FAMILIES.findIndex(f=>f.id===id); return G.FAMILIES.length>1 ? i/(G.FAMILIES.length-1)*100 : 50; };
-const posMark = id => `<div class="pos" aria-label="Position sur l'axe gauche-droite"><span>Gauche</span><span class="track"><i style="left:${posPct(id).toFixed(1)}%"></i></span><span>Droite</span></div>`;
+const OFFAXIS = new Set(["hors-blocs"]);
+const AXIS = G.FAMILIES.filter(f=>!OFFAXIS.has(f.id));
+const onAxis = id => !OFFAXIS.has(CAND[id].fam.id);
+const posPct = id => { const i=AXIS.findIndex(f=>f.id===id); return AXIS.length>1 ? i/(AXIS.length-1)*100 : 50; };
+const posMark = id => OFFAXIS.has(id) ? `<div class="pos off" aria-label="Position"><span>Hors de l'axe gauche-droite</span></div>` : `<div class="pos" aria-label="Position sur l'axe gauche-droite"><span>Gauche</span><span class="track"><i style="left:${posPct(id).toFixed(1)}%"></i></span><span>Droite</span></div>`;
 
 function srcLinks(ids){
   if(!ids || !ids.length) return `<span class="src">(à confirmer)</span>`;
@@ -685,11 +730,11 @@ const TABS = [
   ["accueil","Accueil",renderAccueil],
   ["candidats","Les candidats",renderHome,"Candidats"],
   ["comparer","Qui veut quoi ?",renderCompare,"Qui veut quoi"],
-  ["course","L'actu de la campagne",renderCourse,"Actu"],
+  ["semaine","L'actu de la campagne",renderSemaine,"Actu"],
   ["comprendre","Comprendre l'élection",renderComprendre,"Élection"],
 ];
-const HIDDEN = {interviews:renderInterviews, paysage:renderPaysage, actu:renderActus, ecouter:renderListen, carnet:renderNotebook, barometre:renderBarometre, methode:renderMethod};
-const SUIVRE = [["course","Où en est la course"],["interviews","Interviews"],["actu","L'actu de la semaine"],["ecouter","Podcasts & émissions"]];
+const HIDDEN = {course:renderCourse, interviews:renderInterviews, paysage:renderPaysage, actu:renderActus, ecouter:renderListen, carnet:renderNotebook, barometre:renderBarometre, methode:renderMethod};
+const SUIVRE = [["semaine","Cette semaine"],["course","Où en est la course"],["interviews","Interviews"],["actu","L'actu de la semaine"],["ecouter","Podcasts & émissions"]];
 const CANDNAV = [["candidats","Les candidats"],["paysage","Les camps politiques"]];
 const routeNav = (list,a) => `<div class="subnav" style="margin-top:20px">${list.map(([id,l])=>`<button class="chip big ${id===a?"on":""}" data-tab="${id}" aria-pressed="${id===a}">${l}</button>`).join("")}</div>`;
 const subnav = a => `<div class="subnav">${SUIVRE.map(([id,l])=>`<button class="chip big ${id===a?"on":""}" data-tab="${id}">${l}</button>`).join("")}</div>`;
@@ -702,7 +747,7 @@ let current = location.hash.slice(1); current = OLD[current] || current;
 if(!valid(current)) current = "accueil";
 const initial = current;
 function renderTabs(){
-  const nf = Object.keys(favs).length, GROUP = {paysage:"candidats", interviews:"course", actu:"course", ecouter:"course"}, act = current.startsWith("c-") ? "candidats" : GROUP[current] || current;
+  const nf = Object.keys(favs).length, GROUP = {paysage:"candidats", course:"semaine", interviews:"semaine", actu:"semaine", ecouter:"semaine"}, act = current.startsWith("c-") ? "candidats" : GROUP[current] || current;
   $("#tabs").innerHTML = TABS.map(t=> `<button role="tab" aria-selected="${t[0]===act}" class="${t[0]===act?"active":""}" data-tab="${t[0]}">${t[3]?`<span class="tl">${t[1]}</span><span class="ts">${t[3]}</span>`:t[1]}</button>`).join("");
   $("#nbc").textContent = nf ? ` · ${nf}` : "";
 }
@@ -716,7 +761,25 @@ function go(id, top=true){
   else TAB_LIST.find(t=>t[0]===id)[2]();
   if(anchor){ const el=document.getElementById(anchor); if(el) el.scrollIntoView(); }
   else if(top){ scrollTo({top:0}); }
-  hideTerm(); annotate($("#main"));
+  hideTerm(); annotate($("#main")); crumbs();
+}
+function crumbs(){
+  const ol=$("#crumbs"), nav=ol&&ol.closest("nav"); if(!ol) return;
+  const id=current, T = k => (TAB_LIST.find(t=>t[0]===k)||[])[1]||k;
+  const subLabel = pg => { const d=SUBS[pg], cur=state.sub[pg]||d[0][0]; return (d.find(x=>x[0]===cur)||d[0])[1]; };
+  const L=[['data-tab="accueil"',"Accueil"]];
+  if(id==="accueil"){ nav.hidden=true; document.body.classList.remove("has-crumbs"); return; }
+  if(id.startsWith("c-")&&CAND[id.slice(2)]) L.push(['data-tab="candidats"',T("candidats")],[null,CAND[id.slice(2)].name]);
+  else if(id==="candidats") L.push([null,T("candidats")]);
+  else if(id==="paysage"){ L.push(['data-tab="candidats"',T("candidats")]);
+    if((state.sub.paysage||"p-carte")==="c-familles"){ const f=FAM[state.pcamp]||G.FAMILIES[0]; L.push(['data-sub="p-carte"',"Les camps politiques"],[null,f.name]); }
+    else L.push([null,"Les camps politiques"]); }
+  else if(id==="comparer"){ const m=CMODES.find(x=>x[0]===state.cmode)||CMODES[0]; L.push(['data-cmode="apercu"',T("comparer")],[null,m[1]]); }
+  else if(SUIVRE.some(x=>x[0]===id)) L.push(['data-tab="semaine"',T("semaine")],[null,SUIVRE.find(x=>x[0]===id)[1]]);
+  else if(id==="comprendre") L.push([`data-anchor-go="${SUBS.comprendre[0][0]}"`,T("comprendre")],[null,subLabel("comprendre")]);
+  else L.push([null,{carnet:"Mon carnet",methode:"Méthode et sources",barometre:"Baromètre médiatique"}[id]||id]);
+  ol.innerHTML = L.map(([a,l],i)=> i===L.length-1||!a ? `<li aria-current="page">${esc(l)}</li>` : `<li><button class="cr" ${a}>${esc(l)}</button></li>`).join("");
+  nav.hidden=false; document.body.classList.add("has-crumbs");
 }
 
 /* ---------- Sous-onglets ---------- */
@@ -730,10 +793,12 @@ function applySub(page){
   const nav=$("#subnav"); if(nav) nav.innerHTML = defs.map(([id,l])=>`<button class="chip big ${id===cur?"on":""}" data-sub="${id}" aria-pressed="${id===cur}">${esc(l)}</button>`).join("");
   defs.forEach(([id])=>{ const el=document.getElementById(id); if(el) el.hidden = id!==cur; });
   if(nav){ const on=nav.querySelector(".on"); if(on) nav.scrollLeft = on.offsetLeft - nav.offsetLeft - 20; }
+  crumbs();
   if(page==="paysage" && cur==="c-familles"){
     const ids=G.FAMILIES.map(f=>f.id), c=ids.includes(state.pcamp)?state.pcamp:ids[0], k=ids.indexOf(c);
     ids.forEach(id=>{ const el=document.getElementById("fam-"+id); if(el) el.hidden = id!==c; });
     $("#campnav").innerHTML = G.FAMILIES.map(f=>`<button class="chip ${f.id===c?"on":""}" data-camp="${esc(f.id)}">${esc(f.short)}</button>`).join("");
+    crumbs();
     $("#camppn").innerHTML = `${k>0?`<button class="btn sm" data-camp="${esc(ids[k-1])}">← ${esc(G.FAMILIES[k-1].short)}</button>`:"<span></span>"}${k<ids.length-1?`<button class="btn sm" data-camp="${esc(ids[k+1])}">${esc(G.FAMILIES[k+1].short)} →</button>`:""}`;
   }
 }
@@ -830,7 +895,8 @@ function renderAccueil(){
     <div class="qgrid">
       <div class="qt wide">${ticon("cand")}<b>Que propose un candidat ?</b><span class="qd">Touchez un nom : ses mesures clés, ce qu'elles changeraient pour vous, et pourquoi elles font débat.</span>
         <div class="qaxis"><div class="qaxis-ends"><span>← Gauche</span><span>Droite →</span></div>
-        <div class="qaxis-row">${PRINC.map(id=>`<button class="qa" data-cand="${esc(id)}" title="${esc(CAND[id].name)}">${mono(id)}<small>${esc(last(id))}</small></button>`).join("")}</div></div></div>
+        <div class="qaxis-row" tabindex="0" aria-label="Les principaux candidats, de la gauche à la droite">${PRINC.filter(onAxis).map(id=>`<button class="qa" data-cand="${esc(id)}" title="${esc(CAND[id].name)}">${mono(id)}<small>${esc(last(id))}</small></button>`).join("")}</div><p class="qaxis-hint" hidden>Faites glisser pour voir la suite, jusqu'à la droite →</p>
+        <div class="qoff"><span class="k">Hors des grands blocs</span>${PRINC.filter(id=>!onAxis(id)).map(id=>`<button class="qc" data-cand="${esc(id)}">${mono(id)}<small>${esc(CAND[id].name)}</small></button>`).join("")}</div></div></div>
       <div class="qt wide">${ticon("sujet")}<b>Qui propose quoi sur un sujet ?</b><span class="qd">Choisissez une question : la réponse de chaque candidat, côte à côte.</span>
         <div class="chips">${(AP.QUESTIONS||[]).map(q=>`<button class="chip big" data-aqgo="${esc(q.id)}">${icon(q.theme)}${esc(q.q)}</button>`).join("")}</div></div>
       ${qt("candidats","candidats","Qui sont les candidats ?","Les principaux, rangés de la gauche à la droite, et toutes les autres candidatures.")}
@@ -842,8 +908,10 @@ function renderAccueil(){
   </section>`;
   const inp=$("#s-q"); inp.addEventListener("input",e=>{state.sq=e.target.value;searchRender()});
   inp.addEventListener("keydown",e=>{ if(e.key==="Enter"){ const f=$("#s-res .sr"); if(f) f.click(); } });
-  searchRender();
+  searchRender(); axisHint();
 }
+function axisHint(){ const r=$(".qaxis-row"), h=$(".qaxis-hint"); if(r&&h) h.hidden = r.scrollWidth<=r.clientWidth+2; }
+addEventListener("resize",()=>{ if(current==="accueil") axisHint(); });
 let SIDX=null;
 function searchIndex(){
   if(SIDX) return SIDX; const L=[];
@@ -856,8 +924,8 @@ function searchIndex(){
   MES.forEach(m=>CAND[m.cand]&&add("Mesures",m.titre,`${CAND[m.cand].name} · ${tl(m.theme)}`,`data-cand="${esc(m.cand)}"`,m.quoi+" "+tl(m.theme)));
   G.GLOSSARY.forEach(([a,b])=>add("Mots expliqués",a,b.length>110?b.slice(0,108)+"…":b,`data-gloss="${esc(a)}"`));
   [["Gauche, droite : les bases","Ce que veulent dire ces mots, sans jargon","data-anchor-go=\"c-lr\"","debuter commencer bases zero gauche droite extreme centre"],
-   ["L'info de la semaine","Le fait politique marquant, expliqué","data-tab=\"course\"","semaine actualite info budget censure"],
-   ["La mesure de la semaine","Une proposition expliquée en détail","data-goanchor=\"course|mesure-semaine\"","semaine mesure detail"],
+   ["L'info de la semaine","Le fait politique marquant, expliqué","data-tab=\"semaine\"","semaine actualite info budget censure"],
+   ["La mesure de la semaine","Une proposition expliquée en détail","data-goanchor=\"semaine|mesure-semaine\"","semaine mesure detail"],
    ["Comment on vote","Les deux tours, l'inscription sur les listes","data-anchor-go=\"c-vote\"","voter inscription inscrire tour bureau"],
    ["Le calendrier","Toutes les dates jusqu'au 2 mai 2027","data-anchor-go=\"c-cal\"","dates quand avril mai"],
    ["Un président ne décide pas seul","Ses pouvoirs, l'Assemblée, le Conseil constitutionnel","data-anchor-go=\"c-pouvoir\"","pouvoirs president assemblee loi"],
@@ -890,7 +958,7 @@ function weekHtml(full){
     <div class="week-grid"><div><h4>Ce qui s'est passé</h4><p>${esc(w.quoi)}</p></div><div><h4>Pourquoi ça compte</h4><p>${esc(w.pourquoi)}</p></div></div>
     <p class="srcl" style="margin:12px 0 0">${srcLinks(w.src)}</p>
     ${full&&w.aussi&&w.aussi.length?`<h4 style="margin-top:22px">Aussi cette semaine</h4><ul class="week-aussi">${w.aussi.map(([x,s])=>`<li>${esc(x)} ${srcLinks(s)}</li>`).join("")}</ul>`:""}
-    ${full?"":`<p style="margin:14px 0 0"><button class="linkish" data-tab="course">Aussi cette semaine, et où en est la course →</button></p>`}
+    ${full?"":`<p style="margin:14px 0 0"><button class="linkish" data-tab="semaine">Les autres faits de la semaine →</button></p>`}
   </article>`;
 }
 
@@ -903,7 +971,7 @@ function mesWeekHtml(full){
     <p class="mesw-who">${mono(m.cand)}<span><b>${esc(c.name)}</b> · ${esc(c.party)}</span></p>
     <p style="margin:12px 0 0;font-size:16.5px">${esc(m.quoi)}</p>
     <div class="mep-facts mesw-facts"><div><span class="k">Difficulté à appliquer</span>${meter(niveau(m))} <b>${esc(((M.NIVEAUX||{})[niveau(m)]||[""])[0])}</b></div><div><span class="k">Délai probable</span><b>${esc(m.quand)}</b></div></div>
-    <p style="margin:14px 0 0"><button class="linkish" data-goanchor="course|mesure-semaine">Comment l'appliquer, ce qui peut bloquer, le débat →</button></p>
+    <p style="margin:14px 0 0"><button class="linkish" data-goanchor="semaine|mesure-semaine">Comment l'appliquer, ce qui peut bloquer, le débat →</button></p>
   </article>`;
   return `<article class="week mesw" id="mesure-semaine">
     <p class="week-k">La mesure de la semaine <span>· ${esc(w.date)}</span></p>
@@ -919,21 +987,28 @@ function mesWeekHtml(full){
 }
 
 /* ---------- Où en est la course ---------- */
+function renderSemaine(){
+  $("#main").innerHTML = `
+  <section class="wrap page-top">
+    ${subnav("semaine")}
+    <h1 class="page-title" style="margin-top:22px">Cette semaine</h1>
+    <p class="lede">L'info politique de la semaine et une mesure expliquée en détail. Pour les sondages et les prochaines dates, voyez <button class="linkish" data-tab="course">Où en est la course</button>.</p>
+    ${weekHtml(true)}
+    ${mesWeekHtml(true)}
+  </section>`;
+}
 function renderCourse(){
   $("#main").innerHTML = `
   <section class="wrap page-top">
     ${subnav("course")}
-    <h1 class="page-title" style="margin-top:22px">L'actu de la campagne</h1>
-    <p class="lede">L'info et la mesure de la semaine, expliquées ; puis où en est la course et les prochaines dates.</p>
-    ${weekHtml(true)}
-    ${mesWeekHtml(true)}
-    <div class="kick"><h2>Où en est la course ?</h2><span>Au ${esc(G.RACE.date)}</span></div>
-    <p class="lede" style="margin-top:0">Ce qu'il faut savoir aujourd'hui (au ${esc(G.RACE.date)}), puis les prochaines dates. Chaque point renvoie à sa source.</p>
+    <h1 class="page-title" style="margin-top:22px">Où en est la course ?</h1>
+    <p class="lede">Ce qu'il faut savoir aujourd'hui (au ${esc(G.RACE.date)}), puis les prochaines dates. Chaque point renvoie à sa source.</p>
     <ul class="read race" style="padding-left:20px;margin-top:22px">${G.RACE.points.map(([x,s])=>`<li>${esc(x)} ${srcLinks(s)}</li>`).join("")}</ul>
     <p class="note read" style="margin-top:12px">${esc(G.RACE.caveat)}</p>
     <div class="kick"><h2>À venir</h2><span>Les trois prochaines dates</span></div>
     <div class="grid">${G.CALENDAR.filter(c=>c.d>=todayStr()).slice(0,3).map(c=>`<div class="card"><span class="meta">${fmtDay(c.d)}${c.soft?" · annoncé":""}</span><h3>${esc(c.t)}</h3><p class="muted small" style="margin:0">${esc(c.p)}</p></div>`).join("")}</div>
     <p style="margin-top:16px"><button class="btn sm" data-anchor-go="c-cal">Tout le calendrier</button></p>
+    <p style="margin-top:30px"><button class="btn main" data-tab="semaine">L'info et la mesure de la semaine →</button></p>
   </section>`;
 }
 
@@ -1001,20 +1076,24 @@ function renderFiche(id){
   const i=PRINC.indexOf(id), prev=i>0?PRINC[i-1]:null, next=i>=0&&i<PRINC.length-1?PRINC[i+1]:null;
   $("#main").innerHTML = `
   <section class="wrap page-top fiche">
-    <button class="back-link" data-tab="candidats">← Tous les candidats</button>
-    <div style="margin-top:22px">${posMark(c.fam.id)}</div>
+    <div style="margin-top:6px">${posMark(c.fam.id)}</div>
     <div class="fiche-head">${mono(id,"xl")}<div><h1 class="page-title">${esc(c.name)}</h1>
     <p class="party">${esc(c.party)} <span class="camp-tag">${esc(c.fam.short)}</span></p></div></div>
     <p class="muted small" style="margin:10px 0 0">${esc(c.status)}</p>
     <p class="qui">${esc(f.qui)}</p>
     ${f.note?`<p class="note blue read">${esc(f.note)}</p>`:""}
     <h2 class="sub-title">${ms.length>1?`Ses ${ms.length} mesures clés`:"Ses mesures"}</h2>
-    ${ms.length?`<ol class="kmes">${ms.map(([t,pv,src,mid])=>`<li>
+    ${ms.length?`<ol class="kmes">${ms.map(([t,pv,src,mid])=>{ const m=mid&&MES_BY_ID[mid]; return `<li>
       <h3>${esc(t)}</h3>
+      ${m?mesHead(m):""}
       <p class="pv"><b>Pour vous :</b> ${esc(pv)}</p>
+      ${m&&(m.quotidien||[]).length?`<ul class="mq-list">${m.quotidien.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`:""}
       <p class="srcl">${srcLinks(src)}</p>
-      ${mid&&MES_BY_ID[mid]?mesBlock(MES_BY_ID[mid]):""}
-    </li>`).join("")}</ol>`:empty("Son programme 2027 n'est pas encore détaillé dans la presse nationale. La fiche sera complétée dès qu'il sera publié.")}
+      ${m?mesBlock(m,true):""}
+    </li>`; }).join("")}</ol>`:empty("Son programme 2027 n'est pas encore détaillé dans la presse nationale. La fiche sera complétée dès qu'il sera publié.")}
+    ${(()=>{ const P=c.positions||{}, th=G.THEMES.filter(t=>(P[t.id]||[]).length); if(!th.length) return "";
+      return `<div class="kick"><h2>Toutes ses propositions, thème par thème</h2><span>${th.reduce((a,t)=>a+P[t.id].length,0)} propositions sourcées</span></div>
+      <div class="allpos">${th.map(t=>`<section class="ap"><h3>${icon(t.id)}${esc(t.label)}</h3><ul>${P[t.id].map(([x,s])=>`<li>${esc(x)} ${srcLinks(s)}</li>`).join("")}</ul><button class="linkish" data-theme="${esc(t.id)}">Comparer avec les autres candidats →</button></section>`).join("")}</div>`; })()}
     <h2 class="sub-title">Ses interviews à regarder ou écouter</h2>
     ${(()=>{const l=interviewsOf(id).slice(0,4);return l.length?`<div class="itws">${l.map(itwCard).join("")}</div>`:`<p class="muted" style="margin:0">Pas encore d'interview repérée cette saison dans les émissions suivies.</p>`})()}
     <p style="margin:12px 0 0"><a class="linkish" href="${esc(ytSearch(id))}" target="_blank" rel="noopener">Chercher ses interviews sur YouTube ↗</a></p>
@@ -1031,13 +1110,18 @@ function renderFiche(id){
 /* ---------- Mesures & mise en place ---------- */
 const niveau = m => Math.max(1,...(m.voies||[]).map(v=>(M.NIVEAU_VOIE||{})[v]||1));
 const meter = n => `<span class="meter" aria-hidden="true">${[1,2,3,4].map(i=>`<i class="${i<=n?"on":""}"></i>`).join("")}</span>`;
-function mesBlock(m){
+function mesHead(m){
+  const n=niveau(m), [lab]=(M.NIVEAUX||{})[n]||[""], v=[...(m.voies||[])].sort((a,b)=>((M.NIVEAU_VOIE||{})[b]||1)-((M.NIVEAU_VOIE||{})[a]||1))[0];
+  return `<p class="mq">${esc(m.quoi)}</p>
+    <div class="mep-facts mfacts"><div><span class="k">Difficulté à appliquer</span>${meter(n)} <b>${esc(lab)}</b></div><div><span class="k">Délai probable</span><b>${esc(m.quand)}</b></div>${v&&M.VOIES[v]?`<div><span class="k">Qui décide</span><b>${esc(M.VOIES[v].qui)}</b></div>`:""}</div>`;
+}
+function mesBlock(m,inline=false){
   const n=niveau(m), [lab]=(M.NIVEAUX||{})[n]||[""];
   const hard=[...(m.voies||[])].sort((a,b)=>((M.NIVEAU_VOIE||{})[b]||1)-((M.NIVEAU_VOIE||{})[a]||1)).find(v=>(M.ETAPES||{})[v]);
   const li = a => a.map(x=>`<li>${esc(x)}</li>`).join("");
-  return `<details class="more-d mes-d"><summary>Le détail : comment, ce qui peut bloquer, le débat</summary><div class="more-b">
-    <p class="mep-quoi">${esc(m.quoi)}</p>
-    <div class="mep-facts"><div><span class="k">Difficulté à appliquer</span>${meter(n)} <b>${esc(lab)}</b></div><div><span class="k">Délai probable</span><b>${esc(m.quand)}</b></div></div>
+  return `<details class="more-d mes-d"><summary>${inline?"Comment ce serait appliqué, ce qui peut bloquer, ce que ça changerait, le débat":"Le détail : comment, ce qui peut bloquer, le débat"}</summary><div class="more-b">
+    ${inline?"":`<p class="mep-quoi">${esc(m.quoi)}</p>`}
+    <div class="mep-facts" ${inline?"hidden":""}><div><span class="k">Difficulté à appliquer</span>${meter(n)} <b>${esc(lab)}</b></div><div><span class="k">Délai probable</span><b>${esc(m.quand)}</b></div></div>
     <h4 class="mep-h">Comment ce serait appliqué</h4>
     <p style="margin:0 0 10px">${esc(m.comment)}</p>
     ${hard?`<p class="meta" style="margin:0 0 8px">Les étapes (${esc(M.VOIES[hard].nom)})</p><ol class="stepper">${li(M.ETAPES[hard])}</ol>`:""}
@@ -1074,7 +1158,8 @@ function retraiteFig(){
   </figure>`;
 }
 
-const cmpnav = a => `<div class="subnav">${[["apercu","Le tableau"],["sujet","Un sujet en détail"],["duel","Deux candidats face à face"]].map(([id,l])=>`<button class="chip big ${id===a?"on":""}" data-cmode="${id}">${l}</button>`).join("")}</div>`;
+const CMODES = [["apercu","Le tableau"],["sujet","Un sujet en détail"],["duel","Deux candidats face à face"]];
+const cmpnav = a => `<div class="subnav">${CMODES.map(([id,l])=>`<button class="chip big ${id===a?"on":""}" data-cmode="${id}">${l}</button>`).join("")}</div>`;
 function renderCompare(){ return state.cmode==="duel" ? renderDuel() : state.cmode==="sujet" ? renderQuestions() : renderApercu(); }
 function renderQuestions(){
   const th = G.THEMES.find(t=>t.id===state.theme) || G.THEMES[0];
@@ -1291,7 +1376,7 @@ function matrixHtml(){
   const n = q => ids.filter(id=>C[id][q.id]).length;
   const row = id => { const v=C[id][aq.id], c=CAND[id];
     return `<div class="qv-row ${v?"":"na"}"><button class="qv-who" data-cand="${esc(id)}">${mono(id)}<span><b>${esc(c.name)}</b><small>${esc(c.party)}</small></span></button>
-      <div class="qv-ans">${v?`<p>${esc(v[0])}</p>${srcLinks(v[1])}`:`<p>Pas de réponse précise dans nos sources pour l'instant.</p>`}</div></div>`; };
+      <div class="qv-ans">${v?`<p class="qv-short">${esc(v[0])}</p>${(AP.DETAILS&&AP.DETAILS[id]&&AP.DETAILS[id][aq.id])?`<p class="qv-det">${esc(AP.DETAILS[id][aq.id])}</p>`:""}${srcLinks(v[1])}`:`<p>Pas de réponse précise dans nos sources pour l'instant.</p>`}</div></div>`; };
   const cell = v => v ? `${esc(v[0])} ${srcLinks(v[1]).replace('class="src"','class="src" style="display:block;margin-top:4px;font-size:11.5px"')}` : `<span class="na">Pas précisé</span>`;
   return `
   <div class="qv">
@@ -1316,7 +1401,7 @@ function renderApercu(){
   <section class="wrap page-top">
     ${cmpnav("apercu")}
     <h1 class="page-title">Qui veut quoi ?</h1>
-    <p class="lede">Choisissez une question : la réponse de chaque candidat, de la gauche à la droite, en une phrase.</p>
+    <p class="lede">Choisissez une question : la réponse de chaque candidat, de la gauche à la droite, en une ligne puis expliquée en deux phrases.</p>
     <div id="mx">${matrixHtml()}</div>
   </section>`;
 }
@@ -1354,7 +1439,7 @@ const secBlocs = () => `
     `;
 const secCarte = () => `
     <h2 class="sec-title">La carte des camps</h2>
-    <p class="lede">Neuf camps, rangés de la gauche à la droite. Touchez un camp pour le découvrir en détail.</p>
+    <p class="lede">Les camps, rangés de la gauche à la droite, puis les candidats qui se placent hors des grands blocs. Touchez un camp pour le découvrir en détail.</p>
     <div class="pmap">${G.FAMILIES.map(f=>`<button class="pm" data-camp="${esc(f.id)}">
       ${posMark(f.id)}<b>${esc(f.name)}</b><span>${esc(f.simple)}</span>
       <span class="meta">${f.candidates.map(c=>esc(c.name)).join(" · ")}</span></button>`).join("")}</div>

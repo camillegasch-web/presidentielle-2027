@@ -3,7 +3,7 @@
    Les mesures reprennent celles de guide.js (positions), avec les mêmes sources. */
 window.PRESI_FICHES = {
   updated: "2026-12-10",
-  PRINCIPAUX: ["melenchon","roussel","tondelier","glucksmann","attal","philippe","villepin","riner","retailleau","lisnard","le-pen","zemmour"],
+  PRINCIPAUX: ["melenchon","roussel","tondelier","glucksmann","attal","philippe","retailleau","lisnard","le-pen","zemmour","villepin","riner"],
   COMPARE_DEFAUT: ["melenchon","le-pen"],
   COMPARE_NOTE: "Par défaut : les deux premiers des sondages au 10 décembre 2026. Choisissez qui vous voulez.",
   FICHES: {
@@ -106,25 +106,25 @@ window.PRESI_FICHES = {
       qui: "Ancien Premier ministre de Jacques Chirac (2005-2007). Ministre des Affaires étrangères, il a porté à l'ONU, en 2003, le « non » de la France à la guerre en Irak. Il a fondé La France humaniste.",
       note: "Son programme compte 258 propositions. Il lui faut encore réunir les 500 parrainages d'élus (son équipe en revendique plus de 300).",
       mesures: [
-        ["Retraite à points, âge de départ au choix", "Vous choisiriez quand partir ; la pension dépendrait des points accumulés. La réforme serait tranchée par référendum vers avril 2028.", ["vil_258"]],
-        ["« Big bang » fiscal", "Suppression de toutes les niches fiscales et sociales (réductions et crédits d'impôt) et de neuf grands impôts, avec une CSG refondue.", ["vil_fisc","vil_258"]],
-        ["Déficit sous 3 % d'ici 2031", "Moins de dépenses publiques financées par l'emprunt, donc moins de dette.", ["vil_258"]],
-        ["Référendums réguliers et vote à 16 ans", "Vous seriez consulté plus souvent ; les jeunes de 16 ans pourraient voter.", ["vil_258","vil_jeunes"]]
+        ["Retraite à points, âge de départ au choix", "Vous choisiriez quand partir ; la pension dépendrait des points accumulés. La réforme serait tranchée par référendum vers avril 2028.", ["vil_258"], "vil-retraite"],
+        ["« Big bang » fiscal", "Suppression de toutes les niches fiscales et sociales (réductions et crédits d'impôt) et de neuf grands impôts, avec une CSG refondue.", ["vil_fisc","vil_258"], "vil-fiscal"],
+        ["Déficit sous 3 % d'ici 2031", "Moins de dépenses publiques financées par l'emprunt, donc moins de dette.", ["vil_258"], "vil-deficit"],
+        ["Référendums réguliers et vote à 16 ans", "Vous seriez consulté plus souvent ; les jeunes de 16 ans pourraient voter.", ["vil_258","vil_jeunes"], "vil-referendum"]
       ]
     },
     "riner": {
       qui: "Judoka, cinq fois champion olympique. C'est sa première candidature à une élection.",
       note: "Soutenu par Jean-Louis Borloo et l'ancien ministre de la Santé François Braun. Son programme, « La France qu'on veut », est en cours d'écriture. La presse décrit un début de campagne difficile (départs dans son équipe) ; il revendique une centaine de parrainages sur les 500 nécessaires.",
       mesures: [
-        ["Retraites : répartition et un peu de capitalisation", "Le système actuel serait gardé mais réformé selon la démographie et la pénibilité ; une petite part d'épargne retraite n'est pas exclue.", ["rin_prog"]],
-        ["Plus de salaire net", "Moins de charges sociales prélevées sur la fiche de paie, pour un net plus proche du brut.", ["rin_prog"]],
+        ["Retraites : répartition et un peu de capitalisation", "Le système actuel serait gardé mais réformé selon la démographie et la pénibilité ; une petite part d'épargne retraite n'est pas exclue.", ["rin_prog"], "rin-retraite"],
+        ["Plus de salaire net", "Moins de charges sociales prélevées sur la fiche de paie, pour un net plus proche du brut.", ["rin_prog"], "rin-net"],
         ["La santé comme priorité", "Hôpital et accès aux soins au centre du programme (détails à venir).", ["rin_prog"]]
       ]
     },
     "polony": {
       qui: "Journaliste et essayiste, ancienne directrice de l'hebdomadaire Marianne. Elle se présente au nom d'un « souverainisme républicain ».",
       mesures: [
-        ["Produire en France", "Les marchés publics favoriseraient les produits fabriqués en France ; les aides publiques iraient aux entreprises qui produisent ici.", ["pol_decl"]]
+        ["Produire en France", "Les marchés publics favoriseraient les produits fabriqués en France ; les aides publiques iraient aux entreprises qui produisent ici.", ["pol_decl"], "pol-production"]
       ]
     },
     "zemmour": {
@@ -134,7 +134,7 @@ window.PRESI_FICHES = {
         ["« Remigration » et référendum sur l'immigration", "Deux millions de départs visés en cinq ans, y compris des étrangers au chômage depuis plus de six mois.", ["zem_e1"], "zem-remigration"],
         ["Suppression de la CSG sur les salaires", "Environ 10 % de salaire net en plus, selon lui, financé par des économies.", ["zem_fisc"], "zem-csg"],
         ["Retraite par capitalisation", "Votre retraite dépendrait de plus en plus de votre épargne placée, sur 20 à 30 ans ; départ à 64 puis 65 ans.", ["zem_ret"], "zem-retraite"],
-        ["Fin du collège unique", "Orientation vers l'enseignement professionnel possible dès la 4e.", ["ecole_ps"]],
+        ["Fin du collège unique", "Orientation vers l'enseignement professionnel possible dès la 4e.", ["ecole_ps"], "zem-college"],
         ["L'union des droites", "Il se présente comme le seul à vouloir rassembler toute la droite.", ["zem_union"]]
       ]
     },
