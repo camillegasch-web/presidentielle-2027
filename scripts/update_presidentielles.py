@@ -296,7 +296,7 @@ PODCASTS = [
 # Vidéos : chaînes YouTube (identifiant résolu depuis la page publique de la chaîne).
 YOUTUBE = [
     ("LCP", "@LCP"), ("Public Sénat", "@publicsenat"), ("franceinfo", "@franceinfo"),
-    ("HugoDécrypte", "@HugoDecrypte"), ("Le Monde", "@lemondefr"), ("France 24", "@FRANCE24"),
+    ("HugoDécrypte", "@hugodecrypteactus"), ("Le Monde", "@lemondefr"), ("France 24", "@FRANCE24"),
     ("ARTE", "@arte"), ("Le Figaro", "@LeFigaro"), ("BFMTV", "@BFMTV"),
     ("Mediapart", "@Mediapart"), ("Brut", "@brut"),
     # Chaînes qui diffusent les grandes interviews politiques.

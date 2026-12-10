@@ -23,7 +23,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "docs", "data")
 IMG = os.path.join(ROOT, "docs", "img", "cand")
 UA = "Presidentielle2027StaticSite/1.0 (build script; photos with attribution)"
-OK_LICENCES = re.compile(r"^(cc[ -]|public domain|domaine public|pd\b|cc0)", re.I)
+OK_LICENCES = re.compile(r"^(cc[ -]|cc0|public domain|domaine public|pd\b|gfdl|attribution)", re.I)
 
 # Candidats sans champ « wiki » dans fiches.js.
 EXTRA = {
@@ -73,11 +73,15 @@ def titles():
     return out
 
 
-def photo(title):
+def page_image(lang, title):
     q = urllib.parse.urlencode({"action": "query", "format": "json", "formatversion": 2, "redirects": 1,
                                 "prop": "pageimages", "piprop": "name", "titles": title})
-    pages = get_json("https://fr.wikipedia.org/w/api.php?" + q)["query"]["pages"]
-    name = pages and pages[0].get("pageimage")
+    pages = get_json(f"https://{lang}.wikipedia.org/w/api.php?" + q)["query"]["pages"]
+    return pages and pages[0].get("pageimage")
+
+
+def photo(title):
+    name = page_image("fr", title) or page_image("en", title)
     if not name:
         return None
     q = urllib.parse.urlencode({"action": "query", "format": "json", "formatversion": 2,
