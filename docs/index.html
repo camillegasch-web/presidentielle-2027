@@ -342,14 +342,6 @@ td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
 .retenir{background:var(--hl);border-radius:16px;padding:16px 20px;margin-top:26px;max-width:820px}
 .retenir h4{font-family:"Public Sans",sans-serif;font-size:13px;letter-spacing:.06em;text-transform:uppercase;margin:0 0 8px}
 .retenir ul{margin:0;padding-left:20px}.retenir li{margin-bottom:4px}
-.gsteps{display:grid;gap:10px;margin-top:24px;max-width:760px;counter-reset:g}
-.gstep{counter-increment:g;display:grid;grid-template-columns:44px 1fr auto;gap:2px 14px;align-items:center;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px;color:var(--ink)}
-.gstep:before{content:counter(g);grid-row:span 2;display:grid;place-items:center;width:40px;height:40px;border-radius:12px;background:var(--accent-soft);color:var(--accent);font:600 20px/1 Fraunces,Georgia,serif}
-.gstep.done:before{content:"✓";background:var(--accent);color:#fff}
-.gstep b{font:600 19px/1.2 Fraunces,Georgia,serif}
-.gstep span{color:var(--muted);font-size:14.5px;grid-column:2}
-.gstep em{grid-row:1/span 2;grid-column:3;font-style:normal;font-size:13px;color:var(--muted);font-weight:600}
-.gstep:hover{border-color:var(--accent)}
 .gbody .band{padding:28px 0}
 
 /* ---------- DA v2 : livret civique ---------- */
@@ -449,7 +441,7 @@ button.qt{cursor:pointer}button.qt:hover{border-color:var(--ink);background:var(
 .qc:hover{border-color:var(--ink)}
 @media (max-width:700px){.qgrid{grid-template-columns:1fr}.qt b{font-size:20px}}
 /* mots expliqués */
-.term{all:unset;cursor:help;text-decoration:underline dotted;text-decoration-color:var(--accent);text-decoration-thickness:2px;text-underline-offset:3px}
+.term{cursor:help;text-decoration:underline dotted;text-decoration-color:var(--accent);text-decoration-thickness:2px;text-underline-offset:3px}
 .term:hover{color:var(--accent)}
 .term:focus-visible{outline:2px solid var(--accent);border-radius:3px}
 #gtip{position:absolute;z-index:30;background:var(--ink);color:var(--bg);border-radius:14px;padding:13px 16px;font-size:15px;line-height:1.5;box-shadow:0 10px 30px rgb(0 0 0/.2)}
@@ -457,6 +449,50 @@ button.qt{cursor:pointer}button.qt:hover{border-color:var(--ink);background:var(
 /* guide : l'essentiel d'abord */
 .retenir.top{margin-top:18px}
 .gbody > .sec-title:first-child{display:none}
+
+/* qui veut quoi : une question à la fois */
+.qv{display:grid;grid-template-columns:290px minmax(0,1fr);gap:34px;align-items:start;margin-top:26px}
+.qv-nav{position:sticky;top:76px;display:flex;flex-direction:column;gap:6px}
+.qv-q{display:grid;grid-template-columns:24px 1fr;gap:0 10px;align-items:start;text-align:left;border:1px solid transparent;background:transparent;border-radius:12px;padding:10px 12px;font-size:15.5px;font-weight:600;color:var(--ink);line-height:1.3}
+.qv-q .ic{margin-top:1px}
+.qv-q em{grid-column:2;font-style:normal;font-weight:500;font-size:12.5px;color:var(--muted);margin-top:2px}
+.qv-q:hover{background:var(--band)}
+.qv-q.on{background:var(--accent);color:#fff}.qv-q.on em{color:rgb(255 255 255/.8)}.qv-q.on .ic{stroke:#fff}
+.qv-title{display:flex;gap:12px;align-items:center;font:600 clamp(28px,3.4vw,38px)/1.15 Fraunces,Georgia,serif;margin:4px 0 0;letter-spacing:-.01em}
+.qv-title .ic{width:30px;height:30px;flex:none}
+.qv-grp{margin-top:26px}
+.qv-grp h3{font:700 12.5px/1 "Public Sans",sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0 0 8px;padding-bottom:8px;border-bottom:2px solid var(--ink)}
+.qv-row{display:grid;grid-template-columns:250px minmax(0,1fr);gap:8px 22px;padding:16px 0;border-bottom:1px solid var(--line);align-items:start}
+.qv-who{all:unset;cursor:pointer;display:flex;gap:12px;align-items:center}
+.qv-who b{display:block;font-weight:650;font-size:16px}.qv-who small{display:block;color:var(--muted);font-size:13px}
+.qv-who:hover b{color:var(--accent);text-decoration:underline}
+.qv-who:focus-visible{outline:2px solid var(--accent);border-radius:8px}
+.qv-ans p{margin:0;font-size:18px;line-height:1.45;color:var(--ink)}
+.qv-ans .src{display:block;margin-top:4px;font-size:12.5px}
+.qv-row.na .qv-ans p{font-size:15px;color:var(--muted);font-style:italic}
+.qv-row.na .mono{opacity:.55}
+.mx-all{margin-top:26px}
+.mx-all summary{cursor:pointer;font-weight:650;color:var(--accent)}
+.mx-all .mx-wrap{margin-top:14px}
+@media (max-width:900px){
+ .qv{grid-template-columns:1fr;gap:18px}
+ .qv-nav{position:static;flex-direction:row;overflow-x:auto;gap:8px;padding-bottom:6px;scrollbar-width:thin}
+ .qv-q{flex:none;display:flex;gap:8px;align-items:center;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:9px 14px;font-size:14.5px;white-space:nowrap}
+ .qv-q em{display:none}
+ .qv-row{grid-template-columns:1fr;gap:8px;padding:14px 0}
+ .qv-ans p{font-size:17px}
+ .mx-all{display:none}
+}
+/* l'info de la semaine */
+.week{margin-top:30px;background:var(--card);border:1.5px solid var(--ink);border-radius:20px;padding:24px 26px;box-shadow:6px 6px 0 var(--hl)}
+.week-k{margin:0;font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}
+.week-k span{color:var(--muted);font-weight:600;letter-spacing:0;text-transform:none}
+.week h2{font:600 clamp(24px,2.8vw,32px)/1.18 Fraunces,Georgia,serif;margin:8px 0 0;max-width:30ch}
+.week-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px 30px;margin-top:16px}
+.week h4{font:700 13px/1.2 "Public Sans",sans-serif;letter-spacing:.05em;text-transform:uppercase;margin:0 0 6px}
+.week-grid p{margin:0;font-size:16.5px}
+.week-aussi{margin:8px 0 0;padding-left:20px}.week-aussi li{margin-bottom:8px}
+@media (max-width:700px){.week{padding:20px;box-shadow:4px 4px 0 var(--hl)}.week-grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -553,21 +589,21 @@ const TABS = [
   ["course","L'actu de la campagne",renderCourse,"Actu"],
   ["comprendre","Comprendre l'élection",renderComprendre,"Élection"],
 ];
-const HIDDEN = {guide:renderGuide, interviews:renderInterviews, paysage:renderPaysage, actu:renderActus, ecouter:renderListen, carnet:renderNotebook, barometre:renderBarometre, methode:renderMethod};
+const HIDDEN = {interviews:renderInterviews, paysage:renderPaysage, actu:renderActus, ecouter:renderListen, carnet:renderNotebook, barometre:renderBarometre, methode:renderMethod};
 const SUIVRE = [["course","Où en est la course"],["interviews","Interviews"],["actu","L'actu de la semaine"],["ecouter","Podcasts & émissions"]];
 const CANDNAV = [["candidats","Les candidats"],["paysage","Les camps politiques"]];
 const routeNav = (list,a) => `<div class="subnav" style="margin-top:20px">${list.map(([id,l])=>`<button class="chip big ${id===a?"on":""}" data-tab="${id}" aria-pressed="${id===a}">${l}</button>`).join("")}</div>`;
 const subnav = a => `<div class="subnav">${SUIVRE.map(([id,l])=>`<button class="chip big ${id===a?"on":""}" data-tab="${id}">${l}</button>`).join("")}</div>`;
 const TAB_LIST = TABS;
-const OLD = {start:"candidats",essentiel:"candidats",bords:"paysage",camps:"paysage",questions:"comparer",actus:"actu",mesures:"candidats"};
-const state = {sq:"", theme:"retraites", q:"", sec:"", person:"", bord:"", source:"", period:"30", limit:24, window:"d7", mtype:"", mbord:"", mlimit:18, gq:"", mcand:"", mtheme:"", icand:"", cmode:"apercu", aq:"retraite", gstep:store.get("gstep",0), sub:{}, pcamp:"",
+const OLD = {guide:"accueil",start:"candidats",essentiel:"candidats",bords:"paysage",camps:"paysage",questions:"comparer",actus:"actu",mesures:"candidats"};
+const state = {sq:"", theme:"retraites", q:"", sec:"", person:"", bord:"", source:"", period:"30", limit:24, window:"d7", mtype:"", mbord:"", mlimit:18, gq:"", mcand:"", mtheme:"", icand:"", cmode:"apercu", aq:"retraite", sub:{}, pcamp:"",
   cmpA:(FI.COMPARE_DEFAUT||[])[0]||PRINC[0]||"", cmpB:(FI.COMPARE_DEFAUT||[])[1]||PRINC[1]||""};
 const valid = id => TAB_LIST.some(t=>t[0]===id) || HIDDEN[id] || FAM[id] || (id.startsWith("c-") && CAND[id.slice(2)]);
 let current = location.hash.slice(1); current = OLD[current] || current;
 if(!valid(current)) current = "accueil";
 const initial = current;
 function renderTabs(){
-  const nf = Object.keys(favs).length, GROUP = {guide:"comprendre", paysage:"candidats", interviews:"course", actu:"course", ecouter:"course"}, act = current.startsWith("c-") ? "candidats" : GROUP[current] || current;
+  const nf = Object.keys(favs).length, GROUP = {paysage:"candidats", interviews:"course", actu:"course", ecouter:"course"}, act = current.startsWith("c-") ? "candidats" : GROUP[current] || current;
   $("#tabs").innerHTML = TABS.map(t=> `<button role="tab" aria-selected="${t[0]===act}" class="${t[0]===act?"active":""}" data-tab="${t[0]}">${t[3]?`<span class="tl">${t[1]}</span><span class="ts">${t[3]}</span>`:t[1]}</button>`).join("");
   $("#nbc").textContent = nf ? ` · ${nf}` : "";
 }
@@ -587,7 +623,7 @@ function go(id, top=true){
 /* ---------- Sous-onglets ---------- */
 const SUBS = {
   paysage:[["p-carte","La carte des camps"],["c-familles","Un camp en détail"]],
-  comprendre:[["c-vote","L'élection en 1 minute"],["c-pouvoir","Un président ne décide pas seul"],["c-cal","Calendrier"],["c-lex","Lexique"],["c-media","Où s'informer"]],
+  comprendre:[["c-lr","Gauche, droite : les bases"],["c-vote","L'élection en 1 minute"],["c-pouvoir","Un président ne décide pas seul"],["c-cal","Calendrier"],["c-lex","Lexique"],["c-media","Où s'informer"]],
 };
 const subFor = id => Object.keys(SUBS).find(p=>SUBS[p].some(x=>x[0]===id));
 function applySub(page){
@@ -632,7 +668,6 @@ function renderHome(){
   </section>
   <div id="h-cands">
   <section class="wrap" style="margin-top:10px">
-    <button class="nx start-here" data-gstep="1" style="margin:4px 0 26px;width:100%"><b>Vous partez de zéro ? Suivez le guide</b><span>Six étapes courtes : comment on vote, gauche et droite, qui est qui, qui veut quoi.</span></button>
     <div class="row-h"><h2 class="sub-title" style="margin:0">Les principaux candidats</h2><span class="meta">rangés de la gauche à la droite</span></div>
     <div class="cands">${PRINC.map(ccard).join("")}</div>
     <h2 class="sub-title">Autres candidatures</h2>
@@ -659,22 +694,22 @@ function renderAccueil(){
     <div class="home-hero"><div>
       <p class="label">Présidentielle 2027 · 1er tour le 18 avril, 2nd tour le 2 mai</p>
       <h1 class="page-title home-t">Que voulez-vous savoir ?</h1>
-      <p class="lede">Un guide neutre pour comprendre l'élection et vous faire votre propre avis. Tapez un mot, ou choisissez une question ci-dessous.</p>
+      <p class="lede">Un site neutre pour comprendre l'élection et vous faire votre propre avis. Tapez un mot, ou choisissez une question ci-dessous.</p>
     </div>${days>0?`<div class="countdown"><b>${days}</b><span>jours avant le 1er tour</span></div>`:""}</div>
     <div class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
       <input id="s-q" type="search" placeholder="Un nom, un sujet, un mot : Attal, retraite, 49.3…" aria-label="Rechercher dans le site" autocomplete="off" value="${esc(state.sq||"")}"></div>
     <div id="s-res" aria-live="polite"></div>
+    ${weekHtml(false)}
     <div class="qgrid">
-      ${qt("guide","Je pars de zéro","Le guide pas à pas : comment on vote, gauche et droite, qui est qui, qui veut quoi. Environ 10 minutes.")}
       ${qt("candidats","Qui sont les candidats ?","Les principaux, rangés de la gauche à la droite, et toutes les autres candidatures.")}
+      ${qt("paysage","Les camps politiques","Ce que veut chaque famille politique, ce qu'en disent ses partisans et ses critiques.")}
       <div class="qt wide"><b>Que propose un candidat ?</b><span>Touchez un nom : ses mesures clés, ce qu'elles changeraient pour vous, et pourquoi elles font débat.</span>
         <div class="qcands">${PRINC.map(id=>`<button class="qc" data-cand="${esc(id)}">${mono(id)}<small>${esc(CAND[id].name)}</small></button>`).join("")}</div></div>
       <div class="qt wide"><b>Qui propose quoi sur un sujet ?</b><span>Choisissez une question : la réponse de chaque candidat, côte à côte.</span>
         <div class="chips" style="margin-top:12px">${(AP.QUESTIONS||[]).map(q=>`<button class="chip big" data-aqgo="${esc(q.id)}">${icon(q.theme)}${esc(q.q)}</button>`).join("")}</div></div>
       ${qt("course","Où en est la course ?",`Sondages, alliances et prochaines dates. Mis à jour le ${esc(G.RACE.date)}.`)}
-      ${qt("comprendre","Comment marche l'élection ?","Le vote, les pouvoirs du président, le calendrier, les mots compliqués.")}
-      ${qt("interviews","Les entendre eux-mêmes","Leurs interviews récentes à la radio et à la télé, puis l'actu de la semaine.")}
-      ${qt("paysage","Les camps politiques","Ce que veut chaque famille politique, ce qu'en disent ses partisans et ses critiques.")}
+      ${qt("comprendre","Comment marche l'élection ?","Gauche et droite, le vote, les pouvoirs du président, le calendrier, les mots compliqués.")}
+      ${qt("interviews","Les entendre eux-mêmes","Leurs interviews récentes à la radio et à la télé.").replace('class="qt"','class="qt wide"')}
     </div>
   </section>`;
   const inp=$("#s-q"); inp.addEventListener("input",e=>{state.sq=e.target.value;searchRender()});
@@ -692,7 +727,8 @@ function searchIndex(){
   G.THEMES.forEach(t=>add("Qui veut quoi",t.label,"Toutes les propositions sur ce sujet, en détail",`data-theme="${esc(t.id)}"`));
   MES.forEach(m=>CAND[m.cand]&&add("Mesures",m.titre,`${CAND[m.cand].name} · ${tl(m.theme)}`,`data-cand="${esc(m.cand)}"`,m.quoi+" "+tl(m.theme)));
   G.GLOSSARY.forEach(([a,b])=>add("Mots expliqués",a,b.length>110?b.slice(0,108)+"…":b,`data-gloss="${esc(a)}"`));
-  [["Le guide pas à pas","Pour partir de zéro, en 6 étapes","data-tab=\"guide\"","debuter commencer bases zero gauche droite"],
+  [["Gauche, droite : les bases","Ce que veulent dire ces mots, sans jargon","data-anchor-go=\"c-lr\"","debuter commencer bases zero gauche droite extreme centre"],
+   ["L'info de la semaine","Le fait politique marquant, expliqué","data-tab=\"course\"","semaine actualite info budget censure"],
    ["Comment on vote","Les deux tours, l'inscription sur les listes","data-anchor-go=\"c-vote\"","voter inscription inscrire tour bureau"],
    ["Le calendrier","Toutes les dates jusqu'au 2 mai 2027","data-anchor-go=\"c-cal\"","dates quand avril mai"],
    ["Un président ne décide pas seul","Ses pouvoirs, l'Assemblée, le Conseil constitutionnel","data-anchor-go=\"c-pouvoir\"","pouvoirs president assemblee loi"],
@@ -716,12 +752,26 @@ function searchRender(){
   box.innerHTML = `<div class="sres">${grps.map(({k,l})=>`<div class="sgrp"><h3>${k}</h3>${l.map(h=>`<button class="sr" ${h.attr}><b>${esc(h.label)}</b><span>${esc(h.sub)}</span></button>`).join("")}</div>`).join("")}</div>`;
 }
 
+/* ---------- L'info de la semaine ---------- */
+function weekHtml(full){
+  const w=G.WEEK; if(!w||!w.titre) return "";
+  return `<article class="week">
+    <p class="week-k">L'info de la semaine <span>· ${esc(w.date)}</span></p>
+    <h2>${esc(w.titre)}</h2>
+    <div class="week-grid"><div><h4>Ce qui s'est passé</h4><p>${esc(w.quoi)}</p></div><div><h4>Pourquoi ça compte</h4><p>${esc(w.pourquoi)}</p></div></div>
+    <p class="srcl" style="margin:12px 0 0">${srcLinks(w.src)}</p>
+    ${full&&w.aussi&&w.aussi.length?`<h4 style="margin-top:22px">Aussi cette semaine</h4><ul class="week-aussi">${w.aussi.map(([x,s])=>`<li>${esc(x)} ${srcLinks(s)}</li>`).join("")}</ul>`:""}
+    ${full?"":`<p style="margin:14px 0 0"><button class="linkish" data-tab="course">Aussi cette semaine, et où en est la course →</button></p>`}
+  </article>`;
+}
+
 /* ---------- Où en est la course ---------- */
 function renderCourse(){
   $("#main").innerHTML = `
   <section class="wrap page-top">
     ${subnav("course")}
-    <h1 class="page-title">Où en est la course ?</h1>
+    ${weekHtml(true)}
+    <h1 class="page-title" style="margin-top:44px">Où en est la course ?</h1>
     <p class="lede">Ce qu'il faut savoir aujourd'hui (au ${esc(G.RACE.date)}), puis les prochaines dates. Chaque point renvoie à sa source.</p>
     <ul class="read race" style="padding-left:20px;margin-top:22px">${G.RACE.points.map(([x,s])=>`<li>${esc(x)} ${srcLinks(s)}</li>`).join("")}</ul>
     <p class="note read" style="margin-top:12px">${esc(G.RACE.caveat)}</p>
@@ -762,7 +812,7 @@ const TPAT = {}; TERMS.forEach((x,i)=>x.p.forEach(w=>TPAT[w.toLowerCase()]=i));
 const TRE = (()=>{ const ws=Object.keys(TPAT).sort((a,b)=>b.length-a.length).map(w=>w.replace(/[.*+?^${}()|[\]\\]/g,"\\$&"));
   return new RegExp(`(?<![\\p{L}\\d])(${ws.join("|")})(?![\\p{L}\\d])`,"giu"); })();
 const CASED = w => w.length<=4 && w===w.toUpperCase();
-const NOTERM = "h1,h2,h4,button,a,input,textarea,select,label,summary,th,.term,.src,.meta,.label,.mono,.chips,.gloss,.subnav,svg,script,style,#s-res";
+const NOTERM = "h1,h2,h3,h4,.camp-tag,button,a,input,textarea,select,label,summary,th,.term,.src,.meta,.label,.mono,.chips,.gloss,.subnav,svg,script,style,#s-res";
 function annotate(root){
   if(!root) return;
   const used=new Map(), w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,{acceptNode:n=>!n.parentElement.closest(NOTERM)&&n.nodeValue.trim().length>2?1:2}), nodes=[];
@@ -776,7 +826,7 @@ function annotate(root){
       seen.add(i); out.push([m.index,word,i]); }
     if(!out.length) return;
     const f=document.createDocumentFragment();
-    out.forEach(([at,word,i])=>{ f.append(txt.slice(last,at)); const b=document.createElement("button"); b.type="button"; b.className="term"; b.dataset.term=i; b.textContent=word; b.setAttribute("aria-label",`${word} : voir l'explication`); f.append(b); last=at+word.length; });
+    out.forEach(([at,word,i])=>{ f.append(txt.slice(last,at)); const b=document.createElement("span"); b.setAttribute("role","button"); b.tabIndex=0; b.className="term"; b.dataset.term=i; b.textContent=word; b.setAttribute("aria-label",`${word} : voir l'explication`); f.append(b); last=at+word.length; });
     f.append(txt.slice(last)); n.replaceWith(f);
   });
 }
@@ -1077,86 +1127,41 @@ function renderNotebook(){
 
 
 /* ---------- Qui veut quoi, en un coup d'œil ---------- */
+const BLOC = {"revolutionnaire":"Gauche","gauche-radicale":"Gauche","communiste":"Gauche","ecologistes":"Gauche","sociale-democratie":"Gauche","centre":"Centre","gaulliste":"Hors des grands blocs","droite":"Droite","extreme-droite":"Extrême droite","souverainistes":"Souverainistes"};
 function matrixHtml(){
   const Q=AP.QUESTIONS||[], C=AP.CELLS||{}, ids=PRINC.filter(id=>C[id]);
+  const k=Math.max(0,Q.findIndex(q=>q.id===state.aq)), aq=Q[k]||{};
+  const groups=[]; ids.forEach(id=>{ const b=BLOC[CAND[id].fam.id]||CAND[id].fam.short; const g=groups[groups.length-1]; if(g&&g.b===b) g.ids.push(id); else groups.push({b,ids:[id]}); });
+  const n = q => ids.filter(id=>C[id][q.id]).length;
+  const row = id => { const v=C[id][aq.id], c=CAND[id];
+    return `<div class="qv-row ${v?"":"na"}"><button class="qv-who" data-cand="${esc(id)}">${mono(id)}<span><b>${esc(c.name)}</b><small>${esc(c.party)}</small></span></button>
+      <div class="qv-ans">${v?`<p>${esc(v[0])}</p>${srcLinks(v[1])}`:`<p>Pas de réponse précise dans nos sources pour l'instant.</p>`}</div></div>`; };
   const cell = v => v ? `${esc(v[0])} ${srcLinks(v[1]).replace('class="src"','class="src" style="display:block;margin-top:4px;font-size:11.5px"')}` : `<span class="na">Pas précisé</span>`;
-  const aq = Q.find(q=>q.id===state.aq)||Q[0];
-  let prev="";
   return `
+  <div class="qv">
+    <nav class="qv-nav" aria-label="Choisir une question">${Q.map((q,i)=>`<button class="qv-q ${i===k?"on":""}" data-aq="${esc(q.id)}" aria-pressed="${i===k}">${icon(q.theme)}<span>${esc(q.q)}</span><em>${n(q)} réponses</em></button>`).join("")}</nav>
+    <div class="qv-main" id="qv-main">
+      <p class="label">Question ${k+1} sur ${Q.length}</p>
+      <h2 class="qv-title">${icon(aq.theme)}${esc(aq.q)}</h2>
+      <p class="meta" style="margin:6px 0 0">De la gauche à la droite. Touchez un nom pour ouvrir sa fiche.</p>
+      ${groups.map(g=>`<section class="qv-grp"><h3>${esc(g.b)}</h3>${g.ids.map(row).join("")}</section>`).join("")}
+      <div class="pn">${k>0?`<button class="btn sm" data-aq="${esc(Q[k-1].id)}">← ${esc(Q[k-1].q)}</button>`:"<span></span>"}${k<Q.length-1?`<button class="btn sm main" data-aq="${esc(Q[k+1].id)}">${esc(Q[k+1].q)} →</button>`:""}</div>
+    </div>
+  </div>
+  <p class="aside read" style="margin-top:18px">Chaque réponse résume une mesure rapportée par la presse nationale (source sous la réponse). « Pas de réponse précise » ne veut pas dire « rien proposé » : tous les programmes ne sont pas encore publiés.</p>
+  <details class="mx-all"><summary>Voir toutes les questions dans un grand tableau</summary>
   <div class="mx-wrap"><table class="mx">
     <thead><tr><th scope="col">Candidat<br><small class="muted">de la gauche à la droite</small></th>${Q.map(q=>`<th scope="col">${icon(q.theme)}${esc(q.q)}</th>`).join("")}</tr></thead>
-    <tbody>${ids.map(id=>{ const c=CAND[id], fs=c.fam.id!==prev; prev=c.fam.id; return `<tr class="${fs?"fam-start":""}"><th scope="row"><button data-cand="${esc(id)}">${mono(id)}<span><b>${esc(c.name)}</b><small>${esc(c.fam.short)}</small></span></button></th>${Q.map(q=>`<td>${cell(C[id][q.id])}</td>`).join("")}</tr>`; }).join("")}</tbody>
-  </table></div>
-  <div class="aq-list">
-    <div class="chips">${Q.map(q=>`<button class="chip big ${q.id===aq.id?"on":""}" data-aq="${esc(q.id)}">${icon(q.theme)}${esc(q.q)}</button>`).join("")}</div>
-    <h3 style="margin:22px 0 4px;font-size:24px">${icon(aq.theme)} ${esc(aq.q)}</h3>
-    <p class="meta" style="margin:0 0 8px">De la gauche à la droite</p>
-    ${ids.map(id=>{ const v=C[id][aq.id]; return `<button class="aq-row" data-cand="${esc(id)}">${mono(id)}<b>${esc(CAND[id].name)}</b><span class="${v?"":"na"}">${v?esc(v[0]):"Pas précisé"}</span></button>`; }).join("")}
-  </div>
-  <p class="aside read" style="margin-top:14px">Chaque case résume une mesure rapportée par la presse nationale (source sous la case, ou sur la fiche du candidat). « Pas précisé » ne veut pas dire « rien proposé » : tous les programmes ne sont pas encore publiés. Touchez un nom pour ouvrir sa fiche.</p>`;
+    <tbody>${ids.map(id=>`<tr><th scope="row"><button data-cand="${esc(id)}">${mono(id)}<span><b>${esc(CAND[id].name)}</b><small>${esc(CAND[id].fam.short)}</small></span></button></th>${Q.map(q=>`<td>${cell(C[id][q.id])}</td>`).join("")}</tr>`).join("")}</tbody>
+  </table></div></details>`;
 }
 function renderApercu(){
   $("#main").innerHTML = `
   <section class="wrap page-top">
     ${cmpnav("apercu")}
     <h1 class="page-title">Qui veut quoi ?</h1>
-    <p class="lede">Les principaux candidats, de la gauche à la droite, sur huit grandes questions. Une réponse courte par case.</p>
+    <p class="lede">Choisissez une question : la réponse de chaque candidat, de la gauche à la droite, en une phrase.</p>
     <div id="mx">${matrixHtml()}</div>
-  </section>`;
-}
-
-/* ---------- Le guide : un parcours pas à pas ---------- */
-const GUIDE = [
-  {t:"Comment on vote", d:"Les règles du jeu en une minute.", min:1,
-   body:()=>`<div class="read"><p class="lede" style="color:var(--ink)">On élit le président pour 5 ans, en deux tours. Au <b>premier tour, le 18 avril 2027</b>, on choisit parmi tous les candidats. Seuls les <b>deux premiers</b> vont au <b>second tour, le 2 mai 2027</b>.</p>
-     <p class="lede">Pour être candidat, il faut 500 signatures d'élus (les « parrainages »). Le président nomme le Premier ministre, dirige l'armée et la diplomatie. Mais pour faire voter ses lois, il a besoin d'une majorité de députés à l'Assemblée.</p></div>
-     <h3 class="sub-title">Les prochaines dates</h3>
-     <div class="grid">${G.CALENDAR.filter(c=>c.d>=todayStr()).slice(0,3).map(c=>`<div class="card"><span class="meta">${fmtDay(c.d)}${c.soft?" · annoncé":""}</span><h3>${esc(c.t)}</h3><p class="muted small" style="margin:0">${esc(c.p)}</p></div>`).join("")}</div>`,
-   retenir:["Deux tours : le 18 avril et le 2 mai 2027.","Seuls les deux premiers du 1er tour vont au 2nd tour.","Pour voter, il faut être inscrit sur les listes électorales : vérifiez sur service-public.fr."]},
-  {t:"Gauche, droite : les bases", d:"Ce que veulent dire ces mots, sans jargon.", min:2,
-   body:()=>secLR(),
-   retenir:["La gauche insiste plutôt sur l'égalité, les services publics et le rôle de l'État.","La droite insiste plutôt sur la liberté d'entreprendre, l'ordre et moins d'impôts.","L'Europe et l'écologie divisent aussi, à l'intérieur de chaque camp."]},
-  {t:"Les forces en présence", d:"Les grands blocs et l'état de la course.", min:2,
-   body:()=>secBlocs()+`<h3 class="sub-title">Où en est la course · ${esc(G.RACE.date)}</h3><ul class="read race" style="padding-left:20px">${G.RACE.points.map(([x,s])=>`<li>${esc(x)} ${srcLinks(s)}</li>`).join("")}</ul><p class="note read">${esc(G.RACE.caveat)}</p>`,
-   retenir:["Quatre forces : la gauche, le centre, la droite et l'extrême droite.","Depuis 2024, aucun n'a la majorité à l'Assemblée.","Un sondage est une photo à un instant donné, pas une prédiction."]},
-  {t:"Les candidats sur une ligne", d:"Qui est où, de la gauche à la droite.", min:1,
-   body:()=>`<p class="lede read">Dix candidats principaux, placés selon leur camp. Plusieurs candidats d'un même camp se disputent souvent les mêmes électeurs. Touchez un nom pour ouvrir sa fiche.</p>${spectrum()}<h3 class="sub-title">Les camps en une phrase</h3><div class="pmap">${G.FAMILIES.filter(f=>f.candidates.some(c=>PRINC.includes(c.id))).map(f=>`<button class="pm" data-camp="${esc(f.id)}">${posMark(f.id)}<b>${esc(f.name)}</b><span>${esc(f.simple)}</span><span class="meta">${f.candidates.filter(c=>PRINC.includes(c.id)).map(c=>esc(c.name)).join(" · ")}</span></button>`).join("")}</div>`,
-   retenir:["Au centre et à droite, deux candidats par camp : Attal et Philippe, Retailleau et Lisnard.","À l'extrême droite, Marine Le Pen et Éric Zemmour.","À gauche, quatre candidats de quatre partis différents."]},
-  {t:"Qui veut quoi", d:"Les différences, sujet par sujet, en un tableau.", min:3,
-   body:()=>`<p class="lede read">Huit grandes questions, une réponse courte par candidat. C'est ici qu'on voit les vraies différences.</p><div id="mx">${matrixHtml()}</div>`,
-   retenir:["Retraite : les propositions vont de 60 ans à 65 ans, ou à la suppression de l'âge légal.","Immigration et énergie (nucléaire ou non) font partie des plus grands écarts.","Pour comprendre une mesure en détail, ouvrez la fiche du candidat."]},
-  {t:"À vous de jouer", d:"Comment vous faire votre propre avis.", min:2,
-   body:()=>`<div class="steps">${G.STEPS.map(([h,p])=>`<div class="step"><h3>${esc(h)}</h3><p>${esc(p)}</p></div>`).join("")}</div>
-     <div class="next3" style="margin-top:30px">
-       <button class="nx" data-tab="candidats"><b>Ouvrir les fiches</b><span>Chaque candidat : ses mesures clés et ce qu'elles changeraient pour vous.</span></button>
-       <button class="nx" data-cmode="duel"><b>Comparer deux candidats</b><span>Côte à côte, sujet par sujet.</span></button>
-       <button class="nx" data-tab="interviews"><b>Les écouter</b><span>Leurs interviews, puis l'actu de la semaine.</span></button>
-       <button class="nx" data-tab="carnet"><b>Noter mon avis</b><span>Votre carnet reste sur votre appareil.</span></button>
-     </div>`,
-   retenir:["Écoutez toujours un défenseur et un critique avant de trancher.","Comparez au moins deux candidats de camps différents.","Personne ne vous dit pour qui voter : c'est à vous de décider."]},
-];
-function renderGuide(){
-  const n=Math.max(0,Math.min(GUIDE.length,state.gstep|0)), done=store.get("gdone",{});
-  if(n===0){
-    $("#main").innerHTML = `
-    <section class="wrap page-top">
-      <p class="label">Le guide · environ 10 minutes</p>
-      <h1 class="page-title">Comprendre la présidentielle, pas à pas</h1>
-      <p class="lede">Six étapes courtes, dans l'ordre. À la fin, vous savez qui est qui, qui veut quoi, et comment vous faire votre avis. Vous pouvez vous arrêter et reprendre plus tard.</p>
-      <div class="gsteps">${GUIDE.map((g,i)=>`<button class="gstep ${done[i+1]?"done":""}" data-gstep="${i+1}"><b>${esc(g.t)}</b><span>${esc(g.d)}</span><em>${g.min} min</em></button>`).join("")}</div>
-      <div class="cta"><button class="btn main" data-gstep="1">Commencer →</button>${Object.keys(done).length?`<button class="btn" data-gstep="${Math.min(GUIDE.length,Math.max(...Object.keys(done).map(Number))+1)}">Reprendre où j'en étais</button>`:""}</div>
-    </section>`;
-    return;
-  }
-  const g=GUIDE[n-1];
-  done[n]=1; store.set("gdone",done);
-  $("#main").innerHTML = `
-  <section class="wrap page-top">
-    <div class="guide-top"><button class="back-link" data-gstep="0">← Le guide</button><div class="gprog" aria-hidden="true">${GUIDE.map((_,i)=>`<i class="${i<n?"on":""}"></i>`).join("")}</div><span class="gcount">Étape ${n} sur ${GUIDE.length}</span></div>
-    <h1 class="page-title" style="margin-top:22px">${esc(g.t)}</h1>
-    <div class="retenir top"><h4>L'essentiel</h4><ul>${g.retenir.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div>
-    <div class="gbody" style="margin-top:26px">${g.body()}</div>
-    <div class="gnav">${n>1?`<button class="btn" data-gstep="${n-1}">← ${esc(GUIDE[n-2].t)}</button>`:`<span></span>`}${n<GUIDE.length?`<button class="btn main" data-gstep="${n+1}">Étape suivante : ${esc(GUIDE[n].t)} →</button>`:`<button class="btn main" data-tab="accueil">Retour à l'accueil →</button>`}</div>
   </section>`;
 }
 
@@ -1203,11 +1208,12 @@ function renderPaysage(){
   $("#main").innerHTML = `
   <section class="wrap page-top">
     <h1 class="page-title">Les camps politiques</h1>
-    <p class="lede">Les grandes familles politiques, de la gauche à la droite : l'idée de chacune en une phrase, puis en détail. Pour les bases (gauche, droite, extrêmes), voyez <button class="linkish" data-gstep="2">l'étape 2 du guide</button>.</p>
+    <p class="lede">Les grandes familles politiques, de la gauche à la droite : l'idée de chacune en une phrase, puis en détail. Pour les bases (gauche, droite, extrêmes), voyez <button class="linkish" data-anchor-go="c-lr">Gauche, droite : les bases</button>.</p>
     ${routeNav(CANDNAV,"paysage")}
   </section>
 
   <section class="band tint" id="p-carte" style="margin-top:10px"><div class="wrap">
+${secBlocs()}
 ${secCarte()}
   </div></section>
 
@@ -1250,10 +1256,12 @@ function renderComprendre(){
   $("#main").innerHTML = `
   <section class="wrap page-top">
     <h1 class="page-title">Comprendre l'élection</h1>
-    <button class="nx start-here" data-tab="guide" style="margin:18px 0 6px;width:100%"><b>Le guide pas à pas</b><span>Pour partir de zéro : six étapes courtes, de « comment on vote » à « qui veut quoi ». Environ 10 minutes.</span></button>
-    <p class="meta" style="margin:22px 0 0">Ou allez directement à une rubrique :</p>
-    <div class="subnav" id="subnav" style="margin-top:8px"></div>
+    <p class="lede">Les bases pour suivre la campagne : gauche et droite, le vote, ce que peut faire un président, les dates, les mots compliqués.</p>
+    <div class="subnav" id="subnav" style="margin-top:18px"></div>
   </section>
+  <section class="band" id="c-lr" style="margin-top:10px"><div class="wrap">
+${secLR()}
+  </div></section>
   <section class="band" id="c-vote" style="margin-top:10px"><div class="wrap read">
     <h2 class="sec-title">L'élection en 1 minute</h2>
     <p class="lede" style="color:var(--ink)">On élit le président pour 5 ans, en deux tours. Au premier tour (18 avril 2027), on choisit parmi tous les candidats. Seuls les deux premiers vont au second tour (2 mai 2027).</p>
@@ -1333,14 +1341,13 @@ document.addEventListener("click",e=>{
   const ag=e.target.closest("[data-aqgo],[data-gloss]");
   if(ag){ if(ag.dataset.aqgo){ Object.assign(state,{aq:ag.dataset.aqgo,cmode:"apercu"}); return go("comparer"); }
     Object.assign(state,{gq:ag.dataset.gloss}); state.sub.comprendre="c-lex"; return go("comprendre"); }
-  const t=e.target.closest("[data-icand],[data-anchor-go],[data-cmode],[data-sub],[data-gstep],[data-aq],[data-tab],[data-cand],[data-cmp],[data-camp],[data-anchor],[data-theme],[data-bord],[data-person],[data-fav],[data-win],#more");
+  const t=e.target.closest("[data-icand],[data-anchor-go],[data-cmode],[data-sub],[data-aq],[data-tab],[data-cand],[data-cmp],[data-camp],[data-anchor],[data-theme],[data-bord],[data-person],[data-fav],[data-win],#more");
   if(!t) return;
   if(t.dataset.anchorGo){ state.sub.comprendre=t.dataset.anchorGo; go("comprendre"); return; }
   if(t.dataset.sub) return showSub(t.dataset.sub);
   if(t.dataset.anchor){ e.preventDefault(); const el=document.getElementById(t.dataset.anchor); if(el) el.scrollIntoView({behavior:"smooth"}); return; }
   if(t.dataset.cmode){ state.cmode=t.dataset.cmode; return go("comparer"); }
-  if(t.dataset.gstep!==undefined){ state.gstep=+t.dataset.gstep; store.set("gstep",state.gstep); return go("guide"); }
-  if(t.dataset.aq){ state.aq=t.dataset.aq; const el=$("#mx"); if(el){ el.innerHTML=matrixHtml(); annotate(el); } return; }
+  if(t.dataset.aq){ state.aq=t.dataset.aq; const el=$("#mx"); if(el){ const fromNav=!!t.closest(".qv-nav"); el.innerHTML=matrixHtml(); annotate(el); const m=$("#qv-main"); if(m&&(!fromNav||innerWidth<=900)&&m.getBoundingClientRect().top<0) m.scrollIntoView({behavior:"instant"}); if(fromNav&&innerWidth<=900){ const on=$(".qv-q.on"); if(on) on.scrollIntoView({block:"nearest",inline:"center"}); } } return; }
   if(t.dataset.icand!==undefined){ state.icand=t.dataset.icand; return itwList(); }
   if(t.dataset.tab) return go(t.dataset.tab);
   if(t.dataset.cand) return go("c-"+t.dataset.cand);
@@ -1360,7 +1367,7 @@ const tip=$("#tip");
 document.addEventListener("mousemove",e=>{ const t=e.target.closest("[data-tip]"); if(!t){tip.style.opacity=0;return}
   const [n,f,d7,d30]=t.dataset.tip.split("|"); tip.innerHTML=`<strong>${esc(n)}</strong><br>${esc(f)}<br>${esc(d7)} titre(s) sur 7 jours · ${esc(d30)} sur 30 jours`;
   tip.style.opacity=1; tip.style.left=Math.min(e.clientX+14,innerWidth-270)+"px"; tip.style.top=(e.clientY+14)+"px"; });
-document.addEventListener("keydown",e=>{ if(e.key==="Escape") hideTerm(); });
+document.addEventListener("keydown",e=>{ if(e.key==="Escape") hideTerm(); const t=e.target.closest&&e.target.closest(".term"); if(t&&(e.key==="Enter"||e.key===" ")){ e.preventDefault(); showTerm(t); } });
 addEventListener("resize",hideTerm);
 addEventListener("hashchange",()=>{ let id=location.hash.slice(1); id=OLD[id]||id; if(valid(id)&&id!==current) go(id); });
 renderTabs(); go(initial,false);

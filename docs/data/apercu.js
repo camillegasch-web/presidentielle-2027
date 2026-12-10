@@ -59,6 +59,16 @@ window.PRESI_APERCU = {
       securite:["Comparution immédiate pour les mineurs",["attal_mineurs"]],
       ecole:["Certificat d'études en 6e ; profs +200 à 500 €",["attal_ecole"]],
       institutions:["Plus de pouvoir aux régions et aux villes",["attal_const"]]},
+    villepin: {
+      retraite:["Retraite à points, âge au choix ; référendum en 2028",["vil_258"]],
+      salaire:null,
+      immigration:null,
+      energie:["Objectif de neutralité carbone",["vil_jeunes"]],
+      budget:["Supprimer toutes les niches fiscales et neuf impôts ; déficit sous 3 % en 2031",["vil_fisc","vil_258"]],
+      securite:null,
+      ecole:null,
+      institutions:["Référendums réguliers ; vote à 16 ans",["vil_258","vil_jeunes"]],
+    },
     philippe: {
       retraite:["65 ans, avec une part de capitalisation",["phil_lcp"]],
       salaire:["Fin des 35 heures",["phil_lcp"]],

@@ -3,7 +3,7 @@
    Les mesures reprennent celles de guide.js (positions), avec les mêmes sources. */
 window.PRESI_FICHES = {
   updated: "2026-12-10",
-  PRINCIPAUX: ["melenchon","roussel","tondelier","glucksmann","attal","philippe","retailleau","lisnard","le-pen","zemmour"],
+  PRINCIPAUX: ["melenchon","roussel","tondelier","glucksmann","attal","philippe","villepin","retailleau","lisnard","le-pen","zemmour"],
   COMPARE_DEFAUT: ["melenchon","le-pen"],
   COMPARE_NOTE: "Par défaut : les deux premiers des sondages au 10 décembre 2026. Choisissez qui vous voulez.",
   FICHES: {
@@ -100,6 +100,16 @@ window.PRESI_FICHES = {
         ["100 produits de base sans TVA", "Des courses du quotidien moins chères (annonce de Jordan Bardella).", ["rn_congres"], "rn-100produits"],
         ["Peines minimales, majorité pénale à 16 ans", "Des peines plus lourdes ; les jeunes de 16 ans jugés comme des adultes.", ["rn_congres"], "rn-penal"],
         ["Fin du droit du sol à Mayotte et en Guyane", "Naître sur ces territoires ne permettrait plus de devenir français.", ["rn_om"], "rn-droitsol"]
+      ]
+    },
+    "villepin": {
+      qui: "Ancien Premier ministre de Jacques Chirac (2005-2007). Ministre des Affaires étrangères, il a porté à l'ONU, en 2003, le « non » de la France à la guerre en Irak. Il a fondé La France humaniste.",
+      note: "Son programme compte 258 propositions. Il lui faut encore réunir les 500 parrainages d'élus (son équipe en revendique plus de 300).",
+      mesures: [
+        ["Retraite à points, âge de départ au choix", "Vous choisiriez quand partir ; la pension dépendrait des points accumulés. La réforme serait tranchée par référendum vers avril 2028.", ["vil_258"]],
+        ["« Big bang » fiscal", "Suppression de toutes les niches fiscales et sociales (réductions et crédits d'impôt) et de neuf grands impôts, avec une CSG refondue.", ["vil_fisc","vil_258"]],
+        ["Déficit sous 3 % d'ici 2031", "Moins de dépenses publiques financées par l'emprunt, donc moins de dette.", ["vil_258"]],
+        ["Référendums réguliers et vote à 16 ans", "Vous seriez consulté plus souvent ; les jeunes de 16 ans pourraient voter.", ["vil_258","vil_jeunes"]]
       ]
     },
     "zemmour": {

@@ -10,6 +10,19 @@ window.PRESI_GUIDE = {
 updated: "2026-12-10",
 
 SOURCES: {
+  vil_decl:{m:"LCP", t:"Présidentielle 2027 : Dominique de Villepin officiellement candidat à l'Élysée", u:"https://lcp.fr/actualites/presidentielle-2027-dominique-de-villepin-officiellement-candidat-a-l-elysee-445372"},
+  vil_ps:{m:"Public Sénat", t:"Dominique de Villepin annonce sa candidature à l'élection présidentielle : « Une décision lourde et difficile »", u:"https://www.publicsenat.fr/actualites/politique/dominique-de-villepin-annonce-sa-candidature-a-lelection-presidentielle-une-decision-lourde-et-difficile-declare-t-il"},
+  vil_258:{m:"LCP", t:"Présidentielle 2027 : que retenir des 258 propositions du programme de Dominique de Villepin ?", u:"https://lcp.fr/actualites/presidentielle-2027-que-retenir-des-258-propositions-du-programme-de-dominique-de"},
+  vil_fisc:{m:"LCP", t:"Présidentielle 2027 : Dominique de Villepin veut une « nouvelle abolition des privilèges » et un « big bang » fiscal", u:"https://lcp.fr/actualites/presidentielle-2027-dominique-villepin-veut-une-nouvelle-abolition-des-privileges-et-un"},
+  vil_f24:{m:"France 24", t:"Dominique de Villepin candidat : un homme de droite populaire à gauche mais en quête d'électeurs", u:"https://www.france24.com/fr/france/20261120-france-presidentielle-2027-dominique-de-villepin-homme-droite-populaire-gauche-sans-electeurs"},
+  vil_jeunes:{m:"Ouest-France", t:"Présidentielle 2027 : pour émerger, Dominique de Villepin vise la jeunesse", u:"https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-pour-emerger-dominique-de-villepin-vise-la-jeunesse-4c5970a8-eeeb-11f1-abac-4b71c6510ef6"},
+  vil_300:{m:"LCP", t:"Présidentielle : Dominique de Villepin annonce avoir « dépassé la barre des 300 signatures »", u:"https://lcp.fr/actualites/presidentielle-dominique-de-villepin-annonce-avoir-depasse-la-barre-des-300-signatures"},
+  wk_493:{m:"Ouest-France", t:"Budget 2027 : Sébastien Lecornu recourt à l'article 49.3, les groupes LFI et PS déposent chacun une motion de censure", u:"https://www.ouest-france.fr/economie/budget-collectivites-etat/budget-2027-le-premier-ministre-sebastien-lecornu-recourt-a-larticle-49-3-le-ps-et-lfi-vont-deposer-chacun-une-motion-de-censure-b37a43be-f320-11f1-9da8-b471bf7a4477"},
+  wk_censure:{m:"LCP", t:"Motions de censure sur le budget de la Sécu : date d'examen, conditions pour renverser le gouvernement, scénarios possibles", u:"https://lcp.fr/actualites/motions-de-censure-sur-le-budget-de-la-secu-date-d-examen-conditions-pour-renverser-le"},
+  wk_rn:{m:"Europe 1", t:"Budget 2027 : face à Marine Le Pen, Sébastien Lecornu mise sur la fermeté", u:"https://www.europe1.fr/politique/budget-2027-face-a-marine-le-pen-sebastien-lecornu-mise-sur-la-fermete-1254911"},
+  wk_gluck:{m:"LCP", t:"Lors de son premier grand meeting parisien, Raphaël Glucksmann se rêve en recours d'un « second tour suicidaire » entre Mélenchon et Le Pen", u:"https://lcp.fr/actualites/lors-de-son-premier-grand-meeting-parisien-raphael-glucksmann-se-reve-en-recours-d-un"},
+  wk_lepen:{m:"Ouest-France", t:"Présidentielle 2027 : Marine Le Pen ne se représentera pas en cas de défaite", u:"https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-ne-se-representera-pas-en-cas-de-defaite-6cb7e0a2-f0f6-11f1-bc2f-c3f38f7e51a5"},
+  wk_phil:{m:"Ouest-France", t:"« Je ne vais pas forcer ma nature, je suis qui je suis », déclare Édouard Philippe en baisse dans les sondages", u:"https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-je-ne-vais-pas-forcer-ma-nature-je-suis-qui-je-suis-declare-edouard-philippe-en-baisse-dans-les-sondages-a0569aec-f2e1-11f1-9da8-b471bf7a4477"},
   e1_lfi:{m:"Europe 1", t:"Le programme de LFI, un « projet de démantèlement de la France », fustige Marine Le Pen", u:"https://www.europe1.fr/politique/le-programme-de-lfi-un-projet-de-demantelement-de-la-france-fustige-marine-le-pen-1215233"},
   ps_salaires:{m:"Public Sénat", t:"Présidentielle : que proposent les candidats pour augmenter les salaires ?", u:"https://www.publicsenat.fr/actualites/economie/presidentielle-que-proposent-les-candidats-pour-augmenter-les-salaires"},
   grand_oral:{m:"Public Sénat", t:"Présidentielle 2027 : santé, justice, éducation, culture… Que retenir du grand oral des candidats sur les services publics", u:"https://www.publicsenat.fr/actualites/politique/presidentielle-2027-sante-justice-education-cultureque-retenir-du-grand-oral-des-candidats-sur-les-services-publics"},
@@ -265,6 +278,25 @@ FAMILIES: [
         institutions:[["Référendum pour inscrire une « règle d'or » budgétaire dans la Constitution ; « votations » annuelles ; une vingtaine d'ordonnances après les législatives", ["phil_verite"]]],
       }},
    ]},
+  {id:"gaulliste", name:"Gaullisme indépendant", short:"Gaulliste indépendant",
+   simple:"Ni macroniste, ni RN, ni LFI : une France indépendante des grandes puissances, un État réformé, et des référendums réguliers pour trancher les grands sujets.",
+   concret:["Retraite à points : chacun choisit son âge de départ, réforme tranchée par référendum vers avril 2028", "« Big bang » fiscal : suppression de toutes les niches fiscales et sociales et de neuf grands impôts", "Déficit public ramené sous 3 % d'ici 2031", "Référendums réguliers et droit de vote à 16 ans"],
+   concret_note:'Résumé des mesures sourcées ci-dessous (programme de 258 propositions, novembre 2026).',
+   values:"Indépendance nationale, État fort, dialogue social et référendums, héritage du général de Gaulle.",
+   points_forts:["Expérience de l'État : ancien Premier ministre, ministre des Affaires étrangères qui a porté à l'ONU, en 2003, le « non » de la France à la guerre en Irak","Se place en dehors des trois grands blocs"],
+   critiques:["Faible dans les sondages (autour de 2 à 3 %) et sans grand parti derrière lui","Populaire à gauche mais sans électorat clair, selon la presse"],
+   label_note:"Dominique de Villepin se dit partisan d'un « gaullisme de gauche » ; la presse le présente comme un homme de droite populaire à gauche.",
+   status_note:"Candidat déclaré le 20 novembre 2026. Il refuse la primaire de la droite et du centre. Son équipe revendique plus de 300 promesses de parrainage sur les 500 nécessaires.",
+   status_src:["vil_decl","vil_300"],
+   candidates:[
+     {id:"villepin", name:"Dominique de Villepin", party:"La France humaniste", status:"Candidat déclaré (20 novembre 2026)", src:["vil_decl","vil_ps"], site:"https://lafrancehumaniste.fr/",
+      positions:{
+        retraites:[["Reprendre la retraite à points (chacun choisit son âge de départ, avec une exigence d'équilibre) et revenir sur le report à 64 ans ; réforme préparée par experts, partenaires sociaux et convention citoyenne, puis référendum vers avril 2028",["vil_258"]]],
+        finances:[["« Big bang » fiscal : suppression de toutes les niches fiscales et sociales et de neuf grands impôts, refonte globale de la CSG",["vil_fisc","vil_258"]],["Ramener le déficit public sous 3 % du PIB d'ici 2031",["vil_258"]]],
+        institutions:[["Des référendums « réguliers », préparés pendant un an",["vil_258"]],["Droit de vote à 16 ans",["vil_jeunes"]]],
+        ecologie:[["Objectif de neutralité carbone",["vil_jeunes"]]],
+      }},
+   ]},
   {id:"droite", name:"Droite", short:"Droite",
    simple:"Plus d'ordre et d'autorité, moins de dépenses et d'impôts, et une immigration fortement réduite.",
    concret:["De très grosses économies dans l'État (jusqu'à 200 à 300 milliards € selon David Lisnard)", "Retraite à 65 ans avec une part d'épargne (David Lisnard)", 'Justice plus sévère et 40 000 places de prison en plus (Bruno Retailleau)', "Référendums, et loi française au-dessus du droit européen sur l'immigration"],
@@ -354,6 +386,21 @@ RETRAITE_AGES: [
   {id:"zemmour", from:64, to:65, note:"64 ans puis 65 ans à partir de 2032, passage progressif à la capitalisation", src:["zem_ret"]},
 ],
 
+/* L'info politique de la semaine : un fait marquant, expliqué, et quelques autres repères. Mise à jour chaque lundi. */
+WEEK: {
+  date:"10 décembre 2026",
+  titre:"Budget de la Sécurité sociale : le gouvernement passe en force, la censure votée vendredi ?",
+  quoi:"Mardi 8 décembre, le Premier ministre Sébastien Lecornu a utilisé le 49.3 pour faire adopter sans vote une partie du budget de la Sécurité sociale. En réponse, la gauche a déposé deux motions de censure : l'une signée par les députés insoumis, écologistes et communistes, l'autre par les socialistes. Elles doivent être examinées vendredi 11 décembre.",
+  pourquoi:"Si une motion obtient la majorité absolue, le gouvernement tombe, à quatre mois de la présidentielle. La gauche seule n'a pas assez de voix : tout dépend donc du Rassemblement national, qui pose ses conditions sans avoir encore tranché.",
+  src:["wk_493","wk_censure","wk_rn"],
+  aussi:[
+    ["Raphaël Glucksmann a tenu son premier grand meeting à Paris (6 décembre) et dit vouloir éviter un « second tour suicidaire » entre Marine Le Pen et Jean-Luc Mélenchon ; LFI a vivement répliqué.",["wk_gluck"]],
+    ["Marine Le Pen a annoncé sur LCI (5 décembre) qu'elle ne se représenterait pas si elle perdait en 2027.",["wk_lepen"]],
+    ["Les adhérents écologistes votent jusqu'au 13 décembre sur un soutien à Jean-Luc Mélenchon.",["eco_accord"]],
+    ["Édouard Philippe, en baisse dans les sondages, refuse de changer de style : « Je ne vais pas forcer ma nature, je suis qui je suis » (RTL, 8 décembre).",["wk_phil"]],
+  ],
+},
+
 /* État de la course : repères factuels datés. */
 RACE: {
   date:"10 décembre 2026",
@@ -361,6 +408,7 @@ RACE: {
     ["Marine Le Pen (RN) est en tête des intentions de vote au 1er tour dans tous les sondages récents (autour de 30 à 32 %), devant Jean-Luc Mélenchon (≈ 18-19 %). Derrière, David Lisnard, Raphaël Glucksmann et Édouard Philippe se disputent la 3e place selon les enquêtes.",["sondages"]],
     ["À gauche : Glucksmann a gagné la primaire sociale-démocrate ; les Écologistes votent du 10 au 13 décembre sur un ralliement à Mélenchon ; le PCF présente Fabien Roussel.",["ps_primaire","eco_accord","pcf_f24"]],
     ["À droite et au centre : une primaire est proposée les 31 janvier et 7 février 2027 par Bruno Retailleau ; Édouard Philippe la refuse.",["ret_primaire"]],
+    ["Ancien Premier ministre, Dominique de Villepin (La France humaniste) s'est déclaré candidat le 20 novembre, en dehors des grands blocs ; il est autour de 2 à 3 % dans les sondages.",["vil_decl","vil_f24"]],
   ],
   caveat:"Un sondage est une photographie à un instant donné, avec une marge d'erreur de plusieurs points, et non une prédiction. Les résultats varient selon la liste de candidats testée.",
 },
