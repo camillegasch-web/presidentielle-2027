@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T14:36:49.831070+00:00",
+ "updated_at": "2026-12-10T14:40:49.442670+00:00",
  "method": "Nombre de titres d'articles collectés citant la personnalité. Mesure d'exposition dans les titres collectés, pas une intention de vote.",
  "people": [
   {
@@ -128,7 +128,7 @@
    "family": "La France insoumise",
    "bord": "gauche-radicale",
    "d7": 76,
-   "d30": 218,
+   "d30": 219,
    "daily30": [
     2,
     6,
@@ -138,7 +138,7 @@
     4,
     3,
     22,
-    13,
+    14,
     14,
     3,
     0,
@@ -215,8 +215,8 @@
     1,
     6,
     2,
-    2,
-    21,
+    3,
+    20,
     2,
     0,
     0
@@ -608,7 +608,7 @@
    "family": "Nouvelle Énergie",
    "bord": "droite",
    "d7": 124,
-   "d30": 263,
+   "d30": 265,
    "daily30": [
     3,
     3,
@@ -631,7 +631,7 @@
     4,
     8,
     6,
-    11,
+    13,
     12,
     14,
     4,
@@ -728,7 +728,7 @@
    "family": "Rassemblement national",
    "bord": "extreme-droite",
    "d7": 106,
-   "d30": 216,
+   "d30": 217,
    "daily30": [
     1,
     3,
@@ -738,7 +738,7 @@
     5,
     6,
     11,
-    6,
+    7,
     2,
     2,
     4,
@@ -751,8 +751,8 @@
     2,
     4,
     4,
-    6,
     7,
+    6,
     10,
     7,
     15,

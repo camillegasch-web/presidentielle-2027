@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-10T14:36:49.831070+00:00",
+ "updated_at": "2026-12-10T14:40:49.442670+00:00",
  "sources_ok": 85,
  "sources_total": 86,
- "new_count": 4,
+ "new_count": 6,
  "source_errors": [
   {
    "source": "Public Sénat",
@@ -4460,6 +4460,24 @@
     "centre"
    ],
    "score": 60
+  },
+  {
+   "title": "Quelles sont les élections à surveiller dans l'Union européenne en 2027 ?",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOQTdBUjB6VWY4Q3htRlo1OVNOQmIxMk9yVkJjdHF4dDAzaWlpRW1iX2gwOXhyVFZjT1Rna3VSTlJGcEVxalJwYVE0TTU1UF9IX29VZU9BaUJOOWgwd29fMVBfNjVwVXNIdEVPNWZxal9qRlpCdzloX0ZqS2RtYlZJVnV5S1RRczVyQkZqUkFfOWUtaTB6encxd3ludGI1NTVHTEFDODhnZGcxdDZjaDFIWlczUXlEWG55UzFZYVZTdnlLNWRPYjlJY0l5NDY",
+   "source": "Touteleurope.eu",
+   "date": "2026-12-09T13:56:56+00:00",
+   "hint": "Sondages",
+   "query": "intentions de vote présidentielle 2027",
+   "channel": "Google Actualités",
+   "sections": [
+    "Programmes",
+    "Partis & alliances",
+    "Sondages"
+   ],
+   "section": "Sondages",
+   "people": [],
+   "bords": [],
+   "score": 68
   },
   {
    "title": "Les Rairies (49430) - Résultats de l'élection présidentielle 2027",
@@ -19933,6 +19951,28 @@
    "score": 48
   },
   {
+   "title": "Un sondage place pour la première fois David Lisnard en position de se qualifier au second tour de l'élection présidentielle, s'il est le candidat unique de la droite et du centre",
+   "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQd2FzQ3N6czRNR1gxc3paWmk2SFRpZHhoRU1BZG1qUDlfNUN4MDVwejYyX2Q5TDl6ZnpGZEVFaWdFaEJKUFNvbnpsUjN3VzRfUXlaNU9EX3ZaaDRPV2pOWTN1LXFJMjNSak9HOE9Ca0ZZWFBQWlRWNXNmS2laeHEwQXctejQxNVpHMGYzelFrd3VkeTJxNU9uRGdtOHFMOTQzMlBoelJSQVE2b2tOd0NnT1hzZFQycWE0T1hSVHlwbmZUUHY5VERqSE9tNzk5UzhTRmdPMGIyR3Z6cjZTbTEtU1ZSVlplOEpMalY5YkhjVFEyVlhCejhYWXpXdnhBa1F4NU5ZMi1ZcDZPUk5JZHotREhsNA",
+   "source": "franceinfo",
+   "date": "2026-12-02T08:59:13+00:00",
+   "hint": "Sondages",
+   "query": "intentions de vote présidentielle 2027",
+   "channel": "Google Actualités",
+   "sections": [
+    "Sondages",
+    "Candidatures",
+    "Partis & alliances"
+   ],
+   "section": "Sondages",
+   "people": [
+    "lisnard"
+   ],
+   "bords": [
+    "droite"
+   ],
+   "score": 68
+  },
+  {
    "title": "Présidentielle 2027 : CNEWS a suivi Jordan Bardella en visite dans une prison en Martinique",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOXpIN0dlQkNrVWhiYktLZHprb3NSMXFxZWxWZ2d0ai1jZjhiRmVXWk1GYVdSRUNsUVpMaUg4c1ZUclYtNXR5UTNuZnJ2S3RMTzB4d1ktakdQR2V0WHVISzhqemNWSVBKNVVpd185blJGWWhHbFhKaDBMRlhob2M3NktYLWd6b3dSVGpHZ1prVUd0UWFyZHVFR1g1ZmNaSkFkaWRObUk1cmdlb3VDLUJwMjJRNnNFdw",
    "source": "CNews",
@@ -20043,6 +20083,26 @@
     "droite"
    ],
    "score": 68
+  },
+  {
+   "title": "Présidentielle 2027 : quand la percée de Lisnard fait chuter les taux sur la dette française",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNT29UcElpY1B6a1luYWN4aU1kN1UyOVpNRWJxN1cydFdTVjY1dmdPaklJUlZhQlJibF9PQXdWTEZ2VjUzRXA0ZDlWUVQteFBBZm1RZWJ4ZEljMjBDQ29SQnFxbkNBXzNUa25VdVhmTTNpSXQyWEdFb0pSVWREa283RTVZSFAzQUFjakQwMnVvaXp5WG82cERXd0ZobnJWSU8tZEVvMHg3YUlxQk5G",
+   "source": "Les Echos",
+   "date": "2026-12-02T08:00:00+00:00",
+   "hint": "Personnalités",
+   "query": "\"David Lisnard\" présidentielle",
+   "channel": "Google Actualités",
+   "sections": [
+    "Programmes"
+   ],
+   "section": "Programmes",
+   "people": [
+    "lisnard"
+   ],
+   "bords": [
+    "droite"
+   ],
+   "score": 48
   },
   {
    "title": "Grand oral de l’eau : une loi de programmation pluriannuelle pour l’eau gagne des adeptes chez les candidats",
@@ -29593,6 +29653,24 @@
    "score": 42
   },
   {
+   "title": "On vous explique les débats autour de la retraite par capitalisation, que plusieurs candidats à la présidentielle proposent d'introduire pour financer les pensions",
+   "url": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxNZzdST3lYdmU0MmVfZzl2N1pfU1lVLWZUeWtmR09oV1ZsYk5aS2o3WDMwRFVCLU1STkI0M0FKY3ZQVVVNTU9YLWptVDZnWUdwOThTblFxWDlScC1qNWlPUjBDRXRtY1p2QjV4S3p0bFJYNll2dWFwakxQdU5NZUJnTms5ZmRCcmx0cU5HUEluUHo5dEsteGMtVGN0TGV2UGEyam9PMkN2OGNYYWxGSGRmRDlmbTZGaVFuV3NYS1FYVzk5bDFrQ1duU1lKWDdBX0JGazRBR0czWXZEaGxpN2ZZTy1ON01FTzEwTjRUbTVNSVBRZ0ZJc0pZeG01UWdsRG16NDBQYl9kOTR5S3gyUW5CUUlLMjlOc3BCV2dBenR4YzBpRlFTX2NfRTc5dzJtOU9oSU9TMU9NVXJ4bWNSRXJvbDMzTWxtWXZ4NG5hN3NWcGlBbDFRVTNrRk9BQzhvQQ",
+   "source": "franceinfo",
+   "date": "2026-11-23T08:00:00+00:00",
+   "hint": "Programmes",
+   "query": "présidentielle 2027 retraites",
+   "channel": "Google Actualités",
+   "sections": [
+    "Candidatures",
+    "Programmes",
+    "Analyses & débats"
+   ],
+   "section": "Programmes",
+   "people": [],
+   "bords": [],
+   "score": 60
+  },
+  {
    "title": "Présidentielle 2027 : Balle au Centre",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZFdKMzFFbVF0M1FReVFDY2U0bDNSS08xX1N1aGYzWnBxZ3dTdDVBTTVIb2tQM1doMjRVQXNGZ1pfNjNzSGVCUlI5RzZKWmtBNFVCN2xtbFRHZU5WMHdVVnZwT0ZQMlI2UXVfYTgxcTNJYWtvRkw2aVZPYU1paDh3RFV3N245ZDhvT2tQcTFMNFFTazYxR2p5ajFTRmpvQQ",
    "source": "Le Club de Mediapart",
@@ -33309,6 +33387,29 @@
    "score": 32
   },
   {
+   "title": "Sondage présidentielle 2027 : jeunes, ouvriers, retraités… le profil très contrasté des électeurs de Marine Le Pen et Jean-Luc Mélenchon dévoilé",
+   "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxNSUUydG1aM2hsaXRHVVpiTFRBRHkyaTN3UUIzWk9Pb1FpN3dRWWZXMm5zdkVYb1BtS0xaTUF6bzFQQXdLV2lZLWxTbFl6ZldYU3hQeFZmU2tLVWhJTld3d3FJdVBmT0V0Ymw2VWVSZGU0d2xYWW5MbWJVbUkwYjFkaDVDY1ZzbU45MTBnTlRuMEQ2SmVhVXkyeUJZRlFBNFFvMmFKbWwzNVlzSnJsWWVoM1dRNllSVTJPYVczbWE2UC0wYjNfaU84SEg1THN0TUNBTW9ZRGh1MjB2b1J4WDVCUmZjOUYzQXlubEVpWU16ekd1RFJlMWd2VWxoMDhuRjZiSWRMRlozTnJvbFp6VXJCNURYdXAyU0ZSWGVfR2JxYjR5b3JOWERWVUY4RVNiTGJyWWVnakxfREx3QUFWY2JLSXlSS2lseEJUMTAyamRfY25QUQ",
+   "source": "Le Parisien",
+   "date": "2026-11-19T08:00:00+00:00",
+   "hint": "Programmes",
+   "query": "présidentielle 2027 retraites",
+   "channel": "Google Actualités",
+   "sections": [
+    "Sondages",
+    "Programmes"
+   ],
+   "section": "Programmes",
+   "people": [
+    "melenchon",
+    "le-pen"
+   ],
+   "bords": [
+    "gauche-radicale",
+    "extreme-droite"
+   ],
+   "score": 58
+  },
+  {
    "title": "[Présidentielle 2027] L’ancien député Renaissance Jean-Marc Zulesi désigné porte-parole « transports » de la campagne d’Édouard Philippe",
    "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQOEVxM0JaanpxcXYyT0hOR0R0Z3loblp5ZVZsQVZWU0s3ektYb3JMTFd2dUw4ZEZsdXdhZEhVeHhnVUdxck1LUmI5VXltbjV0SHdVQnJnRGNsYmtrMjFrQ25fWUpHd21vSjhaVjg4OGY5WUU1UEtwcUEtdDlRS255ZUVCaEtYVDRZT2U5R1JGd21rSWsxcGx0QS1GQ2xCV0hGWEg1eGx2bk5JdEZqVmw3VXVMTmw5ZDlfYXBhRXZzMWRyR3NGTTlYM0lidnBHS180TnExVWxaNTRNU3d2SzVHS0pWRjFwY0E5NGcweEpkU2xVeF9WTWlz",
    "source": "Contexte",
@@ -34878,6 +34979,22 @@
     "gauche-radicale"
    ],
    "score": 32
+  },
+  {
+   "title": "Le projet de budget pour la Sécurité sociale 2027 passe l'épreuve du Sénat… quelque peu modifié",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNVDdaTVR2cUV4bmZaZUlkNEJYLXoxbzZOVE5QWXItZ25TWEpPNHgtbm1tZTB6dWdmcy1QTGxJRk5zODdZMHk0Ynp3RThpVXc1bUhTdThWYko1SEFNN1JBTVFRcDhJdDVsUUlkeE9wTEZid08ybGJiRWJNUWJkY3l0V3NrQUVjSTZFeW8zd1A1aEVzbkhRMVUwNXd3Tk15R3lQbFRGcjFUbzdoU29vdTQtczI5cnF3WXRSRE9OMnpwaUtSdG1iWXlEQ2xWeW1XY044a3MtOWwyVQ",
+   "source": "TF1 Info",
+   "date": "2026-11-18T08:00:00+00:00",
+   "hint": "Programmes",
+   "query": "présidentielle 2027 sécurité",
+   "channel": "Google Actualités",
+   "sections": [
+    "Programmes"
+   ],
+   "section": "Programmes",
+   "people": [],
+   "bords": [],
+   "score": 38
   },
   {
    "title": "Présidentielle 2027 : une prise de parole \"exceptionnelle\" bientôt prévue... Dominique de Villepin, bientôt candidat déclaré à l'élection",
