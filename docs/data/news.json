@@ -1,9 +1,25 @@
 {
- "updated_at": "2026-12-10T14:40:49.442670+00:00",
- "sources_ok": 85,
+ "updated_at": "2026-12-10T14:46:30.895572+00:00",
+ "sources_ok": 81,
  "sources_total": 86,
  "new_count": 6,
  "source_errors": [
+  {
+   "source": "sondage présidentielle 2027",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "source": "présidentielle 2027 retraites",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "source": "L'Opinion",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "source": "Libération CheckNews",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
   {
    "source": "Public Sénat",
    "error": "HTTP Error 404: Not Found"
@@ -131,6 +147,42 @@
  ],
  "method": "Classement automatique sur le titre, la source et la date ; aucune lecture du texte intégral.",
  "articles": [
+  {
+   "title": "Vladimir Poutine n’a pas de favori pour la prochaine présidentielle en France, mais…",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNV1JneWFuaGNfMW5TSTBGMy1sOXhMWGdmNjJjeUZWMlNvQWRSejdObnRXZ3R3bzlacnJPQVRaNEpSeFh6NHppbnRROFJwajdnTFVuWVJEd2htbzhybzZnc2paQnZBd2lKYzJIcmVKdE9LN0dFc1JqaXo0RE5Kc1d4YV9xTDF4UjIxSG9WS0FHb0RnSVNtVWlFVnIweXM4Z2I2QmlEZTFyZ1ozX0drV3VxYXZURi1NcVR3VW1MbU9hWC1XVTZEWGRjOG5uQ1JxeVd0ektINUdB",
+   "source": "Le HuffPost",
+   "date": "2026-12-10T14:40:04+00:00",
+   "hint": "Fact-checking",
+   "query": "présidentielle 2027 désinformation",
+   "channel": "Google Actualités",
+   "sections": [
+    "Fact-checking"
+   ],
+   "section": "Fact-checking",
+   "people": [],
+   "bords": [],
+   "score": 54
+  },
+  {
+   "title": "\"Je suis candidat… à la dictée\" : à Dijon, François Hollande laisse encore planer des doutes sur sa candidature à la présidentielle",
+   "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPNER5SUJ2MkJ2LTYyU0xVRlhMVGsxM1pId2IzaEdNMWtHcmVKSDFBVU9kRGhXUFBoU25CX1NXQmFvakFJa2RTYjU4dWFjMkV5N1VxTTVDUFRKc0FhdHR1cUJaNF9sQThuZEZkM2p6UUJTWElxRllFd2VaT051NWlUaFZFZTB1ZHV6MmNvWks4ZlhxcDZWOHJrbENwZGlYcUF3bmtQSWVkU3ktZmlENGUtY2tsOFJhVWF1VE1Ddzl3Nk51T1pXeVRiQzlzUDlrOWFkOUZvRFQ2dHp2WEwtTjFMNWw5TVF4TmZWN1ZOa0MzX3NQY1U5OHlyNjlsVmhVTkt4NnkyWTJ3akNBTzF6bS1EbzRuRXVDbnB0REE0dk1yeHA1ZkJ2ZUJCcXo3QTU",
+   "source": "France 3 Régions",
+   "date": "2026-12-10T14:15:47+00:00",
+   "hint": "Personnalités",
+   "query": "\"François Hollande\" présidentielle",
+   "channel": "Google Actualités",
+   "sections": [
+    "Candidatures"
+   ],
+   "section": "Candidatures",
+   "people": [
+    "hollande"
+   ],
+   "bords": [
+    "sociale-democratie"
+   ],
+   "score": 66
+  },
   {
    "title": "Présidentielle 2027 : après les révélations de Mediapart sur Mélenchon, Tondelier assure que les Écologistes seront « vigilants » sur l’antisémitisme",
    "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxPbTVxRVRrVkU5eENrVEMwNDVwUDkxb1hwS1hGcXJqQmU0R1BLbHYtSWM3dUFlMjlNVy1SRjZaQnVKVVJvR01kbFpTNlVoaHRsVVlfVU9hTzhLbFZta0NKU0RvU3RRbFpDallNMFhBd3hadVVqMXZGQlI0Y3FMRko1eDZUaEpGZHV6OXpNb1IwQkVvY2NMYlpXZk9qc2xWSU9HTER3T1JFOWFuYlU2T0dkTGJySXdiS1FSeDRlX0dORlI0M01jb1RQelNQWFkxY0VnVU9rbk1BYXhBN3daSl9lNjF6U1ctUDg5SmlobEZDbHBtbTRQUERodEJHQ2N4b0pRNnhnWDJEUk1UcnFFLXRKb2lrQjNDRU1BYmtsWkJBaVlua3pyLXZuNGptbFdzUFU3U1k4eHRuSTdaN0REVGFkTXREYjR1NnhMZkJSQlI1NmtJc2RO",
@@ -7649,7 +7701,7 @@
    "section": "Candidatures",
    "people": [],
    "bords": [],
-   "score": 54
+   "score": 48
   },
   {
    "title": "Présidentielle 2027: «David Lisnard est le meilleur rempart contre Marine Le Pen», assure Ian Boucard député LR",
@@ -11448,6 +11500,26 @@
     "sociale-democratie",
     "gauche-radicale",
     "extreme-droite"
+   ],
+   "score": 42
+  },
+  {
+   "title": "Présidentielle 2027 : David Lisnard, désormais troisième homme du scrutin, essuie les piques de ses rivaux",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTURBcXNqV19MU0cwNHhWbVQ2N0ZrdGo4NHNsbmdoclk3YVRzTUpobHBUdnhieTlXdFZlbDR4dXlscER6Q0Z5MnRQZGtkTGp6TFgxc1BtU2pHc0RLM2FrMUgxVndTemlOdENvblFjQVd5S2VSTWVzTEFaallWYnFpWHpodlIzYkxRWWk4c09GbkJ3Z2NMUVdaMXVZck8wczV4UmhuektIMUNpcU1oQldVMnliWWktbHRYenM2OQ",
+   "source": "CNews",
+   "date": "2026-12-07T06:26:44+00:00",
+   "hint": "Personnalités",
+   "query": "\"David Lisnard\" présidentielle",
+   "channel": "Google Actualités",
+   "sections": [
+    "Analyses & débats"
+   ],
+   "section": "Analyses & débats",
+   "people": [
+    "lisnard"
+   ],
+   "bords": [
+    "droite"
    ],
    "score": 42
   },
@@ -15270,6 +15342,28 @@
    "score": 30
   },
   {
+   "title": "Présidentielle 2027 : \"Je n'ai pas particulièrement peur de David Lisnard\", déclare Marine Le Pen",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPRV9EU1ljam1WVl9fUkdXeUxXYm9oWGFMYm5TRHphc0RWMXozWWJ4SVltUmhlLU1uYlA2a1F6dzhZNjJoY3JvQnFpaGJsazVSSnFYTjlpQjZLdFhiZGNKT3N1QWhvdWQ5OE01VjBkWnR0MnZUSUdjeDhhaVRwUV8tbzk0Ym9xUV9kSjVESURrTF9kdFo2U0FiRVNvS1NEXzViS3FxdThyeVV5UGtXWHF4cVlsV1dxQTQxZHAyaG45TEJlM1NtNWZkYktfdExnLWs4UEFvaXFobW1ubXdpVEE1S3poQlVWNnYxOEJjUw",
+   "source": "franceinfo",
+   "date": "2026-12-05T06:28:43+00:00",
+   "hint": "Candidatures",
+   "query": "présidentielle 2027 candidat déclaré",
+   "channel": "Google Actualités",
+   "sections": [
+    "Analyses & débats"
+   ],
+   "section": "Analyses & débats",
+   "people": [
+    "lisnard",
+    "le-pen"
+   ],
+   "bords": [
+    "droite",
+    "extreme-droite"
+   ],
+   "score": 42
+  },
+  {
    "title": "L'ÉDITO POLITIQUE - Présidentielle: Jean-Luc Mélenchon cible le centre pour passer au second tour",
    "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNdEdidFpna29wWlhkRHVSellkejVYZTBTTGs0WC1tSnlRQ2ttZXUwSDRVWmpsV0h5bUNDSnZzVHJpTXgzX3RjSGdiYWhjRF9zSnJEVXBwSF9fMTQyRU54WDN4OGJnRlB4bjNNNC1Lb3Q0czJyT3d4dzRZWlI4bFBIQnRqeThvSHVGdEQ1OW1zS0N2QzduWU5ET2JpVWRoTzhXbDNxbHNOQTFMY0lRVDhQbzVtemF1LVJ3akhFQ0ljaEQ2WEJDa3RQM3RraThOZjU3MmI2a2VRdGhjc1dwdlFoX2hLRWkybHA0UmJ3dEVyRVBMNVNlVEpNTFg0d3gySW5seEdkSHRkZkpZUQ",
    "source": "BFM",
@@ -16809,6 +16903,24 @@
    "score": 48
   },
   {
+   "title": "Présidentielle 2027 : Dominique de Villepin de passage en Isère ce vendredi, auprès des étudiants",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQQXNYTXlMR3pqd3pkelpnZUFIcWc3cUFEa05GMV9NV1l1N2R1d3V0SFl1OTZBT1E4NFN5MWRrNzNZLTdyWC04Q2ZTWWpYalVLa3UyeTlEMXdWc25yemdxem5pbmd2N3hWRGhaRXUtZ3I1elRGWjRZejduTUw1Y2pNZTA5MXBEbExEZzFhczhCSTFxeDExX25ZbGVfU3NGNm9QSGFtX1lBRHd6ZGtuaEMxTnNWUU1oSDVpV3ptT1NRdGRld1pGa3VqWUFsN0Fwa3g2Z0s5azhBMDh1bkJfT04zaFFGMFhnWW1KMlY5QXNRUDBzaERN",
+   "source": "ici.fr",
+   "date": "2026-12-04T06:45:00+00:00",
+   "hint": "Personnalités",
+   "query": "\"Dominique de Villepin\" présidentielle",
+   "channel": "Google Actualités",
+   "sections": [
+    "Analyses & débats"
+   ],
+   "section": "Analyses & débats",
+   "people": [
+    "villepin"
+   ],
+   "bords": [],
+   "score": 42
+  },
+  {
    "title": "À suivre Loïc de la Mornais : Fabien Roussel, candidat PCF à la présidentielle, promet d'être \"sur la ligne de départ\" en avril 2027",
    "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOcXRQT1BiWW44ck9Da2pFRmpCbktobUwwbkhuTU9mUTlBSjVoZUpOaEgtcWpCODcxWkdJTjdobFI4QW1OOEtqSkVtNm5SdXRhTUZGNjU0eUEzU2pPcWU0ZHQ5YzJ5MkNJU1dnNlBlRnl0ekNaMWZnOWlYVHp5dm1FU0RpdHhEdEgwLVhYUzNlcjdLUkZSc2Noc2toMHVnU2hVbG5aTjVYZ3BGU1QzeEJXQXdNRm01azA1YUlWYzlfY0pGVnh1dHpyeHNGQVpWblRiWXQ4eDBQbzhuak5UamtyZHRIVWdiekI3X1I0Q2ZNQ3J1emNaMktYZ1I1RHNwUjVRQmY0dldPd0dHMldBc0lFN0F2S1ltMlIxUFE",
    "source": "franceinfo",
@@ -17905,7 +18017,8 @@
    "query": "intentions de vote présidentielle 2027",
    "channel": "Google Actualités",
    "sections": [
-    "Sondages"
+    "Sondages",
+    "Analyses & débats"
    ],
    "section": "Sondages",
    "people": [
@@ -20821,6 +20934,27 @@
    ],
    "bords": [
     "gauche-radicale"
+   ],
+   "score": 36
+  },
+  {
+   "title": "Présidentielle 2027 : les destins croisés de Théo Am’Saadi, soutien de Bruno Retailleau, et d’Alexandre Neigel, engagé derrière David Lisnard",
+   "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxPYjYwdmdSb2VzUUNYYkJBeUVsMFA0NlhhcHlmN18tUmtxLWFQajg0RUhsanZnbHFHbGxaRnd6VUM5VGVmcFdmSmZ4a3V1TWdqaU93M1pCbG0zemNYeUlXdjg1eVhhcU5PRmJFdXo2SzBISmVKaV9vQWZMbldjamxybXZpMEZRQmY3Vld2WE5QX1FCWllRVXB3UW04ZHVQWk9JTE41dnVTZl9KR19XaGQ2R19fQS03anFvMjBBUW5Fa0lhTzIxdEdncWVrcGoxaXhpWl9zeFdfWURTNzFXdlh5clptc21TcmdidEdYZGxwakNuSmlvNGFXVDE2dkJmM1JEWVQ2U1EwTlpDZkhqVGRoTW0zQ1RsTWJIVTJpRktwNDJ5Qkx1bi1FLU1wWFNucTBHTlVmX3F4RnZWblVkNEpReThrVmp0NndMWi04Qg",
+   "source": "Le Monde.fr",
+   "date": "2026-12-01T13:01:24+00:00",
+   "hint": "Personnalités",
+   "query": "\"Bruno Retailleau\" présidentielle",
+   "channel": "Google Actualités",
+   "sections": [
+    "Analyses & débats"
+   ],
+   "section": "Analyses & débats",
+   "people": [
+    "retailleau",
+    "lisnard"
+   ],
+   "bords": [
+    "droite"
    ],
    "score": 36
   },

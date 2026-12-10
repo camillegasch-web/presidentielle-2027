@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T14:40:49.442670+00:00",
+ "updated_at": "2026-12-10T14:46:30.895572+00:00",
  "method": "Nombre de titres d'articles collectés citant la personnalité. Mesure d'exposition dans les titres collectés, pas une intention de vote.",
  "people": [
   {
@@ -154,8 +154,8 @@
     11,
     4,
     9,
-    9,
-    20,
+    10,
+    19,
     9,
     10,
     3,
@@ -215,8 +215,8 @@
     1,
     6,
     2,
-    3,
-    20,
+    4,
+    19,
     2,
     0,
     0
@@ -367,8 +367,8 @@
    "name": "François Hollande",
    "family": "Parti socialiste",
    "bord": "sociale-democratie",
-   "d7": 15,
-   "d30": 49,
+   "d7": 16,
+   "d30": 50,
    "daily30": [
     0,
     0,
@@ -399,9 +399,15 @@
     2,
     0,
     3,
-    1
+    2
    ],
    "latest": [
+    {
+     "title": "\"Je suis candidat… à la dictée\" : à Dijon, François Hollande laisse encore planer des doutes sur sa candidature à la présidentielle",
+     "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPNER5SUJ2MkJ2LTYyU0xVRlhMVGsxM1pId2IzaEdNMWtHcmVKSDFBVU9kRGhXUFBoU25CX1NXQmFvakFJa2RTYjU4dWFjMkV5N1VxTTVDUFRKc0FhdHR1cUJaNF9sQThuZEZkM2p6UUJTWElxRllFd2VaT051NWlUaFZFZTB1ZHV6MmNvWks4ZlhxcDZWOHJrbENwZGlYcUF3bmtQSWVkU3ktZmlENGUtY2tsOFJhVWF1VE1Ddzl3Nk51T1pXeVRiQzlzUDlrOWFkOUZvRFQ2dHp2WEwtTjFMNWw5TVF4TmZWN1ZOa0MzX3NQY1U5OHlyNjlsVmhVTkt4NnkyWTJ3akNBTzF6bS1EbzRuRXVDbnB0REE0dk1yeHA1ZkJ2ZUJCcXo3QTU",
+     "source": "France 3 Régions",
+     "date": "2026-12-10T14:15:47+00:00"
+    },
     {
      "title": "Présidentielle 2027 : « Il n’y a pas de désir de François Hollande » selon Jean-Yves Dormagen",
      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPLXF6SFNFMWF0a2pPa3dkX0RFdDAwU3p5c0syd3dRVngtUzk1YWJ0YW9scnhYV2JDNHhaNVA4NUoxUDNMV1BkaDVmdHFDeW85UUJyNk1xMjYyUTQxUno2a0tyQ1ZmaEh1Sm9qc0dPZ1d6UW1fQ21CeUE4MUU0aE1BejNJNHc4bWRUZXkyRVMzOVpudkR2OHhQdkJWNUZtN3pIb1QzYTNjdXNnN0ZDVUh3NlJkbUtFY1ZhdFI2QUh2cEVDVWhSTWtRbUdqc19sY09ERWpYTG92bGUwNnJ1eGc",
@@ -413,12 +419,6 @@
      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPLTFYZ2VhZ1UyR05mR0lmWGxVUXItSnhxR2VSNVhSTWZoazcyWlAwdkxMTng2d1k3V2dpYkVjbi1uSG5ndWc1RWZjWGN1NUdtejRtTlVDMTNqd09Gc3V5Y1JRWjBUVUhSUFRXQnJkNWVzWUdGMUo2YjJGcm9tV3RfTEEtV1pmay1OcVg0WHMxbWpFRDRsRXQweGlWRnQyZGxreXhnbjNIelgwTTNJNHhaaFVna3VERTZlUWk5cm9TdlBLclVOellWOHEwTzJJSjZjWWRhZTVwRG13aUE0R29Hd0JB",
      "source": "Le Point",
      "date": "2026-12-09T14:30:00+00:00"
-    },
-    {
-     "title": "Présidentielle 2027 : François Hollande jugé plus présidentiable que Raphaël Glucksmann, mais aucun des deux ne s'impose",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPYmRoczRnaVFpYkQ3d21kekdPazFrSGxoOVBrMTNra2V4WTVnZTFUQnJKZVhzb2NuYS0wWVpDRlpyOHAtdzZPbks1OHdoNUNVLU5pc1l2M2tXZlhUQ0VNTXRmMnJlRnlWQUo3ZGFKV01TT29mb1dTSnY0cFZQWEZMZkRubmM3UjNQLUU1b0Z3aVlFSXRiMGQ0cElZVlFNQThSdGtxejJnM25ySUFLQWdvdWhEdWdjUTJyNlNCVWliaW5VSndRVnFGbm5TVmdoOWlkaG04aWl3",
-     "source": "Cluster17",
-     "date": "2026-12-08T17:31:45+00:00"
     }
    ]
   },
@@ -451,8 +451,8 @@
     2,
     2,
     2,
-    8,
-    8,
+    9,
+    7,
     1,
     4,
     7,
@@ -548,7 +548,7 @@
    "family": "Les Républicains",
    "bord": "droite",
    "d7": 49,
-   "d30": 97,
+   "d30": 98,
    "daily30": [
     3,
     7,
@@ -570,7 +570,7 @@
     0,
     1,
     5,
-    0,
+    1,
     3,
     5,
     5,
@@ -607,8 +607,8 @@
    "name": "David Lisnard",
    "family": "Nouvelle Énergie",
    "bord": "droite",
-   "d7": 124,
-   "d30": 265,
+   "d7": 126,
+   "d30": 268,
    "daily30": [
     3,
     3,
@@ -630,13 +630,13 @@
     2,
     4,
     8,
-    6,
+    7,
     13,
     12,
     14,
-    4,
+    5,
     17,
-    18,
+    19,
     30,
     22,
     19
@@ -667,8 +667,8 @@
    "name": "Dominique de Villepin",
    "family": "Divers",
    "bord": "divers",
-   "d7": 4,
-   "d30": 52,
+   "d7": 5,
+   "d30": 53,
    "daily30": [
     0,
     1,
@@ -693,7 +693,7 @@
     0,
     3,
     2,
-    0,
+    1,
     0,
     0,
     0,
@@ -727,8 +727,8 @@
    "name": "Marine Le Pen",
    "family": "Rassemblement national",
    "bord": "extreme-droite",
-   "d7": 106,
-   "d30": 217,
+   "d7": 107,
+   "d30": 218,
    "daily30": [
     1,
     3,
@@ -754,7 +754,7 @@
     7,
     6,
     10,
-    7,
+    8,
     15,
     15,
     30,
