@@ -1,91 +1,19 @@
 {
- "updated_at": "2026-12-10T12:01:09.655495+00:00",
- "sources_ok": 58,
+ "updated_at": "2026-12-10T12:11:25.977377+00:00",
+ "sources_ok": 84,
  "sources_total": 86,
- "new_count": 2,
+ "new_count": 7,
  "source_errors": [
-  {
-   "source": "présidentielle 2027 investiture",
-   "error": "HTTP Error 429: Too Many Requests"
-  },
-  {
-   "source": "présidentielle 2027 pouvoir d'achat",
-   "error": "HTTP Error 429: Too Many Requests"
-  },
-  {
-   "source": "présidentielle 2027 sécurité",
-   "error": "HTTP Error 429: Too Many Requests"
-  },
-  {
-   "source": "présidentielle 2027 dette impôts",
-   "error": "HTTP Error 429: Too Many Requests"
-  },
-  {
-   "source": "présidentielle 2027 union de la gauche",
-   "error": "HTTP Error 429: Too Many Requests"
-  },
-  {
-   "source": "présidentielle 2027 droite Les Républicains",
-   "error": "HTTP Error 429: Too Many Requests"
-  },
   {
    "source": "présidentielle 2027 alliance accord",
    "error": "HTTP Error 429: Too Many Requests"
   },
   {
-   "source": "Conseil constitutionnel présidentielle 2027",
-   "error": "HTTP Error 429: Too Many Requests"
-  },
-  {
-   "source": "présidentielle 2027 calendrier date premier tour",
-   "error": "HTTP Error 429: Too Many Requests"
-  },
-  {
-   "source": "présidentielle 2027 fact-checking",
-   "error": "HTTP Error 429: Too Many Requests"
-  },
-  {
-   "source": "présidentielle 2027 analyse",
-   "error": "HTTP Error 429: Too Many Requests"
-  },
-  {
-   "source": "présidentielle 2027 décryptage",
-   "error": "HTTP Error 429: Too Many Requests"
-  },
-  {
-   "source": "\"Anasse Kazib\" présidentielle",
-   "error": "HTTP Error 429: Too Many Requests"
-  },
-  {
-   "source": "\"Gabriel Attal\" présidentielle",
-   "error": "HTTP Error 429: Too Many Requests"
-  },
-  {
-   "source": "\"Édouard Philippe\" présidentielle",
-   "error": "HTTP Error 429: Too Many Requests"
-  },
-  {
-   "source": "\"Bruno Retailleau\" présidentielle",
-   "error": "HTTP Error 429: Too Many Requests"
-  },
-  {
-   "source": "\"François Asselineau\" présidentielle",
-   "error": "HTTP Error 429: Too Many Requests"
-  },
-  {
-   "source": "Le Monde",
-   "error": "HTTP Error 429: Too Many Requests"
-  },
-  {
-   "source": "Le Figaro",
-   "error": "HTTP Error 429: Too Many Requests"
-  },
-  {
-   "source": "Libération",
-   "error": "HTTP Error 429: Too Many Requests"
+   "source": "Public Sénat",
+   "error": "HTTP Error 404: Not Found"
   }
  ],
- "source_count": 220,
+ "source_count": 221,
  "sections": [
   "Candidatures",
   "Sondages",
@@ -385,6 +313,22 @@
    "score": 42
   },
   {
+   "title": "La Tour-du-Pin (38110) - Résultats de l'élection présidentielle 2027",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObDZ3eTBIQjRhWnBueUF4ZE01ZndZcDh6bmNiUXdPRVlmb1Z2OVRhWGJUZVhzdzdraElhWS1qRi0yb3pvNDdUUGhUaDgyRXh1d3kzV0E5QWNFbE1IY1FYeGNyTGVhMXQ2cWFtclpxOGx0cm8tazNzSmpTUU5jVEJFNVNxYzZHaXRiNkx6UzVsTVFNSmJpRmZobnplRGxoNHdHZk1uV1BzNWE4enFKaGt1cThn",
+   "source": "Le Figaro",
+   "date": "2026-12-10T11:17:16+00:00",
+   "hint": "Analyses & débats",
+   "query": "site:lefigaro.fr présidentielle 2027",
+   "channel": "Google Actualités",
+   "sections": [
+    "Analyses & débats"
+   ],
+   "section": "Analyses & débats",
+   "people": [],
+   "bords": [],
+   "score": 42
+  },
+  {
    "title": "Présidentielle 2027 : « il pourrait être mon Premier ministre », Bruno Retailleau pas contre un « tandem » avec David Lisnard",
    "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxQeVd0ZER1MDkzZEVtRVVwZGtVazhJcjdoem94Tmx5MVlqSGdNRzV1ZFdnRlFsTzUyemRBdzNBLWxLOWlNLWJsNjdpaFZlWjJ2TWV0T3Q3QWpXRWFBV2ktVVVaRkM2dXN6WDRQcm5aeGpXWXBIbi1uNmRDVFpISGtQcnFNaGZwZnJ4YkdEVnc5ck9jNWpqc1JLNE1lSkJhdEZzRlRTUXZFaUtsX2U1MlVEQWdzUE9KbzBoVl9XZWxub0NTdExzbXJkYjJJZzY0NDhGNVpvQ1dqczRlRUotR1p0cWd0QW1VN2E4UjVEVThTUk9IZ1VXck5uQXF1QktGUTNzb3JSZFNMd0FKWW5JUDIzemNTbmY5ejBDaFc2VzFWX3pmZ18yeWdya19vcHpGQXd4",
    "source": "Le Parisien",
@@ -502,6 +446,32 @@
     "extreme-droite"
    ],
    "score": 48
+  },
+  {
+   "title": "Stature présidentielle: Marine Le Pen en léger recul, Édouard Philippe devancé par David Lisnard, Jean-Luc Mélenchon en progression, selon un baromètre",
+   "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxNMWNJdkl5VG5pUllTNTdic2ZGRkdNM3Rab3AxbHExN2c3YnFCN0VNUUVyUEEzbnE0MUVrbFc1MTc2M19IWnJfb1Q3WHdFd2lKUUkzS2xnMEQ4dF9qNUxLTWRpeHY5UFBOdFFUUnV1UVRzTXEtTDRNaXhTbmpBZmZyLVVoT3U2aVhncVJrZFVNWTBPQXdobVVFMXpmcjNoWDNrNWFyempjalBETG5reWM2Zy1KakJQMHR2cXVDSjhhSDk4MVpOb1I3RVdvMFZTY2dkeFpQNEJTWEpkeTNGNWFIOHZISUh1eW8tSDl0VmxMcGVZVFNWNDJCRjRhVzRpTnZlMjVXTGlzN21SN3Fhb2x1SE8zejY5QlZjRzhqQ2NPNFF5eFNzcS1XTllwaUJMbHNicmdKajMtZ0dWeFQzZWJtTHNGa2FNV0x3",
+   "source": "BFM",
+   "date": "2026-12-10T10:27:00+00:00",
+   "hint": "Analyses & débats",
+   "query": "site:bfmtv.com présidentielle 2027",
+   "channel": "Google Actualités",
+   "sections": [
+    "Sondages"
+   ],
+   "section": "Sondages",
+   "people": [
+    "melenchon",
+    "philippe",
+    "lisnard",
+    "le-pen"
+   ],
+   "bords": [
+    "gauche-radicale",
+    "centre",
+    "droite",
+    "extreme-droite"
+   ],
+   "score": 62
   },
   {
    "title": "Maruéjols-lès-Gardon (30350) - Résultats de l'élection présidentielle 2027",
@@ -1714,6 +1684,22 @@
    "date": "2026-12-10T05:26:52+00:00",
    "hint": "Analyses & débats",
    "query": "site:lefigaro.fr présidentielle 2027",
+   "channel": "Google Actualités",
+   "sections": [
+    "Analyses & débats"
+   ],
+   "section": "Analyses & débats",
+   "people": [],
+   "bords": [],
+   "score": 42
+  },
+  {
+   "title": "Résultats élection présidentielle 2027 à Greux (88630)",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBkZGdYYWpzUUtkcVpFMlhraVNNdDJxcV94TWZReWgxR3FYTDdIZE5TWVVmTzNtV2lLaHMyamt0M2YwY3RIWE9BUGItVExhZEtKMW1DSXZLdnBnbXhKYUc2cmhVblhwaEoydnlMLTgwTmNHNl9Xc2o1Rmd3SFV3dw",
+   "source": "Le Parisien",
+   "date": "2026-12-10T05:26:09+00:00",
+   "hint": "Analyses & débats",
+   "query": "site:leparisien.fr présidentielle 2027",
    "channel": "Google Actualités",
    "sections": [
     "Analyses & débats"
@@ -3539,7 +3525,8 @@
    "query": "présidentielle 2027 calendrier date premier tour",
    "channel": "Google Actualités",
    "sections": [
-    "Règles & calendrier"
+    "Règles & calendrier",
+    "Analyses & débats"
    ],
    "section": "Règles & calendrier",
    "people": [],
@@ -4808,7 +4795,8 @@
    "query": "présidentielle 2027 calendrier date premier tour",
    "channel": "Google Actualités",
    "sections": [
-    "Règles & calendrier"
+    "Règles & calendrier",
+    "Analyses & débats"
    ],
    "section": "Règles & calendrier",
    "people": [],
@@ -5316,7 +5304,8 @@
    "query": "inscription listes électorales 2027",
    "channel": "Google Actualités",
    "sections": [
-    "Règles & calendrier"
+    "Règles & calendrier",
+    "Analyses & débats"
    ],
    "section": "Règles & calendrier",
    "people": [
@@ -5597,6 +5586,22 @@
    "people": [],
    "bords": [],
    "score": 42
+  },
+  {
+   "title": "«Pas d'actualité, mais pas impossible» : Yaël Braun-Pivet s'exprime sur une possible candidature à la présidentielle 2027",
+   "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxONXVvV1ZYZEx0Q2VOWV83RHhnMWtXZmxHRS1RNENELU1TQ1lDNzlURjFKbDFzck5hZmhYUWUwVUV5RVlEWnM2bllhTENkRDVxQ1JULXQ0ZGZmTS1MSXNER3FHYnRHWDUwRk1lazNGQlB0SjUzQXlSVld0NHJ5Nkl6aGdLOVcyWko3TlY5cTFoNzJ4VC1IZXltY3ZkQzg1NXhkeFg5amFCV2RQckJWOUtOd1ZfYWdhQjNzQmpCSDRESHljZUJvd3NBNEc2ZHN0UERNYW4zSFotQVB3SFZmeHY1TlhhYzEyamk3TjgwME9EcXdPS0dTVUR3eVV5ejdESXlqYUhDQ2VzdW4wcVdlb2JnWTJn",
+   "source": "Le Figaro TV",
+   "date": "2026-12-09T07:30:41+00:00",
+   "hint": "Analyses & débats",
+   "query": "site:lefigaro.fr présidentielle 2027",
+   "channel": "Google Actualités",
+   "sections": [
+    "Candidatures"
+   ],
+   "section": "Candidatures",
+   "people": [],
+   "bords": [],
+   "score": 60
   },
   {
    "title": "Budget 2027 : les deux députés pro-Glucksmann ne voteront pas la censure",
@@ -7109,7 +7114,8 @@
    "query": "Conseil constitutionnel présidentielle 2027",
    "channel": "Google Actualités",
    "sections": [
-    "Règles & calendrier"
+    "Règles & calendrier",
+    "Analyses & débats"
    ],
    "section": "Règles & calendrier",
    "people": [
@@ -14790,6 +14796,28 @@
    "score": 36
   },
   {
+   "title": "SONDAGE Présidentielle 2027 : faire barrage à LFI plutôt qu’au RN ? L’écart se resserre, la défiance vis-à-vis de Jean-Luc Mélenchon en baisse",
+   "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQbjNTemN1dDVHNU9IbG1oclFnZlNOaDdhSFFXc3FERW1vTUJ2d0R2TGlqTUxZZ3BLTFk3UVJCalA4a1NXY0JldjJ2UU9TLWJfaXBoVlhfTFdQbGRGV2ZxcnNpeDBhNzhUa0Y5TUhLZ0dFclZvVmpXbGRQc3BKbmdhQ3FEcmpVNkV1TVViUVBkN2RvMXo0b0tvR0pxdkp1WFhibXV4dE1JVVBoZUd2VkpGOWtRanRuVWpCXzViNExxcVBBTHY5dlljMXBFOHE0dGhHcXNiUVF5WGV2MEViRUlDY1lwMlotUjFnS3g5aWVpbExZR01za0x2d3g5LWs5VEtMdjhHbFdPTF8tY2ZiWlRNM01R",
+   "source": "Midi Libre",
+   "date": "2026-12-04T17:47:00+00:00",
+   "hint": "Partis & alliances",
+   "query": "présidentielle 2027 Rassemblement national",
+   "channel": "Google Actualités",
+   "sections": [
+    "Sondages",
+    "Partis & alliances"
+   ],
+   "section": "Partis & alliances",
+   "people": [
+    "melenchon"
+   ],
+   "bords": [
+    "gauche-radicale",
+    "extreme-droite"
+   ],
+   "score": 56
+  },
+  {
    "title": "Présidentielle 2027 : faut-il une autorité de contrôle des réseaux sociaux ?",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZjVmNU53T3BwdVhzTHhfU3FnY1JaRy1qNC1uSm5ad29ESURBbVZUTDhCcnFyNUtkRGZvekNuc1V4QzNiV0VIRnRyQWhsaEhucVpMY2dKLTQzdkxOZnhkZ3pRTTBycFpmdk5DWTZjb0lOSDdIMUQ3c2dIM2lGdWNZbDFKUkxLdjcxX2NoMnhTVXRPWVN6TnJDUWN3dTZvVm15LTRXN19vdF9wcHNu",
    "source": "lejdd.fr",
@@ -16936,7 +16964,8 @@
    "query": "intentions de vote présidentielle 2027",
    "channel": "Google Actualités",
    "sections": [
-    "Sondages"
+    "Sondages",
+    "Analyses & débats"
    ],
    "section": "Sondages",
    "people": [
@@ -29178,12 +29207,13 @@
    "query": "présidentielle 2027 parrainages",
    "channel": "Google Actualités",
    "sections": [
-    "Candidatures"
+    "Candidatures",
+    "Règles & calendrier"
    ],
    "section": "Candidatures",
    "people": [],
    "bords": [],
-   "score": 48
+   "score": 62
   },
   {
    "title": "Présidentielle 2027 : près d’un maire sur deux refuse de parrainer un candidat",
@@ -29821,14 +29851,15 @@
    "query": "présidentielle 2027 candidat déclaré",
    "channel": "Google Actualités",
    "sections": [
-    "Candidatures"
+    "Candidatures",
+    "Fact-checking"
    ],
    "section": "Candidatures",
    "people": [
     "villepin"
    ],
    "bords": [],
-   "score": 54
+   "score": 66
   },
   {
    "title": "Primaire de la droite et du centre, institutions en crise, enjeux pour 2027",
@@ -33646,12 +33677,13 @@
    "channel": "Google Actualités",
    "sections": [
     "Candidatures",
-    "Programmes"
+    "Programmes",
+    "Règles & calendrier"
    ],
    "section": "Candidatures",
    "people": [],
    "bords": [],
-   "score": 56
+   "score": 70
   },
   {
    "title": "Lékié : le RDPC appelle ses responsables à faciliter l'investiture des candidats pour les élections de 2027",
@@ -33823,12 +33855,13 @@
    "sections": [
     "Candidatures",
     "Programmes",
-    "Analyses & débats"
+    "Analyses & débats",
+    "Fact-checking"
    ],
    "section": "Programmes",
    "people": [],
    "bords": [],
-   "score": 56
+   "score": 68
   },
   {
    "title": "Impôts et pouvoir d’achat : les mesures fiscales proposées par 5 candidats à la présidentielle 2027",
@@ -34554,12 +34587,13 @@
    "channel": "Google Actualités",
    "sections": [
     "Programmes",
-    "Analyses & débats"
+    "Analyses & débats",
+    "Fact-checking"
    ],
    "section": "Programmes",
    "people": [],
    "bords": [],
-   "score": 38
+   "score": 50
   },
   {
    "title": "Ce qu’il faut retenir du débat présidentiel sur le pouvoir d’achat",
@@ -34571,12 +34605,13 @@
    "channel": "Google Actualités",
    "sections": [
     "Programmes",
-    "Analyses & débats"
+    "Analyses & débats",
+    "Fact-checking"
    ],
    "section": "Programmes",
    "people": [],
    "bords": [],
-   "score": 38
+   "score": 50
   },
   {
    "title": "Enfin un vrai débat sur l’écologie pour 2027... et personne n’est d’accord",
@@ -35025,6 +35060,23 @@
     "droite"
    ],
    "score": 44
+  },
+  {
+   "title": "Pouvoir d'achat, délinquance, immigration... Quelles sont les principales préoccupations des Français à cinq mois de la présidentielle ?",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPdndHWmZ1RnFlNmJsZmtWYkxMbXY0ZnJJeGlGNWdjWHhmYmNSTG95MnkxTjhBRW5vYTlPLXRmV0c3bUJvU2dPeTNZQm8zNUVOeVJrd0hPZjh2R2RBRmx1Vm0tV2FhNXN2ZUpIc3dYN0RDZDlQQXltUE9LLWRzYkZXTEJsX1ZlMjlLLWJaeWF0VTJtVXo4OHVVTUxtSlVOd1B6MmJhRzdtOXNabzlzeG1FN0RVMmVFb09lVUNvUnBkM2ozdDRkN1RWM3N5YUZ0RWNKandhUXBlTU5Ld0lIeld6bWctU0hhY2MtOU53SDZ4eTRveU5oaWJJ",
+   "source": "lejdd.fr",
+   "date": "2026-11-16T08:00:00+00:00",
+   "hint": "Sondages",
+   "query": "sondage Ipsos présidentielle",
+   "channel": "Google Actualités",
+   "sections": [
+    "Programmes",
+    "Sondages"
+   ],
+   "section": "Sondages",
+   "people": [],
+   "bords": [],
+   "score": 52
   },
   {
    "title": "Le congrès du MoDem reporté à l’après-présidentielle, François Bayrou ne renonce pas à l’idée d’une primaire ouverte",
@@ -38056,6 +38108,24 @@
    "people": [],
    "bords": [],
    "score": 40
+  },
+  {
+   "title": "Législatives et municipales 2027 : comment se déroulent les investitures au MRC ? Les clarifications d'un militant du parti",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPd2ttclI1amROYWRVUXQ1cWJiN1hVWGxaTFZsU0FINEN1RlFnMGVlQUd5V3BocVc5VWczMkNWb1NhRVpwSVZfbVA4ak9MOUVITlRMTkUzSV91VkF3UXZMc1ZQWkE4R01RVU5QeklSZEFKWE5ic2NUZkNUTzR4RlU3eHIxOHRDSkM1MVUwVzZxeWFmVzhWcm9KeFN0RWRNVzFaTm5sLTZqVWphaWFoZzBXZFhGRE5vN0k1dzR4cHBoZlpZanZRSlZxenBqNnpvaUF6cm9IUW1URlo0RXF6ZnNVQg",
+   "source": "Le bled parle",
+   "date": "2026-11-11T08:00:00+00:00",
+   "hint": "Candidatures",
+   "query": "présidentielle 2027 investiture",
+   "channel": "Google Actualités",
+   "sections": [
+    "Candidatures",
+    "Partis & alliances",
+    "Analyses & débats"
+   ],
+   "section": "Candidatures",
+   "people": [],
+   "bords": [],
+   "score": 44
   }
  ]
 }
