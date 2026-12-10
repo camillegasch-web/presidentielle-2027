@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T14:14:00.801265+00:00",
+ "updated_at": "2026-12-10T14:17:35.175300+00:00",
  "method": "Nombre de titres d'articles collectés citant la personnalité. Mesure d'exposition dans les titres collectés, pas une intention de vote.",
  "people": [
   {
@@ -127,8 +127,8 @@
    "name": "Jean-Luc Mélenchon",
    "family": "La France insoumise",
    "bord": "gauche-radicale",
-   "d7": 75,
-   "d30": 217,
+   "d7": 76,
+   "d30": 218,
    "daily30": [
     2,
     6,
@@ -159,9 +159,15 @@
     9,
     10,
     3,
-    15
+    16
    ],
    "latest": [
+    {
+     "title": "Présidentielle 2027 : après les révélations de Mediapart sur Mélenchon, Tondelier assure que les Écologistes seront « vigilants » sur l’antisémitisme",
+     "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxPbTVxRVRrVkU5eENrVEMwNDVwUDkxb1hwS1hGcXJqQmU0R1BLbHYtSWM3dUFlMjlNVy1SRjZaQnVKVVJvR01kbFpTNlVoaHRsVVlfVU9hTzhLbFZta0NKU0RvU3RRbFpDallNMFhBd3hadVVqMXZGQlI0Y3FMRko1eDZUaEpGZHV6OXpNb1IwQkVvY2NMYlpXZk9qc2xWSU9HTER3T1JFOWFuYlU2T0dkTGJySXdiS1FSeDRlX0dORlI0M01jb1RQelNQWFkxY0VnVU9rbk1BYXhBN3daSl9lNjF6U1ctUDg5SmlobEZDbHBtbTRQUERodEJHQ2N4b0pRNnhnWDJEUk1UcnFFLXRKb2lrQjNDRU1BYmtsWkJBaVlua3pyLXZuNGptbFdzUFU3U1k4eHRuSTdaN0REVGFkTXREYjR1NnhMZkJSQlI1NmtJc2RO",
+     "source": "Le Parisien",
+     "date": "2026-12-10T14:14:48+00:00"
+    },
     {
      "title": "EN DIRECT, présidentielle 2027 : s’allier à Jean-Luc Mélenchon ou garder une candidature autonome ? Les adhérents écologiste doivent voter jusqu’à dimanche",
      "url": "https://www.lemonde.fr/politique/live/2026/12/10/en-direct-presidentielle-2027-les-adherents-ecologistes-votent-jusqu-a-dimanche-sur-l-accord-de-coalition-avec-lfi_6819389_823448.html",
@@ -173,12 +179,6 @@
      "url": "https://www.lemonde.fr/politique/live/2026/12/10/en-direct-presidentielle-2027-les-adherents-ecologistes-votent-jusqu-a-dimanche-sur-l-accord-de-coalition-avec-lfi_6819389_823448.html",
      "source": "Le Monde",
      "date": "2026-12-10T13:29:19+00:00"
-    },
-    {
-     "title": "Les révélations de Mediapart sur Mélenchon replongent LFI dans les soupçons d’antisémitisme juste avant 2027",
-     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNZXNFTmZyM08yOE9aUzVyWThxT3dFWE1QamZkYXFIOGVHYUV2dFBjSENEMzdZbk4wa3lieW9VV2x0NHhOYVpoNkJ3OWJYMlJ4S1ZoTXprY2plcFNrRTJfRm5DS3V3S2FyU29HVldrcG5YbTRQMHEzMTRCYUgtbXdPSlpzb2x4d2RHa1l0R25JTzMyb1BVbFZrblg1MjVsRlpaa3ZSNzg5U0pEVVFHYkpxejZraHRRaE9zMDk2aHZZNGp4YlJZazUybjhHcFZpQ3RWb1NibWlLUTNIdHBaRWdSVHA2NVpjS3Y0QzR1eU9VRWNQMGxiUGFvTVF0ei0",
-     "source": "Le HuffPost",
-     "date": "2026-12-10T13:13:06+00:00"
     }
    ]
   },
@@ -215,8 +215,8 @@
     1,
     6,
     2,
-    1,
-    22,
+    2,
+    21,
     2,
     0,
     0
@@ -247,8 +247,8 @@
    "name": "Marine Tondelier",
    "family": "Les Écologistes",
    "bord": "ecologistes",
-   "d7": 5,
-   "d30": 60,
+   "d7": 6,
+   "d30": 61,
    "daily30": [
     0,
     0,
@@ -279,9 +279,15 @@
     1,
     0,
     1,
-    2
+    3
    ],
    "latest": [
+    {
+     "title": "Présidentielle 2027 : après les révélations de Mediapart sur Mélenchon, Tondelier assure que les Écologistes seront « vigilants » sur l’antisémitisme",
+     "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxPbTVxRVRrVkU5eENrVEMwNDVwUDkxb1hwS1hGcXJqQmU0R1BLbHYtSWM3dUFlMjlNVy1SRjZaQnVKVVJvR01kbFpTNlVoaHRsVVlfVU9hTzhLbFZta0NKU0RvU3RRbFpDallNMFhBd3hadVVqMXZGQlI0Y3FMRko1eDZUaEpGZHV6OXpNb1IwQkVvY2NMYlpXZk9qc2xWSU9HTER3T1JFOWFuYlU2T0dkTGJySXdiS1FSeDRlX0dORlI0M01jb1RQelNQWFkxY0VnVU9rbk1BYXhBN3daSl9lNjF6U1ctUDg5SmlobEZDbHBtbTRQUERodEJHQ2N4b0pRNnhnWDJEUk1UcnFFLXRKb2lrQjNDRU1BYmtsWkJBaVlua3pyLXZuNGptbFdzUFU3U1k4eHRuSTdaN0REVGFkTXREYjR1NnhMZkJSQlI1NmtJc2RO",
+     "source": "Le Parisien",
+     "date": "2026-12-10T14:14:48+00:00"
+    },
     {
      "title": "Présidentielle 2027 : posez vos questions à Marine Tondelier, invitée du Grand Jury RTL avec Ouest-France ce dimanche",
      "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNYTNNQWxBOE14MDlXOXJQQ0xuRndYN2tKa1JtZ0dKdjJHZlRkeUhDa1NoX05jeGRvMUhXYk5panFxNUxEakRhMy1rdkdyUGd0QWVFRzU1UkRYbnI2NUVMUWVmZVhna0dnWjllVHZldk9FZTBnRzdpYlQ0ckhUa2xua3V5WE9YQ1pkQ0h2Q2VyVDF0a1A4eXF0aWpPLWpleUJiWFEtRFZnZTByMGxmQURVcDlIYjRjRkZ0Sm54Vnc2SzBEeUlteWtuU1dHS0Jvbk1kVXRUcHBabHNlVHV1VmNIenpSMVVnaUdoTnQ3YTZZTFYzR1VWb2xtdFZXcHNFUjFfdXV5WTgtM0RCVFJoczBLdm9sOXhjRnFyNXpjUEludUZTM1JDWGxhblhZS2c",
@@ -293,12 +299,6 @@
      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOWERSM3NIZ0FxZTJad2tWYmxvZjZ4TUJ3UWVGUl9pbi1kbzZzTXB5VjRSY3FjZVdoN0VLMUtRb1NocUpZajlWb0htdnFoNDludjM1MzZUbXZBa1ltZ0FwS1Z6cWRrTjNCdVhYaGF3SEpvby1iQVJSQ1lqUkJJYXpmcF95UXZRa2dEb3JFcExXQlYwLXRTWEoycFl6RmdZSncyU1pBR3ZvaEZhSXdtRVNQWjVQZjlMWXAwSTlYMG1mT0pXTWM1MWh3N3ZhR0VzSDdleFRsU2dTM2FYUFoyTEUwX0U4Y1MzQVBQQXVaOHBoSUs4VGc",
      "source": "franceinfo",
      "date": "2026-12-10T04:47:14+00:00"
-    },
-    {
-     "title": "Présidentielle 2027 : l’accord avec LFI «n’est pas un changement de stratégie», assure Marine Tondelier",
-     "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOcklsdmlESG44bUdJdjA5WHJ2ZzlBV01aZEhzQ2hhTl85bFN5NmE2YzJSU1VVTFdIWWxabUtzcTY3Yk43REMxcV9QQjdQZ05FZFBXTXlfUlVGTWRPRE1LaHM5UGZqc0tMWEdHTUF0UTgwc09MTFo5bzNpN0prZDRBWjBZcWMwZEswZ2IzVUg1dzdqSlB2WjVIYzJRa2I2ay16UnN0RjA2M2xJU1UzQndiRnRWZnd2NGFZUVpQdVk1MGtkSVRtT0pLTVZQWGFvTEtGLWRnLW1wSDFQcnpRYmcwei04UGk2eGhrT0xLazlRdWM2MkRyVEVTUjN3",
-     "source": "Le Figaro TV",
-     "date": "2026-12-09T08:37:55+00:00"
     }
    ]
   },

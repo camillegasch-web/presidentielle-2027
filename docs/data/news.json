@@ -1,11 +1,19 @@
 {
- "updated_at": "2026-12-10T14:14:00.801265+00:00",
- "sources_ok": 84,
+ "updated_at": "2026-12-10T14:17:35.175300+00:00",
+ "sources_ok": 82,
  "sources_total": 86,
- "new_count": 2,
+ "new_count": 1,
  "source_errors": [
   {
-   "source": "présidentielle 2027 analyse",
+   "source": "intentions de vote présidentielle 2027",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "source": "présidentielle 2027 droite Les Républicains",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "source": "Le Monde Les Décodeurs",
    "error": "HTTP Error 429: Too Many Requests"
   },
   {
@@ -135,6 +143,29 @@
  ],
  "method": "Classement automatique sur le titre, la source et la date ; aucune lecture du texte intégral.",
  "articles": [
+  {
+   "title": "Présidentielle 2027 : après les révélations de Mediapart sur Mélenchon, Tondelier assure que les Écologistes seront « vigilants » sur l’antisémitisme",
+   "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxPbTVxRVRrVkU5eENrVEMwNDVwUDkxb1hwS1hGcXJqQmU0R1BLbHYtSWM3dUFlMjlNVy1SRjZaQnVKVVJvR01kbFpTNlVoaHRsVVlfVU9hTzhLbFZta0NKU0RvU3RRbFpDallNMFhBd3hadVVqMXZGQlI0Y3FMRko1eDZUaEpGZHV6OXpNb1IwQkVvY2NMYlpXZk9qc2xWSU9HTER3T1JFOWFuYlU2T0dkTGJySXdiS1FSeDRlX0dORlI0M01jb1RQelNQWFkxY0VnVU9rbk1BYXhBN3daSl9lNjF6U1ctUDg5SmlobEZDbHBtbTRQUERodEJHQ2N4b0pRNnhnWDJEUk1UcnFFLXRKb2lrQjNDRU1BYmtsWkJBaVlua3pyLXZuNGptbFdzUFU3U1k4eHRuSTdaN0REVGFkTXREYjR1NnhMZkJSQlI1NmtJc2RO",
+   "source": "Le Parisien",
+   "date": "2026-12-10T14:14:48+00:00",
+   "hint": "Analyses & débats",
+   "query": "site:leparisien.fr présidentielle 2027",
+   "channel": "Google Actualités",
+   "sections": [
+    "Programmes",
+    "Partis & alliances"
+   ],
+   "section": "Programmes",
+   "people": [
+    "melenchon",
+    "tondelier"
+   ],
+   "bords": [
+    "gauche-radicale",
+    "ecologistes"
+   ],
+   "score": 60
+  },
   {
    "title": "[Présidentielle 2027] Trucs et astuces pour avoir le plus beau panel pour un « grand oral de la présidentielle",
    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUVYxQjJOYjQ5UUcycjZrRTRBejdMNG95RC1BekJVWmNBdERtM2JkWUJGVnhPck91ZHp4WDRGblE0TjAtUlBReUtodmFOUThfSF9GVWxMaHhCejRpT205OXZ0Q05tQms2N01YMXFWZFVLRzJpVHFocXBMN3hkY21wcV9FVlliUWxOcW92MG15a2Zkc3p1bmlZOWJaWVVZdXRvY0JKbVFsa2k1bmZMNmEya0t4RnNGMmZPQlZfLXJrdktXMWxSbVBQMzh0TFgyaGtQUGRmdlVRZw",
@@ -17645,7 +17676,7 @@
    "section": "Candidatures",
    "people": [],
    "bords": [],
-   "score": 54
+   "score": 48
   },
   {
    "title": "Présidentielle 2027 : Édouard Philippe et Bruno Retailleau viennent faire campagne en Mayenne",
@@ -21008,13 +21039,12 @@
    "channel": "Google Actualités",
    "sections": [
     "Candidatures",
-    "Programmes",
-    "Fact-checking"
+    "Programmes"
    ],
    "section": "Programmes",
    "people": [],
    "bords": [],
-   "score": 72
+   "score": 60
   },
   {
    "title": "Présidentielle 2027 : retraités, macronistes, ruraux… Comment Édouard Philippe a perdu en deux ans plus de la moitié de ses intentions de vote",
@@ -29648,13 +29678,12 @@
    "channel": "Google Actualités",
    "sections": [
     "Sondages",
-    "Analyses & débats",
-    "Fact-checking"
+    "Analyses & débats"
    ],
    "section": "Sondages",
    "people": [],
    "bords": [],
-   "score": 56
+   "score": 44
   },
   {
    "title": "Présidentielle 2027 : derrière le succès de David Lisnard, un programme radical mais avec encore des zones d'ombre",
@@ -30149,13 +30178,12 @@
    "query": "présidentielle 2027 candidat déclaré",
    "channel": "Google Actualités",
    "sections": [
-    "Candidatures",
-    "Fact-checking"
+    "Candidatures"
    ],
    "section": "Candidatures",
    "people": [],
    "bords": [],
-   "score": 60
+   "score": 48
   },
   {
    "title": "Présidentielle 2027 : Natacha Polony, Teddy Riner et maintenant Dominique de Villepin, qui sont les 39 candidats désormais déclarés ?",
