@@ -1,35 +1,15 @@
 {
- "updated_at": "2026-12-10T13:50:11.466374+00:00",
- "sources_ok": 80,
+ "updated_at": "2026-12-10T13:51:42.069627+00:00",
+ "sources_ok": 85,
  "sources_total": 86,
  "new_count": 7,
  "source_errors": [
-  {
-   "source": "présidentielle 2027 calendrier date premier tour",
-   "error": "HTTP Error 429: Too Many Requests"
-  },
-  {
-   "source": "\"Raphaël Glucksmann\" présidentielle",
-   "error": "HTTP Error 429: Too Many Requests"
-  },
-  {
-   "source": "\"Nicolas Dupont-Aignan\" présidentielle",
-   "error": "HTTP Error 429: Too Many Requests"
-  },
-  {
-   "source": "Le Figaro",
-   "error": "HTTP Error 429: Too Many Requests"
-  },
-  {
-   "source": "franceinfo",
-   "error": "HTTP Error 429: Too Many Requests"
-  },
   {
    "source": "Public Sénat",
    "error": "HTTP Error 404: Not Found"
   }
  ],
- "source_count": 224,
+ "source_count": 225,
  "sections": [
   "Candidatures",
   "Sondages",
@@ -342,6 +322,22 @@
    "people": [],
    "bords": [],
    "score": 42
+  },
+  {
+   "title": "Oncy-sur-École (91490) - Résultats de l'élection présidentielle 2027",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRExFOXhHdXJrQTJLcG9jdlJXSHlhUVZQRmJaUGVCdmktTldYSVRPMFdqNFozZ1VsMnVvTkM5dVk5elBWN296SVkwWFJGekhRdWpVX0NSc1ZQamdzNmNDR2tjSi1rWUtyWUdhOXV3bFV5ZFB2RlRvenRvSWFhdFE3UTJXTUh2bVN5R19yOGk3bzBSRGQ3Ymc4WHh2ZTk0UWFCdFFIZ2twcUpDLTA",
+   "source": "Le Figaro",
+   "date": "2026-12-10T12:22:53+00:00",
+   "hint": "Analyses & débats",
+   "query": "site:lefigaro.fr présidentielle 2027",
+   "channel": "Google Actualités",
+   "sections": [
+    "Programmes"
+   ],
+   "section": "Programmes",
+   "people": [],
+   "bords": [],
+   "score": 54
   },
   {
    "title": "Barly (80600) - Résultats de l'élection présidentielle 2027",
@@ -699,6 +695,22 @@
    "channel": "Google Actualités",
    "sections": [
     "Partis & alliances",
+    "Analyses & débats"
+   ],
+   "section": "Analyses & débats",
+   "people": [],
+   "bords": [],
+   "score": 42
+  },
+  {
+   "title": "Luc (65190) - Résultats de l'élection présidentielle 2027",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNd0lZSUZuZ1VzbVBJc0o5TGdiNERFbXVkVXJHeDdUMzN0dGFFNkZIZjRsclhreGlkYzhtRThqenprbWZocWhydDFUSW4weVlGOVFzdlZDRm8xMDFEbXpFMHpabzVwN19oSmg1UHlvT1dfTVNlVGQ2OTZ4MHZkb3RoSnNCUklQS0N5aXRSX0kycDA1c18ySDVfRm9fUlFBZk9sekE",
+   "source": "Le Figaro",
+   "date": "2026-12-10T10:58:09+00:00",
+   "hint": "Analyses & débats",
+   "query": "site:lefigaro.fr présidentielle 2027",
+   "channel": "Google Actualités",
+   "sections": [
     "Analyses & débats"
    ],
    "section": "Analyses & débats",
@@ -1554,6 +1566,22 @@
    "date": "2026-12-10T07:56:26+00:00",
    "hint": "Analyses & débats",
    "query": "site:lefigaro.fr présidentielle 2027",
+   "channel": "Google Actualités",
+   "sections": [
+    "Analyses & débats"
+   ],
+   "section": "Analyses & débats",
+   "people": [],
+   "bords": [],
+   "score": 42
+  },
+  {
+   "title": "Résultats élection présidentielle 2027 à Saint-Romain-le-Puy (42610)",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcmVtMmpZaGxOb2txcjdYTDlMeU1uTUp2SkRZdDdhU3NIY19Qbm9aTHM5TnhQNFdDYUFER1RmOThXdC1aV1BmQWNNUVh5TlVOdWlORlZuel9HN0g0dWQ1Q05CYUNMUmFqU2JOSlJYVGZBQVN0eXhwbnktWVVpQ2ZJaHNHZUh3UDhuWV82S3N1Zw",
+   "source": "Le Parisien",
+   "date": "2026-12-10T07:52:21+00:00",
+   "hint": "Analyses & débats",
+   "query": "site:leparisien.fr présidentielle 2027",
    "channel": "Google Actualités",
    "sections": [
     "Analyses & débats"
@@ -5157,12 +5185,13 @@
    "query": "présidentielle 2027 investiture",
    "channel": "Google Actualités",
    "sections": [
-    "Analyses & débats"
+    "Analyses & débats",
+    "Règles & calendrier"
    ],
    "section": "Analyses & débats",
    "people": [],
    "bords": [],
-   "score": 42
+   "score": 56
   },
   {
    "title": "Macron a demandé à Nuñez de « nouvelles consultations » sur les dates de la présidentielle (porte-parole du gouvernement)",
@@ -21683,8 +21712,7 @@
    "query": "présidentielle 2027 candidature",
    "channel": "Google Actualités",
    "sections": [
-    "Analyses & débats",
-    "Sondages"
+    "Analyses & débats"
    ],
    "section": "Analyses & débats",
    "people": [
@@ -21696,7 +21724,7 @@
     "centre",
     "droite"
    ],
-   "score": 50
+   "score": 36
   },
   {
    "title": "Présidentielle 2027 : \"Une très bonne nouvelle pour notre pays et notre peuple\", déclare Jean-Luc Mélenchon, après l'annonce d'un accord entre les Ecologistes et La France insoumise",
@@ -22635,6 +22663,23 @@
     "ecologistes"
    ],
    "score": 42
+  },
+  {
+   "title": "Présidentielle 2027 : le candidat Teddy Riner à la recherche de parrainages auprès des élus ultramarins",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNamx5SWROTVRsOTVza1lSakl1UmxaUXFGN2pJWklmajVVMFh6eWZobEo3N0VFc0ZCMkZTbFhYV3RGbkpqNjIycDBkLUFnaFlWWEVDaWtFdVZkcGRmQVNVWGNGM0I1WjVZYzB5Ynp6V1JZN1FkSGJTelB0QmU3cTgtYjBmYTUyMnAxWUctckRfeEw4Y0Zod1E0NGF0UWNWVDFwNkFRRmxGNFBHcWVNSkZCWG43UmFPNklBVWVhM3NzR0FaSHRWM2kwUlk4UjZGemRNREVaY1FfMDNmdlNCTDVzc0RBM1RJcm0tRWc",
+   "source": "Outre-mer La 1ère",
+   "date": "2026-11-30T08:00:00+00:00",
+   "hint": "Candidatures",
+   "query": "présidentielle 2027 parrainages",
+   "channel": "Google Actualités",
+   "sections": [
+    "Candidatures",
+    "Règles & calendrier"
+   ],
+   "section": "Candidatures",
+   "people": [],
+   "bords": [],
+   "score": 62
   },
   {
    "title": "Présidentielle 2027 : un Français sur trois revoit son projet immobilier",
@@ -26002,6 +26047,27 @@
    "score": 30
   },
   {
+   "title": "En direct Primaire, pouvoir d'achat, fiscalité, école... Ce qu'il faut retenir de l'émission «Objectif Élysée 2027» avec Éric Zemmour",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOeEJtMkxSSURsZzJxaklVbWNuNDkxYlJ0cGZSVVp1RTNZQmdOc0tRbUxZa0MwSEd1cmpON2tlcU1pOWxxZEQ5OHAxVFFUbk9ZbElTTGlJUi1YVXVDTnU4dkNlSEV4RlhJSzgxeVlNMl9ESUwzWDdfUk1KZ3p3OXNwUTBVaFVVeF9oZi1GdkxIcWw2YnlLTFZuMzNzTHMyNkh0SjN4SjdaRU9TeWhKSXRQR2tGOUZzcVRYaVBxR202Q3htbUNpYzR1bDRrVmJVbGdTSEJwWHNzWVlkVDhNcU5GeFlGdThmaTJQLXZiMm1ILUdDOUNPd2c",
+   "source": "Europe 1",
+   "date": "2026-11-26T08:00:00+00:00",
+   "hint": "Programmes",
+   "query": "présidentielle 2027 pouvoir d'achat",
+   "channel": "Google Actualités",
+   "sections": [
+    "Candidatures",
+    "Programmes"
+   ],
+   "section": "Programmes",
+   "people": [
+    "zemmour"
+   ],
+   "bords": [
+    "extreme-droite"
+   ],
+   "score": 66
+  },
+  {
    "title": "Présidentielle 2027 : quelles sont les propositions d’Édouard Philippe pour le logement ?",
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNem5rVUo5Z3o2UkFwUTF0dXZfdmxfa0VVdVBEdi1NbVEybUVqUmJEUEFxX1plVWFJUEswWVJtSEhsLU9NbFFYdGF5bTVZX191LWtMR09oVXRHVjVFRXRKQzg1THp6ZmdPZG11bC1jak9aSkJGdlRUSzJmMzZkXzN2UWVOMFQ0bnBJUWMtRF90NFpNemllNVptb2VfcXZ0NTlOaVYzdzkxTW53bUJwNXhkZ0stQ3BzVUpzSjBiYU5XTkpmdXM",
    "source": "Journal de l'Agence",
@@ -27162,6 +27228,22 @@
     "droite"
    ],
    "score": 54
+  },
+  {
+   "title": "Présidentielle : l'angle mort de la défense européenne, par les Gracques",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQOWlqb3A5VEloX2NwTWdRQzhtNkptcmVTSXFVaUkxSUtmZVNmRWlHTzlPQ0RpRFJlWUlYRUdhOWRWbzY2Nm9ieDdVZ0p5QnlmYWhtR3RsaGRaOHByTzlVSXlPcU1mMHJMeXo3YnpPdVpkQjdCWXZoemlFd2ZqNzc2eDRoa25yemwzaHBydURHaF9xc0s0Um5tcDZFVnhOXzNGdjdMcE5GT3RSQ2tUeEZJa0RWUGM3Z19WbDBLdF9Wam9OXzdZSnduY2pYZ2pwZGNh",
+   "source": "L'Express",
+   "date": "2026-11-25T08:00:00+00:00",
+   "hint": "Analyses & débats",
+   "query": "site:lexpress.fr présidentielle 2027",
+   "channel": "Google Actualités",
+   "sections": [
+    "Programmes"
+   ],
+   "section": "Programmes",
+   "people": [],
+   "bords": [],
+   "score": 42
   },
   {
    "title": "Présidentielle 2027 : Dominique de Villepin, Villepince-fesses au faubourg Saint-Germain",
@@ -30501,12 +30583,13 @@
    "query": "présidentielle 2027 candidat déclaré",
    "channel": "Google Actualités",
    "sections": [
-    "Candidatures"
+    "Candidatures",
+    "Règles & calendrier"
    ],
    "section": "Candidatures",
    "people": [],
    "bords": [],
-   "score": 48
+   "score": 62
   },
   {
    "title": "Présidentielle 2027: Dominique de Villepin sur le point d'officialiser sa candidature à l'Élysée",
@@ -34439,12 +34522,13 @@
    "channel": "Google Actualités",
    "sections": [
     "Candidatures",
-    "Programmes"
+    "Programmes",
+    "Règles & calendrier"
    ],
    "section": "Candidatures",
    "people": [],
    "bords": [],
-   "score": 56
+   "score": 70
   },
   {
    "title": "Lékié : le RDPC appelle ses responsables à faciliter l'investiture des candidats pour les élections de 2027",
@@ -35245,6 +35329,23 @@
    "people": [],
    "bords": [],
    "score": 26
+  },
+  {
+   "title": "Municipales 2026. Déjà cinq candidats à Wittelsheim pour les élections des 17 et 24 janvier 2027",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPa2ZVcC03aHI2d2JWUTNnZmstQnlfSHNXWnQzd0hPa01XcW1qaHZfRnBHajUyTV9iMnJ6RmZVUTM1U0NIZnh1MFlTLTZCUWFWNWhzTnRfWXQwNWZxUnh0NFZlX0pkMEFyMzhoWDNWcS1uLUVqUjRhUWhzM25uVHo0TkJFcUswbTAzc3ZDMjF5R3c1cms3QVY3RWZ5UGtXTmNxV2NyU1RiVlVZYWJwTkZjU3BqaXJFV0NtRml4OQ",
+   "source": "L'Alsace",
+   "date": "2026-11-16T15:42:23+00:00",
+   "hint": "Règles & calendrier",
+   "query": "inscription listes électorales 2027",
+   "channel": "Google Actualités",
+   "sections": [
+    "Candidatures",
+    "Règles & calendrier"
+   ],
+   "section": "Règles & calendrier",
+   "people": [],
+   "bords": [],
+   "score": 58
   },
   {
    "title": "Législatives et municipales 2027 : le RDPC fixe la date limite de dépôt des candidatures",
@@ -36505,7 +36606,8 @@
    "query": "intentions de vote présidentielle 2027",
    "channel": "Google Actualités",
    "sections": [
-    "Sondages"
+    "Sondages",
+    "Règles & calendrier"
    ],
    "section": "Sondages",
    "people": [
@@ -36516,7 +36618,7 @@
     "gauche-radicale",
     "centre"
    ],
-   "score": 46
+   "score": 60
   },
   {
    "title": "Présidentielle 2027: dans un sondage Elabe / BFMTV / La Tribune Dimanche, Teddy Riner est crédité de 4,5% des intentions de vote",

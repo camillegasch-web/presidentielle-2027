@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T13:50:11.466374+00:00",
+ "updated_at": "2026-12-10T13:51:42.069627+00:00",
  "method": "Nombre de titres d'articles collectés citant la personnalité. Mesure d'exposition dans les titres collectés, pas une intention de vote.",
  "people": [
   {
@@ -848,7 +848,7 @@
    "family": "Reconquête",
    "bord": "extreme-droite",
    "d7": 6,
-   "d30": 42,
+   "d30": 43,
    "daily30": [
     3,
     1,
@@ -865,7 +865,7 @@
     4,
     3,
     0,
-    5,
+    6,
     4,
     1,
     2,
