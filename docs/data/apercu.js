@@ -222,4 +222,180 @@ window.PRESI_APERCU = {
     "ecole": "Il veut mettre fin au collège unique, où tous les élèves suivent le même parcours jusqu'en 3e. Les élèves pourraient être orientés vers la voie professionnelle dès la 4e."
    }
   },
+  /* L'introduction de chaque question : de quoi parle-t-on, aujourd'hui, ce qui divise, l'éventail des réponses (reprend les cases ci-dessus), les mots du lexique. */
+  INTROS: {
+   "retraite": {
+    "quoi": "Le montant de votre pension et l'âge auquel vous pouvez partir dépendent de deux règles : l'âge légal (l'âge minimum de départ) et la durée de cotisation nécessaire pour toucher une retraite complète. Le système est financé surtout par les cotisations des actifs : quand il y a moins d'actifs pour plus de retraités, il faut soit cotiser plus, soit partir plus tard, soit baisser les pensions.",
+    "auj": [
+     "Le système est « par répartition » : les cotisations des actifs paient les pensions des retraités d'aujourd'hui.",
+     "La réforme de 2023 a porté progressivement l'âge légal de 62 à 64 ans, selon l'année de naissance.",
+     "Pour une retraite complète, il faut en général 43 ans de cotisation pour les personnes nées à partir de 1965."
+    ],
+    "div": [
+     "Partir plus tôt et le financer par plus de prélèvements, ou partir plus tard pour équilibrer le système ?",
+     "Ajouter une part de capitalisation (une épargne placée sur les marchés), ou rester en répartition ?",
+     "Garder un âge légal unique, ou raisonner en durée de cotisation et en pénibilité ?"
+    ],
+    "ev": "De 60 ans (Jean-Luc Mélenchon, Fabien Roussel) à 65 ans (Édouard Philippe, David Lisnard, et Éric Zemmour à partir de 2032), en passant par 62 ans (Marine Tondelier), 60 à 62 ans selon l'âge de début de carrière (Marine Le Pen) ou 63 ans au minimum (Bruno Retailleau). D'autres veulent supprimer l'âge légal (Gabriel Attal) ou passer à la retraite à points (Dominique de Villepin).",
+    "mots": [
+     "Répartition et capitalisation",
+     "Âge légal et durée de cotisation",
+     "Décote et surcote",
+     "Retraite à points",
+     "Pénibilité"
+    ]
+   },
+   "salaire": {
+    "quoi": "Ce que vous touchez chaque mois, c'est le salaire brut fixé par l'employeur, moins les cotisations et la CSG prélevées sur la fiche de paie. Pour augmenter le pouvoir d'achat, on peut donc agir sur trois leviers : le salaire lui-même (le SMIC, les négociations), les prélèvements, ou les prix (TVA, énergie).",
+    "auj": [
+     "Le SMIC est d'environ 1 450 € nets par mois pour un temps plein début 2026 ; il est revalorisé au moins chaque 1er janvier selon l'inflation.",
+     "Entre le brut et le net, un peu plus d'un cinquième du salaire part en cotisations et en CSG pour financer la Sécurité sociale.",
+     "Le gouvernement peut augmenter le SMIC par décret, sans vote du Parlement."
+    ],
+    "div": [
+     "Augmenter le SMIC par décision publique, ou laisser les entreprises augmenter les salaires en baissant leurs charges ?",
+     "Baisser la CSG ou les cotisations : qui compense le manque à gagner pour la Sécurité sociale ?",
+     "Baisser la TVA sur certains produits, ou garder cette recette ?"
+    ],
+    "ev": "D'un côté, une forte hausse du SMIC (1 700 € nets pour Jean-Luc Mélenchon, 2 200 € bruts pour Fabien Roussel, 2 000 € bruts pour Marine Tondelier) et des salaires qui suivent les prix. De l'autre, plus de salaire net grâce à moins de prélèvements : baisse de la CSG (Raphaël Glucksmann, Éric Zemmour) ou des cotisations (Gabriel Attal, David Lisnard, Teddy Riner). Marine Le Pen mise surtout sur la baisse de la TVA sur l'énergie, et Édouard Philippe propose de supprimer les 35 heures.",
+    "mots": [
+     "SMIC, brut et net",
+     "Cotisations sociales",
+     "CSG",
+     "TVA sociale",
+     "Indexation",
+     "35 heures"
+    ]
+   },
+   "immigration": {
+    "quoi": "La question porte sur le nombre d'étrangers admis chaque année, les conditions pour rester (titre de séjour, regroupement familial, asile), le sort des personnes sans papiers et l'accès à la nationalité. Une partie des règles dépend du droit européen et des conventions internationales, ce qui limite ce qu'un président peut changer seul.",
+    "auj": [
+     "Plus de 300 000 premiers titres de séjour ont été délivrés chaque année ces dernières années, surtout pour les études, la famille et le travail.",
+     "Une minorité seulement des obligations de quitter le territoire (OQTF) est exécutée.",
+     "Naître en France ne rend pas automatiquement français : le droit du sol s'applique à la majorité, sous conditions."
+    ],
+    "div": [
+     "Régulariser une partie des sans-papiers qui travaillent, ou réduire fortement les entrées ?",
+     "Faire primer la loi française sur le droit européen, par la Constitution ou par référendum ?",
+     "Restreindre les aides aux étrangers (AME, prestations), ou les maintenir ?"
+    ],
+    "ev": "D'un côté, la régularisation des sans-papiers (Jean-Luc Mélenchon ; 250 000 à 300 000 travailleurs pour Raphaël Glucksmann). Au centre, une immigration réduite et choisie selon le travail (Gabriel Attal, Édouard Philippe). À droite, des plafonds migratoires et la fin de l'AME (Bruno Retailleau, David Lisnard). À l'extrême droite, la fin du droit du sol à Mayotte et en Guyane (Marine Le Pen), jusqu'à la « remigration » de deux millions de personnes (Éric Zemmour).",
+    "mots": [
+     "Titre de séjour",
+     "Régularisation",
+     "OQTF",
+     "Droit du sol",
+     "AME",
+     "Regroupement familial",
+     "Remigration"
+    ]
+   },
+   "energie": {
+    "quoi": "Il s'agit de choisir comment produire l'électricité et l'énergie du pays (nucléaire, renouvelables, gaz et pétrole importés) et à quel rythme réduire les émissions de gaz à effet de serre. Ces choix engagent pour des décennies : construire un réacteur nucléaire prend souvent plus de dix ans.",
+    "auj": [
+     "Le nucléaire produit environ deux tiers de l'électricité française.",
+     "La France et l'Union européenne visent la neutralité carbone en 2050.",
+     "Un programme de six nouveaux réacteurs EPR a été lancé en 2022."
+    ],
+    "div": [
+     "Relancer le nucléaire, en sortir, ou combiner nucléaire et renouvelables ?",
+     "Développer l'éolien et le solaire, ou freiner l'éolien ?",
+     "Planifier et investir massivement par l'État, ou laisser plus de place au marché ?"
+    ],
+    "ev": "À gauche, sortie du nucléaire et des énergies fossiles (Jean-Luc Mélenchon, Marine Tondelier), mais relance du nucléaire chez Fabien Roussel, et 200 milliards d'investissements pour l'écologie chez Raphaël Glucksmann. Au centre, nucléaire et renouvelables (Gabriel Attal). À droite et à l'extrême droite, priorité au nucléaire et opposition à l'éolien (David Lisnard, Marine Le Pen), jusqu'à 14 nouveaux réacteurs d'ici 2045 (Éric Zemmour).",
+    "mots": [
+     "Nucléaire et EPR",
+     "Énergies renouvelables",
+     "PPE",
+     "Neutralité carbone",
+     "Planification écologique"
+    ]
+   },
+   "budget": {
+    "quoi": "Chaque année, l'État, la Sécurité sociale et les collectivités dépensent plus qu'ils ne perçoivent : c'est le déficit, qui s'ajoute à la dette. Pour financer leurs promesses ou réduire la dette, les candidats choisissent entre augmenter certains impôts, réduire des dépenses, ou accepter plus de déficit.",
+    "auj": [
+     "La dette publique dépasse 3 300 milliards d'euros, soit environ 115 % du PIB (2025).",
+     "Les règles européennes demandent un déficit sous 3 % du PIB ; la France les dépasse depuis plusieurs années.",
+     "Les impôts et cotisations représentent environ 43 % du PIB, l'un des niveaux les plus élevés d'Europe."
+    ],
+    "div": [
+     "Taxer davantage les plus riches et les grandes entreprises, ou baisser les impôts ?",
+     "Réduire fortement la dépense publique et le nombre de fonctionnaires, ou les maintenir ?",
+     "Réduire vite le déficit, ou privilégier l'investissement ?"
+    ],
+    "ev": "À gauche, plus de recettes : retour de l'ISF et taxe sur les très grandes fortunes (Jean-Luc Mélenchon), 80 milliards de recettes en plus (Fabien Roussel), taxe sur les très grands héritages (Raphaël Glucksmann). Au centre et à droite, moins de dépenses : budget à l'équilibre en dix ans (Gabriel Attal), 250 000 postes publics en moins (Édouard Philippe), 197 milliards d'économies (Bruno Retailleau), jusqu'à 300 milliards (David Lisnard). À l'extrême droite, déficit divisé par deux (Marine Le Pen) ou suppression de la CSG sur les salaires financée par des économies (Éric Zemmour). Dominique de Villepin propose un « big bang » fiscal.",
+    "mots": [
+     "Déficit et dette",
+     "Règle des 3 %",
+     "ISF et IFI",
+     "Niches fiscales",
+     "Flat tax",
+     "Prélèvements obligatoires"
+    ]
+   },
+   "securite": {
+    "quoi": "Police, gendarmerie, justice et prisons relèvent de l'État. Les propositions portent sur les moyens (policiers, places de prison), la sévérité des peines, la justice des mineurs et la lutte contre le trafic de drogue.",
+    "auj": [
+     "Un juge de l'application des peines peut aménager une peine (bracelet électronique, semi-liberté).",
+     "Les mineurs sont jugés par une justice spécialisée et punis moins sévèrement ; le juge peut écarter cette atténuation pour les plus de 16 ans dans certains cas graves.",
+     "Une loi de 2025 a créé un parquet national spécialisé contre le narcotrafic."
+    ],
+    "div": [
+     "Plus de sévérité (peines minimales, prison), ou plus de prévention et de police de proximité ?",
+     "Juger certains mineurs comme des adultes, ou garder une justice spécifique ?",
+     "Encadrer davantage la police, ou élargir sa légitime défense ?"
+    ],
+    "ev": "À gauche, démanteler les BAC et désarmer les polices municipales (Jean-Luc Mélenchon), recruter 60 000 policiers de proximité (Fabien Roussel), une présence policière continue dans les quartiers (Raphaël Glucksmann). Au centre, la comparution immédiate pour les mineurs (Gabriel Attal), un « état d'urgence narcotrafic » et 30 000 places de prison (Édouard Philippe). À droite et à l'extrême droite, la suppression du juge de l'application des peines (Bruno Retailleau), des détenus transférés à l'étranger (David Lisnard), des peines minimales et la majorité pénale à 16 ans (Marine Le Pen).",
+    "mots": [
+     "Peines plancher",
+     "Juge de l'application des peines",
+     "Excuse de minorité",
+     "Comparution immédiate",
+     "Légitime défense",
+     "Narcotrafic"
+    ]
+   },
+   "ecole": {
+    "quoi": "Le débat porte sur le niveau des élèves, le manque d'enseignants (salaires, attractivité du métier), l'organisation du collège et l'orientation vers le lycée et le supérieur.",
+    "auj": [
+     "Depuis 1975, tous les élèves suivent le même collège jusqu'en 3e : c'est le collège unique.",
+     "Chaque enfant est affecté à une école publique selon son adresse : c'est la carte scolaire.",
+     "Les lycéens candidatent dans l'enseignement supérieur via Parcoursup depuis 2018."
+    ],
+    "div": [
+     "Plus d'examens et de sélection, ou plus de moyens et moins d'élèves par classe ?",
+     "Garder le collège unique, ou orienter plus tôt vers la voie professionnelle ?",
+     "Plus d'autonomie et de liberté de choix pour les familles, ou le même cadre partout ?"
+    ],
+    "ev": "À gauche, l'école gratuite (Jean-Luc Mélenchon), 90 000 enseignants en plus (Fabien Roussel), des classes de 19 élèves (Marine Tondelier), des profs augmentés de 10 à 25 % (Raphaël Glucksmann). Au centre et à droite, un examen à l'entrée en 6e (Gabriel Attal, Bruno Retailleau) et le brevet obligatoire pour aller au lycée (Gabriel Attal), des profs augmentés de 20 % et des écoles plus autonomes (Édouard Philippe), un chèque-éducation à la place de la carte scolaire (David Lisnard). À l'extrême droite, le retour des séries au bac (Marine Le Pen) et la fin du collège unique (Éric Zemmour).",
+    "mots": [
+     "Collège unique",
+     "Carte scolaire",
+     "Parcoursup",
+     "Brevet"
+    ]
+   },
+   "institutions": {
+    "quoi": "La Constitution de 1958 donne beaucoup de pouvoir au président. Plusieurs candidats veulent changer les règles : plus de référendums, une autre façon d'élire les députés, plus de pouvoir aux collectivités, voire une nouvelle Constitution. C'est difficile : réviser la Constitution demande l'accord de l'Assemblée et du Sénat.",
+    "auj": [
+     "Les députés sont élus au scrutin majoritaire dans 577 circonscriptions.",
+     "Le dernier référendum date de 2005.",
+     "Le 49.3 permet au gouvernement de faire adopter un texte sans vote, sauf si une motion de censure le renverse."
+    ],
+    "div": [
+     "Plus de référendums et de démocratie directe, ou un pouvoir exécutif fort ?",
+     "La proportionnelle, pour des assemblées plus fidèles aux votes, au risque de coalitions plus fréquentes ?",
+     "Quelle place pour le Conseil constitutionnel et le droit européen face à la volonté populaire ?"
+    ],
+    "ev": "Une nouvelle Constitution (VIe République) pour Jean-Luc Mélenchon, une « République écologique » moins présidentielle pour Marine Tondelier, la proportionnelle et la fin du 49.3 pour Raphaël Glucksmann ; plus de pouvoir aux collectivités pour Gabriel Attal, une « règle d'or » budgétaire votée par référendum pour Édouard Philippe ; des référendums élargis à tout le domaine de la loi pour Bruno Retailleau, des « provinces » à la place des régions et des départements pour David Lisnard ; des référendums réguliers et le vote à 16 ans pour Dominique de Villepin.",
+    "mots": [
+     "Constitution, Ve République",
+     "VIe République",
+     "Proportionnelle",
+     "Référendum",
+     "Révision de la Constitution",
+     "49.3"
+    ]
+   }
+  },
 };
