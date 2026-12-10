@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-10T14:00:37.601052+00:00",
+ "updated_at": "2026-12-10T14:12:48.674179+00:00",
  "sources_ok": 85,
  "sources_total": 86,
- "new_count": 3,
+ "new_count": 4,
  "source_errors": [
   {
    "source": "Public Sénat",
@@ -131,6 +131,38 @@
  ],
  "method": "Classement automatique sur le titre, la source et la date ; aucune lecture du texte intégral.",
  "articles": [
+  {
+   "title": "[Présidentielle 2027] Trucs et astuces pour avoir le plus beau panel pour un « grand oral de la présidentielle",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUVYxQjJOYjQ5UUcycjZrRTRBejdMNG95RC1BekJVWmNBdERtM2JkWUJGVnhPck91ZHp4WDRGblE0TjAtUlBReUtodmFOUThfSF9GVWxMaHhCejRpT205OXZ0Q05tQms2N01YMXFWZFVLRzJpVHFocXBMN3hkY21wcV9FVlliUWxOcW92MG15a2Zkc3p1bmlZOWJaWVVZdXRvY0JKbVFsa2k1bmZMNmEya0t4RnNGMmZPQlZfLXJrdktXMWxSbVBQMzh0TFgyaGtQUGRmdlVRZw",
+   "source": "Contexte",
+   "date": "2026-12-10T14:05:56+00:00",
+   "hint": "Analyses & débats",
+   "query": "site:contexte.com présidentielle 2027",
+   "channel": "Google Actualités",
+   "sections": [
+    "Analyses & débats"
+   ],
+   "section": "Analyses & débats",
+   "people": [],
+   "bords": [],
+   "score": 42
+  },
+  {
+   "title": "Présidentielle: Vladimir Poutine se dit prêt à \"rétablir des relations pleines et entières\" avec la France",
+   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOOGVqUTQxNTFGWTU5WkRuMUlwck8tczg5MTFBZlpEVTFLUzVray11bGZJSFg3MS16Tml4cVdCWjhRRlliNkVQZUhYZnhQMUJDUHNoc2dadmQ5RDduak9wb3UwUTJibnpTbTNsWDgxeGlhdHlWR3VmRFBXRTVxSndMdWdzM3EwVFZvQ2E3Yzl6OUFJQlhPYjhYQndDYi1fSlZTQTNyU0xKUjFmYjRUbW92VzI0ZXVGYjlXa0cteVoyYXlfQzBwcXY3UHktX0NKY2tWRkRGb2VjV19zTXpuM05Ubm5aaWlHTHpaMkdDVTFYdzFxLTJZSWI5VGhCLTdscy1OZ2I0YU9JSmZNUQ",
+   "source": "BFM",
+   "date": "2026-12-10T14:03:34+00:00",
+   "hint": "Analyses & débats",
+   "query": "site:bfmtv.com présidentielle 2027",
+   "channel": "Google Actualités",
+   "sections": [
+    "Analyses & débats"
+   ],
+   "section": "Analyses & débats",
+   "people": [],
+   "bords": [],
+   "score": 42
+  },
   {
    "title": "EN DIRECT, présidentielle 2027 : les adhérents écologistes votent jusqu’à dimanche sur l’accord de coalition avec LFI",
    "url": "https://www.lemonde.fr/politique/live/2026/12/10/en-direct-presidentielle-2027-les-adherents-ecologistes-votent-jusqu-a-dimanche-sur-l-accord-de-coalition-avec-lfi_6819389_823448.html",
@@ -11253,6 +11285,23 @@
    "score": 72
   },
   {
+   "title": "Présidentielle 2027 : 187 parlementaires réclament un débat de la droite et du centre",
+   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPb3JqdTJ6MWdiSkRjVUl4Q2ZaQXh5X1RaSXRPT3VzQjZ1RTRrYm0tQ3RWN2tTZUZaU2Z0SnRqSVlGWHBqdjhtZWJ1ODNYMDJ1S3VxVXJVOHdpbzRITkRPNUctajBIVjR4czZvTjFwdnhXV0hjQV9XdW5ZLWNwVzRlSHRReEc4dUpmZUlMejVMeGxreVdWSFFyZHN4UFhxM1hNS3Uxc2VzYnBHQ29Dak5tR29ZcFg4TkcxMmdnb1lxWU5qNXFTZEtoc1F2TUh6VGZqUzNGUTQ5and6TzZKeEhFYWJoVHFCR0F2UFJDUGZmT1phdnpvT3B0NDBJRHVPOURZUEFsWG9lc2xXamtTb0E",
+   "source": "BFM",
+   "date": "2026-12-07T07:28:51+00:00",
+   "hint": "Analyses & débats",
+   "query": "présidentielle 2027 débat",
+   "channel": "Google Actualités",
+   "sections": [
+    "Partis & alliances",
+    "Analyses & débats"
+   ],
+   "section": "Analyses & débats",
+   "people": [],
+   "bords": [],
+   "score": 36
+  },
+  {
    "title": "Présidentielle : Raphaël Glucksmann s'est-il trouvé ?",
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWWZ3T2kzOWI5RVVZWXoyN3BlNWpBUzFVZ2p1Y0phdnRXVVAtOC1jY0JXLWZuUVJ0a0dydUtCelozUnZPdW44dGFveVN4YUNhaWtSLWVxZVJkb002MDVNdVNsYVpCUUN6N0VrNG16Q1A5OUF4N1M3QUExNUFUNE56Mk9weDZoU2dRdzdJeXA3SlNXMm5KVV85cTlQcGNidEJYMnllMFQ0cndBcUdrLXIweUVoNC1zVmZYRVg1S2JSSl9RYk1IdXc",
    "source": "Radio France",
@@ -15235,6 +15284,22 @@
    "score": 36
   },
   {
+   "title": "Intelligence artificielle : les Français entre craintes et espoirs, le sujet s'invite dans le débat pour la présidentielle 2027",
+   "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQZUkzbndCYVFBbm1jZ21sSjdBcVRxT2VKVUY4eTRTN1RLRGFsQ1ZYbVZIOEJxYzlKbTZXM1dJbE42QWV2UFpKMjdtNXZyd05zVXBzR0ZTN0x4VTRWOGJJQUlNVWhBT3ptQ1pZQWZsX21IWFpZZjdINWYxcEJEMVJrbUtpMkYwbW1kV1g5ODF1NHpoNDhuV3lIQ3ZEb284UDZDRlBDMU9LUC1IUHRrdnlBakQtVWF5WUZpNmhacTBsdkU5WHNZaFRHMzJGaTkzT3owRkZwVzF2S0w0NXZIU1FXRkV5S3QxM3hCSkFoMFVNcXVVNllKMTN5Q05GN2VYMzZ3Z29iNEhrYi14N0N5YWxfc01rZUtXN0labG15VlBXLTFpaVNJ",
+   "source": "Franceinfo",
+   "date": "2026-12-04T19:59:04+00:00",
+   "hint": "Analyses & débats",
+   "query": "présidentielle 2027 débat",
+   "channel": "Google Actualités",
+   "sections": [
+    "Analyses & débats"
+   ],
+   "section": "Analyses & débats",
+   "people": [],
+   "bords": [],
+   "score": 36
+  },
+  {
    "title": "En 2027, les choix sur l’Ukraine pèseront sur la sécurité, les alliances de la France et la place de Paris en Europe",
    "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPUThYNzFLbmI5VzB6TjFGeHR0dVN4T0N5OEkzeHlyejRGVUczZGNSQXF2MGw4RlVjekZHY0dKMTBkZzBKam5JcHItd2J5YUl5MVAyZTBHZ3NkSmZ5Q2VTbXNhSjBZcUZwWjAyc1ZVaDR3ZC1LTnFPZGNhemNvX29PYjlHVkRUNGRGM0lZWDhmWGI4N3pyWE10R1dsSlFJcnBiZHRFTk1uSlFyVDdKOEc5R0xJWVhTN1dSZlRPamwyZjBWaHl4enVnTVotWVRVems2MjIyMEoyRkU4MEZ3ZkdEczByMS1XQzloWGdCM2lxSHVmZ3FWVkE",
    "source": "https://www.parlons-politique.fr/",
@@ -17585,7 +17650,7 @@
     "villepin"
    ],
    "bords": [],
-   "score": 56
+   "score": 50
   },
   {
    "title": "Sondage présidentielle 2027 : 84 % des Français jugent le climat de la campagne électorale « violent",
