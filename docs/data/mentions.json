@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T11:54:49.720013+00:00",
+ "updated_at": "2026-12-10T12:01:09.655495+00:00",
  "method": "Nombre de titres d'articles collectés citant la personnalité. Mesure d'exposition dans les titres collectés, pas une intention de vote.",
  "people": [
   {
@@ -35,8 +35,8 @@
     2,
     0,
     0,
-    1,
     2,
+    1,
     1,
     1,
     0
@@ -513,8 +513,8 @@
     2,
     2,
     8,
-    4,
-    3,
+    5,
+    2,
     3,
     6,
     5,
@@ -633,13 +633,13 @@
     6,
     11,
     10,
-    13,
-    7,
+    14,
+    6,
     14,
     20,
     29,
-    19,
-    20
+    20,
+    19
    ],
    "latest": [
     {

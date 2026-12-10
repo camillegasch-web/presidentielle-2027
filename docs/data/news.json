@@ -1,16 +1,88 @@
 {
- "updated_at": "2026-12-10T11:54:49.720013+00:00",
- "sources_ok": 84,
+ "updated_at": "2026-12-10T12:01:09.655495+00:00",
+ "sources_ok": 58,
  "sources_total": 86,
- "new_count": 13,
+ "new_count": 2,
  "source_errors": [
   {
-   "source": "20 Minutes",
+   "source": "présidentielle 2027 investiture",
    "error": "HTTP Error 429: Too Many Requests"
   },
   {
-   "source": "Public Sénat",
-   "error": "HTTP Error 404: Not Found"
+   "source": "présidentielle 2027 pouvoir d'achat",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "source": "présidentielle 2027 sécurité",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "source": "présidentielle 2027 dette impôts",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "source": "présidentielle 2027 union de la gauche",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "source": "présidentielle 2027 droite Les Républicains",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "source": "présidentielle 2027 alliance accord",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "source": "Conseil constitutionnel présidentielle 2027",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "source": "présidentielle 2027 calendrier date premier tour",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "source": "présidentielle 2027 fact-checking",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "source": "présidentielle 2027 analyse",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "source": "présidentielle 2027 décryptage",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "source": "\"Anasse Kazib\" présidentielle",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "source": "\"Gabriel Attal\" présidentielle",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "source": "\"Édouard Philippe\" présidentielle",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "source": "\"Bruno Retailleau\" présidentielle",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "source": "\"François Asselineau\" présidentielle",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "source": "Le Monde",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "source": "Le Figaro",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "source": "Libération",
+   "error": "HTTP Error 429: Too Many Requests"
   }
  ],
  "source_count": 220,
@@ -135,6 +207,26 @@
  ],
  "method": "Classement automatique sur le titre, la source et la date ; aucune lecture du texte intégral.",
  "articles": [
+  {
+   "title": "DIRECT. Présidentielle 2027 : l'ancienne ministre Dominique Voynet votera contre l'accord de coalition entre les Ecologistes et LFI, l'ex-maire de Grenoble Eric Piolle pour",
+   "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-adherents-des-ecologistes-votent-jusqu-a-dimanche-sur-l-accord-de-coalition-avec-lfi_8322930.html#xtor=RSS-3-%5Bpolitique%5D",
+   "source": "franceinfo",
+   "date": "2026-12-10T11:56:15+00:00",
+   "hint": "Analyses & débats",
+   "query": "Flux franceinfo",
+   "channel": "RSS direct",
+   "sections": [
+    "Programmes",
+    "Partis & alliances"
+   ],
+   "section": "Programmes",
+   "people": [],
+   "bords": [
+    "gauche-radicale",
+    "ecologistes"
+   ],
+   "score": 54
+  },
   {
    "title": "Présidentielle 2027 : la Russie multiplie les attaques contre Philippe, Attal et Glucksmann",
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxORUN4YVNEa2dSUkNVVWI5MDRmaGFzbWY2RS1wVy1uZFRkWW4zdEkzMld6UnRTSy04ZzAxMXFwTElDaDRKeFE3LU1DNS15MnZITGw5eVktU0NRT0l2czR3WnozSFhwalB6YlNhQW82Z0ctYlNLeHo4UGpqN29iNGV4OXZBQTFaT2VpMmM3NExOVlh0UXhkRnFOYURoaHZVdzdGYy1hS1BWSTQxYXA1N0dIVGlVWGpkWUYtSXg3d2JKcw",
@@ -3197,6 +3289,22 @@
    "score": 42
   },
   {
+   "title": "Budget 2027 : le calendrier et le mode d'emploi des sept 49.3 à venir",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZHJqQVg4NGFLLVFkWHo4ZXFpMjB2TUtYWjVhazNSRGlXbW1YLWR0X01jdzlsWm9uM2pmV3hXYmowY01IeEh4bEZfMHhQVElKbVBreUlxakRRSjFkYWRYS1Y3NVNpMFdpbjB2SEpzWGptRDNGYzFKRHB3VzNQb0otSHdrclpmTEhTTjZjQ3BmdFR1X29kUEloYXJBNXdydzRqNFJGTDg5Ri1WeDhpNVVQUEJobUhCZGl3bUh0YnRzWWVpc0paN1FnUkl3",
+   "source": "Les Echos",
+   "date": "2026-12-09T15:50:54+00:00",
+   "hint": "Analyses & débats",
+   "query": "site:lesechos.fr présidentielle 2027",
+   "channel": "Google Actualités",
+   "sections": [
+    "Règles & calendrier"
+   ],
+   "section": "Règles & calendrier",
+   "people": [],
+   "bords": [],
+   "score": 56
+  },
+  {
    "title": "Présidentielle 2027 et législatives anticipées : les influenceurs face au droit électoral",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNc0FGX3Z3eVpVTjliWTJyV2FuTkd1MERuZ3RiZzI5aE9vVFVuVXBGekIyeE5ZRVZmbFpzMTlnSmw0ZkdHaUF2QmZRM1hHVWtMbXV5TVcxRzdJMXRPall3dGkyV0ktaGhuMVlibFhLUHBXVll5NGpVUTROR3k5X1NJWHNBTVplUnhGRXU2QnJpWE0yVjUzRnVSckh1a19ER3hMZGJpajM1V1g5SmozVV8wczRUX1MwQQ",
    "source": "Nausica Avocats",
@@ -3431,8 +3539,7 @@
    "query": "présidentielle 2027 calendrier date premier tour",
    "channel": "Google Actualités",
    "sections": [
-    "Règles & calendrier",
-    "Analyses & débats"
+    "Règles & calendrier"
    ],
    "section": "Règles & calendrier",
    "people": [],
@@ -4606,13 +4713,12 @@
    "query": "présidentielle 2027 investiture",
    "channel": "Google Actualités",
    "sections": [
-    "Analyses & débats",
-    "Règles & calendrier"
+    "Analyses & débats"
    ],
    "section": "Analyses & débats",
    "people": [],
    "bords": [],
-   "score": 56
+   "score": 42
   },
   {
    "title": "Macron a demandé à Nuñez de « nouvelles consultations » sur les dates de la présidentielle (porte-parole du gouvernement)",
@@ -4702,8 +4808,7 @@
    "query": "présidentielle 2027 calendrier date premier tour",
    "channel": "Google Actualités",
    "sections": [
-    "Règles & calendrier",
-    "Analyses & débats"
+    "Règles & calendrier"
    ],
    "section": "Règles & calendrier",
    "people": [],
@@ -5211,8 +5316,7 @@
    "query": "inscription listes électorales 2027",
    "channel": "Google Actualités",
    "sections": [
-    "Règles & calendrier",
-    "Analyses & débats"
+    "Règles & calendrier"
    ],
    "section": "Règles & calendrier",
    "people": [
@@ -6574,8 +6678,7 @@
    "query": "sondage Ipsos présidentielle",
    "channel": "Google Actualités",
    "sections": [
-    "Sondages",
-    "Analyses & débats"
+    "Sondages"
    ],
    "section": "Sondages",
    "people": [
@@ -7006,8 +7109,7 @@
    "query": "Conseil constitutionnel présidentielle 2027",
    "channel": "Google Actualités",
    "sections": [
-    "Règles & calendrier",
-    "Analyses & débats"
+    "Règles & calendrier"
    ],
    "section": "Règles & calendrier",
    "people": [
@@ -16834,8 +16936,7 @@
    "query": "intentions de vote présidentielle 2027",
    "channel": "Google Actualités",
    "sections": [
-    "Sondages",
-    "Analyses & débats"
+    "Sondages"
    ],
    "section": "Sondages",
    "people": [
@@ -16919,7 +17020,7 @@
    "section": "Programmes",
    "people": [],
    "bords": [],
-   "score": 48
+   "score": 42
   },
   {
    "title": "Michel Bonnus, sénateur du Var et ancien candidat aux municipales à Toulon, est mort à 61 ans",
@@ -29077,13 +29178,12 @@
    "query": "présidentielle 2027 parrainages",
    "channel": "Google Actualités",
    "sections": [
-    "Candidatures",
-    "Règles & calendrier"
+    "Candidatures"
    ],
    "section": "Candidatures",
    "people": [],
    "bords": [],
-   "score": 62
+   "score": 48
   },
   {
    "title": "Présidentielle 2027 : près d’un maire sur deux refuse de parrainer un candidat",
@@ -29721,15 +29821,14 @@
    "query": "présidentielle 2027 candidat déclaré",
    "channel": "Google Actualités",
    "sections": [
-    "Candidatures",
-    "Fact-checking"
+    "Candidatures"
    ],
    "section": "Candidatures",
    "people": [
     "villepin"
    ],
    "bords": [],
-   "score": 66
+   "score": 54
   },
   {
    "title": "Primaire de la droite et du centre, institutions en crise, enjeux pour 2027",
@@ -33547,13 +33646,12 @@
    "channel": "Google Actualités",
    "sections": [
     "Candidatures",
-    "Programmes",
-    "Règles & calendrier"
+    "Programmes"
    ],
    "section": "Candidatures",
    "people": [],
    "bords": [],
-   "score": 70
+   "score": 56
   },
   {
    "title": "Lékié : le RDPC appelle ses responsables à faciliter l'investiture des candidats pour les élections de 2027",
@@ -33725,13 +33823,12 @@
    "sections": [
     "Candidatures",
     "Programmes",
-    "Analyses & débats",
-    "Fact-checking"
+    "Analyses & débats"
    ],
    "section": "Programmes",
    "people": [],
    "bords": [],
-   "score": 68
+   "score": 56
   },
   {
    "title": "Impôts et pouvoir d’achat : les mesures fiscales proposées par 5 candidats à la présidentielle 2027",
@@ -34457,13 +34554,12 @@
    "channel": "Google Actualités",
    "sections": [
     "Programmes",
-    "Analyses & débats",
-    "Fact-checking"
+    "Analyses & débats"
    ],
    "section": "Programmes",
    "people": [],
    "bords": [],
-   "score": 50
+   "score": 38
   },
   {
    "title": "Ce qu’il faut retenir du débat présidentiel sur le pouvoir d’achat",
@@ -34475,13 +34571,12 @@
    "channel": "Google Actualités",
    "sections": [
     "Programmes",
-    "Analyses & débats",
-    "Fact-checking"
+    "Analyses & débats"
    ],
    "section": "Programmes",
    "people": [],
    "bords": [],
-   "score": 50
+   "score": 38
   },
   {
    "title": "Enfin un vrai débat sur l’écologie pour 2027... et personne n’est d’accord",
