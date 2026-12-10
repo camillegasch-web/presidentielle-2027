@@ -1,29 +1,9 @@
 {
- "updated_at": "2026-12-10T12:56:04.094914+00:00",
- "sources_ok": 80,
+ "updated_at": "2026-12-10T13:06:28.901657+00:00",
+ "sources_ok": 85,
  "sources_total": 86,
- "new_count": 8,
+ "new_count": 7,
  "source_errors": [
-  {
-   "source": "présidentielle 2027 pouvoir d'achat",
-   "error": "HTTP Error 429: Too Many Requests"
-  },
-  {
-   "source": "présidentielle 2027 sécurité",
-   "error": "HTTP Error 429: Too Many Requests"
-  },
-  {
-   "source": "inscription listes électorales 2027",
-   "error": "HTTP Error 429: Too Many Requests"
-  },
-  {
-   "source": "\"Gabriel Attal\" présidentielle",
-   "error": "HTTP Error 429: Too Many Requests"
-  },
-  {
-   "source": "Ouest-France",
-   "error": "HTTP Error 429: Too Many Requests"
-  },
   {
    "source": "Public Sénat",
    "error": "HTTP Error 404: Not Found"
@@ -151,6 +131,26 @@
  ],
  "method": "Classement automatique sur le titre, la source et la date ; aucune lecture du texte intégral.",
  "articles": [
+  {
+   "title": "Présidentielle 2027 : posez vos questions à Marine Tondelier, invitée du Grand Jury RTL avec Ouest-France ce dimanche",
+   "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNYTNNQWxBOE14MDlXOXJQQ0xuRndYN2tKa1JtZ0dKdjJHZlRkeUhDa1NoX05jeGRvMUhXYk5panFxNUxEakRhMy1rdkdyUGd0QWVFRzU1UkRYbnI2NUVMUWVmZVhna0dnWjllVHZldk9FZTBnRzdpYlQ0ckhUa2xua3V5WE9YQ1pkQ0h2Q2VyVDF0a1A4eXF0aWpPLWpleUJiWFEtRFZnZTByMGxmQURVcDlIYjRjRkZ0Sm54Vnc2SzBEeUlteWtuU1dHS0Jvbk1kVXRUcHBabHNlVHV1VmNIenpSMVVnaUdoTnQ3YTZZTFYzR1VWb2xtdFZXcHNFUjFfdXV5WTgtM0RCVFJoczBLdm9sOXhjRnFyNXpjUEludUZTM1JDWGxhblhZS2c",
+   "source": "Ouest-France",
+   "date": "2026-12-10T13:00:13+00:00",
+   "hint": "Analyses & débats",
+   "query": "site:ouest-france.fr présidentielle 2027",
+   "channel": "Google Actualités",
+   "sections": [
+    "Analyses & débats"
+   ],
+   "section": "Analyses & débats",
+   "people": [
+    "tondelier"
+   ],
+   "bords": [
+    "ecologistes"
+   ],
+   "score": 48
+  },
   {
    "title": "ÉDITO. Présidentielle 2027 : voter le 2 mai, est-ce bien raisonnable dans le climat de tension actuel ?",
    "url": "https://www.franceinfo.fr/elections/edito-presidentielle-2027-voter-le-2-mai-est-ce-bien-raisonnable-dans-le-climat-de-tension-actuel_8323578.html#xtor=RSS-3-%5Bpolitique%5D",
@@ -359,6 +359,25 @@
    "people": [],
    "bords": [],
    "score": 42
+  },
+  {
+   "title": "Budget 2027 : la niche fiscale des retraités au cœur d’un bras de fer entre le gouvernement et le RN",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOVXFhN1JobXBaZmJNaHJodlItdVRkTHNFRnZMaDZHTEVfVFVsdFdnbzBGdWtEUXhVOUZ6LUx4S2lrTkc1WDdweFRENWUyd0kwSmhNSHN1b05Ta1VDQW5ycHlveUhTa1BzbUJSUzBDNEhWdGV0WmtXX2FuSXpieDMwWmdRcEV3UkgtMkowZG9oSGR6dldiNHh5WGN5YjJPRDFPeWJTVXpMZWxEZDFaZVVJSklkYVZRQ3FFOHc1MmhiRmN2MmtGdWZtd201ZG9QUFhxNFozR1JsTFYtTFQ5NjhDb2FWcXZYVUZ0YzdsdjF0OA",
+   "source": "L'Express",
+   "date": "2026-12-10T11:30:41+00:00",
+   "hint": "Analyses & débats",
+   "query": "site:lexpress.fr présidentielle 2027",
+   "channel": "Google Actualités",
+   "sections": [
+    "Programmes",
+    "Partis & alliances"
+   ],
+   "section": "Programmes",
+   "people": [],
+   "bords": [
+    "extreme-droite"
+   ],
+   "score": 54
   },
   {
    "title": "Présidentielle 2027 : Vladimir Poutine se dit prêt à \"rétablir des relations pleines et entières\"",
@@ -3622,7 +3641,8 @@
    "query": "présidentielle 2027 calendrier date premier tour",
    "channel": "Google Actualités",
    "sections": [
-    "Règles & calendrier"
+    "Règles & calendrier",
+    "Analyses & débats"
    ],
    "section": "Règles & calendrier",
    "people": [],
@@ -5401,7 +5421,8 @@
    "query": "inscription listes électorales 2027",
    "channel": "Google Actualités",
    "sections": [
-    "Règles & calendrier"
+    "Règles & calendrier",
+    "Analyses & débats"
    ],
    "section": "Règles & calendrier",
    "people": [
@@ -6514,6 +6535,22 @@
    "score": 42
   },
   {
+   "title": "« Business » à l’étranger, fondation, retour en 2032… Ce qu’Emmanuel Macron a en tête pour l’après-Élysée",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQeUR5aVB3Wk1TRjBGZkVwNkdndDZycnlrTFU3UkN1QU9TdjZLUjA4dlRJLXlsaWlLbGVDZjQwajVJNGRLNGxlcmQzY0F6d2JCTVVSYUl2NXcwbm9abXJVUERDUGp6V0syTGtTdnd1c1JFaUpLS0N6NUFTWXp1UU1CZXFtQ2JEbWduczVCeVRLc0s3ZmVCb2h3QWRkekIycnFjX0RNb3EzME44TW5oZm91NTljMTFTT3g3VGZMZWFKbV91aVpvVjZJNVlyalFVaDIyZlF6NnlYd3hGUTB4cGZpd0xLMXhnbE9yekV3elBB",
+   "source": "Le Figaro",
+   "date": "2026-12-08T19:25:03+00:00",
+   "hint": "Analyses & débats",
+   "query": "site:lefigaro.fr présidentielle 2027",
+   "channel": "Google Actualités",
+   "sections": [
+    "Analyses & débats"
+   ],
+   "section": "Analyses & débats",
+   "people": [],
+   "bords": [],
+   "score": 36
+  },
+  {
    "title": "Présidentielle 2027. Un comité de campagne pour soutenir la candidature de Natacha Polony dans les Côtes-d’Armor",
    "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOd0VhZXJfcVZoVXZ4a01QeEhWWHhPRGFycGMyUVpxS0tUQkJKeThvSHNac2ZEY2pKRlFwVnMwSk1sclR2U3FWWnVDUVhtcS1OWkdrampVZ09OVjRPSmEydEdDeWlFTGFqUUpSX2ltOXBWSlpzUFNJR3Q4TFNkTElwek1oZ0NJcjFIU3c3TGU2WXA1WUgzdzlqVEM5MjBYUEk0LUJiMG4zckstRGthWVJmV2RVSGVtdjdOUkwyeVc5R3hpVlVJT3EtNWxiVy1zV3QyTGtrMC0wWXNlY0tBZE5EWmFkOG1LeDJadEJzS09sTERITkx3ZFVaU1BwU2RrRjMxSF9kNW1zQ2Z0Z0lkVTdiMVVXdDZJZ0o2WmlmdDFtMnpSdGtpRkYw",
    "source": "Ouest-France",
@@ -7190,7 +7227,7 @@
    "section": "Programmes",
    "people": [],
    "bords": [],
-   "score": 54
+   "score": 48
   },
   {
    "title": "Election présidentielle 2027 : « Aucun projet ne peut continuer à tenir les quartiers populaires à distance »",
@@ -7206,7 +7243,7 @@
    "section": "Programmes",
    "people": [],
    "bords": [],
-   "score": 54
+   "score": 48
   },
   {
    "title": "Présidentielle 2027 : Bruno Retailleau défend le référendum sur l'immigration devant les jeunes LR",
@@ -8620,7 +8657,8 @@
    "query": "intentions de vote présidentielle 2027",
    "channel": "Google Actualités",
    "sections": [
-    "Sondages"
+    "Sondages",
+    "Règles & calendrier"
    ],
    "section": "Sondages",
    "people": [
@@ -8633,7 +8671,7 @@
     "droite",
     "extreme-droite"
    ],
-   "score": 56
+   "score": 70
   },
   {
    "title": "Faux-Vésigneul (51) : élection présidentielle 2027 - mesinfos",
@@ -11744,7 +11782,8 @@
    "query": "sondage présidentielle 2027",
    "channel": "Google Actualités",
    "sections": [
-    "Sondages"
+    "Sondages",
+    "Règles & calendrier"
    ],
    "section": "Sondages",
    "people": [
@@ -11755,7 +11794,7 @@
     "droite",
     "extreme-droite"
    ],
-   "score": 56
+   "score": 70
   },
   {
    "title": "Présidentielle 2017 : Emmanuel Macron favori pour le second tour",
@@ -17787,12 +17826,13 @@
    "query": "présidentielle 2027 candidature",
    "channel": "Google Actualités",
    "sections": [
-    "Candidatures"
+    "Candidatures",
+    "Règles & calendrier"
    ],
    "section": "Candidatures",
    "people": [],
    "bords": [],
-   "score": 48
+   "score": 62
   },
   {
    "title": "Écologie et environnement : les propositions des candidats à la présidentielle 2027",
@@ -22605,6 +22645,28 @@
    "score": 48
   },
   {
+   "title": "Présidentielle 2027. \"Bruno Retailleau, ça n'imprime pas auprès des Français\" : Éric Pauget explique pourquoi il rejoint David Lisnard, avec sept autres députés LR",
+   "url": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxQOFpWSWFIankwcXQxdHJiTFM1dnZVWlVDeW4tNS1LUTVSd3pwTFNRVVlBVTdjNzFKOTlwbjJqOUxla3JCZTV5aG91czFBS0RmYzVHN0dOZGlXbFQyX2hXVUppNE5VSm8tT25VTnJpSlJ0cWNkaW52eTVWaUZraXlJajZ4RHVEY1IzV0tmd1pBa1Q2cWhHVGVYSDBPTFJWU2RXMndDNXJKSVdKbFI2QUtKclU3WDd2c19RdUphVFV1MHdkWk8tb08tdDRrZ0ZNbDVHVTktdGl2SjJ1TzlUd1FrU1MxZ3hERmRYaU1ndHZkOWhtZnZtSE94UGlLNWlMOHZoYjlWbV9KVnhxTkZ3bzZ2d0tZS0haSjB1UTRFUTBVLVZIaGZzcklCNFZTelppd1BRRDZXaExGUVdRRFdzN3U0ajRrM1o2VFRxdXh1WGRJdHRoMDNfTU9xcHF4UGdaM1daQ012eU5nVnQ0QS1BSHpraA",
+   "source": "France 3 Régions",
+   "date": "2026-11-29T08:00:00+00:00",
+   "hint": "Personnalités",
+   "query": "\"Bruno Retailleau\" présidentielle",
+   "channel": "Google Actualités",
+   "sections": [
+    "Partis & alliances",
+    "Analyses & débats"
+   ],
+   "section": "Partis & alliances",
+   "people": [
+    "retailleau",
+    "lisnard"
+   ],
+   "bords": [
+    "droite"
+   ],
+   "score": 36
+  },
+  {
    "title": "Présidentielle 2027 : Gabriel Attal souhaite que les « modalités de départage » de la primaire soient fixées avant Noël",
    "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxPaUhjTDZBSy1XcGFnZHZjUUNtVWNEZXltZ1BOYkxDbDNvWFJkSzlsd2VhLWM3N013ZlJhLWh6OFN6RlhqeThlUFBjZWl4QTJtQkVzV1BCdjNzdFp0Q1Q5algwZW9IUjBFRzh2cXB0azJ1cGlBQzVKRWRocUpJdGVSUlU5LVJCdlVlLXJpd3BGSXhhZUpFUFFmZjJROHFkbmxzdExXdkd0Q3VfVVpNcGVCa0h2TWxCbS1zRHg0QzVnYTJUYTVya181QVAxVm5JX0tKcExqN0s3dzRvSWtTVUp5V1RoVXNDT0M2dm8wUmdDaGhlckJjM1dZUFhhNEtEZzJiRm1CZE42c3NsZHJfTV8yN2FfQ0xsMkJxNUFXZ3FZOHVnalZVbkN4VGNPOE9VUQ",
    "source": "Le Monde.fr",
@@ -24200,6 +24262,48 @@
     "gauche-radicale"
    ],
    "score": 50
+  },
+  {
+   "title": "Présidentielle 2027 : Marine Le Pen réitère sa confiance à Jordan Bardella après de nouvelles accusations d’écrits antisémites",
+   "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPblBHUlhqWEdMcWpkckthazBHemZEVlc0MkJjSjJLbWFYRExxR0dmb1FrcjF1eGNoTkE0X3BvNlZDWGRRa3IzSEZxeWhMdWpmaHowTXZja2h0V3FoR3pzc0JPTC1xQXpOYkNyYTZzYjI5OHV1NzlPVmFsdjA5TXZ5cG93Zk9DTGg4VE9zNnMyNnBzbmZRRHJPLVBPWl9hOE1xUWlMNHg0N2I1cDNKd2F5a0ZUa3F2TmV4enpYUmdYbUMtSFFUZUpwMTJUdnRtRDB5Y29HbFdXZ0xvRjZKVFBhY19UVy1JVTJCLUNkUDR3VUpON01COW9ONEQ1cWRXcHo4UFNfTk1YLWQ1RjA5bWYxZ0VhQjhUdw",
+   "source": "Sud Ouest",
+   "date": "2026-11-27T08:00:00+00:00",
+   "hint": "Personnalités",
+   "query": "\"Jordan Bardella\" présidentielle",
+   "channel": "Google Actualités",
+   "sections": [
+    "Analyses & débats"
+   ],
+   "section": "Analyses & débats",
+   "people": [
+    "le-pen",
+    "bardella"
+   ],
+   "bords": [
+    "extreme-droite"
+   ],
+   "score": 36
+  },
+  {
+   "title": "Ecrits antisémites de Jordan Bardella : Marine Le Pen renouvelle sa confiance au président du RN",
+   "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPQ3E1U2Y3WVFDWXREZk1lVDYwcGRybWxvWlpTOWJab3ZCUHhxcndPY1liYi1oT0didnhxV3lEY1JZNmM4OGJYOFRPcGFWZEpkVHEtcmdIZ1VuaGhfQXhJbVVxS1Z0RnZ1NEhJQm1OR29uYVl2X3JQaDBneVRKcHdNbjZqTlhDanM1WnJ0UHlSbnpxZW54cC1ncVdXRzRBZEFHZGQxdGxVdkZzSzRlRnM3SG9IcHhndEhaX2NjMnc1ZGl0bmRCU0FPcmJLbkFUUHFmQ013aEZJVWNMYWt0Q19HcWVjRjU3ZklzaGJYbFRGcHZnWFV6SGdLRUgwYTB0SklpV1RSdnN2SjNUUHNzdmR2cmhFVmU",
+   "source": "Le Monde.fr",
+   "date": "2026-11-27T08:00:00+00:00",
+   "hint": "Personnalités",
+   "query": "\"Jordan Bardella\" présidentielle",
+   "channel": "Google Actualités",
+   "sections": [
+    "Partis & alliances"
+   ],
+   "section": "Partis & alliances",
+   "people": [
+    "le-pen",
+    "bardella"
+   ],
+   "bords": [
+    "extreme-droite"
+   ],
+   "score": 30
   },
   {
    "title": "2nd tour présidentielle 2017 : sociologie des électorats et profil des abstentionnistes",
@@ -27998,12 +28102,13 @@
    "channel": "Google Actualités",
    "sections": [
     "Programmes",
-    "Analyses & débats"
+    "Analyses & débats",
+    "Règles & calendrier"
    ],
    "section": "Programmes",
    "people": [],
    "bords": [],
-   "score": 42
+   "score": 56
   },
   {
    "title": "Commission mixte paritaire, 49.3 ou ordonnances... Semaine décisive pour le budget 2027 de la Sécurité sociale",
@@ -32484,12 +32589,13 @@
    "query": "intentions de vote présidentielle 2027",
    "channel": "Google Actualités",
    "sections": [
-    "Sondages"
+    "Sondages",
+    "Règles & calendrier"
    ],
    "section": "Sondages",
    "people": [],
    "bords": [],
-   "score": 40
+   "score": 54
   },
   {
    "title": "Présidentielle 2027 : un second tour Mélenchon-Le Pen ferait-il fuir les électeurs ? Ce que révèle un nouveau sondage",
@@ -34578,6 +34684,31 @@
     "extreme-droite"
    ],
    "score": 38
+  },
+  {
+   "title": "Primaire : les équipes d’Attal, Retailleau et Lisnard s’alignent sur un vote en janvier, moins sur le cas d’Eric Zemmour",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPWEczRkhlSjlGTTFPYjA0dGVyMnFPX1poZEdGRGV2R0NqVFF4U2V6WVZUUTluSjRrMVBUdmIzMkNqNnZpNk1ZaF9xTWdsdk5VTzNFazh1WTFtMHZZbTBkUkVqOHUzRTZDZTlIaHlsMmlRQzlrR1lxNkxya2pqOUdBNTdsUXRhMnFzMkpxMGdvZEROQnRZcWNhWXkzdEZVdWVmUWl1YkhMeTZrVHFjQ21BeGdCT2lhdHl1Uk1nMnd4MHRsWXNTS1ZfOEtqUXdlcnRoSFItZnkxNXVyN3M5czFJeTdGQVpPZFFza1pXV3ByTlYzWlE",
+   "source": "Public Sénat",
+   "date": "2026-11-17T08:00:00+00:00",
+   "hint": "Partis & alliances",
+   "query": "présidentielle 2027 alliance accord",
+   "channel": "Google Actualités",
+   "sections": [
+    "Candidatures"
+   ],
+   "section": "Candidatures",
+   "people": [
+    "attal",
+    "retailleau",
+    "lisnard",
+    "zemmour"
+   ],
+   "bords": [
+    "centre",
+    "droite",
+    "extreme-droite"
+   ],
+   "score": 44
   },
   {
    "title": "[Présidentielle 2027] Les Jeunes Agriculteurs se lancent dans la présidentielle",
