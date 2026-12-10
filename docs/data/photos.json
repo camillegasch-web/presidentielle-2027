@@ -47,6 +47,14 @@
   "src": "img/cand/dupont-aignan.jpg",
   "wiki": "https://fr.wikipedia.org/wiki/Nicolas_Dupont-Aignan"
  },
+ "glucksmann": {
+  "author": "Harald Krichel",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Rapha%C3%ABl_Glucksmann-1040795_(cropped).jpg",
+  "src": "img/cand/glucksmann.jpg",
+  "wiki": "https://fr.wikipedia.org/wiki/Rapha%C3%ABl_Glucksmann"
+ },
  "hollande": {
   "author": "Christophe Licoppe / European Union, 2024 / EC - Audiovisual Service",
   "license": "CC BY 4.0",

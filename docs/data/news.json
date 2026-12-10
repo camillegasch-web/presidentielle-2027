@@ -1,17 +1,9 @@
 {
- "updated_at": "2026-12-10T13:56:10.653070+00:00",
- "sources_ok": 83,
+ "updated_at": "2026-12-10T14:00:37.601052+00:00",
+ "sources_ok": 85,
  "sources_total": 86,
  "new_count": 3,
  "source_errors": [
-  {
-   "source": "\"Fabien Roussel\" présidentielle",
-   "error": "HTTP Error 429: Too Many Requests"
-  },
-  {
-   "source": "Ouest-France",
-   "error": "HTTP Error 429: Too Many Requests"
-  },
   {
    "source": "Public Sénat",
    "error": "HTTP Error 404: Not Found"
@@ -314,6 +306,22 @@
    "people": [],
    "bords": [],
    "score": 54
+  },
+  {
+   "title": "« On dirait l’écriteau hors service à la station essence »… Le logo du Festival de Sanremo 2027 inspire les moqueries",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNLVh6VWUwb2NoLUltQzA4U29VVzl1bUhnMzlFSFgtNmJ1cndTQTFUeGs2T2RmR0VzZ0ZKM1puSmVTcUxiMmcwd2ZHNm9oLWNjUTRQUDF0Wk5hcmVJdTA0U2JBYmw0ZWxyX3RSSGxUUUFGS3kxdGljR04wdG5CdzdTRlRHRkJmNGp4RUsxWThYZ1ZmckZDdjdkX2RGRi1rbHFaSzNoR0pYbnY4aVhRZlN0UDhXbUtMVHdZSzE0SDdqVWRtN25jelRXWFlreFg5aGdreWpmNmN4OWRUNjh4TnZoNDhLZ200cHYzMGNWMVU0VQ",
+   "source": "20 Minutes",
+   "date": "2026-12-10T12:42:00+00:00",
+   "hint": "Analyses & débats",
+   "query": "site:20minutes.fr présidentielle 2027",
+   "channel": "Google Actualités",
+   "sections": [
+    "Analyses & débats"
+   ],
+   "section": "Analyses & débats",
+   "people": [],
+   "bords": [],
+   "score": 42
   },
   {
    "title": "Vladimir Poutine se dit prêt à \"rétablir des relations pleines et entières\" avec la France après la présidentielle de 2027",
@@ -4018,7 +4026,8 @@
    "query": "présidentielle 2027 calendrier date premier tour",
    "channel": "Google Actualités",
    "sections": [
-    "Règles & calendrier"
+    "Règles & calendrier",
+    "Analyses & débats"
    ],
    "section": "Règles & calendrier",
    "people": [],
@@ -4095,6 +4104,26 @@
    "people": [],
    "bords": [],
    "score": 42
+  },
+  {
+   "title": "Présidentielle 2027 : Jean-Luc Mélenchon dévoile le montant de sa pension et se dit prêt à « payer davantage",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPZ3VNQnFvZnY0Umt4Q3J4dm9xbWFXcGZNemN6NHUycmVCa1ptMzJiZ2F0a3pJdlVja1BaRDRNSWlBLTdwc3JHWHBSSDN3UmtCOUxGZGFtdElqQkNtczJvUTV6TS1pRm5QbVMyNzZvTG5vdkRDQTVMUlFGVC1lWFIwRHNMd1NNRG5wS2tMd05FSmRBQ1A1RXRLdEFta3k2RUQtWVRsSXFHUlRYVzNVZ1pQQXlDMHJaZGo3Ui1DUmloTWowRVpBVFpEMHhNMEtzMV9nOWY5eWdfUXdVeHpiUVZv",
+   "source": "Planet.fr",
+   "date": "2026-12-09T14:48:10+00:00",
+   "hint": "Programmes",
+   "query": "présidentielle 2027 retraites",
+   "channel": "Google Actualités",
+   "sections": [
+    "Analyses & débats"
+   ],
+   "section": "Analyses & débats",
+   "people": [
+    "melenchon"
+   ],
+   "bords": [
+    "gauche-radicale"
+   ],
+   "score": 48
   },
   {
    "title": "Berry-Bouy (18500) - Résultats de l'élection présidentielle 2027",
@@ -5818,7 +5847,8 @@
    "query": "inscription listes électorales 2027",
    "channel": "Google Actualités",
    "sections": [
-    "Règles & calendrier"
+    "Règles & calendrier",
+    "Analyses & débats"
    ],
    "section": "Règles & calendrier",
    "people": [
@@ -39095,6 +39125,23 @@
    "people": [],
    "bords": [],
    "score": 44
+  },
+  {
+   "title": "Selon un premier sondage de l'Ifop, 22 % des Français seraient « prêts » à voter pour Teddy Riner, candidat à l'élection présidentielle 2027",
+   "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPUWxIQ2dwSkhUdlhaaW9LUGRpV0FGdXR6bjRSdm9Lbm1WTUs4MHpTc2dFcTgtNE50ekZHMnBVcHQteXl3QjdSOTZWcjZOWVhWMk5oS0I3dF9QamhjT0xRLWM3LWhkalZjMERGQUVyY3hJQlJHRndzaXNYeGFPcnRiMm52bk9pYjNnWEhGU1JNbEhEX2g3LXZqSFZnaHdITEV0N3o0NmswSHN2U0dmUEJYeFQ5MXhibTBZQkpOODQxZU9zempKMmhvVDJNaDN3Z1VpakNwVm5mZTUtU3Z6dDllZTVVZGg4ejlJRjE5VjkydjdTZ0pXZFprVmlFNTllTndnWURaLWgyeGdNeEE",
+   "source": "L'Équipe",
+   "date": "2026-11-11T08:00:00+00:00",
+   "hint": "Sondages",
+   "query": "sondage Ifop présidentielle",
+   "channel": "Google Actualités",
+   "sections": [
+    "Sondages",
+    "Candidatures"
+   ],
+   "section": "Sondages",
+   "people": [],
+   "bords": [],
+   "score": 58
   }
  ]
 }
