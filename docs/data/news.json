@@ -1,88 +1,36 @@
 {
- "updated_at": "2026-12-10T15:01:25.929727+00:00",
- "sources_ok": 64,
+ "updated_at": "2026-12-10T15:02:49.212378+00:00",
+ "sources_ok": 79,
  "sources_total": 86,
- "new_count": 4,
+ "new_count": 1,
  "source_errors": [
   {
-   "source": "sondage Elabe présidentielle",
+   "source": "présidentielle 2027 immigration",
    "error": "HTTP Error 429: Too Many Requests"
   },
   {
-   "source": "présidentielle 2027 écologie climat",
+   "source": "présidentielle 2027 union de la gauche",
    "error": "HTTP Error 429: Too Many Requests"
   },
   {
-   "source": "présidentielle 2027 sécurité",
+   "source": "présidentielle 2027 vrai ou faux",
    "error": "HTTP Error 429: Too Many Requests"
   },
   {
-   "source": "présidentielle 2027 droite Les Républicains",
+   "source": "présidentielle ingérence étrangère deepfake",
    "error": "HTTP Error 429: Too Many Requests"
   },
   {
-   "source": "présidentielle 2027 Rassemblement national",
+   "source": "présidentielle 2027 décryptage",
    "error": "HTTP Error 429: Too Many Requests"
   },
   {
-   "source": "présidentielle 2027 alliance accord",
-   "error": "HTTP Error 429: Too Many Requests"
-  },
-  {
-   "source": "Conseil constitutionnel présidentielle 2027",
-   "error": "HTTP Error 429: Too Many Requests"
-  },
-  {
-   "source": "présidentielle 2027 débat",
-   "error": "HTTP Error 429: Too Many Requests"
-  },
-  {
-   "source": "présidentielle 2027 entretien",
-   "error": "HTTP Error 429: Too Many Requests"
-  },
-  {
-   "source": "\"Édouard Philippe\" présidentielle",
-   "error": "HTTP Error 429: Too Many Requests"
-  },
-  {
-   "source": "\"Bruno Retailleau\" présidentielle",
-   "error": "HTTP Error 429: Too Many Requests"
-  },
-  {
-   "source": "\"David Lisnard\" présidentielle",
-   "error": "HTTP Error 429: Too Many Requests"
-  },
-  {
-   "source": "\"Jordan Bardella\" présidentielle",
-   "error": "HTTP Error 429: Too Many Requests"
-  },
-  {
-   "source": "\"Nicolas Dupont-Aignan\" présidentielle",
-   "error": "HTTP Error 429: Too Many Requests"
-  },
-  {
-   "source": "Le Figaro",
+   "source": "20 Minutes",
    "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "source": "Public Sénat",
-   "error": "HTTP Error 429: Too Many Requests"
-  },
-  {
-   "source": "L'Opinion",
-   "error": "HTTP Error 429: Too Many Requests"
-  },
-  {
-   "source": "L'Express",
-   "error": "HTTP Error 429: Too Many Requests"
-  },
-  {
-   "source": "France 24",
-   "error": "HTTP Error 429: Too Many Requests"
-  },
-  {
-   "source": "Contexte",
-   "error": "HTTP Error 429: Too Many Requests"
+   "error": "HTTP Error 404: Not Found"
   }
  ],
  "source_count": 226,
@@ -8099,7 +8047,8 @@
    "query": "Conseil constitutionnel présidentielle 2027",
    "channel": "Google Actualités",
    "sections": [
-    "Règles & calendrier"
+    "Règles & calendrier",
+    "Analyses & débats"
    ],
    "section": "Règles & calendrier",
    "people": [
@@ -9119,8 +9068,7 @@
    "query": "sondage présidentielle 2027",
    "channel": "Google Actualités",
    "sections": [
-    "Sondages",
-    "Fact-checking"
+    "Sondages"
    ],
    "section": "Sondages",
    "people": [
@@ -9131,7 +9079,7 @@
     "droite",
     "extreme-droite"
    ],
-   "score": 68
+   "score": 56
   },
   {
    "title": "Que disent les derniers sondages à quatre mois du premier tour ?",
@@ -18168,7 +18116,8 @@
    "query": "intentions de vote présidentielle 2027",
    "channel": "Google Actualités",
    "sections": [
-    "Sondages"
+    "Sondages",
+    "Analyses & débats"
    ],
    "section": "Sondages",
    "people": [
@@ -19262,13 +19211,12 @@
    "query": "sondage présidentielle 2027",
    "channel": "Google Actualités",
    "sections": [
-    "Sondages",
-    "Fact-checking"
+    "Sondages"
    ],
    "section": "Sondages",
    "people": [],
    "bords": [],
-   "score": 56
+   "score": 44
   },
   {
    "title": "Présidentielle : sur l’international, Edouard Philippe dans les pas de Macron… sauf sur l’Algérie",
@@ -23342,6 +23290,26 @@
    "score": 36
   },
   {
+   "title": "Présidentielle : Olivier Faure demande à François Hollande de préciser ses intentions",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPanlQakxzZEVKSFJMZ2ItWXZHdC02MzBlSmJtaU5CNVVjSmZxRHJoVFFnbnlYamlCZzdHR2FOZHJ2c2JubEVtQzN3RkloUEdRYUkyZnhnZ2RERzhhbFNMNE9IQ1pCbUVaQ3pkRXEyeXpkWXhMNThGSEhIRVloRWxNRUN4dVhtRC0zWFVWWVdQWnpUQ2xRVHpQelNSSWVvNVlMWm5vSjNVRldFTGVMV19wRFkwMEJmdW9WNng4X2NlcExNczIxMnpaN3hZY0Q",
+   "source": "franceinfo",
+   "date": "2026-11-30T08:00:00+00:00",
+   "hint": "Personnalités",
+   "query": "\"François Hollande\" présidentielle",
+   "channel": "Google Actualités",
+   "sections": [
+    "Analyses & débats"
+   ],
+   "section": "Analyses & débats",
+   "people": [
+    "hollande"
+   ],
+   "bords": [
+    "sociale-democratie"
+   ],
+   "score": 36
+  },
+  {
    "title": "Présidentielle 2027 : un Français sur trois revoit son projet immobilier",
    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSTJrY2JlcUxDSjBMMEt4MEJzZ0VxVnVQQXpPMms1bk81R2drS3VoOWFZWjREQmp5QUt6WDNoZFZRVTNUUEpack1PTUNLUnZNUldYYzZZV085VlpuMUNJTUxtMDkxWkVhcmd5a2xvd1hfeVJNT0t6WFdyazV4c1JITGJ1em00OUloMVlMTlNUYlFmd3dCZVVZaGJ1SmZpNTh1S1dpbldMMjJzQ1JOc040aEg3eFZFQUF1VzZtRlNzeXZ1clM1MXlyYVdodWdBUQ",
    "source": "Le Revenu",
@@ -26843,13 +26811,12 @@
    "query": "présidentielle 2027 candidature",
    "channel": "Google Actualités",
    "sections": [
-    "Candidatures",
-    "Fact-checking"
+    "Candidatures"
    ],
    "section": "Candidatures",
    "people": [],
    "bords": [],
-   "score": 60
+   "score": 48
   },
   {
    "title": "Présidentielle 2027 : la campagne parallèle de François Hollande qui mise sur l'effondrement du centre",
@@ -30746,12 +30713,13 @@
    "query": "présidentielle 2027 parrainages",
    "channel": "Google Actualités",
    "sections": [
-    "Candidatures"
+    "Candidatures",
+    "Règles & calendrier"
    ],
    "section": "Candidatures",
    "people": [],
    "bords": [],
-   "score": 48
+   "score": 62
   },
   {
    "title": "Présidentielle 2027 : près d’un maire sur deux refuse de parrainer un candidat",

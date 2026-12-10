@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T15:01:25.929727+00:00",
+ "updated_at": "2026-12-10T15:02:49.212378+00:00",
  "method": "Nombre de titres d'articles collectés citant la personnalité. Mesure d'exposition dans les titres collectés, pas une intention de vote.",
  "people": [
   {
@@ -368,7 +368,7 @@
    "family": "Parti socialiste",
    "bord": "sociale-democratie",
    "d7": 16,
-   "d30": 51,
+   "d30": 52,
    "daily30": [
     0,
     0,
@@ -389,7 +389,7 @@
     2,
     7,
     0,
-    6,
+    7,
     3,
     0,
     3,
