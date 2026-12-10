@@ -290,32 +290,75 @@ PODCASTS = [
     ("Actus du jour", "HugoDécrypte Actus du jour"),
     ("Le débat de midi", "Le débat de midi France Inter"),
     ("La Story", "La Story Les Echos"),
+    ("Questions politiques", "Questions politiques France Inter franceinfo"),
+    ("Le Grand Jury", "Le Grand Jury RTL"),
 ]
 # Vidéos : chaînes YouTube (identifiant résolu depuis la page publique de la chaîne).
 YOUTUBE = [
     ("LCP", "@LCP"), ("Public Sénat", "@publicsenat"), ("franceinfo", "@franceinfo"),
     ("HugoDécrypte", "@HugoDecrypte"), ("Le Monde", "@lemondefr"), ("France 24", "@FRANCE24"),
-    ("ARTE", "@arte"), ("Le Figaro", "@LeFigaro"), ("BFMTV", "@BFMTV"), ("CNEWS", "@CNEWS"),
+    ("ARTE", "@arte"), ("Le Figaro", "@LeFigaro"), ("BFMTV", "@BFMTV"),
     ("Mediapart", "@Mediapart"), ("Brut", "@brut"),
+    # Chaînes qui diffusent les grandes interviews politiques.
+    ("France Inter", "@franceinter"), ("LCI", "@LCI"), ("TF1 Info", "@TF1INFO"),
+    ("Europe 1", "@Europe1"), ("RTL", "@RTLFrance"), ("Le Parisien", "@leparisien"),
 ]
 MEDIA_DAYS = 45
+INTERVIEW_DAYS = 150  # les interviews des candidats restent visibles plus longtemps
+INTERVIEW_WORDS = r"\binterview|entretien|\binvite|grand jury|questions politiques|face a|grand oral|repond|en direct avec|a l'antenne|l'emission politique"
 MEDIA_RELEVANT = r"presidentiel|2027|elysee|candidat|campagne|programme|debat|sondage|meeting|election|vote|scrutin|primaire"
+
+
+def speakers(title, people):
+    """Personnalités qui parlent elles-mêmes : « Nom : "..." », « "..." (Nom) » ou mot d'interview."""
+    if not people:
+        return []
+    t = normal(title)
+    out = []
+    for pid in people:
+        p = PEOPLE_BY_ID[pid]
+        names = [normal(x) for x in [p["name"]] + p.get("aliases", [])]
+        last = normal(p["name"]).split()[-1]
+        for n in set(names + [last]):
+            n = re.escape(n)
+            if (re.search(r"^\W*(?:[\w-]+ )?" + n + r"\s*[:,]\s*[«\"“']", t)
+                    or re.search(r"\(\s*" + n + r"\s*\)\s*(?:#.*)?$", t)
+                    or re.search(r"[«\"“].+[»\"”]\s*[,-–]?\s*(?:dit|affirme|assure|estime|lance|declare)?\s*" + n + r"\b", t)):
+                out.append(pid)
+                break
+    if not out and re.search(INTERVIEW_WORDS, t) and len(people) == 1:
+        out = list(people)
+    return out
 
 
 def media_item(entry, kind, show):
     t = normal(entry["title"])
     people = find_people(entry["title"])
+    if re.search(r"[\u3040-\u30ff\u4e00-\u9fff\uac00-\ud7af]", entry["title"]):
+        return None  # chaîne homonyme étrangère
     if re.search(NOISE, t) or not (re.search(MEDIA_RELEVANT, t) or people):
         return None
     if not (re.search(r"presidentiel|2027|elysee|candidat|campagne|primaire", t) or people):
         return None  # « débat » ou « vote » seuls sont trop vagues
+    spk = speakers(entry["title"], people)
     try:
-        if (NOW - dt.datetime.fromisoformat(entry["date"])).days > MEDIA_DAYS:
+        if (NOW - dt.datetime.fromisoformat(entry["date"])).days > (INTERVIEW_DAYS if spk else MEDIA_DAYS):
             return None
     except ValueError:
         return None
-    return {"title": entry["title"], "url": entry["url"], "date": entry["date"], "type": kind,
+    item = {"title": entry["title"], "url": entry["url"], "date": entry["date"], "type": kind,
             "show": show, "people": people, "bords": find_bords(entry["title"], people)}
+    if spk:
+        item["speakers"] = spk
+    return item
+
+
+def trim_feed(raw):
+    """Un flux de podcast peut dépasser la taille lue : on le coupe proprement après le dernier épisode complet."""
+    end = raw.rfind(b"</item>")
+    if end < 0 or raw.rstrip().endswith(b"</rss>"):
+        return raw
+    return raw[:end + 7] + b"</channel></rss>"
 
 
 def podcast_work(item):
@@ -324,10 +367,11 @@ def podcast_work(item):
         q = urllib.parse.urlencode({"term": term, "entity": "podcast", "media": "podcast", "country": "fr", "limit": "10"})
         found = json.loads(get("https://itunes.apple.com/search?" + q)).get("results", [])
         want = normal(label)
-        best = next((r for r in found if normal(r.get("collectionName", "")).startswith(want)), None)
+        best = (next((r for r in found if normal(r.get("collectionName", "")).startswith(want)), None)
+                or next((r for r in found if want in normal(r.get("collectionName", ""))), None))
         if not best or not best.get("feedUrl"):
             return label, [], None, "Émission non trouvée dans le répertoire public"
-        entries = parse_rss(get(best["feedUrl"]), "Podcast", label, source_name=label, direct=True)
+        entries = parse_rss(trim_feed(get(best["feedUrl"])), "Podcast", label, source_name=label, direct=True)
         items = [m for e in entries if (m := media_item(e, "podcast", label))]
         return label, items, best.get("collectionViewUrl"), None
     except Exception as e:
@@ -338,7 +382,11 @@ def youtube_work(item):
     label, handle = item
     try:
         page = get("https://www.youtube.com/" + handle).decode("utf-8", "ignore")
-        m = re.search(r'"(?:channelId|externalId)":"(UC[\w-]{22})"', page) or re.search(r"channel/(UC[\w-]{22})", page)
+        # L'identifiant de la chaîne elle-même (et non d'une chaîne recommandée sur la page).
+        m = (re.search(r'<link rel="canonical" href="https://www\.youtube\.com/channel/(UC[\w-]{22})"', page)
+             or re.search(r'"externalId":"(UC[\w-]{22})"', page)
+             or re.search(r'<meta itemprop="identifier" content="(UC[\w-]{22})"', page)
+             or re.search(r'"channelId":"(UC[\w-]{22})"', page))
         if not m:
             return label, [], None, "Identifiant de chaîne introuvable"
         raw = get("https://www.youtube.com/feeds/videos.xml?channel_id=" + m.group(1))
@@ -351,7 +399,14 @@ def youtube_work(item):
 
 def collect_media(old_items):
     merged = {i["url"]: i for i in old_items
-              if (NOW - dt.datetime.fromisoformat(i["date"])).days <= MEDIA_DAYS}
+              if (NOW - dt.datetime.fromisoformat(i["date"])).days <= (INTERVIEW_DAYS if i.get("speakers") else MEDIA_DAYS)
+              and not re.search(r"[\u3040-\u30ff\u4e00-\u9fff\uac00-\ud7af]", i["title"])}
+    for i in merged.values():  # règles de détection à jour pour l'historique aussi
+        spk = speakers(i["title"], i.get("people", []))
+        if spk:
+            i["speakers"] = spk
+        else:
+            i.pop("speakers", None)
     shows, errors = [], []
     with cf.ThreadPoolExecutor(max_workers=6) as pool:
         results = list(pool.map(podcast_work, PODCASTS)) + list(pool.map(youtube_work, YOUTUBE))
@@ -363,7 +418,7 @@ def collect_media(old_items):
             merged.setdefault(i["url"], i)
     items = sorted(merged.values(), key=lambda x: x["date"], reverse=True)[:600]
     return {"updated_at": NOW.isoformat(), "items": items, "shows": shows, "errors": errors,
-            "method": "Derniers épisodes et vidéos dont le titre concerne la présidentielle ou cite une personnalité suivie."}
+            "method": "Derniers épisodes et vidéos dont le titre concerne la présidentielle ou cite une personnalité suivie. « speakers » : personnalités qui s'expriment elles-mêmes (interview, entretien, citation attribuée dans le titre)."}
 
 
 # --- Collecte ------------------------------------------------------------------------

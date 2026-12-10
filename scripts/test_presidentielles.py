@@ -71,6 +71,17 @@ yt = b"""<feed xmlns="http://www.w3.org/2005/Atom"><entry><title>Pr\xc3\xa9siden
 <link rel="alternate" href="https://www.youtube.com/watch?v=abc"/><published>""" + recent.encode() + b"""</published></entry></feed>"""
 check(len(up.parse_rss(yt, "Vidéo", "q", source_name="LCP", direct=True)) == 1, "atom youtube")
 
+# Interviews : qui parle ?
+check(up.speakers("Retailleau : « Le budget ne sera pas appliqué »", ["retailleau"]) == ["retailleau"], "interview citation Nom :")
+check(up.speakers("\"Il faut sortir de l'euro\" (François Asselineau)", ["asselineau"]) == ["asselineau"], "interview (Nom)")
+check(up.speakers("Marine Le Pen invitée de France Inter : l'entretien", ["le-pen"]) == ["le-pen"], "interview mot-clé")
+check(up.speakers("\"David Lisnard ? Je ne vois pas de cohérence\" (Laure Lavalette)", ["lisnard"]) == [], "parler de quelqu'un n'est pas une interview")
+check(up.speakers("Raphaël Glucksmann : ce que son discours raconte", ["glucksmann"]) == [], "analyse sans citation")
+check(up.media_item({"title": "2027台灣燈會", "url": "u", "date": recent}, "video", "X") is None, "chaîne étrangère homonyme")
+check(up.trim_feed(b"<rss><channel><item>a</item><item>tronq").endswith(b"</item></channel></rss>"), "flux tronqué réparé")
+itw = up.media_item({"title": "Fabien Roussel : « Je ne me retirerai pas »", "url": "u", "date": (up.NOW - dt.timedelta(days=100)).isoformat()}, "video", "LCI")
+check(itw is not None and itw["speakers"] == ["roussel"], "interview gardée 150 jours")
+
 if fails:
     print("ÉCHECS :", fails)
     sys.exit(1)

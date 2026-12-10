@@ -293,6 +293,15 @@ td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
 .mep-why{color:var(--muted);font-size:15.5px;margin:10px 0 0}
 .blocks{margin:0;padding-left:20px}
 .blocks li{margin-bottom:6px}
+.itws{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr));gap:16px}
+.itw{display:flex;flex-direction:column;gap:6px;color:var(--ink);text-decoration:none}
+.itw:hover .itw-t{text-decoration:underline}
+.thumb{position:relative;display:block;aspect-ratio:16/9;border-radius:12px;overflow:hidden;background:var(--band)}
+.thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.thumb i{position:absolute;left:10px;bottom:10px;width:34px;height:34px;border-radius:50%;background:rgba(15,16,22,.78);color:#fff;font:15px/34px Inter,sans-serif;text-align:center;font-style:normal}
+.thumb.pod{display:flex;align-items:center;justify-content:center}
+.thumb.pod i{position:static;background:var(--accent)}
+.itw-t{font-weight:600;font-size:15px;line-height:1.35}
 footer{border-top:1px solid var(--line);color:var(--muted);font-size:13.5px;padding:28px 0 40px}
 @media (max-width:760px){.hero{grid-template-columns:1fr}.fan{max-width:560px;margin:0 auto;width:100%}.qrow{grid-template-columns:1fr;gap:6px}.rrow,.raxis{grid-template-columns:92px minmax(0,1fr);gap:10px}}
 @media (max-width:600px){body{font-size:16px}.fan{display:none}.hero .count b{font-size:26px}.back{display:none}}
@@ -371,7 +380,7 @@ const TABS = [
 const HIDDEN = {barometre:renderBarometre, methode:renderMethod};
 const TAB_LIST = TABS.filter(t=>t!=="|");
 const OLD = {start:"candidats",essentiel:"candidats",bords:"comprendre",camps:"comprendre",questions:"comparer",actus:"actu"};
-const state = {theme:"retraites", q:"", sec:"", person:"", bord:"", source:"", period:"30", limit:24, window:"d7", mtype:"", mbord:"", mlimit:18, gq:"", mcand:"", mtheme:"",
+const state = {theme:"retraites", q:"", sec:"", person:"", bord:"", source:"", period:"30", limit:24, window:"d7", mtype:"", mbord:"", mlimit:18, gq:"", mcand:"", mtheme:"", icand:"",
   cmpA:(FI.COMPARE_DEFAUT||[])[0]||PRINC[0]||"", cmpB:(FI.COMPARE_DEFAUT||[])[1]||PRINC[1]||""};
 const valid = id => TAB_LIST.some(t=>t[0]===id) || HIDDEN[id] || FAM[id] || (id.startsWith("c-") && CAND[id.slice(2)]);
 let current = location.hash.slice(1); current = OLD[current] || current;
@@ -460,6 +469,9 @@ function renderFiche(id){
       <p class="srcl">${srcLinks(src)}</p>
       ${mid&&MES_BY_ID[mid]?`<button class="linkish" data-mes="${esc(mid)}">Comment elle serait mise en place →</button>`:""}
     </li>`).join("")}</ol>`:empty("Son programme 2027 n'est pas encore détaillé dans la presse nationale. La fiche sera complétée dès qu'il sera publié.")}
+    <h2 class="sub-title">Ses interviews à regarder ou écouter</h2>
+    ${(()=>{const l=interviewsOf(id).slice(0,4);return l.length?`<div class="itws">${l.map(itwCard).join("")}</div>`:`<p class="muted" style="margin:0">Pas encore d'interview repérée cette saison dans les émissions suivies.</p>`})()}
+    <p style="margin:12px 0 0"><a class="linkish" href="${esc(ytSearch(id))}" target="_blank" rel="noopener">Chercher ses interviews sur YouTube ↗</a></p>
     <div class="campbox read"><span class="k">Son camp : ${esc(c.fam.name)}</span>${esc(c.fam.simple)} <button class="linkish" data-camp="${esc(c.fam.id)}">En savoir plus</button></div>
     <div class="cta">
       ${PRINC.includes(id)?`<button class="btn main" data-cmp="${esc(id)}">Comparer avec un autre candidat</button>`:""}
@@ -583,7 +595,26 @@ function card(a){
   </article>`;
 }
 
+/* ---------- Interviews ---------- */
+const ytId = u => { const m=String(u||"").match(/[?&]v=([\w-]{11})/); return m?m[1]:null; };
+const interviewsOf = id => (MEDIA.items||[]).filter(i=>(i.speakers||[]).includes(id)).sort((a,b)=>b.date.localeCompare(a.date));
+const ytSearch = id => "https://www.youtube.com/results?search_query="+encodeURIComponent((CAND[id]||{name:id}).name+" interview présidentielle 2027");
+function itwCard(a){
+  const v=ytId(a.url);
+  return `<a class="itw" href="${esc(safeUrl(a.url))}" target="_blank" rel="noopener">
+    ${v?`<span class="thumb"><img src="https://i.ytimg.com/vi/${v}/mqdefault.jpg" alt="" loading="lazy"><i aria-hidden="true">▶</i></span>`:`<span class="thumb pod"><i aria-hidden="true">${a.type==="podcast"?"♪":"▶"}</i></span>`}
+    <span class="itw-t">${esc(a.title)}</span>
+    <span class="meta">${a.type==="podcast"?"Podcast":"Vidéo"} · ${esc(a.show||a.source)} · ${fmtDate(a.date)}</span></a>`;
+}
+
 /* ---------- Écouter & regarder ---------- */
+function itwList(){
+  const all=(MEDIA.items||[]).filter(i=>(i.speakers||[]).some(x=>PRINC.includes(x)));
+  const l=(state.icand?interviewsOf(state.icand):all.sort((a,b)=>b.date.localeCompare(a.date))).slice(0,12);
+  const more=state.icand?`<p style="margin:14px 0 0"><a class="linkish" href="${esc(ytSearch(state.icand))}" target="_blank" rel="noopener">Chercher d'autres interviews de ${esc(CAND[state.icand].name)} sur YouTube ↗</a></p>`:"";
+  $("#itw-list").innerHTML=(l.length?`<div class="itws">${l.map(itwCard).join("")}</div>`:empty("Pas encore d'interview repérée pour ce choix : la liste se remplit chaque matin."))+more;
+  document.querySelectorAll("[data-icand]").forEach(b=>b.classList.toggle("on",b.dataset.icand===state.icand));
+}
 function renderListen(){
   const shows = Object.fromEntries((MEDIA.shows||[]).map(s=>[fold(s.name),s]));
   const link = l => { const s=shows[fold(l.name)]; if(s&&s.url) return s.url;
@@ -596,13 +627,19 @@ function renderListen(){
   $("#main").innerHTML = `
   <section class="wrap page-top">
     <p class="label">Écouter & regarder</p>
-    <h1 class="page-title">Pour commencer, ces quatre-là</h1>
-    <p class="lede">Choisis parce qu'ils expliquent bien et donnent la parole à des points de vue opposés. Conseil : sur chaque sujet, écoutez un défenseur et un critique avant de trancher.</p>
+    <h1 class="page-title">Les candidats en interview</h1>
+    <p class="lede">Les interviews et entretiens des candidats, repérés chaque matin dans les grandes émissions (France Inter, franceinfo, LCI, BFMTV, RTL, Europe 1, Public Sénat…). Écoutez-les parler eux-mêmes, puis comparez.</p>
+    <div class="chips" style="margin:20px 0 6px"><button class="chip big ${state.icand?"":"on"}" data-icand="">Tous</button>${PRINC.map(id=>`<button class="chip big ${state.icand===id?"on":""}" data-icand="${esc(id)}">${esc(CAND[id].name)}</button>`).join("")}</div>
+    <div id="itw-list" style="margin-top:16px"></div>
+  </section>
+  <section class="band tint" style="margin-top:40px"><div class="wrap">
+    <h2 class="sec-title">Pour comprendre : nos émissions conseillées</h2>
+    <p class="lede">Choisies parce qu'elles expliquent bien et donnent la parole à des points de vue opposés. Conseil : sur chaque sujet, écoutez un défenseur et un critique avant de trancher.</p>
     <div class="grid" style="margin-top:22px">${start.map(lcard).join("")}</div>
     <h2 class="sub-title">Et aussi</h2>
     <div class="grid">${rest.map(lcard).join("")}</div>
-  </section>
-  <section class="band tint" style="margin-top:40px"><div class="wrap">
+  </div></section>
+  <section class="band"><div class="wrap">
     <h2 class="sec-title">Les derniers épisodes sur la présidentielle</h2>
     <p class="lede">Mis à jour chaque matin depuis ces émissions et chaînes.</p>
     <div class="filters">
@@ -611,6 +648,7 @@ function renderListen(){
     </div>
     ${items.length?`<div class="grid">${items.slice(0,state.mlimit).map(card).join("")}</div>${items.length>state.mlimit?`<button class="btn more" id="mmore">Afficher plus</button>`:""}`:empty((MEDIA.items||[]).length?"Rien pour ce filtre.":"Les épisodes apparaîtront après la prochaine collecte automatique.")}
   </div></section>`;
+  itwList();
   $("#m-type").onchange=e=>{state.mtype=e.target.value;renderListen()};
   $("#m-bord").onchange=e=>{state.mbord=e.target.value;renderListen()};
   if($("#mmore")) $("#mmore").onclick=()=>{state.mlimit+=18;renderListen()};
@@ -774,10 +812,11 @@ function renderMethod(){
 
 /* ---------- Événements ---------- */
 document.addEventListener("click",e=>{
-  const t=e.target.closest("[data-anchor-go],[data-mes],[data-tab],[data-cand],[data-cmp],[data-camp],[data-anchor],[data-theme],[data-bord],[data-person],[data-fav],[data-win],#more");
+  const t=e.target.closest("[data-icand],[data-anchor-go],[data-mes],[data-tab],[data-cand],[data-cmp],[data-camp],[data-anchor],[data-theme],[data-bord],[data-person],[data-fav],[data-win],#more");
   if(!t) return;
   if(t.dataset.anchorGo){ go("comprendre"); const el=document.getElementById(t.dataset.anchorGo); if(el) el.scrollIntoView(); return; }
   if(t.dataset.anchor){ e.preventDefault(); const el=document.getElementById(t.dataset.anchor); if(el) el.scrollIntoView({behavior:"smooth"}); return; }
+  if(t.dataset.icand!==undefined){ state.icand=t.dataset.icand; return itwList(); }
   if(t.dataset.mes){ Object.assign(state,{mcand:"",mtheme:""}); go("mesures"); const el=document.getElementById("m-"+t.dataset.mes); if(el){ el.scrollIntoView({behavior:"instant"}); el.classList.add("flash"); } return; }
   if(t.dataset.tab) return go(t.dataset.tab);
   if(t.dataset.cand) return go("c-"+t.dataset.cand);
