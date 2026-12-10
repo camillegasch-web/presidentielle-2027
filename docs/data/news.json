@@ -1,24 +1,88 @@
 {
- "updated_at": "2026-12-10T14:48:07.970998+00:00",
- "sources_ok": 82,
+ "updated_at": "2026-12-10T15:01:25.929727+00:00",
+ "sources_ok": 64,
  "sources_total": 86,
- "new_count": 1,
+ "new_count": 4,
  "source_errors": [
   {
-   "source": "présidentielle 2027 fact-checking",
+   "source": "sondage Elabe présidentielle",
    "error": "HTTP Error 429: Too Many Requests"
   },
   {
-   "source": "\"Raphaël Glucksmann\" présidentielle",
+   "source": "présidentielle 2027 écologie climat",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "source": "présidentielle 2027 sécurité",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "source": "présidentielle 2027 droite Les Républicains",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "source": "présidentielle 2027 Rassemblement national",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "source": "présidentielle 2027 alliance accord",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "source": "Conseil constitutionnel présidentielle 2027",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "source": "présidentielle 2027 débat",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "source": "présidentielle 2027 entretien",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "source": "\"Édouard Philippe\" présidentielle",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "source": "\"Bruno Retailleau\" présidentielle",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "source": "\"David Lisnard\" présidentielle",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "source": "\"Jordan Bardella\" présidentielle",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "source": "\"Nicolas Dupont-Aignan\" présidentielle",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "source": "Le Figaro",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "source": "Public Sénat",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "source": "L'Opinion",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "source": "L'Express",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "source": "France 24",
    "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "source": "Contexte",
    "error": "HTTP Error 429: Too Many Requests"
-  },
-  {
-   "source": "Public Sénat",
-   "error": "HTTP Error 404: Not Found"
   }
  ],
  "source_count": 226,
@@ -143,6 +207,46 @@
  ],
  "method": "Classement automatique sur le titre, la source et la date ; aucune lecture du texte intégral.",
  "articles": [
+  {
+   "title": "La question du jour. Présidentielle 2027 : Marine Le Pen refuse d’apprendre l’anglais, un chef de l’État français doit-il savoir le parler ?",
+   "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxObDJ3T3lKbjBHR2VMUldDVGRwV0VZN1pUQ1MzRXB4N2ZkWFROaVR1X25TX2JaX21XR3FFSTNLdEJIa0JnVzZsYTU4anNMTnAwUWJRXzIxVWljOUxhTm4xV1p6ZjNjckM5Qk5XaWtVb2NUV3VrMm9OTnhyalhUV2JMUGVfckxHdk9UYjd3bktfZktEQjdSSnF6NzA1YUNXX3g4N282YTNXMGxyc3UwV1Rjc3hGVE9CUDIzMDBfcXQwYkkwWmtocC1sbll1ckRjVTZnY0Q1dGo3TGdSNXJQV3JWaDFnNDNJb0t1Sms3SDdQbjZTUy1uZ2tUWWxaYUJLV0RpZkptblRYa0Rla08tcGY5aE5zZWJUdkttZWI4blpodUp5UjFNMjQ1X1VvckFlR2h0V2FzMk5VT1RVb2FLYTExdld1cw",
+   "source": "Ouest-France",
+   "date": "2026-12-10T14:54:52+00:00",
+   "hint": "Analyses & débats",
+   "query": "site:ouest-france.fr présidentielle 2027",
+   "channel": "Google Actualités",
+   "sections": [
+    "Analyses & débats"
+   ],
+   "section": "Analyses & débats",
+   "people": [
+    "le-pen"
+   ],
+   "bords": [
+    "extreme-droite"
+   ],
+   "score": 48
+  },
+  {
+   "title": "Présidentielle 2027 : Chirac, Sarkozy, Hollande, Mitterand… Quel était le niveau d’anglais des anciens locataires de l’Élysée",
+   "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxOSVd4MGQ3Ty1jVTlmYXVtSERfOUstR211bXRWRDViMm5fX0hxN2VYYkxGWVdRVlRyMEpTZDNwQWgxdFZTdDBFMGpRUzBUNU9zQk5LWFNjTXdPbWtPMDVza1JvNThaSUgzZ1FYb2dTX1dPX2tGV2p6VS1yMDdxQVhacklaTU9NWXZ5WUQzSF9DRWR3RUhackZpaHJDWWpJM1lQb2pXVHJ2QkJIZEJZQjZYNHBMNHRJRHNuenZIOGF2anhmM2RKaVE2NmJfNFUtZXBBMFVoN3pxV0NzT0VmTFVZY0FWT1ZjcHdIc25KaTVJZkd4YWJzNGRsdkxsYlY5bmRpSVdfYTY1RGJEc19tMF9hYllUU2lUVTVmQTV6b2dua1BpQWtLbzJJZVdtbENjSllxRTl1VQ",
+   "source": "Le Parisien",
+   "date": "2026-12-10T14:42:04+00:00",
+   "hint": "Analyses & débats",
+   "query": "site:leparisien.fr présidentielle 2027",
+   "channel": "Google Actualités",
+   "sections": [
+    "Analyses & débats"
+   ],
+   "section": "Analyses & débats",
+   "people": [
+    "hollande"
+   ],
+   "bords": [
+    "sociale-democratie"
+   ],
+   "score": 48
+  },
   {
    "title": "Vladimir Poutine n’a pas de favori pour la prochaine présidentielle en France, mais…",
    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNV1JneWFuaGNfMW5TSTBGMy1sOXhMWGdmNjJjeUZWMlNvQWRSejdObnRXZ3R3bzlacnJPQVRaNEpSeFh6NHppbnRROFJwajdnTFVuWVJEd2htbzhybzZnc2paQnZBd2lKYzJIcmVKdE9LN0dFc1JqaXo0RE5Kc1d4YV9xTDF4UjIxSG9WS0FHb0RnSVNtVWlFVnIweXM4Z2I2QmlEZTFyZ1ozX0drV3VxYXZURi1NcVR3VW1MbU9hWC1XVTZEWGRjOG5uQ1JxeVd0ektINUdB",
@@ -1371,10 +1475,42 @@
    "score": 42
   },
   {
+   "title": "Résultats élection présidentielle 2027 à Limoges (87000)",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOWZPRmlQNjJYdW1nU2VWTmNwZkhmLVplcGZLWlpUb1V0NGlRYTI1c2tXR1RiN0RYRFA3U2hIb2tjbWo5QTg3aDNjd3JMVHhtMzNLcjdzZ2tUaGFabExRdWFCa2VlYURIbDd1Q0Y0OTNIY0t1TE1JclNnSldVWmhwYld3UlFCcU9n",
+   "source": "Le Parisien",
+   "date": "2026-12-10T08:51:05+00:00",
+   "hint": "Analyses & débats",
+   "query": "site:leparisien.fr présidentielle 2027",
+   "channel": "Google Actualités",
+   "sections": [
+    "Analyses & débats"
+   ],
+   "section": "Analyses & débats",
+   "people": [],
+   "bords": [],
+   "score": 42
+  },
+  {
    "title": "Résultats élection présidentielle 2027 au Mans (72000)",
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTUJPSkhqdE1UMjBmUGhyLU1rWkotR0VnZFdpTVd0WjkzR2FRNnRlSnhXUkc3aEE2MnFqRUFNSWlMS0ZvNk5zQnR5cHZHZ0c4YWRnbEFuenhTMzVsQUN1akhUeS1TdkJMLVNORFlzOTJzZ2Zwa2QwUVBVQzNNdWxKQg",
    "source": "Le Parisien",
    "date": "2026-12-10T08:50:03+00:00",
+   "hint": "Analyses & débats",
+   "query": "site:leparisien.fr présidentielle 2027",
+   "channel": "Google Actualités",
+   "sections": [
+    "Analyses & débats"
+   ],
+   "section": "Analyses & débats",
+   "people": [],
+   "bords": [],
+   "score": 42
+  },
+  {
+   "title": "Résultats élection présidentielle 2027 à Ajaccio (20000)",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVVlvSlNaYmJlLXRPbFkyQUhzNzV0Q1NiSmlvNHBDQjVpaEJQV3E2OUVqREpkaVFrcTJlR0Z2ZmQ0dU1LU3ZYWWtxcWZRdjlod2Z1Znd4d1VHN2xWcWRIOWRXeExaMXFqeWZad2hRcTEzMlkwVi1KRkxKZkRoTUszalY0c2g3d2Jh",
+   "source": "Le Parisien",
+   "date": "2026-12-10T08:50:01+00:00",
    "hint": "Analyses & débats",
    "query": "site:leparisien.fr présidentielle 2027",
    "channel": "Google Actualités",
@@ -7963,8 +8099,7 @@
    "query": "Conseil constitutionnel présidentielle 2027",
    "channel": "Google Actualités",
    "sections": [
-    "Règles & calendrier",
-    "Analyses & débats"
+    "Règles & calendrier"
    ],
    "section": "Règles & calendrier",
    "people": [
@@ -17834,7 +17969,7 @@
    "bords": [
     "sociale-democratie"
    ],
-   "score": 42
+   "score": 36
   },
   {
    "title": "Droit de vote à 16 ans : les lycéens pourraient-ils voter dès la présidentielle de 2027 ?",
@@ -30611,13 +30746,12 @@
    "query": "présidentielle 2027 parrainages",
    "channel": "Google Actualités",
    "sections": [
-    "Candidatures",
-    "Règles & calendrier"
+    "Candidatures"
    ],
    "section": "Candidatures",
    "people": [],
    "bords": [],
-   "score": 62
+   "score": 48
   },
   {
    "title": "Présidentielle 2027 : près d’un maire sur deux refuse de parrainer un candidat",
@@ -31272,14 +31406,15 @@
    "query": "présidentielle 2027 candidat déclaré",
    "channel": "Google Actualités",
    "sections": [
-    "Candidatures"
+    "Candidatures",
+    "Fact-checking"
    ],
    "section": "Candidatures",
    "people": [
     "villepin"
    ],
    "bords": [],
-   "score": 54
+   "score": 66
   },
   {
    "title": "Primaire de la droite et du centre, institutions en crise, enjeux pour 2027",
@@ -35350,12 +35485,13 @@
    "sections": [
     "Candidatures",
     "Programmes",
-    "Analyses & débats"
+    "Analyses & débats",
+    "Fact-checking"
    ],
    "section": "Programmes",
    "people": [],
    "bords": [],
-   "score": 56
+   "score": 68
   },
   {
    "title": "Impôts et pouvoir d’achat : les mesures fiscales proposées par 5 candidats à la présidentielle 2027",
@@ -36123,12 +36259,13 @@
    "channel": "Google Actualités",
    "sections": [
     "Programmes",
-    "Analyses & débats"
+    "Analyses & débats",
+    "Fact-checking"
    ],
    "section": "Programmes",
    "people": [],
    "bords": [],
-   "score": 38
+   "score": 50
   },
   {
    "title": "Ce qu’il faut retenir du débat présidentiel sur le pouvoir d’achat",
@@ -36140,12 +36277,13 @@
    "channel": "Google Actualités",
    "sections": [
     "Programmes",
-    "Analyses & débats"
+    "Analyses & débats",
+    "Fact-checking"
    ],
    "section": "Programmes",
    "people": [],
    "bords": [],
-   "score": 38
+   "score": 50
   },
   {
    "title": "Enfin un vrai débat sur l’écologie pour 2027... et personne n’est d’accord",
