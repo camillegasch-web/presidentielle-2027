@@ -1,11 +1,23 @@
 {
- "updated_at": "2026-12-10T14:17:35.175300+00:00",
- "sources_ok": 82,
+ "updated_at": "2026-12-10T14:21:18.650595+00:00",
+ "sources_ok": 74,
  "sources_total": 86,
- "new_count": 1,
+ "new_count": 4,
  "source_errors": [
   {
-   "source": "intentions de vote présidentielle 2027",
+   "source": "sondage présidentielle 2027",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "source": "présidentielle 2027 programme",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "source": "présidentielle 2027 retraites",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "source": "présidentielle 2027 immigration",
    "error": "HTTP Error 429: Too Many Requests"
   },
   {
@@ -13,7 +25,27 @@
    "error": "HTTP Error 429: Too Many Requests"
   },
   {
-   "source": "Le Monde Les Décodeurs",
+   "source": "présidentielle 2027 Rassemblement national",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "source": "présidentielle 2027 vrai ou faux",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "source": "présidentielle 2027 entretien",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "source": "\"Marine Tondelier\" présidentielle",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "source": "\"Édouard Philippe\" présidentielle",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "source": "\"David Lisnard\" présidentielle",
    "error": "HTTP Error 429: Too Many Requests"
   },
   {
@@ -21,7 +53,7 @@
    "error": "HTTP Error 404: Not Found"
   }
  ],
- "source_count": 225,
+ "source_count": 226,
  "sections": [
   "Candidatures",
   "Sondages",
@@ -7683,7 +7715,7 @@
    "section": "Candidatures",
    "people": [],
    "bords": [],
-   "score": 72
+   "score": 66
   },
   {
    "title": "«On a besoin d’allure» : Mathieu Kassovitz choisit Dominique de Villepin pour 2027",
@@ -8894,8 +8926,7 @@
    "query": "sondage présidentielle 2027",
    "channel": "Google Actualités",
    "sections": [
-    "Sondages",
-    "Fact-checking"
+    "Sondages"
    ],
    "section": "Sondages",
    "people": [
@@ -8906,7 +8937,7 @@
     "droite",
     "extreme-droite"
    ],
-   "score": 68
+   "score": 56
   },
   {
    "title": "Que disent les derniers sondages à quatre mois du premier tour ?",
@@ -12636,6 +12667,30 @@
    "score": 60
   },
   {
+   "title": "Présidentielle 2027 : Édouard Philippe, Gabriel Attal et Bruno Retailleau d’accord pour un débat devant des parlementaires",
+   "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxNY0pRdXVvYnNqUlZvRnRnWDBLVEt6QmR6MXNTNDVQbGlHN0ZZWDRfT2hBeTZqaWdGNUVWQW43Y2ZhV2x2OWtQRE12YjFtSWt3elM0ZUkyeS1mczhyMXByY3pwQ2FOcjY4bXBhZUJJX2Q2eEw0WThqTG9PZU9LbXRINUVUWHNRZVc1elNhekRTMlY4SWxEYkJ2Y0JqY3Fma0E5UzdNM2JMak9QVzFESzdJLUVpb2FpSTdpU2xnOHlQbGFRZXpaYkEtMWtUNldINUlLUG0tOVhxYzBXTXNibGlZajNzdHVDV2haRE9XVV9WdXE0UjhLcG1FTEtrTW1PaUx5c1hubFFiNi1VNnJxeVVnTVJWSzBDSkFxY2JFSXhpYTlrVGhFeXkxV01iWmF5VUZZREFz",
+   "source": "Ouest-France",
+   "date": "2026-12-06T15:14:19+00:00",
+   "hint": "Personnalités",
+   "query": "\"Gabriel Attal\" présidentielle",
+   "channel": "Google Actualités",
+   "sections": [
+    "Partis & alliances",
+    "Analyses & débats"
+   ],
+   "section": "Partis & alliances",
+   "people": [
+    "attal",
+    "philippe",
+    "retailleau"
+   ],
+   "bords": [
+    "centre",
+    "droite"
+   ],
+   "score": 42
+  },
+  {
    "title": "ANASSE KAZIB à TOULOUSE, pour porter une candidature OUVRIÈRE et RÉVOLUTIONNAIRE en 2027 !",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPOF9scVRZU2NYWXExSHZzSEwyWkdDOUp3ZWdwdVJuT3lqNHhiaEV4RjRtMHp4Si1YRnlSUVlKN3NuaFZGVFhhZlktd3FRZklUZnhrSUozT1d4VU1wRUllR3BKSVA5cnliWTFzTHVZeVZyT0N6V21PV05rMm5DY0E2TUNsYmR1cmRwdU9NS2xQclJ1T0R5cnVfc0VkX3lMYjc4bTRTNlBVMTdTeEJBSGMyNER4d1RFLWtzbnNVODVaUUvSAcgBQVVfeXFMUGtLUjluaXh2bk0xWjBicjdKMGtEME1LeGpxanlEMHViMlQ2QXZvU1ZCQkUyd2ZlMG1BVnBTVzQ3ZHVBelE3Z0lOWlBxZkJKQ2hnSWFjUW5hRFRzSU1oQW9fNnZQUENuWGhtRWtCZnhfNGlmY2lDYTRNSEJ2TDhpWVRUSzZHUjhXZWk1OWVWemFDdXcyM0VWd3NoOFF5MTlqQm54OFIzQkExOHd0bjZjMUswSGVnN2g3bzcydzBFai0wM1I4X0ZiVTQ",
    "source": "Revolution Permanente",
@@ -15222,6 +15277,23 @@
     "gauche-radicale"
    ],
    "score": 42
+  },
+  {
+   "title": "Factures et loyers impayés, les \"ardoises\" de Teddy Riner, candidat à la présidentielle. Retrouvez l’enquête complète de la Cellule investigation de Radio France ➡️ https://l.franceinter.fr/eXE 📸 Teddy Riner, 27/11/2026. Photo par Sebastien Toubon. IP3 PRESS/MAXPPP",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNNkUtS2xlcnhWV2QxSVEyOFBEdUU3UnZwZngzRUc3RTF4VDdPc1BFamQtTTVkLVY1MTdPSHRqSmx4TjZfUHBsLWlETUdETVdDMmVReUMzUHYyVGdXajFUeXNJZ1VPb2pRZDZZSmdTamJkaGpCUzNkdDNmX1lERDc3WFM4RGlrOU5TYUNWeVB0NVBwY0RWclR6TmlmSWphVlVnOXYzMWkzM0s4VzZ3N3hKU2g1amQ1NnNQWkV3UzlMRFhOamt4bU83eU95SkJRbXItYTdkWC15YVM4MmtwcTZmekxLYTM5anU4NHNFaQ",
+   "source": "Facebook",
+   "date": "2026-12-05T06:00:21+00:00",
+   "hint": "Programmes",
+   "query": "présidentielle 2027 dette impôts",
+   "channel": "Google Actualités",
+   "sections": [
+    "Candidatures",
+    "Analyses & débats"
+   ],
+   "section": "Candidatures",
+   "people": [],
+   "bords": [],
+   "score": 54
   },
   {
    "title": "Présidentielle 2027 : Marine Le Pen et Giorgia Meloni, l’heure des grandes retrouvailles",
@@ -18916,13 +18988,12 @@
    "query": "sondage présidentielle 2027",
    "channel": "Google Actualités",
    "sections": [
-    "Sondages",
-    "Fact-checking"
+    "Sondages"
    ],
    "section": "Sondages",
    "people": [],
    "bords": [],
-   "score": 56
+   "score": 44
   },
   {
    "title": "Présidentielle : sur l’international, Edouard Philippe dans les pas de Macron… sauf sur l’Algérie",
@@ -19671,6 +19742,26 @@
     "gauche-radicale"
    ],
    "score": 48
+  },
+  {
+   "title": "Présidentielle : Attal veut donner",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPS09Sc2V2eDVneVlQTUNYbWxIZlVfN3B6cWlseWlGaGtONngwY2lXTjYzSUQ0ZU5GWTVqLXR5VVFGVHl0OHAzcDFhS0lya21jVXNEN1BzVEktLUFwbEt4U0l1SWViMjZDN3BLeVVRd1RTazVXblBISmhyYnVjVVZ4UEQtVlg0OEczUnk3X2dtVllvUQ",
+   "source": "La Gazette France",
+   "date": "2026-12-02T11:54:00+00:00",
+   "hint": "Personnalités",
+   "query": "\"Gabriel Attal\" présidentielle",
+   "channel": "Google Actualités",
+   "sections": [
+    "Analyses & débats"
+   ],
+   "section": "Analyses & débats",
+   "people": [
+    "attal"
+   ],
+   "bords": [
+    "centre"
+   ],
+   "score": 36
   },
   {
    "title": "«On ne peut pas laisser la désinformation passer» : un outil participatif face aux fake news pendant la présidentielle",
@@ -21039,12 +21130,13 @@
    "channel": "Google Actualités",
    "sections": [
     "Candidatures",
-    "Programmes"
+    "Programmes",
+    "Fact-checking"
    ],
    "section": "Programmes",
    "people": [],
    "bords": [],
-   "score": 60
+   "score": 72
   },
   {
    "title": "Présidentielle 2027 : retraités, macronistes, ruraux… Comment Édouard Philippe a perdu en deux ans plus de la moitié de ses intentions de vote",
@@ -22886,6 +22978,30 @@
    "people": [],
    "bords": [],
    "score": 62
+  },
+  {
+   "title": "Présidentielle 2027: Gérard Larcher réunit Édouard Philippe, Gabriel Attal, Bruno Retailleau et David Lisnard ce soir afin de trancher pour un mode de départage",
+   "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxQMWt5X0FfeEhWMDM1LWhpVlc3WnBUY2hDeEtuMVZpdXVBTHRKUHJFNkI3ZUNmX05vV1VxZnNHcE1VcTJHRGotTDhMTXVoNHNrUHo5WENPdXd6aG1UTVlESHd4WWduSUxIOFd1clV0MVg3T3JkWjJxX0hWN0RwdTZ6amNkN1BGUlk4WDI5eEc1SUJha0c5SXlDZDloMEw1U05LeXZQUThCSmhFS3pMd0UtRG40SGNkaEVsWFVGMlBQNk95NUliTjJHaTZRZHRMMlJRNU5adHd4dTQ3SW1aUTZoNVZaOFBjaW8taDhOekV2MGlZU0VzR000dG1mY0FDZXVfR2VRcHRPRDhvMlhUemp1TXNKdE51dXlyeHlyZHMtQjJUTF9oUHcyVG5OenhPSS1wNE1GeUVueWJTbnhB",
+   "source": "BFM",
+   "date": "2026-11-30T08:00:00+00:00",
+   "hint": "Personnalités",
+   "query": "\"Gabriel Attal\" présidentielle",
+   "channel": "Google Actualités",
+   "sections": [
+    "Analyses & débats"
+   ],
+   "section": "Analyses & débats",
+   "people": [
+    "attal",
+    "philippe",
+    "retailleau",
+    "lisnard"
+   ],
+   "bords": [
+    "centre",
+    "droite"
+   ],
+   "score": 36
   },
   {
    "title": "Présidentielle 2027 : un Français sur trois revoit son projet immobilier",
@@ -26389,13 +26505,12 @@
    "query": "présidentielle 2027 candidature",
    "channel": "Google Actualités",
    "sections": [
-    "Candidatures",
-    "Fact-checking"
+    "Candidatures"
    ],
    "section": "Candidatures",
    "people": [],
    "bords": [],
-   "score": 60
+   "score": 48
   },
   {
    "title": "Présidentielle 2027 : la campagne parallèle de François Hollande qui mise sur l'effondrement du centre",
@@ -29678,12 +29793,13 @@
    "channel": "Google Actualités",
    "sections": [
     "Sondages",
-    "Analyses & débats"
+    "Analyses & débats",
+    "Fact-checking"
    ],
    "section": "Sondages",
    "people": [],
    "bords": [],
-   "score": 44
+   "score": 56
   },
   {
    "title": "Présidentielle 2027 : derrière le succès de David Lisnard, un programme radical mais avec encore des zones d'ombre",
@@ -30178,12 +30294,13 @@
    "query": "présidentielle 2027 candidat déclaré",
    "channel": "Google Actualités",
    "sections": [
-    "Candidatures"
+    "Candidatures",
+    "Fact-checking"
    ],
    "section": "Candidatures",
    "people": [],
    "bords": [],
-   "score": 48
+   "score": 60
   },
   {
    "title": "Présidentielle 2027 : Natacha Polony, Teddy Riner et maintenant Dominique de Villepin, qui sont les 39 candidats désormais déclarés ?",
