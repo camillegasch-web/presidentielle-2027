@@ -1,19 +1,15 @@
 {
- "updated_at": "2026-12-10T11:22:51.926567+00:00",
- "sources_ok": 84,
+ "updated_at": "2026-12-10T11:28:38.536632+00:00",
+ "sources_ok": 85,
  "sources_total": 86,
- "new_count": 12,
+ "new_count": 10,
  "source_errors": [
-  {
-   "source": "présidentielle 2027 propositions",
-   "error": "HTTP Error 429: Too Many Requests"
-  },
   {
    "source": "Public Sénat",
    "error": "HTTP Error 404: Not Found"
   }
  ],
- "source_count": 217,
+ "source_count": 219,
  "sections": [
   "Candidatures",
   "Sondages",
@@ -253,6 +249,22 @@
     "extreme-droite"
    ],
    "score": 48
+  },
+  {
+   "title": "Maruéjols-lès-Gardon (30350) - Résultats de l'élection présidentielle 2027",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSUZTQnBMVWhkOXFOd1FjTnZqTGljMFFFWnhtdFpTaE5WQkVEbkRaNjBBZV94U3JHNjNOTkM4SlFwSFYxQjNZNnJYRkpNb2djQzRrbEctLTlVa0RaVnVWWkFzV1ZKdS1KTU55QzhtU0gxYlJYU2hRbGJxWjhCcUVHY2R0Z1QzWUd6YkhZbV9pLV9QbjJhRmZHTlpkODhsZUF6ZjcwbUYtSmM4QQ",
+   "source": "Le Figaro",
+   "date": "2026-12-10T10:23:37+00:00",
+   "hint": "Analyses & débats",
+   "query": "site:lefigaro.fr présidentielle 2027",
+   "channel": "Google Actualités",
+   "sections": [
+    "Analyses & débats"
+   ],
+   "section": "Analyses & débats",
+   "people": [],
+   "bords": [],
+   "score": 42
   },
   {
    "title": "\"Bon courage\" : les sympathisants d'Edouard Philippe profitent d'une séance de dédicaces pour soutenir leur candidat",
@@ -6314,7 +6326,8 @@
    "query": "sondage Ipsos présidentielle",
    "channel": "Google Actualités",
    "sections": [
-    "Sondages"
+    "Sondages",
+    "Analyses & débats"
    ],
    "section": "Sondages",
    "people": [
@@ -6775,7 +6788,7 @@
    "bords": [
     "droite"
    ],
-   "score": 60
+   "score": 54
   },
   {
    "title": "Présidentielle 2027. Fonction publique, emplois, immigration… les mesures clés du programme de David Lisnard",
@@ -10784,6 +10797,28 @@
    "score": 56
   },
   {
+   "title": "Sondage présidentielle : Lisnard monte jusqu’à 17 % chez Ipsos, Le Pen perd 3,5 points",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONWVaeEI2NW05Y25id29KYUhZWEc5UnJxWHFsOXZKTUFaSG1nWS1YQ1BCbmQ0UndoOVZ5blBIVjRZR1EzemIzcmpoY294M2szeGM2TkZ0bFpIQzRBa3lZUjVFTVFkVFVsSzd5aUdLVDZ6WFplUXp6dEd3SGIzWjZDSGRRTXZKOW5OeTBjRzlQZUI2c1c5Nk5oZ3dBZ2huTW1PUVFBN2dQR054c0E",
+   "source": "Stéphane Larue News",
+   "date": "2026-12-06T19:37:26+00:00",
+   "hint": "Sondages",
+   "query": "sondage Ipsos présidentielle",
+   "channel": "Google Actualités",
+   "sections": [
+    "Sondages"
+   ],
+   "section": "Sondages",
+   "people": [
+    "lisnard",
+    "le-pen"
+   ],
+   "bords": [
+    "droite",
+    "extreme-droite"
+   ],
+   "score": 56
+  },
+  {
    "title": "Présidentielle 2027 - sondage : David Lisnard dépasse Édouard Philippe et Gabriel Attal et talonne Jean-Luc Mélenchon dans cette vaste enquête d'intentions de vote",
    "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQUzJySzRpU1o5cDNlS216YmtVblA0bGpqRklMbGJ5TGJYVVRqZGRIdXNGSlZEM1BrRG9DYnVYaThQbVBlUERtelVjakhIbEZHMmd3cElSREJKbFFSOHVrOFg0b2R2SG0wNGlQdDc2aTlQWG9ENmtyRHFVTTB6aURyLTJwWG1FdXFnZUdFWFp3ZWx5MVJ4SW1LR3BKTHpZeW5WSnl5TXJPTTZtT2RBemYzSDE5U3NIaGpVUTRubmpJWUZ1X1Y4RE9rcG51QVJMeFFzMVAzWENnRkVlOEw3Vl9jLUQ0MWVmdXZKbnNrZUNoSHY2OWg0NFUwUFEyZEtrUXB0V0FaU3k0WmM0ck9GUjBVNlRWWnFXdlR6bWtiUlh6V29fLVQwVUE",
    "source": "ladepeche.fr",
@@ -12354,6 +12389,26 @@
    ],
    "bords": [
     "droite"
+   ],
+   "score": 42
+  },
+  {
+   "title": "Présidentielle 2027 : Marine Le Pen ne se représentera plus si elle est battue au printemps",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPMVZURlJOUnNob0syWkkwZXFxb3o5U2ZycVJJNmEtaGYxWHRSNzhoZERLOGdFZ1ZPMW82ai0tYXpaT2wzcHdOV3VRanFDbUpIY0pYZFloNWdpWGJMUFA2a3BOWnhBd1k5Q2V6dGVHLUNuZnUyZ3BhUk8xa3A2ZV91REZoZ0paRElpMHNHdHgta3J5VXUtaVcwNEFKbkpBM2UtNk5fcEFZR0JVQUU5Qms3X094N1czRUw2VkNUZFdtT1R2OWVHVXVBNG13TmFqaE44dHlnWHlJUFpXTHdacjVib1Btam9nVjhzbVk4UU1LMA",
+   "source": "Le Figaro",
+   "date": "2026-12-06T06:17:08+00:00",
+   "hint": "Candidatures",
+   "query": "présidentielle 2027 candidature",
+   "channel": "Google Actualités",
+   "sections": [
+    "Analyses & débats"
+   ],
+   "section": "Analyses & débats",
+   "people": [
+    "le-pen"
+   ],
+   "bords": [
+    "extreme-droite"
    ],
    "score": 42
   },
@@ -16646,7 +16701,7 @@
    "section": "Analyses & débats",
    "people": [],
    "bords": [],
-   "score": 36
+   "score": 30
   },
   {
    "title": "Guerre en Ukraine, climat… Ce que contient l’accord entre Les Écologistes et La France insoumise pour la présidentielle",
@@ -16667,7 +16722,7 @@
     "gauche-radicale",
     "ecologistes"
    ],
-   "score": 48
+   "score": 42
   },
   {
    "title": "Sondage présidentielle 2027 : une majorité de catholiques veut que l’Église reste à l’écart de la campagne",
@@ -16985,6 +17040,26 @@
     "centre"
    ],
    "score": 48
+  },
+  {
+   "title": "Présidentielle 2027 : Karim Bouamrane retire sa candidature et rejoint Raphaël Glucksmann",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPd1cxcm41eHNvRVBUWjk1RVZPcGdfVkhCSjFWTHc3RUFzbkN1RVFlM1VoOENVNWxOemxhRnE0dUlJWUI4Mk1VcWM5dkVDM1pWMXE0X1oxQlFZQVF1Z2hRcng5VVFncDk3SzJ3MnlwM20xY0dQTm4tWUI4YXpNUGpPWFBObFpya1JXQ0RIalV6bGpEN0VPdFBEckdaTjR0NHVUQ0xsQTZjNnNXbUxUV1g3VDBzd1F4NTJJa2lESk9BLU5KNEZuRHk0XzQxQ1RNVmt5eXgxcF9ubjJyZUFuTW5rYTJiTHMyU3NNYy1GOQ",
+   "source": "Le Figaro",
+   "date": "2026-12-03T08:44:11+00:00",
+   "hint": "Candidatures",
+   "query": "présidentielle 2027 candidature",
+   "channel": "Google Actualités",
+   "sections": [
+    "Candidatures"
+   ],
+   "section": "Candidatures",
+   "people": [
+    "glucksmann"
+   ],
+   "bords": [
+    "sociale-democratie"
+   ],
+   "score": 54
   },
   {
    "title": "Retrait au profit de Glucksman, accord de coalition entre Tondelier et Mélenchon : notre fil rouge de la Présidentielle 2027",
@@ -21936,6 +22011,26 @@
    "score": 36
   },
   {
+   "title": "Éric Zemmour détaille son programme pour 2027",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVTJEQzFXeUIyVnlrTkszenNYZmUtb0lLcm1ZbDRaYTRWSkJuZExseUdNQ2kxRkc1T0RRc1R1bTBFU1AzSUgySGJOZDZLcGZRNjVQS2ROeEstUkYyMGptS0tCQkY4SGJtUDV3enFRUTB5aGlNY3Q2MHZYLVF3SHlqeVJXVnVEeEU3UV9rajR3VmJEaUFmc1RXaHprYnk0eW5I",
+   "source": "Valeurs actuelles",
+   "date": "2026-11-29T08:00:00+00:00",
+   "hint": "Personnalités",
+   "query": "\"Éric Zemmour\" présidentielle",
+   "channel": "Google Actualités",
+   "sections": [
+    "Programmes"
+   ],
+   "section": "Programmes",
+   "people": [
+    "zemmour"
+   ],
+   "bords": [
+    "extreme-droite"
+   ],
+   "score": 48
+  },
+  {
    "title": "Présidentielle 2027 : Gabriel Attal souhaite que les « modalités de départage » de la primaire soient fixées avant Noël",
    "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxPaUhjTDZBSy1XcGFnZHZjUUNtVWNEZXltZ1BOYkxDbDNvWFJkSzlsd2VhLWM3N013ZlJhLWh6OFN6RlhqeThlUFBjZWl4QTJtQkVzV1BCdjNzdFp0Q1Q5algwZW9IUjBFRzh2cXB0azJ1cGlBQzVKRWRocUpJdGVSUlU5LVJCdlVlLXJpd3BGSXhhZUpFUFFmZjJROHFkbmxzdExXdkd0Q3VfVVpNcGVCa0h2TWxCbS1zRHg0QzVnYTJUYTVya181QVAxVm5JX0tKcExqN0s3dzRvSWtTVUp5V1RoVXNDT0M2dm8wUmdDaGhlckJjM1dZUFhhNEtEZzJiRm1CZE42c3NsZHJfTV8yN2FfQ0xsMkJxNUFXZ3FZOHVnalZVbkN4VGNPOE9VUQ",
    "source": "Le Monde.fr",
@@ -24725,6 +24820,42 @@
    "score": 62
   },
   {
+   "title": "Présidentielle 2027 : «loi Evin des écrans», obligation de solidarité... Voici les propositions d'Edouard Philippe en matière de santé",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQb2J2cWUzRlpDTW5YVUpQMHlnekdWVy1KQXZHeU5sX0QwRWZ1MkROUy1VcHJ5OUdtaWdaWDFWWWhlOGNObDc2bVgxMG1LTk1GN0hPeTdOSkVVaTAxaUduWVJlTTZ1U2JMRUo5Zm9zZnIwc1UtcjViVldxeVVUbkJ3dmdNazhjMDJfSzBoRkxqcGd1dmJmcG1zNC03Mm5QZ2VHUEdrVjJEOFFidk1KNy1TV0NMUQ",
+   "source": "CNews",
+   "date": "2026-11-26T08:00:00+00:00",
+   "hint": "Programmes",
+   "query": "présidentielle 2027 propositions",
+   "channel": "Google Actualités",
+   "sections": [
+    "Programmes"
+   ],
+   "section": "Programmes",
+   "people": [
+    "philippe"
+   ],
+   "bords": [
+    "centre"
+   ],
+   "score": 48
+  },
+  {
+   "title": "Présidentielle 2027 : l'épineuse question des dates toujours au cœur des débats",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOQ1ZHSlIteTNpb2U1X3RKb1FhcW5qMTlyQjZEYXNkNnZ4RFRzWHdrRmdJQzRSMWZ4UFhZSlUwVnl5UmZ2dVNzYTU3bjc1bFZobWpjR0h4cTZ0UUZ3cEhOdzg0ankwMDhuRUt1TEpfeFV6LU1ySzE1ZDl2ZEY4WFNNeEZnUm9IQWc3RmtXZ2FXZDZlRS1vWUNxRVFmcnZlQnNSUU5OU3pkVGFQYW5jMnI0a2ZiNF9EZXBHUnlmWklUSkFOZk9PN3ZoU2RnY0VIM18zamhlSG9ieElwV0tpekdyLUhta2Y",
+   "source": "TF1 Info",
+   "date": "2026-11-26T08:00:00+00:00",
+   "hint": "Analyses & débats",
+   "query": "présidentielle 2027 débat",
+   "channel": "Google Actualités",
+   "sections": [
+    "Analyses & débats"
+   ],
+   "section": "Analyses & débats",
+   "people": [],
+   "bords": [],
+   "score": 30
+  },
+  {
    "title": "Présidentielle 2027 : quelles sont les propositions d’Édouard Philippe pour le logement ?",
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNem5rVUo5Z3o2UkFwUTF0dXZfdmxfa0VVdVBEdi1NbVEybUVqUmJEUEFxX1plVWFJUEswWVJtSEhsLU9NbFFYdGF5bTVZX191LWtMR09oVXRHVjVFRXRKQzg1THp6ZmdPZG11bC1jak9aSkJGdlRUSzJmMzZkXzN2UWVOMFQ0bnBJUWMtRF90NFpNemllNVptb2VfcXZ0NTlOaVYzdzkxTW53bUJwNXhkZ0stQ3BzVUpzSjBiYU5XTkpmdXM",
    "source": "Journal de l'Agence",
@@ -26912,6 +27043,27 @@
    ],
    "bords": [
     "revolutionnaire"
+   ],
+   "score": 36
+  },
+  {
+   "title": "Présidentielle 2027 : «Dominique de Villepin et Éric Zemmour ne seront pas là», estime Éric Ciotti",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVmpzWEx2djBiUUNrVms5dTFxSTV1OWlfYlpLVk5DWWF0ZTFfU1JaRHhob0pCZG1PUDNaMF9mODhCYUktVTdtREc5R1J0NjZ3SE9IdXJ4QU4wdDJ0X3NNUjdBSE5kLWdLRHg0VnpMWTNqRmw3cm5FRnRPaTdobnpyUjlDWExZZE1RR3B4d21IRFhBUFRmbmZNYzRldVJzLWZLTGo4V21ZQ0llcElJalNZTjFVSHBvQld6d0lTMQ",
+   "source": "CNews",
+   "date": "2026-11-24T08:00:00+00:00",
+   "hint": "Personnalités",
+   "query": "\"Éric Zemmour\" présidentielle",
+   "channel": "Google Actualités",
+   "sections": [
+    "Analyses & débats"
+   ],
+   "section": "Analyses & débats",
+   "people": [
+    "villepin",
+    "zemmour"
+   ],
+   "bords": [
+    "extreme-droite"
    ],
    "score": 36
   },
@@ -29131,12 +29283,13 @@
    "query": "présidentielle 2027 candidat déclaré",
    "channel": "Google Actualités",
    "sections": [
-    "Candidatures"
+    "Candidatures",
+    "Règles & calendrier"
    ],
    "section": "Candidatures",
    "people": [],
    "bords": [],
-   "score": 48
+   "score": 62
   },
   {
    "title": "Présidentielle 2027: Dominique de Villepin sur le point d'officialiser sa candidature à l'Élysée",
@@ -31703,13 +31856,12 @@
    "query": "intentions de vote présidentielle 2027",
    "channel": "Google Actualités",
    "sections": [
-    "Sondages",
-    "Règles & calendrier"
+    "Sondages"
    ],
    "section": "Sondages",
    "people": [],
    "bords": [],
-   "score": 54
+   "score": 40
   },
   {
    "title": "Présidentielle 2027 : un second tour Mélenchon-Le Pen ferait-il fuir les électeurs ? Ce que révèle un nouveau sondage",
@@ -34391,6 +34543,29 @@
    "score": 32
   },
   {
+   "title": "La primaire de la droite, \"un aveu d’échec\" pour Gabriel Attal et Bruno Retailleau",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQRWZ5cTNJa0FNWmtrX09mVHhDbjVCcjBCODRvS2RSWi1tcFktSzJDaEhLeV93V0VDeHR6ODl3X0JCWXJJeGlBbmlQdHRzMXBHNmFmLWFodzY5Z01MUXpYajh4cGEteG5JZlRNUjF1WkZMMnBLZWdMekYtUTlpeExvOE1OV1ZTczNtaVRwTmQxbGdoaHFqYzRvMDBaT0YzR1JaOFRSWHlSb184QUJpLWJGdEJEWHM2VU5ObUpVSXBfa1hTWVhIcnhJZUQ2bGVXQUZMVFVpVF9PZGRfZVZQNzBN",
+   "source": "France 24",
+   "date": "2026-11-16T08:00:00+00:00",
+   "hint": "Partis & alliances",
+   "query": "présidentielle 2027 droite Les Républicains",
+   "channel": "Google Actualités",
+   "sections": [
+    "Candidatures",
+    "Partis & alliances"
+   ],
+   "section": "Partis & alliances",
+   "people": [
+    "attal",
+    "retailleau"
+   ],
+   "bords": [
+    "centre",
+    "droite"
+   ],
+   "score": 44
+  },
+  {
    "title": "Le congrès du MoDem reporté à l’après-présidentielle, François Bayrou ne renonce pas à l’idée d’une primaire ouverte",
    "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOenFfdU5Ob1FJNkEyOFM4SXpXT0FuaG9URlFmNTN2N19EbG54NjktSVVCV2NlRVhjTDRORVBiTUxPOERSUTFqZkFhaEFBanZRS2NlNUxiQjBVQjNUTG9nUnhWSEJ4TzFVR2c5R2pRLVJSX1pENkxHTjRiTVVGdU9yckRLLTBYSDlkYUt2dHZlVl84NjBaRkJNcXRDMDFkOUptZEt3M2t4cjdWM0hnUV9Bay1kbU9Ka1dmN2prNEFTTHJEcWJiNDVfMmpoOGlKUGRlclJxZlRkMm9xNmxtVE5RNlppenNlalZ2T0x2WnF5VTlXYkcwWEZibXFn",
    "source": "Contexte",
@@ -36876,6 +37051,22 @@
     "gauche-radicale"
    ],
    "score": 32
+  },
+  {
+   "title": "Présidentielle 2027 : à peine a candidat, Teddy Riner rattrapé une nouvelle fois par le fisc",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNd1c2Sm5Lc2lrNExab09Wd0ZUMlI3N3pVUk9qQmtTa0tRUnJZMG1KSjV5V1NtdVE3OWtVR0s1bWpDdHQzaGtpaVZhWS1HOGZVdWxsTVRWY0t1Z25DRlljYWE4MGNMVmtOUlZOMlVZWHhrNmN1NUhReDdMMlF5Q013bkJnTU0ybkEtYjRub2RwY05pamZsLUg5YkMyRHpZQnZMekxJLXJRcS1SZ21rU2VfckpJUWtYMGZIa1FhZnppVEl0M0FJSVJ5RWZxZw",
+   "source": "Planet.fr",
+   "date": "2026-11-12T08:00:00+00:00",
+   "hint": "Programmes",
+   "query": "présidentielle 2027 dette impôts",
+   "channel": "Google Actualités",
+   "sections": [
+    "Candidatures"
+   ],
+   "section": "Candidatures",
+   "people": [],
+   "bords": [],
+   "score": 44
   },
   {
    "title": "[Présidentielle 2027] Le lobby français de la chimie fait part de ses doléances avant la présidentielle",
