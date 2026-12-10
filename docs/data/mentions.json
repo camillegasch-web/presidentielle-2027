@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T14:21:18.650595+00:00",
+ "updated_at": "2026-12-10T14:27:23.666410+00:00",
  "method": "Nombre de titres d'articles collectés citant la personnalité. Mesure d'exposition dans les titres collectés, pas une intention de vote.",
  "people": [
   {
@@ -451,8 +451,8 @@
     2,
     2,
     2,
-    7,
-    9,
+    8,
+    8,
     1,
     4,
     7,
@@ -518,8 +518,8 @@
     4,
     6,
     5,
-    17,
-    18
+    18,
+    17
    ],
    "latest": [
     {
@@ -574,8 +574,8 @@
     3,
     5,
     5,
-    19,
-    8,
+    20,
+    7,
     4,
     4,
     3,
@@ -847,7 +847,7 @@
    "name": "Éric Zemmour",
    "family": "Reconquête",
    "bord": "extreme-droite",
-   "d7": 6,
+   "d7": 5,
    "d30": 43,
    "daily30": [
     3,
@@ -872,8 +872,8 @@
     0,
     1,
     0,
-    1,
     2,
+    1,
     0,
     3,
     0,

@@ -1,51 +1,15 @@
 {
- "updated_at": "2026-12-10T14:21:18.650595+00:00",
- "sources_ok": 74,
+ "updated_at": "2026-12-10T14:27:23.666410+00:00",
+ "sources_ok": 83,
  "sources_total": 86,
- "new_count": 4,
+ "new_count": 1,
  "source_errors": [
   {
-   "source": "sondage présidentielle 2027",
+   "source": "présidentielle 2027 investiture",
    "error": "HTTP Error 429: Too Many Requests"
   },
   {
-   "source": "présidentielle 2027 programme",
-   "error": "HTTP Error 429: Too Many Requests"
-  },
-  {
-   "source": "présidentielle 2027 retraites",
-   "error": "HTTP Error 429: Too Many Requests"
-  },
-  {
-   "source": "présidentielle 2027 immigration",
-   "error": "HTTP Error 429: Too Many Requests"
-  },
-  {
-   "source": "présidentielle 2027 droite Les Républicains",
-   "error": "HTTP Error 429: Too Many Requests"
-  },
-  {
-   "source": "présidentielle 2027 Rassemblement national",
-   "error": "HTTP Error 429: Too Many Requests"
-  },
-  {
-   "source": "présidentielle 2027 vrai ou faux",
-   "error": "HTTP Error 429: Too Many Requests"
-  },
-  {
-   "source": "présidentielle 2027 entretien",
-   "error": "HTTP Error 429: Too Many Requests"
-  },
-  {
-   "source": "\"Marine Tondelier\" présidentielle",
-   "error": "HTTP Error 429: Too Many Requests"
-  },
-  {
-   "source": "\"Édouard Philippe\" présidentielle",
-   "error": "HTTP Error 429: Too Many Requests"
-  },
-  {
-   "source": "\"David Lisnard\" présidentielle",
+   "source": "présidentielle 2027 parrainages",
    "error": "HTTP Error 429: Too Many Requests"
   },
   {
@@ -8207,6 +8171,22 @@
    "score": 48
   },
   {
+   "title": "Budget 2027 : le texte de loi sur la Sécurité sociale de retour à l’Assemblée, le 49.3 très largement attendu pour le faire adopter",
+   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNem5ENkhLYkJYSVpHTUFEQmxZTG9zaFBYVEtDWWZSM2dpRE9Jdk5lMHE1Y2hDenYyRGlySjh4azlhalJ6WVFNU2NIOWRRRkptb2VhMHBFMUFNU2xUQkRPXzJZeE5SX1lleUdkcU8xX01HZHBvblNNaEZlTWI3VEZzb1BKRTdlOUNiaWFHRFpobmZ3Y19VMG1SZ3BldmYzUFBSRVhhckFHalRraFFpNDNuOU15QUZScHVwSVUyVlI3WXAzekhfd1RycFF4N292TDFDWldMSlRKdGhyNEhHUjBsZkhIb2xsQ0N1aHZDODNFVWwwSnJ0OXg5S0lxa3FIU2k1WGdENHpB",
+   "source": "Midi Libre",
+   "date": "2026-12-08T09:17:00+00:00",
+   "hint": "Programmes",
+   "query": "présidentielle 2027 sécurité",
+   "channel": "Google Actualités",
+   "sections": [
+    "Programmes"
+   ],
+   "section": "Programmes",
+   "people": [],
+   "bords": [],
+   "score": 48
+  },
+  {
    "title": "Budget 2027 : Sébastien Lecornu s’apprête à dégainer le 49.3, avec le soutien tacite du RN",
    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWE4tcktQUGlaRE1NVjJ6U25CRDNLS0hyQWxkUFRydnhtU2FVbmpVUThRV0stNUpEd2x4bFJ2SjBNNGZqdVBnM2RSSUYyazk2SDZEVFlHSjBIR19wQlNPY2VNdVRQeWV0SjAtY1dBQlpLSnpya291N0VNZW56MUJEdlR6b0hwTWRGZjZxV0pZeTloZGEwdTM5RV9SRFhBRDhUYmJnZ3h0RjBmLS1JWkxGQzhGUjFFdUJIaXRDWnNfeFNYSVhDaklRWjZReHZ4QWh1Yno4",
    "source": "L'Humanité",
@@ -8926,7 +8906,8 @@
    "query": "sondage présidentielle 2027",
    "channel": "Google Actualités",
    "sections": [
-    "Sondages"
+    "Sondages",
+    "Fact-checking"
    ],
    "section": "Sondages",
    "people": [
@@ -8937,7 +8918,7 @@
     "droite",
     "extreme-droite"
    ],
-   "score": 56
+   "score": 68
   },
   {
    "title": "Que disent les derniers sondages à quatre mois du premier tour ?",
@@ -17711,7 +17692,7 @@
    "section": "Règles & calendrier",
    "people": [],
    "bords": [],
-   "score": 50
+   "score": 44
   },
   {
    "title": "Amiens : le candidat d'extrême droite Eric Zemmour annoncé au marché de Noël ce samedi",
@@ -17732,7 +17713,7 @@
    "bords": [
     "extreme-droite"
    ],
-   "score": 54
+   "score": 48
   },
   {
    "title": "Les candidats de la présidentielle seront évalués sur la protection animale",
@@ -18988,12 +18969,13 @@
    "query": "sondage présidentielle 2027",
    "channel": "Google Actualités",
    "sections": [
-    "Sondages"
+    "Sondages",
+    "Fact-checking"
    ],
    "section": "Sondages",
    "people": [],
    "bords": [],
-   "score": 44
+   "score": 56
   },
   {
    "title": "Présidentielle : sur l’international, Edouard Philippe dans les pas de Macron… sauf sur l’Algérie",
@@ -26505,12 +26487,13 @@
    "query": "présidentielle 2027 candidature",
    "channel": "Google Actualités",
    "sections": [
-    "Candidatures"
+    "Candidatures",
+    "Fact-checking"
    ],
    "section": "Candidatures",
    "people": [],
    "bords": [],
-   "score": 48
+   "score": 60
   },
   {
    "title": "Présidentielle 2027 : la campagne parallèle de François Hollande qui mise sur l'effondrement du centre",
@@ -30925,12 +30908,13 @@
    "query": "présidentielle 2027 candidat déclaré",
    "channel": "Google Actualités",
    "sections": [
-    "Candidatures"
+    "Candidatures",
+    "Règles & calendrier"
    ],
    "section": "Candidatures",
    "people": [],
    "bords": [],
-   "score": 48
+   "score": 62
   },
   {
    "title": "Présidentielle 2027: Dominique de Villepin sur le point d'officialiser sa candidature à l'Élysée",
@@ -33517,13 +33501,12 @@
    "query": "intentions de vote présidentielle 2027",
    "channel": "Google Actualités",
    "sections": [
-    "Sondages",
-    "Règles & calendrier"
+    "Sondages"
    ],
    "section": "Sondages",
    "people": [],
    "bords": [],
-   "score": 54
+   "score": 40
   },
   {
    "title": "Présidentielle 2027 : un second tour Mélenchon-Le Pen ferait-il fuir les électeurs ? Ce que révèle un nouveau sondage",
