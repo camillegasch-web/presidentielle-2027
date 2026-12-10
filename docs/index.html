@@ -293,6 +293,17 @@ td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
 .mep-why{color:var(--muted);font-size:15.5px;margin:10px 0 0}
 .blocks{margin:0;padding-left:20px}
 .blocks li{margin-bottom:6px}
+.ts{display:none}
+@media (max-width:560px){.tl{display:none}.ts{display:inline}.tabs-in button{padding:9px 10px;font-size:14px}}
+.nb-link{font-size:14px;font-weight:600;color:var(--muted);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:7px 13px;white-space:nowrap}
+.nb-link:hover{color:var(--ink);background:var(--band)}
+.subnav{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 26px}
+.race-box{margin-top:26px;background:var(--band);border-radius:16px;padding:16px 20px;max-width:820px}
+.race-box ul{margin:8px 0 0;padding-left:20px}.race-box li{margin-bottom:6px}
+.mes-d{margin-top:12px}.mes-d>summary{color:var(--accent)}
+.mes-d .more-b{border-left:3px solid var(--accent-soft);padding-left:16px;margin-top:8px}
+.mes-d .mep-quoi{font-size:16px}
+
 .itws{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr));gap:16px}
 .itw{display:flex;flex-direction:column;gap:6px;color:var(--ink);text-decoration:none}
 .itw:hover .itw-t{text-decoration:underline}
@@ -311,6 +322,7 @@ footer{border-top:1px solid var(--line);color:var(--muted);font-size:13.5px;padd
 <body>
 <header class="masthead"><div class="wrap mast">
   <a class="brand" href="#candidats"><i>2027</i> Présidentielle, enfin claire</a>
+  <a class="nb-link" href="#carnet">Mon carnet<span id="nbc"></span></a>
 </div></header>
 
 <nav class="tabs" aria-label="Rubriques"><div class="wrap"><div class="tabs-in" role="tablist" id="tabs"></div></div></nav>
@@ -368,18 +380,16 @@ const NO_DATA = "Les articles apparaîtront après la prochaine collecte automat
 
 /* ---------- Navigation ---------- */
 const TABS = [
-  ["candidats","Les candidats",renderHome],
+  ["candidats","Les candidats",renderHome,"Candidats"],
   ["comparer","Comparer",renderCompare],
-  ["mesures","Mesures & mise en place",renderMEP],
-  ["actu","L'actu",renderActus],
-  ["ecouter","Écouter & regarder",renderListen],
-  "|",
-  ["comprendre","Comprendre l'élection",renderComprendre],
-  ["carnet","Mon carnet",renderNotebook],
+  ["interviews","Actu & interviews",renderInterviews,"Actu"],
+  ["comprendre","Comprendre l'élection",renderComprendre,"Comprendre"],
 ];
-const HIDDEN = {barometre:renderBarometre, methode:renderMethod};
-const TAB_LIST = TABS.filter(t=>t!=="|");
-const OLD = {start:"candidats",essentiel:"candidats",bords:"comprendre",camps:"comprendre",questions:"comparer",actus:"actu"};
+const HIDDEN = {actu:renderActus, ecouter:renderListen, carnet:renderNotebook, barometre:renderBarometre, methode:renderMethod};
+const SUIVRE = [["interviews","Interviews"],["actu","L'actu de la semaine"],["ecouter","Podcasts & émissions"]];
+const subnav = a => `<div class="subnav">${SUIVRE.map(([id,l])=>`<button class="chip big ${id===a?"on":""}" data-tab="${id}">${l}</button>`).join("")}</div>`;
+const TAB_LIST = TABS;
+const OLD = {start:"candidats",essentiel:"candidats",bords:"comprendre",camps:"comprendre",questions:"comparer",actus:"actu",mesures:"candidats"};
 const state = {theme:"retraites", q:"", sec:"", person:"", bord:"", source:"", period:"30", limit:24, window:"d7", mtype:"", mbord:"", mlimit:18, gq:"", mcand:"", mtheme:"", icand:"",
   cmpA:(FI.COMPARE_DEFAUT||[])[0]||PRINC[0]||"", cmpB:(FI.COMPARE_DEFAUT||[])[1]||PRINC[1]||""};
 const valid = id => TAB_LIST.some(t=>t[0]===id) || HIDDEN[id] || FAM[id] || (id.startsWith("c-") && CAND[id.slice(2)]);
@@ -387,9 +397,9 @@ let current = location.hash.slice(1); current = OLD[current] || current;
 if(!valid(current)) current = "candidats";
 const initial = current;
 function renderTabs(){
-  const nf = Object.keys(favs).length, act = current.startsWith("c-") ? "candidats" : current;
-  $("#tabs").innerHTML = TABS.map(t=> t==="|" ? `<span class="sep" aria-hidden="true"></span>` :
-    `<button role="tab" aria-selected="${t[0]===act}" class="${t[0]===act?"active":""}" data-tab="${t[0]}">${t[1]}${t[0]==="carnet"&&nf?` · ${nf}`:""}</button>`).join("");
+  const nf = Object.keys(favs).length, act = current.startsWith("c-") ? "candidats" : SUIVRE.some(x=>x[0]===current) ? "interviews" : current;
+  $("#tabs").innerHTML = TABS.map(t=> `<button role="tab" aria-selected="${t[0]===act}" class="${t[0]===act?"active":""}" data-tab="${t[0]}">${t[3]?`<span class="tl">${t[1]}</span><span class="ts">${t[3]}</span>`:t[1]}</button>`).join("");
+  $("#nbc").textContent = nf ? ` · ${nf}` : "";
 }
 function go(id, top=true){
   id = OLD[id] || id;
@@ -417,7 +427,13 @@ function renderHome(){
   <section class="wrap page-top">
     <p class="label">1er tour le dimanche 18 avril 2027${days>0?` · dans ${days} jours`:""}</p>
     <h1 class="page-title home-t">Qui propose quoi ?</h1>
-    <p class="lede">Choisissez un candidat : en deux minutes, ses mesures clés et ce qu'elles changeraient pour vous. Sans jargon, sans consigne de vote.</p>
+    <p class="lede">Choisissez un candidat : ses mesures clés, ce qu'elles changeraient pour vous, et pour chacune le détail (comment l'appliquer, pourquoi ça fait débat). Sans jargon, sans consigne de vote.</p>
+    <div class="race-box read">
+      <p class="label" style="margin:0">Où en est la course · ${esc(G.RACE.date)}</p>
+      <ul>${G.RACE.points.slice(0,1).map(([x,s])=>`<li>${esc(x)} ${srcLinks(s)}</li>`).join("")}</ul>
+      ${G.RACE.points.length>1?`<details class="more-d"><summary>La suite de la course</summary><ul>${G.RACE.points.slice(1).map(([x,s])=>`<li>${esc(x)} ${srcLinks(s)}</li>`).join("")}</ul></details>`:""}
+      <p class="aside" style="margin:6px 0 0">${esc(G.RACE.caveat)}</p>
+    </div>
   </section>
   <section class="wrap" style="margin-top:30px">
     <div class="row-h"><h2 class="sub-title" style="margin:0">Les principaux candidats</h2><span class="meta">rangés de la gauche à la droite</span></div>
@@ -429,28 +445,13 @@ function renderHome(){
     <div class="next3">
       <button class="nx" data-tab="comparer"><b>Comparer deux candidats</b><span>Sujet par sujet, côte à côte.</span></button>
       <button class="nx" data-tab="comprendre"><b>L'élection en 1 minute</b><span>Comment on vote, et pourquoi un président ne décide pas seul.</span></button>
-      <button class="nx" data-tab="actu"><b>L'actu de la semaine</b><span>Les sujets du moment, choisis de façon équilibrée.</span></button>
+      <button class="nx" data-tab="interviews"><b>Les candidats en interview</b><span>Écoutez-les parler eux-mêmes, puis l'actu de la semaine.</span></button>
     </div>
   </section>
-  <section class="band tint" style="margin-top:48px"><div class="wrap">
-    <p class="label">Où en est la course · ${esc(G.RACE.date)}</p>
-    <ul class="read race" style="padding-left:20px;margin:10px 0 0">${G.RACE.points.map(([x,s])=>`<li>${esc(x)} ${srcLinks(s)}</li>`).join("")}</ul>
-    <p class="aside read">${esc(G.RACE.caveat)}</p>
-  </div></section>`;
+`;
 }
 
 /* ---------- Fiche candidat ---------- */
-function mesureDetail(m){
-  return `<details class="more-d"><summary>Comment ce serait appliqué, et pourquoi ça fait débat</summary>
-    <div class="more-b">
-      <div class="chips" style="margin-bottom:8px">${(m.voies||[]).map(v=>M.VOIES[v]?`<span class="chip voie-chip">${esc(M.VOIES[v].nom)}</span>`:"").join("")}<span class="meta" style="align-self:center">${esc(m.quand)}</span></div>
-      <p>${esc(m.comment)}</p>
-      <div class="two" style="margin:10px 0 0">
-        <div class="box"><h4>Ce que disent ses défenseurs</h4><ul>${m.pour.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div>
-        <div class="box"><h4>Ce que disent ses opposants</h4><ul>${m.contre.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div>
-      </div>
-    </div></details>`;
-}
 function renderFiche(id){
   const c=CAND[id], f=FICHE(id), ms=f.mesures||[];
   const i=PRINC.indexOf(id), prev=i>0?PRINC[i-1]:null, next=i>=0&&i<PRINC.length-1?PRINC[i+1]:null;
@@ -467,7 +468,7 @@ function renderFiche(id){
       <h3>${esc(t)}</h3>
       <p class="pv"><b>Pour vous :</b> ${esc(pv)}</p>
       <p class="srcl">${srcLinks(src)}</p>
-      ${mid&&MES_BY_ID[mid]?`<button class="linkish" data-mes="${esc(mid)}">Comment elle serait mise en place →</button>`:""}
+      ${mid&&MES_BY_ID[mid]?mesBlock(MES_BY_ID[mid]):""}
     </li>`).join("")}</ol>`:empty("Son programme 2027 n'est pas encore détaillé dans la presse nationale. La fiche sera complétée dès qu'il sera publié.")}
     <h2 class="sub-title">Ses interviews à regarder ou écouter</h2>
     ${(()=>{const l=interviewsOf(id).slice(0,4);return l.length?`<div class="itws">${l.map(itwCard).join("")}</div>`:`<p class="muted" style="margin:0">Pas encore d'interview repérée cette saison dans les émissions suivies.</p>`})()}
@@ -485,56 +486,26 @@ function renderFiche(id){
 /* ---------- Mesures & mise en place ---------- */
 const niveau = m => Math.max(1,...(m.voies||[]).map(v=>(M.NIVEAU_VOIE||{})[v]||1));
 const meter = n => `<span class="meter" aria-hidden="true">${[1,2,3,4].map(i=>`<i class="${i<=n?"on":""}"></i>`).join("")}</span>`;
-function renderMEP(){
-  const themes=G.THEMES.filter(t=>MES.some(m=>m.theme===t.id));
-  const cands=PRINC.filter(id=>MES.some(m=>m.cand===id));
-  $("#main").innerHTML = `
-  <section class="wrap page-top">
-    <p class="label">Du programme à la réalité</p>
-    <h1 class="page-title">Mesures & mise en place</h1>
-    <p class="lede">Les grandes mesures des candidats, une par une : à quel point elles sont faciles à appliquer, par quelles étapes elles passeraient, et ce qui peut les bloquer.</p>
-    <div class="legend">${Object.entries(M.NIVEAUX||{}).map(([n,[l,d]])=>`<div>${meter(+n)}<b>${esc(l)}</b><span>${esc(d)}</span></div>`).join("")}</div>
-    <p class="aside">Le niveau de difficulté dépend seulement du chemin juridique nécessaire (décret, loi, référendum, Constitution, Europe), pas de notre avis sur la mesure. <button class="linkish" data-anchor-go="c-pouvoir">Pourquoi un président ne décide pas seul</button></p>
-    <div class="filters" style="margin-top:22px">
-      <select id="mep-cand" aria-label="Candidat"><option value="">Tous les candidats</option>${cands.map(id=>`<option value="${esc(id)}" ${id===state.mcand?"selected":""}>${esc(CAND[id].name)}</option>`).join("")}</select>
-      <select id="mep-theme" aria-label="Sujet"><option value="">Tous les sujets</option>${themes.map(t=>`<option value="${esc(t.id)}" ${t.id===state.mtheme?"selected":""}>${esc(t.label)}</option>`).join("")}</select>
+function mesBlock(m){
+  const n=niveau(m), [lab]=(M.NIVEAUX||{})[n]||[""];
+  const hard=[...(m.voies||[])].sort((a,b)=>((M.NIVEAU_VOIE||{})[b]||1)-((M.NIVEAU_VOIE||{})[a]||1)).find(v=>(M.ETAPES||{})[v]);
+  const li = a => a.map(x=>`<li>${esc(x)}</li>`).join("");
+  return `<details class="more-d mes-d"><summary>Le détail : comment, ce qui peut bloquer, le débat</summary><div class="more-b">
+    <p class="mep-quoi">${esc(m.quoi)}</p>
+    <div class="mep-facts"><div><span class="k">Difficulté à appliquer</span>${meter(n)} <b>${esc(lab)}</b></div><div><span class="k">Délai probable</span><b>${esc(m.quand)}</b></div></div>
+    <h4 class="mep-h">Comment ce serait appliqué</h4>
+    <p style="margin:0 0 10px">${esc(m.comment)}</p>
+    ${hard?`<p class="meta" style="margin:0 0 8px">Les étapes (${esc(M.VOIES[hard].nom)})</p><ol class="stepper">${li(M.ETAPES[hard])}</ol>`:""}
+    <h4 class="mep-h">Ce qui peut bloquer</h4><ul class="blocks">${li(m.obstacles||[])}</ul>
+    <h4 class="mep-h">Ce que ça changerait concrètement</h4><ul class="blocks">${li(m.quotidien||[])}</ul>
+    <h4 class="mep-h">Pourquoi ça fait débat</h4>
+    <div class="two" style="margin:0">
+      <div class="box"><h4>Ce que disent ses défenseurs</h4><ul>${li(m.pour)}</ul></div>
+      <div class="box"><h4>Ce que disent ses opposants</h4><ul>${li(m.contre)}</ul></div>
     </div>
-    <div id="mep-list"></div>
-    ${M.NOTE_ABSENTS?`<p class="aside read" style="margin-top:26px">${esc(M.NOTE_ABSENTS)}</p>`:""}
-  </section>`;
-  $("#mep-cand").onchange=e=>{state.mcand=e.target.value;mepList()};
-  $("#mep-theme").onchange=e=>{state.mtheme=e.target.value;mepList()};
-  mepList();
-}
-function mepList(){
-  const themeLabel=id=>(G.THEMES.find(t=>t.id===id)||{}).label||id;
-  const order=id=>{const i=PRINC.indexOf(id);return i<0?99:i};
-  const list=MES.filter(m=>(!state.mcand||m.cand===state.mcand)&&(!state.mtheme||m.theme===state.mtheme)).sort((a,b)=>order(a.cand)-order(b.cand));
-  $("#mep-list").innerHTML = `<p class="meta">${list.length} mesure${list.length>1?"s":""}</p>` + (list.map(m=>{
-    const c=CAND[m.cand]||{name:m.cand,party:""}, n=niveau(m), [lab]=(M.NIVEAUX||{})[n]||[""];
-    return `<article class="mep" id="m-${esc(m.id)}">
-      <div class="mep-top"><button class="linkish" data-cand="${esc(m.cand)}">${esc(c.name)}</button><span class="meta">${esc(c.party)}</span><span class="chip">${esc(themeLabel(m.theme))}</span></div>
-      <h2 class="mep-t">${esc(m.titre)}</h2>
-      <p class="mep-quoi">${esc(m.quoi)} ${srcLinks(m.src)}</p>
-      <div class="mep-facts">
-        <div><span class="k">Difficulté</span>${meter(n)} <b>${esc(lab)}</b></div>
-        <div><span class="k">Délai probable</span><b>${esc(m.quand)}</b></div>
-      </div>
-      <h3 class="mep-h">Les étapes pour l'appliquer</h3>
-      ${(m.voies||[]).filter(v=>(M.ETAPES||{})[v]).map(v=>`<div class="voie-steps"><span class="vname">${esc(M.VOIES[v].nom)}</span><ol class="stepper">${M.ETAPES[v].map(x=>`<li>${esc(x)}</li>`).join("")}</ol></div>`).join("")}
-      <p class="mep-why">${esc(m.comment)}</p>
-      <h3 class="mep-h">Ce qui peut bloquer</h3>
-      <ul class="blocks">${(m.obstacles||[]).map(x=>`<li>${esc(x)}</li>`).join("")}</ul>
-      <details class="more-d"><summary>Ce que ça change pour vous, et pourquoi ça fait débat</summary>
-        <div class="more-b">
-          <ul style="margin:0 0 10px;padding-left:18px">${m.quotidien.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>
-          <div class="two" style="margin:0">
-            <div class="box"><h4>Ce que disent ses défenseurs</h4><ul>${m.pour.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div>
-            <div class="box"><h4>Ce que disent ses opposants</h4><ul>${m.contre.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div>
-          </div>
-        </div></details>
-      ${m.note?`<p class="note blue" style="margin:12px 0 0">${esc(m.note)}</p>`:""}
-    </article>`;}).join("") || empty("Aucune mesure détaillée pour ce choix pour l'instant."));
+    ${m.note?`<p class="note blue" style="margin:12px 0 0">${esc(m.note)}</p>`:""}
+    <p class="aside" style="margin:12px 0 0">La difficulté dépend seulement du chemin juridique (décret, loi, référendum, Constitution, Europe), pas de notre avis. ${srcLinks(m.src)} · <button class="linkish" data-anchor-go="c-pouvoir">Pourquoi un président ne décide pas seul</button></p>
+  </div></details>`;
 }
 
 /* ---------- Comparer ---------- */
@@ -615,6 +586,17 @@ function itwList(){
   $("#itw-list").innerHTML=(l.length?`<div class="itws">${l.map(itwCard).join("")}</div>`:empty("Pas encore d'interview repérée pour ce choix : la liste se remplit chaque matin."))+more;
   document.querySelectorAll("[data-icand]").forEach(b=>b.classList.toggle("on",b.dataset.icand===state.icand));
 }
+function renderInterviews(){
+  $("#main").innerHTML = `
+  <section class="wrap page-top">
+    ${subnav("interviews")}
+    <h1 class="page-title">Les candidats en interview</h1>
+    <p class="lede">Écoutez-les parler eux-mêmes, puis comparez. Interviews repérées chaque matin dans les grandes émissions (France Inter, franceinfo, LCI, BFMTV, RTL, Europe 1, Public Sénat…).</p>
+    <div class="chips" style="margin:20px 0 6px"><button class="chip big ${state.icand?"":"on"}" data-icand="">Tous</button>${PRINC.map(id=>`<button class="chip big ${state.icand===id?"on":""}" data-icand="${esc(id)}">${esc(CAND[id].name)}</button>`).join("")}</div>
+    <div id="itw-list" style="margin-top:16px"></div>
+  </section>`;
+  itwList();
+}
 function renderListen(){
   const shows = Object.fromEntries((MEDIA.shows||[]).map(s=>[fold(s.name),s]));
   const link = l => { const s=shows[fold(l.name)]; if(s&&s.url) return s.url;
@@ -626,15 +608,13 @@ function renderListen(){
     <div class="foot"><a class="btn sm" href="${esc(link(l))}" target="_blank" rel="noopener">${l.type==="podcast"?"Écouter":"Regarder"} ↗</a></div></div>`;
   $("#main").innerHTML = `
   <section class="wrap page-top">
-    <p class="label">Écouter & regarder</p>
-    <h1 class="page-title">Les candidats en interview</h1>
-    <p class="lede">Les interviews et entretiens des candidats, repérés chaque matin dans les grandes émissions (France Inter, franceinfo, LCI, BFMTV, RTL, Europe 1, Public Sénat…). Écoutez-les parler eux-mêmes, puis comparez.</p>
-    <div class="chips" style="margin:20px 0 6px"><button class="chip big ${state.icand?"":"on"}" data-icand="">Tous</button>${PRINC.map(id=>`<button class="chip big ${state.icand===id?"on":""}" data-icand="${esc(id)}">${esc(CAND[id].name)}</button>`).join("")}</div>
-    <div id="itw-list" style="margin-top:16px"></div>
+    ${subnav("ecouter")}
+    <h1 class="page-title">Podcasts & émissions</h1>
+    <p class="lede">Pour comprendre les sujets en profondeur. Conseil : sur chaque sujet, écoutez un défenseur et un critique avant de trancher.</p>
   </section>
-  <section class="band tint" style="margin-top:40px"><div class="wrap">
-    <h2 class="sec-title">Pour comprendre : nos émissions conseillées</h2>
-    <p class="lede">Choisies parce qu'elles expliquent bien et donnent la parole à des points de vue opposés. Conseil : sur chaque sujet, écoutez un défenseur et un critique avant de trancher.</p>
+  <section class="band tint" style="margin-top:28px"><div class="wrap">
+    <h2 class="sec-title">Nos émissions conseillées</h2>
+    <p class="lede">Choisies parce qu'elles expliquent bien et donnent la parole à des points de vue opposés.</p>
     <div class="grid" style="margin-top:22px">${start.map(lcard).join("")}</div>
     <h2 class="sub-title">Et aussi</h2>
     <div class="grid">${rest.map(lcard).join("")}</div>
@@ -648,7 +628,6 @@ function renderListen(){
     </div>
     ${items.length?`<div class="grid">${items.slice(0,state.mlimit).map(card).join("")}</div>${items.length>state.mlimit?`<button class="btn more" id="mmore">Afficher plus</button>`:""}`:empty((MEDIA.items||[]).length?"Rien pour ce filtre.":"Les épisodes apparaîtront après la prochaine collecte automatique.")}
   </div></section>`;
-  itwList();
   $("#m-type").onchange=e=>{state.mtype=e.target.value;renderListen()};
   $("#m-bord").onchange=e=>{state.mbord=e.target.value;renderListen()};
   if($("#mmore")) $("#mmore").onclick=()=>{state.mlimit+=18;renderListen()};
@@ -674,8 +653,8 @@ function renderActus(){
   const top=picks();
   $("#main").innerHTML = `
   <section class="wrap page-top">
-    <p class="label">L'actu de la campagne</p>
-    <h1 class="page-title">Cette semaine</h1>
+    ${subnav("actu")}
+    <h1 class="page-title">L'actu de la semaine</h1>
     <p class="lede">Six sujets choisis automatiquement, au plus deux par média et par camp pour rester équilibré. Les étiquettes sont déduites des titres. <button class="linkish" data-tab="barometre">Qui est le plus cité ? Voir le baromètre</button></p>
     ${free?(top.length?`<div class="grid" style="margin-top:22px">${top.map(card).join("")}</div>`:`<div style="margin-top:22px">${empty(ARTS.length?"Pas d'article cette semaine.":NO_DATA)}</div>`):""}
     <h2 class="sub-title">Toute l'actualité</h2>
@@ -812,12 +791,11 @@ function renderMethod(){
 
 /* ---------- Événements ---------- */
 document.addEventListener("click",e=>{
-  const t=e.target.closest("[data-icand],[data-anchor-go],[data-mes],[data-tab],[data-cand],[data-cmp],[data-camp],[data-anchor],[data-theme],[data-bord],[data-person],[data-fav],[data-win],#more");
+  const t=e.target.closest("[data-icand],[data-anchor-go],[data-tab],[data-cand],[data-cmp],[data-camp],[data-anchor],[data-theme],[data-bord],[data-person],[data-fav],[data-win],#more");
   if(!t) return;
   if(t.dataset.anchorGo){ go("comprendre"); const el=document.getElementById(t.dataset.anchorGo); if(el) el.scrollIntoView(); return; }
   if(t.dataset.anchor){ e.preventDefault(); const el=document.getElementById(t.dataset.anchor); if(el) el.scrollIntoView({behavior:"smooth"}); return; }
   if(t.dataset.icand!==undefined){ state.icand=t.dataset.icand; return itwList(); }
-  if(t.dataset.mes){ Object.assign(state,{mcand:"",mtheme:""}); go("mesures"); const el=document.getElementById("m-"+t.dataset.mes); if(el){ el.scrollIntoView({behavior:"instant"}); el.classList.add("flash"); } return; }
   if(t.dataset.tab) return go(t.dataset.tab);
   if(t.dataset.cand) return go("c-"+t.dataset.cand);
   if(t.dataset.cmp){ const id=t.dataset.cmp; state.cmpA=id; if(state.cmpB===id) state.cmpB=PRINC.find(x=>x!==id); return go("comparer"); }

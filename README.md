@@ -5,11 +5,13 @@ Guide non partisan de l'élection présidentielle française de 2027, écrit sim
 Site : https://camillegasch-web.github.io/presidentielle-2027/
 
 ## Rubriques
-- **L'essentiel** : comment marche l'élection, les camps en une phrase, l'âge de départ à la retraite proposé par chaque candidat, l'état de la course, les prochaines dates.
-- **Les camps** : de l'extrême gauche aux souverainistes : l'idée, les conséquences concrètes, ce qu'en disent partisans et critiques, les mesures sourcées de chaque candidat.
-- **Mesures & mise en place** : les grandes mesures une par une : difficulté à les appliquer (selon le chemin juridique), étapes concrètes, ce qui peut bloquer, effets au quotidien et débat.
-- **Les grandes questions** : comparaison des candidats sur 9 thèmes.
-- **Écouter & regarder**, **L'actu**, **Mon carnet**, **Lexique & calendrier**, **Baromètre médiatique**, **Méthode**.
+Quatre onglets :
+- **Les candidats** : l'état de la course, puis une fiche par candidat, de la gauche à la droite. Chaque grande mesure dit ce qu'elle changerait pour vous ; en un clic, le détail : difficulté à l'appliquer (selon le chemin juridique), étapes, ce qui peut bloquer, effets concrets, arguments pour et contre.
+- **Comparer** : deux candidats côte à côte, sujet par sujet.
+- **Actu & interviews** : les candidats en interview, l'actu de la semaine, les podcasts et émissions conseillés.
+- **Comprendre l'élection** : le vote, les pouvoirs du président, les familles politiques, le calendrier, le lexique.
+
+Et aussi **Mon carnet** (en haut à droite), le **Baromètre médiatique** et la **Méthode** (en bas de page).
 
 ## Fonctionnement
 - `docs/` est publié tel quel par GitHub Pages.

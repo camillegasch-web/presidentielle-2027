@@ -333,7 +333,7 @@ STEPS: [
   ["Comprendre les règles", "Le président est élu pour 5 ans au suffrage universel direct, en deux tours. Il nomme le Premier ministre, peut dissoudre l'Assemblée, dirige la diplomatie et les armées. Mais pour appliquer un programme, il lui faut aussi une majorité à l'Assemblée nationale."],
   ["Repérer ce qui compte pour vous", "Choisissez 3 ou 4 thèmes prioritaires (retraites, école, climat, sécurité…). Notez votre avis dans « Mon carnet » avant de lire les programmes : cela évite de se laisser porter par le candidat le plus médiatisé."],
   ["Comparer les mesures, pas les personnes", "Dans « Qui propose quoi ? », regardez ce que chacun propose sur vos thèmes. Chaque mesure renvoie à un article : cliquez pour lire le contexte."],
-  ["Écouter les deux côtés", "Pour chaque bord, lisez « ce que ses partisans mettent en avant » et « ce que ses critiques lui reprochent ». Puis écoutez un débat contradictoire (onglet Podcasts & vidéos)."],
+  ["Écouter les deux côtés", "Pour chaque bord, lisez « ce que ses partisans mettent en avant » et « ce que ses critiques lui reprochent ». Puis écoutez un débat contradictoire (Actu & interviews, puis Podcasts & émissions)."],
   ["Vérifier les chiffres", "Une promesse a un coût. Consultez les chiffrages d'organismes indépendants (Institut Montaigne, OFCE, IPP, Cour des comptes…) et les fact-checks (AFP Factuel, Les Décodeurs, Les Surligneurs)."],
   ["Se méfier de ses sources", "Chaque média a une ligne. Variez : une source de gauche, une de droite, une généraliste. Méfiez-vous des vidéos virales, captures d'écran et comptes anonymes."],
 ],
