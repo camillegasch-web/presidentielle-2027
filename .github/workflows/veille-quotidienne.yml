@@ -1,0 +1,73 @@
+name: Présidentielle 2027 - veille quotidienne
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '15 7 * * *'
+  push:
+    branches: [main]
+    paths:
+      - 'docs/index.html'
+      - 'docs/data/guide.js'
+      - 'docs/data/mesures.js'
+      - 'scripts/**'
+      - '.github/workflows/veille-quotidienne.yml'
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: presidentielle-2027
+  cancel-in-progress: false
+jobs:
+  refresh:
+    name: Collecte et publication
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Vérifier les règles de classement
+        run: python scripts/test_presidentielles.py
+      - name: Récupérer l'actualité, les podcasts et les vidéos
+        run: python scripts/update_presidentielles.py
+      - name: Sauvegarder les données actualisées
+        run: |
+          git config user.name "Présidentielle 2027"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/data
+          if ! git diff --cached --quiet; then
+            git commit -m "Actualisation automatique des articles"
+            git fetch origin main
+            git rebase -X theirs origin/main
+            git push origin HEAD:main
+          fi
+      - name: Vérifier si GitHub Pages est activé
+        id: pages
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          status=$(curl -sS -o /dev/null -w '%{http_code}' -H "Authorization: Bearer $GITHUB_TOKEN" -H "Accept: application/vnd.github+json" -H "X-GitHub-Api-Version: 2022-11-28" "https://api.github.com/repos/$GITHUB_REPOSITORY/pages")
+          if [ "$status" = "200" ]; then
+            echo "enabled=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "enabled=false" >> "$GITHUB_OUTPUT"
+            echo "::notice::La collecte a réussi, mais GitHub Pages n'est pas activé (HTTP $status). Pour publier le site : Settings > Pages > Source : GitHub Actions."
+          fi
+      - name: Préparer GitHub Pages
+        if: steps.pages.outputs.enabled == 'true'
+        uses: actions/configure-pages@v5
+      - name: Préparer le site public
+        if: steps.pages.outputs.enabled == 'true'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+      - name: Laisser à GitHub le temps de rendre l'archive Pages disponible
+        if: steps.pages.outputs.enabled == 'true'
+        run: sleep 12
+      - name: Publier le site
+        if: steps.pages.outputs.enabled == 'true'
+        id: deployment
+        uses: actions/deploy-pages@v4
