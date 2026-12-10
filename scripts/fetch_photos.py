@@ -16,6 +16,7 @@ import re
 import sys
 import time
 import urllib.parse
+import urllib.error
 import urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -33,16 +34,26 @@ EXTRA = {
 }
 
 
+def fetch(url, timeout=30):
+    """GET poli : on attend et on réessaie si Wikimedia demande de ralentir (HTTP 429)."""
+    for attempt in range(5):
+        req = urllib.request.Request(url, headers={"User-Agent": UA})
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as r:
+                return r.read()
+        except urllib.error.HTTPError as e:
+            if e.code not in (429, 503) or attempt == 4:
+                raise
+            wait = e.headers.get("Retry-After")
+            time.sleep(min(60, int(wait) if wait and wait.isdigit() else 8 * (attempt + 1)))
+
+
 def get_json(url):
-    req = urllib.request.Request(url, headers={"User-Agent": UA})
-    with urllib.request.urlopen(req, timeout=20) as r:
-        return json.loads(r.read().decode("utf-8"))
+    return json.loads(fetch(url, 20).decode("utf-8"))
 
 
 def download(url, path):
-    req = urllib.request.Request(url, headers={"User-Agent": UA})
-    with urllib.request.urlopen(req, timeout=30) as r:
-        data = r.read()
+    data = fetch(url)
     if len(data) < 2000:
         raise ValueError("image trop petite")
     with open(path, "wb") as f:
@@ -71,7 +82,7 @@ def photo(title):
         return None
     q = urllib.parse.urlencode({"action": "query", "format": "json", "formatversion": 2,
                                 "titles": "File:" + name, "prop": "imageinfo",
-                                "iiprop": "url|extmetadata", "iiurlwidth": 480})
+                                "iiprop": "url|extmetadata", "iiurlwidth": 500})
     pages = get_json("https://commons.wikimedia.org/w/api.php?" + q)["query"]["pages"]
     if not pages or pages[0].get("missing") or not pages[0].get("imageinfo"):
         return None
@@ -107,9 +118,10 @@ def main():
             download(p["thumb"], file)
             known[cid] = {"src": f"img/cand/{cid}.jpg", "author": p["author"], "license": p["license"],
                           "licenseUrl": p["licenseUrl"], "page": p["page"], "wiki": p["wiki"]}
-            time.sleep(0.5)
+            time.sleep(3)
         except Exception as e:  # le site garde les initiales
             errors.append(f"{cid} : {e}")
+            time.sleep(3)
     json.dump(known, open(path_json, "w", encoding="utf-8"), ensure_ascii=False, indent=1, sort_keys=True)
     with open(os.path.join(DATA, "photos.js"), "w", encoding="utf-8") as f:
         f.write("/* Photos des candidats : images libres de Wikimedia Commons, avec auteur et licence (scripts/fetch_photos.py). */\n")
