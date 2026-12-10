@@ -168,6 +168,7 @@ td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
 .timeline .d{font-size:13.5px;font-weight:700;color:var(--accent)}
 .timeline h4{font-size:20px;margin:2px 0 4px}
 .timeline p{margin:0;color:var(--muted);font-size:15px}
+.gcat{margin-top:26px}.gcat h3{font-size:22px;border-top:2px solid var(--ink);padding-top:10px;margin:0 0 4px}
 .gloss{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:4px 28px}
 .gloss div{border-top:1px solid var(--line);padding:12px 0}
 .gloss b{display:block;font-family:Fraunces,Georgia,serif;font-size:18px;font-weight:600;margin-bottom:2px}
@@ -976,7 +977,7 @@ function searchIndex(){
   (AP.QUESTIONS||[]).forEach(q=>add("Qui veut quoi",q.q,"Le tableau : la réponse de chaque candidat",`data-aqgo="${esc(q.id)}"`,tl(q.theme)+" "+q.id));
   G.THEMES.forEach(t=>add("Qui veut quoi",t.label,"Toutes les propositions sur ce sujet, en détail",`data-theme="${esc(t.id)}"`));
   MES.forEach(m=>CAND[m.cand]&&add("Mesures",m.titre,`${CAND[m.cand].name} · ${tl(m.theme)}`,`data-cand="${esc(m.cand)}"`,m.quoi+" "+tl(m.theme)));
-  G.GLOSSARY.forEach(([a,b])=>add("Mots expliqués",a,b.length>110?b.slice(0,108)+"…":b,`data-gloss="${esc(a)}"`));
+  G.GLOSSARY.forEach(g=>add("Mots expliqués",g.t,g.d.length>110?g.d.slice(0,108)+"…":g.d,`data-gloss="${esc(g.t)}"`,(g.p||[]).join(" ")+" "+g.c));
   [["Gauche, droite : les bases","Ce que veulent dire ces mots, sans jargon","data-anchor-go=\"c-lr\"","debuter commencer bases zero gauche droite extreme centre"],
    ["L'info de la semaine","Le fait politique marquant, expliqué","data-tab=\"semaine\"","semaine actualite info budget censure"],
    ["La mesure de la semaine","Une proposition expliquée en détail","data-goanchor=\"semaine|mesure-semaine\"","semaine mesure detail"],
@@ -1067,32 +1068,7 @@ function renderCourse(){
 }
 
 /* ---------- Mots expliqués au toucher ---------- */
-const XTERMS = [
-  [["RN","Rassemblement national"],"Rassemblement national (RN)","Parti d'extrême droite, appelé Front national jusqu'en 2018. Présidé par Jordan Bardella ; Marine Le Pen en est la figure historique."],
-  [["LFI","La France insoumise"],"La France insoumise (LFI)","Parti de gauche radicale fondé en 2016 par Jean-Luc Mélenchon."],
-  [["PS","Parti socialiste"],"Parti socialiste (PS)","Principal parti de la gauche sociale-démocrate : celui de François Mitterrand et de François Hollande."],
-  [["PCF","Parti communiste français","Parti communiste"],"Parti communiste français (PCF)","Le parti communiste, dirigé par Fabien Roussel."],
-  [["LR","Les Républicains"],"Les Républicains (LR)","Principal parti de la droite traditionnelle, héritier du RPR et de l'UMP (Jacques Chirac, Nicolas Sarkozy). Présidé par Bruno Retailleau."],
-  [["Renaissance"],"Renaissance","Parti fondé par Emmanuel Macron en 2016 (d'abord appelé « En Marche »), au centre."],
-  [["Horizons"],"Horizons","Parti de centre droit fondé en 2021 par Édouard Philippe."],
-  [["Reconquête"],"Reconquête","Parti d'extrême droite fondé en 2021 par Éric Zemmour."],
-  [["Les Écologistes","EELV"],"Les Écologistes","Le principal parti écologiste (anciennement EELV), dirigé par Marine Tondelier."],
-  [["Place publique"],"Place publique","Mouvement de gauche sociale-démocrate et pro-européen, cofondé en 2018 par Raphaël Glucksmann."],
-  [["sociale-démocrate","sociaux-démocrates","social-démocrate"],"Social-démocrate","Gauche modérée : garder l'économie de marché, mais la corriger par un État social fort (impôts, services publics, droits des salariés)."],
-  [["gaullisme","gaulliste","gaullistes"],"Gaullisme","Héritage du général de Gaulle : indépendance de la France, État fort, institutions de la Ve République."],
-  [["bloc central"],"Bloc central","Nom donné aux partis qui soutiennent Emmanuel Macron depuis 2017 : Renaissance, MoDem, Horizons…"],
-  [["primaire"],"Primaire","Vote organisé par un parti ou une alliance pour choisir un candidat commun avant l'élection."],
-  [["législatives"],"Législatives","Élection des 577 députés de l'Assemblée nationale. Les dernières ont eu lieu en 2024, après la dissolution."],
-  [["majorité absolue"],"Majorité absolue","Plus de la moitié des sièges : au moins 289 députés sur 577. Sans elle, il faut des alliances pour faire voter les lois."],
-  [["dissolution"],"Dissolution","Le président peut renvoyer les députés devant les électeurs, ce qui provoque de nouvelles législatives. Emmanuel Macron l'a fait en juin 2024."],
-  [["intentions de vote","sondages","sondage"],"Sondage","Enquête auprès d'un échantillon (souvent environ 1 000 personnes), avec une marge d'erreur de quelques points : une photo à un instant donné, pas une prédiction."],
-  [["inflation"],"Inflation","Hausse générale des prix. Quand les prix montent plus vite que les salaires, le pouvoir d'achat baisse."],
-  [["indexation","indexés","indexées","indexer"],"Indexation","Aligner automatiquement un montant (salaire, pension) sur la hausse des prix."],
-  [["régularisations","régularisation","régulariser"],"Régularisation","Donner un titre de séjour à un étranger qui vivait en France sans papiers."],
-  [["Constitution"],"Constitution","Le texte qui fixe les règles du pouvoir en France. Celle d'aujourd'hui date de 1958 : c'est la Ve République."],
-];
-const GPAT = {"Répartition / capitalisation":["capitalisation","répartition"],"Âge légal / annuités":["âge légal","annuités"],"SMIC brut / net":["SMIC"],"CSG":["CSG"],"ISF / flat tax":["ISF","flat tax"],"Taxe Zucman":["taxe Zucman"],"Déficit / dette":["déficit"],"49.3":["49.3"],"Motion de censure (constructive)":["motion de censure"],"Proportionnelle":["proportionnelle"],"Référendum":["référendum"],"Conseil constitutionnel":["Conseil constitutionnel"],"Parrainages":["parrainages"],"Droit du sol":["droit du sol"],"AME":["AME"],"Préférence / priorité nationale":["priorité nationale","préférence nationale"],"Peines minimales (planchers)":["peines planchers","peines plancher","peines minimales"],"Juge de l'application des peines":["juge de l'application des peines"],"Planification écologique":["planification écologique"],"Cohabitation":["cohabitation"],"VIe République":["VIe République"]};
-const TERMS = [...XTERMS.map(([p,t,d])=>({p,t,d})), ...G.GLOSSARY.filter(([a])=>GPAT[a]).map(([a,b])=>({p:GPAT[a],t:a,d:b}))];
+const TERMS = G.GLOSSARY.filter(g=>g.p&&g.p.length).map(g=>({p:g.p,t:g.t,d:g.d}));
 const TPAT = {}; TERMS.forEach((x,i)=>x.p.forEach(w=>TPAT[w.toLowerCase()]=i));
 const TRE = (()=>{ const ws=Object.keys(TPAT).sort((a,b)=>b.length-a.length).map(w=>w.replace(/[.*+?^${}()|[\]\\]/g,"\\$&"));
   return new RegExp(`(?<![\\p{L}\\d])(${ws.join("|")})(?![\\p{L}\\d])`,"giu"); })();
@@ -1580,7 +1556,10 @@ ${secCarte()}
 }
 
 /* ---------- Comprendre l'élection ---------- */
-function glossHtml(){ const q=fold(state.gq); return G.GLOSSARY.filter(([a,b])=>!q||fold(a+" "+b).includes(q)).map(([a,b])=>`<div><b>${esc(a)}</b>${esc(b)}</div>`).join("")||empty("Aucun mot trouvé."); }
+const GCATS = [...new Set(G.GLOSSARY.map(g=>g.c))];
+function glossHtml(){ const q=fold(state.gq), cat=state.gcat||"";
+  const L=G.GLOSSARY.filter(g=>(!cat||g.c===cat)&&(!q||fold(g.t+" "+g.d+" "+(g.p||[]).join(" ")).includes(q)));
+  return GCATS.filter(c=>L.some(g=>g.c===c)).map(c=>`<section class="gcat"><h3>${esc(c)}</h3><div class="gloss">${L.filter(g=>g.c===c).map(g=>`<div><b>${esc(g.t)}</b>${esc(g.d)}</div>`).join("")}</div></section>`).join("")||empty("Aucun mot trouvé."); }
 function renderComprendre(){
   const t=todayStr();
   $("#main").innerHTML = `
@@ -1611,8 +1590,10 @@ ${secLR()}
   </div></section>
   <section class="band" id="c-lex" style="margin-top:10px"><div class="wrap">
     <h2 class="sec-title">Lexique</h2>
-    <div class="filters"><input type="search" id="g-q" placeholder="Chercher un mot : 49.3, CSG, capitalisation…" value="${esc(state.gq)}" aria-label="Chercher dans le lexique"></div>
-    <div class="gloss" id="gloss">${glossHtml()}</div>
+    <p class="lede">${G.GLOSSARY.length} mots de la campagne expliqués simplement, classés par thème. Sur tout le site, les mots soulignés en pointillé renvoient à ces explications.</p>
+    <div class="filters" style="margin-top:18px"><input type="search" id="g-q" placeholder="Chercher un mot : 49.3, CSG, capitalisation…" value="${esc(state.gq)}" aria-label="Chercher dans le lexique"></div>
+    <div class="chips" id="gcats" style="margin:12px 0 4px"><button class="chip big ${state.gcat?"":"on"}" data-gcat="">Tous les thèmes</button>${GCATS.map(c=>`<button class="chip big ${state.gcat===c?"on":""}" data-gcat="${esc(c)}">${esc(c)}</button>`).join("")}</div>
+    <div id="gloss">${glossHtml()}</div>
   </div></section>
   <section class="band tint" id="c-media" style="margin-top:10px"><div class="wrap">
     <h2 class="sec-title">Où s'informer ?</h2>
@@ -1620,6 +1601,7 @@ ${secLR()}
     <div class="grid mediag" style="margin-top:20px">${G.MEDIA_GUIDE.map(g=>`<div class="card"><h3>${esc(g.group)}</h3><ul>${g.items.map(([n,u,d])=>`<li><a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)}</a><span>${esc(d)}</span></li>`).join("")}</ul></div>`).join("")}</div>
   </div></section>`;
   $("#g-q").addEventListener("input",e=>{state.gq=e.target.value;$("#gloss").innerHTML=glossHtml()});
+  $("#gcats").addEventListener("click",e=>{ const b=e.target.closest("[data-gcat]"); if(!b) return; state.gcat=b.dataset.gcat; $("#gcats").querySelectorAll(".chip").forEach(x=>x.classList.toggle("on",x===b)); $("#gloss").innerHTML=glossHtml(); });
   applySub("comprendre");
 }
 
@@ -1672,7 +1654,7 @@ document.addEventListener("click",e=>{
   if(gA){ const [pg,an]=gA.dataset.goanchor.split("|"); go(pg); const el=document.getElementById(an); if(el) el.scrollIntoView(); return; }
   const ag=e.target.closest("[data-aqgo],[data-gloss]");
   if(ag){ if(ag.dataset.aqgo){ Object.assign(state,{aq:ag.dataset.aqgo,cmode:"apercu"}); return go("comparer"); }
-    Object.assign(state,{gq:ag.dataset.gloss}); state.sub.comprendre="c-lex"; return go("comprendre"); }
+    Object.assign(state,{gq:ag.dataset.gloss,gcat:""}); state.sub.comprendre="c-lex"; return go("comprendre"); }
   const t=e.target.closest("[data-icand],[data-anchor-go],[data-cmode],[data-sub],[data-aq],[data-tab],[data-cand],[data-cmp],[data-camp],[data-anchor],[data-theme],[data-bord],[data-person],[data-fav],[data-win],#more");
   if(!t) return;
   if(t.dataset.anchorGo){ state.sub.comprendre=t.dataset.anchorGo; go("comprendre"); return; }
