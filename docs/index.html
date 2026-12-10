@@ -493,6 +493,22 @@ button.qt{cursor:pointer}button.qt:hover{border-color:var(--ink);background:var(
 .week-grid p{margin:0;font-size:16.5px}
 .week-aussi{margin:8px 0 0;padding-left:20px}.week-aussi li{margin-bottom:8px}
 @media (max-width:700px){.week{padding:20px;box-shadow:4px 4px 0 var(--hl)}.week-grid{grid-template-columns:1fr}}
+
+.weeks{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:18px;align-items:stretch;margin-top:30px}
+.weeks .week{margin-top:0}
+.mesw{box-shadow:6px 6px 0 var(--accent-soft)}
+.mesw-who{display:flex;gap:10px;align-items:center;margin:12px 0 0;font-size:15px}
+.mesw-who .mono{width:36px;height:36px;font-size:14px}
+.mesw .mes-d{margin-top:18px}
+#mesure-semaine{margin-top:22px}
+.autres{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:10px}
+.autre{text-align:left;font-size:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;display:flex;flex-direction:column;gap:2px}
+.autre:hover{border-color:var(--ink)}
+.autre b{font-weight:650}.autre span{color:var(--muted);font-size:14px}.autre small{font-size:13px;color:var(--muted);margin-top:4px}
+@media (max-width:900px){.weeks{grid-template-columns:1fr}}
+.mo{display:grid;grid-template-columns:210px 1fr;gap:4px 16px;width:100%;text-align:left;font-size:16px;color:var(--ink);background:none;border:0;border-bottom:1px solid var(--line);padding:10px 0}
+.mo:hover b{color:var(--accent);text-decoration:underline}
+@media (max-width:700px){.mo{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -671,7 +687,9 @@ function renderHome(){
     <div class="row-h"><h2 class="sub-title" style="margin:0">Les principaux candidats</h2><span class="meta">rangés de la gauche à la droite</span></div>
     <div class="cands">${PRINC.map(ccard).join("")}</div>
     <h2 class="sub-title">Autres candidatures</h2>
-    <div class="chips">${AUTRES.map(id=>`<button class="chip big" data-cand="${esc(id)}">${esc(CAND[id].name)} <span class="muted" style="font-weight:500">· ${esc(CAND[id].party)}</span></button>`).join("")}</div>
+    <p class="meta" style="margin:-6px 0 12px">Rangées de la gauche à la droite. Touchez un nom pour sa fiche.</p>
+    <div class="autres">${AUTRES.map(id=>{ const c=CAND[id]; return `<button class="autre" data-cand="${esc(id)}"><b>${esc(c.name)}</b><span>${esc(c.party)} · ${esc(c.fam.short)}</span><small>${esc(c.status)}</small></button>`; }).join("")}</div>
+    <div class="note read" style="margin-top:22px"><b>Pourquoi deux listes ?</b> Aucun candidat n'a encore officiellement ses 500 parrainages d'élus : ils peuvent être envoyés jusqu'au 12 mars 2027, puis le Conseil constitutionnel publie la liste officielle. En attendant, on appelle « principaux » les candidats qui ont au moins 2 % environ dans les sondages récents ou qui sont présentés par un grand parti. Les autres candidatures annoncées dans la presse nationale sont listées ici ; beaucoup risquent de ne pas réunir leurs parrainages. ${srcLinks(["liste_of","liste_ps"])}</div>
   </section>
   <section class="wrap" style="margin-top:44px">
     <div class="next3">
@@ -699,7 +717,7 @@ function renderAccueil(){
     <div class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
       <input id="s-q" type="search" placeholder="Un nom, un sujet, un mot : Attal, retraite, 49.3…" aria-label="Rechercher dans le site" autocomplete="off" value="${esc(state.sq||"")}"></div>
     <div id="s-res" aria-live="polite"></div>
-    ${weekHtml(false)}
+    <div class="weeks">${weekHtml(false)}${mesWeekHtml(false)}</div>
     <div class="qgrid">
       ${qt("candidats","Qui sont les candidats ?","Les principaux, rangés de la gauche à la droite, et toutes les autres candidatures.")}
       ${qt("paysage","Les camps politiques","Ce que veut chaque famille politique, ce qu'en disent ses partisans et ses critiques.")}
@@ -729,6 +747,7 @@ function searchIndex(){
   G.GLOSSARY.forEach(([a,b])=>add("Mots expliqués",a,b.length>110?b.slice(0,108)+"…":b,`data-gloss="${esc(a)}"`));
   [["Gauche, droite : les bases","Ce que veulent dire ces mots, sans jargon","data-anchor-go=\"c-lr\"","debuter commencer bases zero gauche droite extreme centre"],
    ["L'info de la semaine","Le fait politique marquant, expliqué","data-tab=\"course\"","semaine actualite info budget censure"],
+   ["La mesure de la semaine","Une proposition expliquée en détail","data-goanchor=\"course|mesure-semaine\"","semaine mesure detail"],
    ["Comment on vote","Les deux tours, l'inscription sur les listes","data-anchor-go=\"c-vote\"","voter inscription inscrire tour bureau"],
    ["Le calendrier","Toutes les dates jusqu'au 2 mai 2027","data-anchor-go=\"c-cal\"","dates quand avril mai"],
    ["Un président ne décide pas seul","Ses pouvoirs, l'Assemblée, le Conseil constitutionnel","data-anchor-go=\"c-pouvoir\"","pouvoirs president assemblee loi"],
@@ -765,12 +784,36 @@ function weekHtml(full){
   </article>`;
 }
 
+function mesWeekHtml(full){
+  const w=G.WEEK||{}, mw=w.mesure, m=mw&&MES_BY_ID[mw.id]; if(!m||!CAND[m.cand]) return "";
+  const c=CAND[m.cand], q=(AP.QUESTIONS||[]).find(x=>x.theme===m.theme), others=q?PRINC.filter(id=>id!==m.cand&&(AP.CELLS[id]||{})[q.id]):[];
+  if(!full) return `<article class="week mesw">
+    <p class="week-k">La mesure de la semaine <span>· en détail</span></p>
+    <h2>${esc(m.titre)}</h2>
+    <p class="mesw-who">${mono(m.cand)}<span><b>${esc(c.name)}</b> · ${esc(c.party)}</span></p>
+    <p style="margin:12px 0 0;font-size:16.5px">${esc(m.quoi)}</p>
+    <p style="margin:14px 0 0"><button class="linkish" data-goanchor="course|mesure-semaine">Comment l'appliquer, ce qui peut bloquer, le débat →</button></p>
+  </article>`;
+  return `<article class="week mesw" id="mesure-semaine">
+    <p class="week-k">La mesure de la semaine <span>· ${esc(w.date)}</span></p>
+    <h2>${esc(m.titre)}</h2>
+    <p class="mesw-who">${mono(m.cand)}<span><b>${esc(c.name)}</b> · ${esc(c.party)} · <button class="linkish" data-cand="${esc(m.cand)}">sa fiche</button></span></p>
+    <div class="week-grid"><div><h4>La mesure en une phrase</h4><p>${esc(m.quoi)}</p></div><div><h4>Pourquoi cette semaine</h4><p>${esc(mw.pourquoi)}</p></div></div>
+    ${mesBlock(m).replace('<details class="more-d mes-d">','<details class="more-d mes-d" open>')}
+    ${others.length?`<h4 style="margin-top:24px">Les autres candidats sur la même question : « ${esc(q.q)} »</h4>
+      <div class="mesw-oth">${others.map(id=>`<button class="mo" data-cand="${esc(id)}"><b>${esc(CAND[id].name)}</b><span>${esc(AP.CELLS[id][q.id][0])}</span></button>`).join("")}</div>
+      <p style="margin:12px 0 0"><button class="linkish" data-aqgo="${esc(q.id)}">Comparer tous les candidats sur cette question →</button></p>`:""}
+    <p class="aside" style="margin:16px 0 0">Chaque semaine, une mesure expliquée en détail, en faisant tourner les candidats et les camps.</p>
+  </article>`;
+}
+
 /* ---------- Où en est la course ---------- */
 function renderCourse(){
   $("#main").innerHTML = `
   <section class="wrap page-top">
     ${subnav("course")}
     ${weekHtml(true)}
+    ${mesWeekHtml(true)}
     <h1 class="page-title" style="margin-top:44px">Où en est la course ?</h1>
     <p class="lede">Ce qu'il faut savoir aujourd'hui (au ${esc(G.RACE.date)}), puis les prochaines dates. Chaque point renvoie à sa source.</p>
     <ul class="read race" style="padding-left:20px;margin-top:22px">${G.RACE.points.map(([x,s])=>`<li>${esc(x)} ${srcLinks(s)}</li>`).join("")}</ul>
@@ -1127,7 +1170,7 @@ function renderNotebook(){
 
 
 /* ---------- Qui veut quoi, en un coup d'œil ---------- */
-const BLOC = {"revolutionnaire":"Gauche","gauche-radicale":"Gauche","communiste":"Gauche","ecologistes":"Gauche","sociale-democratie":"Gauche","centre":"Centre","gaulliste":"Hors des grands blocs","droite":"Droite","extreme-droite":"Extrême droite","souverainistes":"Souverainistes"};
+const BLOC = {"revolutionnaire":"Gauche","gauche-radicale":"Gauche","communiste":"Gauche","ecologistes":"Gauche","sociale-democratie":"Gauche","centre":"Centre","hors-blocs":"Hors des grands blocs","droite":"Droite","extreme-droite":"Extrême droite","souverainistes":"Souverainistes"};
 function matrixHtml(){
   const Q=AP.QUESTIONS||[], C=AP.CELLS||{}, ids=PRINC.filter(id=>C[id]);
   const k=Math.max(0,Q.findIndex(q=>q.id===state.aq)), aq=Q[k]||{};
@@ -1338,6 +1381,8 @@ function renderMethod(){
 document.addEventListener("click",e=>{
   const tb=e.target.closest(".term"); if(tb){ e.preventDefault(); return showTerm(tb); }
   if(!e.target.closest("#gtip")) hideTerm();
+  const gA=e.target.closest("[data-goanchor]");
+  if(gA){ const [pg,an]=gA.dataset.goanchor.split("|"); go(pg); const el=document.getElementById(an); if(el) el.scrollIntoView(); return; }
   const ag=e.target.closest("[data-aqgo],[data-gloss]");
   if(ag){ if(ag.dataset.aqgo){ Object.assign(state,{aq:ag.dataset.aqgo,cmode:"apercu"}); return go("comparer"); }
     Object.assign(state,{gq:ag.dataset.gloss}); state.sub.comprendre="c-lex"; return go("comprendre"); }

@@ -69,6 +69,11 @@ window.PRESI_APERCU = {
       ecole:null,
       institutions:["Référendums réguliers ; vote à 16 ans",["vil_258","vil_jeunes"]],
     },
+    riner: {
+      retraite:["Garder la répartition, avec la pénibilité ; un peu de capitalisation possible",["rin_prog"]],
+      salaire:["Plus de net en baissant les charges sociales",["rin_prog"]],
+      immigration:null, energie:null, budget:null, securite:null, ecole:null, institutions:null,
+    },
     philippe: {
       retraite:["65 ans, avec une part de capitalisation",["phil_lcp"]],
       salaire:["Fin des 35 heures",["phil_lcp"]],
