@@ -12,6 +12,7 @@ on:
       - 'docs/data/fiches.js'
       - 'docs/data/apercu.js'
       - 'docs/data/programme.js'
+      - 'docs/data/debat.js'
       - 'scripts/**'
       - '.github/workflows/veille-quotidienne.yml'
 permissions:
