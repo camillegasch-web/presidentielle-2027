@@ -626,6 +626,56 @@ body.has-crumbs .page-top{padding-top:clamp(14px,2.2vw,26px)}
 .ap h3 .ic{width:22px;height:22px}
 .ap ul{margin:0 0 10px;padding-left:18px;font-size:15.5px}.ap li{margin-bottom:6px}
 .ap .linkish{font-size:14px}
+
+/* ---------- Fiche candidat v2 ---------- */
+.mono.ph{padding:0;overflow:hidden;background:var(--band)}
+.mono.ph img{width:100%;height:100%;object-fit:cover;object-position:50% 22%;display:block}
+.fiche-hero{background:var(--band);border-bottom:1px solid var(--line);padding:clamp(22px,3vw,40px) 0 clamp(26px,3vw,44px)}
+.fh{display:grid;grid-template-columns:260px minmax(0,1fr);gap:clamp(22px,4vw,48px);align-items:start}
+.fh-photo{margin:0}
+.fh-photo img,.fh-mono{display:grid;place-items:center;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%;border-radius:22px;background:var(--accent-soft);box-shadow:0 1px 0 var(--line),10px 10px 0 color-mix(in srgb,var(--accent) 14%,transparent)}
+.fh-mono{font:600 84px/1 Fraunces,Georgia,serif;color:var(--accent)}
+.fh-photo figcaption{font-size:11.5px;color:var(--muted);margin-top:10px;line-height:1.4}
+.fh-photo figcaption a{color:inherit}
+.fh-tags{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px}
+.fh-txt .page-title{font-size:clamp(40px,5.6vw,68px);margin:12px 0 4px;line-height:1}
+.fh-party{font-size:18px;font-weight:650;margin:0}
+.fh-qui{font:400 clamp(19px,2vw,22px)/1.45 Fraunces,Georgia,serif;margin:16px 0 0;max-width:62ch}
+.fh-facts{display:grid;grid-template-columns:2fr 1fr 1fr;gap:0;margin:20px 0 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.fh-facts div{padding:12px 16px 12px 0}
+.fh-facts div+div{padding-left:16px;border-left:1px solid var(--line)}
+.fh-facts dt{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.fh-facts dd{margin:4px 0 0;font-weight:650;font-size:15.5px}
+.fh-facts div+div dd{font:600 26px/1.1 Fraunces,Georgia,serif}
+.fh .cta{margin-top:20px}
+.fiche-body{display:grid;grid-template-columns:220px minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start;padding-top:34px}
+.fsum{position:sticky;top:80px}
+.fsum .k{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0 0 10px}
+.fsum ol{list-style:none;margin:0;padding:0;border-left:2px solid var(--line)}
+.fsum li button{display:block;width:100%;text-align:left;background:none;border:0;padding:7px 0 7px 14px;margin-left:-2px;border-left:2px solid transparent;font-size:15px;font-weight:600;color:var(--muted)}
+.fsum li button:hover{color:var(--ink);border-left-color:var(--accent)}
+.fsum-pn{display:flex;flex-direction:column;gap:8px;margin-top:22px}
+.fsum-pn .btn{justify-content:flex-start}
+.fmain{min-width:0;max-width:820px}
+.fsec{padding-top:8px;margin-bottom:46px;scroll-margin-top:84px}
+.fsec-t{font-size:clamp(26px,2.8vw,32px);border-top:2px solid var(--ink);padding-top:12px;margin:0 0 16px}
+.fsub{font:700 13px/1.2 "Public Sans",sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:22px 0 10px}
+.bio{font-size:18px;line-height:1.65;margin:0;max-width:68ch}
+.ptl{list-style:none;margin:22px 0 0;padding:0;position:relative}
+.ptl:before{content:"";position:absolute;left:58px;top:8px;bottom:8px;width:2px;background:var(--line)}
+.ptl li{display:grid;grid-template-columns:48px 1fr;gap:0 26px;padding:7px 0;position:relative}
+.ptl li:before{content:"";position:absolute;left:53px;top:15px;width:12px;height:12px;border-radius:50%;background:var(--card);border:2px solid var(--accent)}
+.ptl li:last-child:before{background:var(--accent)}
+.ptl .y{font:600 17px/1.5 Fraunces,Georgia,serif;color:var(--accent);text-align:right}
+.ptl .t{font-size:16px;line-height:1.5}
+.vpress{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.vp{display:flex;flex-direction:column;gap:2px;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+.vp:hover{border-color:var(--ink)}
+.vp b{font-size:13px;letter-spacing:.04em;text-transform:uppercase;color:var(--accent)}
+.vp small{color:var(--muted)}
+a.chip{text-decoration:none;color:var(--ink)}
+@media (max-width:900px){.fiche-body{grid-template-columns:1fr}.fsum{position:static;display:none}}
+@media (max-width:700px){.fh{grid-template-columns:118px minmax(0,1fr);gap:18px}.fh-photo img,.fh-mono{border-radius:16px;box-shadow:5px 5px 0 color-mix(in srgb,var(--accent) 14%,transparent)}.fh-mono{font-size:40px}.fh-photo figcaption{font-size:10.5px}.fh-txt .page-title{font-size:32px;margin-top:8px}.fh-tags .pos{display:none}.fh-qui{font-size:18px}.fh-facts{grid-template-columns:1fr 1fr;margin-left:-136px}.fh-facts div:first-child{grid-column:1/-1}.fh-facts div:nth-child(2){padding-left:0;border-left:0;border-top:1px solid var(--line)}.fh-facts div:nth-child(3){border-top:1px solid var(--line)}.fh .cta{margin-left:-136px}}
 </style>
 </head>
 <body>
@@ -654,6 +704,7 @@ body.has-crumbs .page-top{padding-top:clamp(14px,2.2vw,26px)}
 <script src="data/mesures.js"></script>
 <script src="data/fiches.js"></script>
 <script src="data/apercu.js"></script>
+<script src="data/photos.js"></script>
 <script>
 {
 const G = window.PRESI_GUIDE || {SOURCES:{},THEMES:[],FAMILIES:[],RACE:{points:[]},CALENDAR:[],STEPS:[],GLOSSARY:[],MEDIA_GUIDE:[],LISTEN:[],RETRAITE_AGES:[]};
@@ -671,6 +722,7 @@ const MES = M.MESURES || [];
 const MES_BY_ID = Object.fromEntries(MES.map(m=>[m.id,m]));
 const FI = window.PRESI_FICHES || {PRINCIPAUX:[],FICHES:{},COMPARE_DEFAUT:[]};
 const AP = window.PRESI_APERCU || {QUESTIONS:[],CELLS:{}};
+const PH = window.PRESI_PHOTOS || {};
 const FICHE = id => (FI.FICHES||{})[id] || {qui:"",mesures:[]};
 const PRINC = (FI.PRINCIPAUX||[]).filter(id=>CAND[id]);
 const AUTRES = G.FAMILIES.flatMap(f=>f.candidates.map(c=>c.id)).filter(id=>!PRINC.includes(id));
@@ -688,7 +740,9 @@ const ago = iso => (Date.now()-new Date(iso))/864e5;
 const safeUrl = u => /^https?:\/\//.test(u||"") ? u : "#";
 const fold = s => String(s||"").toLocaleLowerCase("fr").normalize("NFD").replace(/[̀-ͯ]/g,"");
 const initials = n => { const w=n.replace(/[«»"]/g,"").split(/\s+/).filter(Boolean); return (w[0][0]+(w.length>1?w[w.length-1][0]:"")).toUpperCase(); };
-const mono = (id,cls="") => `<span class="mono ${cls}" aria-hidden="true">${esc(initials((CAND[id]||{name:id}).name))}</span>`;
+const mono = (id,cls="") => PH[id] ? `<span class="mono ph ${cls}" aria-hidden="true"><img src="${esc(PH[id].src)}" alt="" loading="lazy"></span>` : `<span class="mono ${cls}" aria-hidden="true">${esc(initials((CAND[id]||{name:id}).name))}</span>`;
+const photoCredit = id => { const p=PH[id]; return p?`Photo : ${esc(p.author)} · <a href="${esc(safeUrl(p.page))}" target="_blank" rel="noopener">${esc(p.license)}</a>, via Wikimedia Commons`:""; };
+const VSHOWS = ["HugoDécrypte","Gaspard G","LEGEND","Brut","franceinfo","LCP","Public Sénat"];
 const ICON = {
   retraites:'<path d="M7 3h10M7 21h10M8 3c0 5 8 5 8 9s-8 4-8 9M16 3c0 5-8 5-8 9"/>',
   salaires:'<path d="M17 6.5A6.5 6.5 0 1 0 17 17.5M4 10h9M4 14h9"/>',
@@ -1072,39 +1126,74 @@ function hideTerm(){ const g=$("#gtip"); if(g){ g.hidden=true; g.dataset.for="";
 
 /* ---------- Fiche candidat ---------- */
 function renderFiche(id){
-  const c=CAND[id], f=FICHE(id), ms=f.mesures||[];
+  const c=CAND[id], f=FICHE(id), ms=f.mesures||[], P=c.positions||{}, th=G.THEMES.filter(t=>(P[t.id]||[]).length);
+  const nPos=th.reduce((a,t)=>a+P[t.id].length,0), itw=interviewsOf(id).slice(0,6), vids=f.videos||[];
   const i=PRINC.indexOf(id), prev=i>0?PRINC[i-1]:null, next=i>=0&&i<PRINC.length-1?PRINC[i+1]:null;
+  const toc=[["f-parcours","Son parcours",!!(f.bio||(f.parcours||[]).length)],["f-mesures","Ses mesures clés",ms.length],["f-props","Toutes ses propositions",th.length],["f-videos","Ses vidéos",true],["f-camp","Son camp",true]].filter(x=>x[2]);
+  const big = PH[id] ? `<img src="${esc(PH[id].src)}" alt="${esc(c.name)}">` : `<span class="fh-mono" aria-hidden="true">${esc(initials(c.name))}</span>`;
   $("#main").innerHTML = `
-  <section class="wrap page-top fiche">
-    <div style="margin-top:6px">${posMark(c.fam.id)}</div>
-    <div class="fiche-head">${mono(id,"xl")}<div><h1 class="page-title">${esc(c.name)}</h1>
-    <p class="party">${esc(c.party)} <span class="camp-tag">${esc(c.fam.short)}</span></p></div></div>
-    <p class="muted small" style="margin:10px 0 0">${esc(c.status)}</p>
-    <p class="qui">${esc(f.qui)}</p>
-    ${f.note?`<p class="note blue read">${esc(f.note)}</p>`:""}
-    <h2 class="sub-title">${ms.length>1?`Ses ${ms.length} mesures clés`:"Ses mesures"}</h2>
-    ${ms.length?`<ol class="kmes">${ms.map(([t,pv,src,mid])=>{ const m=mid&&MES_BY_ID[mid]; return `<li>
-      <h3>${esc(t)}</h3>
-      ${m?mesHead(m):""}
-      <p class="pv"><b>Pour vous :</b> ${esc(pv)}</p>
-      ${m&&(m.quotidien||[]).length?`<ul class="mq-list">${m.quotidien.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`:""}
-      <p class="srcl">${srcLinks(src)}</p>
-      ${m?mesBlock(m,true):""}
-    </li>`; }).join("")}</ol>`:empty("Son programme 2027 n'est pas encore détaillé dans la presse nationale. La fiche sera complétée dès qu'il sera publié.")}
-    ${(()=>{ const P=c.positions||{}, th=G.THEMES.filter(t=>(P[t.id]||[]).length); if(!th.length) return "";
-      return `<div class="kick"><h2>Toutes ses propositions, thème par thème</h2><span>${th.reduce((a,t)=>a+P[t.id].length,0)} propositions sourcées</span></div>
-      <div class="allpos">${th.map(t=>`<section class="ap"><h3>${icon(t.id)}${esc(t.label)}</h3><ul>${P[t.id].map(([x,s])=>`<li>${esc(x)} ${srcLinks(s)}</li>`).join("")}</ul><button class="linkish" data-theme="${esc(t.id)}">Comparer avec les autres candidats →</button></section>`).join("")}</div>`; })()}
-    <h2 class="sub-title">Ses interviews à regarder ou écouter</h2>
-    ${(()=>{const l=interviewsOf(id).slice(0,4);return l.length?`<div class="itws">${l.map(itwCard).join("")}</div>`:`<p class="muted" style="margin:0">Pas encore d'interview repérée cette saison dans les émissions suivies.</p>`})()}
-    <p style="margin:12px 0 0"><a class="linkish" href="${esc(ytSearch(id))}" target="_blank" rel="noopener">Chercher ses interviews sur YouTube ↗</a></p>
-    <div class="campbox read"><span class="k">Son camp : ${esc(c.fam.name)}</span>${esc(c.fam.simple)} <button class="linkish" data-camp="${esc(c.fam.id)}">En savoir plus</button></div>
-    <div class="cta">
-      ${PRINC.includes(id)?`<button class="btn main" data-cmp="${esc(id)}">Comparer avec un autre candidat</button>`:""}
-      ${PEOPLE_BY_ID[id]?`<button class="btn" data-person="${esc(id)}">Son actualité</button>`:""}
-      ${c.site?`<a class="btn" href="${esc(c.site)}" target="_blank" rel="noopener">Site officiel ↗</a>`:""}
+  <section class="fiche-hero"><div class="wrap fh">
+    <figure class="fh-photo">${big}${PH[id]?`<figcaption>${photoCredit(id)}</figcaption>`:""}</figure>
+    <div class="fh-txt">
+      <div class="fh-tags"><span class="camp-tag">${esc(c.fam.short)}</span>${posMark(c.fam.id)}</div>
+      <h1 class="page-title">${esc(c.name)}</h1>
+      <p class="fh-party">${esc(c.party)}</p>
+      <p class="fh-qui">${esc(f.qui)}</p>
+      <dl class="fh-facts">
+        <div><dt>Statut</dt><dd>${esc(c.status)}</dd></div>
+        <div><dt>Mesures clés</dt><dd>${ms.length||"—"}</dd></div>
+        <div><dt>Propositions sourcées</dt><dd>${nPos||"—"}</dd></div>
+      </dl>
+      <div class="cta">
+        ${PRINC.includes(id)?`<button class="btn main" data-cmp="${esc(id)}">Comparer avec un autre candidat</button>`:""}
+        ${c.site?`<a class="btn" href="${esc(c.site)}" target="_blank" rel="noopener">Site officiel ↗</a>`:""}
+        ${PEOPLE_BY_ID[id]?`<button class="btn" data-person="${esc(id)}">Son actualité</button>`:""}
+      </div>
     </div>
-    ${(prev||next)?`<div class="pn">${prev?`<button class="btn sm" data-cand="${esc(prev)}">← ${esc(CAND[prev].name)}</button>`:"<span></span>"}${next?`<button class="btn sm" data-cand="${esc(next)}">${esc(CAND[next].name)} →</button>`:""}</div>`:""}
-  </section>`;
+  </div></section>
+  <div class="wrap fiche-body">
+    <aside class="fsum" aria-label="Sommaire de la fiche">
+      <p class="k">Dans cette fiche</p>
+      <ol>${toc.map(([a,l])=>`<li><button data-anchor="${a}">${esc(l)}</button></li>`).join("")}</ol>
+      ${(prev||next)?`<div class="fsum-pn">${prev?`<button class="btn sm" data-cand="${esc(prev)}">← ${esc(CAND[prev].name)}</button>`:""}${next?`<button class="btn sm" data-cand="${esc(next)}">${esc(CAND[next].name)} →</button>`:""}</div>`:""}
+    </aside>
+    <div class="fmain">
+      ${f.note?`<p class="note blue">${esc(f.note)}</p>`:""}
+      ${(f.bio||(f.parcours||[]).length)?`<section id="f-parcours" class="fsec">
+        <h2 class="fsec-t">Son parcours politique</h2>
+        ${f.bio?`<p class="bio">${esc(f.bio)}</p>`:""}
+        ${(f.parcours||[]).length?`<ol class="ptl">${f.parcours.map(([y,t])=>`<li><span class="y">${esc(y)}</span><span class="t">${esc(t)}</span></li>`).join("")}</ol>`:""}
+        ${f.wiki?`<p class="aside" style="margin-top:12px">Faits publics de sa carrière. Pour aller plus loin : <a href="https://fr.wikipedia.org/wiki/${encodeURIComponent(f.wiki.replace(/ /g,"_"))}" target="_blank" rel="noopener">sa page Wikipédia ↗</a></p>`:""}
+      </section>`:""}
+      <section id="f-mesures" class="fsec">
+        <h2 class="fsec-t">${ms.length>1?`Ses ${ms.length} mesures clés`:"Ses mesures"}</h2>
+        ${ms.length?`<ol class="kmes">${ms.map(([t,pv,src,mid])=>{ const m=mid&&MES_BY_ID[mid]; return `<li>
+          <h3>${esc(t)}</h3>
+          ${m?mesHead(m):""}
+          <p class="pv"><b>Pour vous :</b> ${esc(pv)}</p>
+          ${m&&(m.quotidien||[]).length?`<ul class="mq-list">${m.quotidien.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`:""}
+          <p class="srcl">${srcLinks(src)}</p>
+          ${m?mesBlock(m,true):""}
+        </li>`; }).join("")}</ol>`:empty("Son programme 2027 n'est pas encore détaillé dans la presse nationale. La fiche sera complétée dès qu'il sera publié.")}
+      </section>
+      ${th.length?`<section id="f-props" class="fsec">
+        <h2 class="fsec-t">Toutes ses propositions, thème par thème</h2>
+        <p class="meta" style="margin:-4px 0 14px">${nPos} proposition${nPos>1?"s":""} rapportée${nPos>1?"s":""} par la presse nationale, avec leur source.</p>
+        <div class="allpos">${th.map(t=>`<section class="ap"><h3>${icon(t.id)}${esc(t.label)}</h3><ul>${P[t.id].map(([x,s])=>`<li>${esc(x)} ${srcLinks(s)}</li>`).join("")}</ul><button class="linkish" data-theme="${esc(t.id)}">Comparer avec les autres candidats →</button></section>`).join("")}</div>
+      </section>`:""}
+      <section id="f-videos" class="fsec">
+        <h2 class="fsec-t">Ses vidéos et interviews</h2>
+        ${vids.length?`<h3 class="fsub">Repérées dans la presse</h3><ul class="vpress">${vids.map(([t,show,d,q,src])=>`<li><a class="vp" href="https://www.youtube.com/results?search_query=${encodeURIComponent(q)}" target="_blank" rel="noopener"><b>${esc(show)}</b><span>${esc(t)}</span><small>${fmtDay(d)} · rechercher la vidéo ↗</small></a> ${srcLinks(src)}</li>`).join("")}</ul>`:""}
+        <h3 class="fsub">Ses dernières interviews repérées</h3>
+        ${itw.length?`<div class="itws">${itw.map(itwCard).join("")}</div>`:`<p class="muted" style="margin:0">Pas encore d'interview repérée ces dernières semaines dans les émissions suivies (la liste se remplit chaque matin).</p>`}
+        <h3 class="fsub">Le chercher sur les chaînes</h3>
+        <div class="chips">${VSHOWS.map(sh=>`<a class="chip big" href="https://www.youtube.com/results?search_query=${encodeURIComponent(c.name+" "+sh)}" target="_blank" rel="noopener">${esc(sh)} ↗</a>`).join("")}</div>
+      </section>
+      <section id="f-camp" class="fsec">
+        <div class="campbox"><span class="k">Son camp : ${esc(c.fam.name)}</span>${esc(c.fam.simple)} <button class="linkish" data-camp="${esc(c.fam.id)}">En savoir plus</button></div>
+      </section>
+    </div>
+  </div>`;
 }
 
 /* ---------- Mesures & mise en place ---------- */

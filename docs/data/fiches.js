@@ -9,6 +9,10 @@ window.PRESI_FICHES = {
   FICHES: {
     "melenchon": {
       qui: "Fondateur de La France insoumise, candidat pour la quatrième fois (3e en 2022, avec environ 22 %).",
+      wiki: "Jean-Luc Mélenchon",
+      bio: "Né en 1951 à Tanger, ancien professeur puis journaliste, Jean-Luc Mélenchon a fait la première partie de sa carrière au Parti socialiste : sénateur de l'Essonne, puis ministre de l'Enseignement professionnel dans le gouvernement de Lionel Jospin. Il quitte le PS en 2008 pour fonder le Parti de gauche, puis La France insoumise en 2016. Candidat en 2012, 2017 et 2022, il a manqué de peu le second tour en 2022, à un peu plus d'un point de Marine Le Pen.",
+      parcours: [["1986", "Élu sénateur de l'Essonne (Parti socialiste)"], ["2000", "Ministre délégué à l'Enseignement professionnel (gouvernement Jospin)"], ["2008", "Quitte le PS et fonde le Parti de gauche"], ["2012", "Première candidature à la présidentielle : 11 %"], ["2016", "Fonde La France insoumise ; 19,6 % à la présidentielle de 2017"], ["2022", "Troisième au 1er tour, avec environ 22 %"]],
+      videos: [["Premier invité des « Dossiers », la série d'entretiens de Gaspard G", "Gaspard G × TF1 Info", "2026-04-08", "Gaspard G Les dossiers Mélenchon", ["vid_gaspard"]]],
       mesures: [
         ["Retraite à 60 ans", "Partir à 60 ans avec une retraite complète, après 40 ans de cotisation.", ["lfi_lcp"], "lfi-retraite"],
         ["SMIC à 1 700 € nets", "Environ 250 € de plus par mois pour un salarié au SMIC.", ["lfi_lcp"], "lfi-smic"],
@@ -19,6 +23,9 @@ window.PRESI_FICHES = {
     },
     "roussel": {
       qui: "Secrétaire national du Parti communiste, déjà candidat en 2022.",
+      wiki: "Fabien Roussel",
+      bio: "Né en 1969, ancien journaliste puis collaborateur d'élus communistes, Fabien Roussel est secrétaire national du Parti communiste français depuis 2018. Député du Nord de 2017 à 2024, il a été candidat à la présidentielle de 2022 (2,3 %), avec le slogan « la France des jours heureux ». Il défend une gauche attachée au travail, à l'industrie et au nucléaire.",
+      parcours: [["2017", "Élu député du Nord"], ["2018", "Devient secrétaire national du PCF"], ["2022", "Candidat à la présidentielle : 2,3 %"], ["2024", "Battu aux législatives dans le Nord"], ["2026", "Désigné candidat par les adhérents du PCF (septembre)"]],
       mesures: [
         ["Retraite à 60 ans", "Partir à 60 ans avec une retraite complète.", ["pcf_f24"], "pcf-retraite"],
         ["SMIC à 2 200 € bruts", "Près de 400 € bruts de plus par mois pour un salarié au SMIC.", ["pcf_f24"], "pcf-smic"],
@@ -29,6 +36,9 @@ window.PRESI_FICHES = {
     },
     "tondelier": {
       qui: "Secrétaire nationale des Écologistes depuis 2022.",
+      wiki: "Marine Tondelier",
+      bio: "Née en 1986 dans le Pas-de-Calais, Marine Tondelier siège depuis 2014 comme élue d'opposition à Hénin-Beaumont, ville dirigée par le Rassemblement national. Secrétaire nationale des Écologistes (ex-EELV) depuis fin 2022, elle a été l'une des figures du Nouveau Front populaire aux législatives de 2024. C'est sa première candidature à la présidentielle ; les adhérents votent en décembre 2026 sur un soutien à Jean-Luc Mélenchon.",
+      parcours: [["2014", "Élue conseillère municipale d'opposition à Hénin-Beaumont"], ["2022", "Élue secrétaire nationale d'EELV, devenu Les Écologistes"], ["2024", "Figure du Nouveau Front populaire aux législatives"], ["2026", "Investie candidate ; vote des adhérents sur un ralliement à Mélenchon (10-13 décembre)"]],
       note: "Les adhérents écologistes votent du 10 au 13 décembre sur un soutien à Jean-Luc Mélenchon : elle pourrait se retirer.",
       mesures: [
         ["2 000 centres de santé d'ici 2030", "Des médecins salariés plus près de chez vous, sans dépassements d'honoraires.", ["eco_sante"], "eco-sante"],
@@ -40,6 +50,9 @@ window.PRESI_FICHES = {
     },
     "glucksmann": {
       qui: "Député européen, fondateur de Place publique ; vainqueur de la primaire de la gauche sociale-démocrate en octobre 2026.",
+      wiki: "Raphaël Glucksmann",
+      bio: "Né en 1979, fils du philosophe André Glucksmann, Raphaël Glucksmann a d'abord été essayiste et réalisateur de documentaires, et conseiller du président géorgien Mikheil Saakachvili. Il cofonde Place publique en 2018 et devient député européen en 2019. Tête de liste de la gauche sociale-démocrate aux européennes de 2024 (13,8 %), il a remporté la primaire de ce camp en octobre 2026.",
+      parcours: [["2018", "Cofonde le mouvement Place publique"], ["2019", "Élu député européen (liste PS-Place publique, 6,2 %)"], ["2024", "Tête de liste aux européennes : 13,8 %, en tête à gauche"], ["2026", "Remporte la primaire de la gauche sociale-démocrate (octobre)"]],
       note: "Programme complet annoncé pour janvier 2027.",
       mesures: [
         ["+80 à 150 € nets par mois, en baissant la CSG", "Pour les salariés qui gagnent moins de 4 000 €, sans coût pour l'employeur.", ["ps_meeting"], "ps-csg"],
@@ -51,6 +64,9 @@ window.PRESI_FICHES = {
     },
     "attal": {
       qui: "Ancien Premier ministre (2024), secrétaire général de Renaissance, le parti d'Emmanuel Macron.",
+      wiki: "Gabriel Attal",
+      bio: "Né en 1989, Gabriel Attal a commencé à militer au Parti socialiste avant de rejoindre Emmanuel Macron. Député des Hauts-de-Seine depuis 2017, il a été porte-parole du gouvernement, ministre des Comptes publics puis de l'Éducation nationale, avant de devenir en janvier 2024 le plus jeune Premier ministre de la Ve République, jusqu'en septembre 2024. Il dirige depuis le parti Renaissance.",
+      parcours: [["2017", "Élu député des Hauts-de-Seine"], ["2020", "Porte-parole du gouvernement"], ["2023", "Ministre de l'Éducation nationale"], ["2024", "Premier ministre de janvier à septembre, le plus jeune de la Ve République"], ["2024", "Secrétaire général de Renaissance (décembre)"], ["2026", "Candidat déclaré (22 mai)"]],
       mesures: [
         ["Brevet obligatoire pour aller au lycée", "Un examen de niveau à l'entrée en 6e et le brevet exigé pour passer en seconde.", ["attal_ecole"], "attal-ecole"],
         ["Chômage : 12 mois maximum avant 50 ans", "Si vous perdez votre emploi avant 50 ans, 12 mois d'indemnisation au lieu de 18 en général aujourd'hui.", ["debat_medef"], "attal-chomage"],
@@ -62,6 +78,9 @@ window.PRESI_FICHES = {
     },
     "philippe": {
       qui: "Ancien Premier ministre (2017-2020), fondateur du parti Horizons.",
+      wiki: "Édouard Philippe",
+      bio: "Né en 1970, énarque, Édouard Philippe vient de la droite (UMP, puis Les Républicains), où il était proche d'Alain Juppé. Maire du Havre, il devient en 2017 le premier Premier ministre d'Emmanuel Macron, jusqu'en 2020. Il fonde le parti Horizons en 2021 et a annoncé dès 2024 sa candidature à la présidentielle.",
+      parcours: [["2010", "Devient maire du Havre"], ["2017", "Premier ministre d'Emmanuel Macron (jusqu'en 2020)"], ["2020", "De retour à la mairie du Havre"], ["2021", "Fonde le parti Horizons"], ["2024", "Annonce sa candidature à la présidentielle"], ["2026", "Présente le « volume 1 » de son programme (novembre)"]],
       mesures: [
         ["Retraite à 65 ans, avec une part d'épargne", "Un an de travail en plus par rapport à aujourd'hui.", ["phil_lcp"], "phil-retraite"],
         ["Fin des 35 heures", "Les heures au-delà de 35 h ne seraient plus forcément payées en heures supplémentaires.", ["phil_lcp"], "phil-35h"],
@@ -72,6 +91,9 @@ window.PRESI_FICHES = {
     },
     "retailleau": {
       qui: "Président des Républicains, ancien ministre de l'Intérieur.",
+      wiki: "Bruno Retailleau",
+      bio: "Né en 1960 en Vendée, Bruno Retailleau a fait ses débuts auprès de Philippe de Villiers avant de rejoindre l'UMP puis Les Républicains. Longtemps sénateur de Vendée et président du groupe LR au Sénat, il devient ministre de l'Intérieur en septembre 2024. Président des Républicains depuis 2025, il a été désigné candidat par les adhérents en avril 2026.",
+      parcours: [["2014", "Président du groupe LR au Sénat (jusqu'en 2024)"], ["2015", "Président de la région Pays de la Loire (jusqu'en 2017)"], ["2024", "Ministre de l'Intérieur"], ["2025", "Élu président des Républicains"], ["2026", "Désigné candidat par les adhérents LR (avril, 73,8 %)"]],
       note: "Il propose une primaire de la droite et du centre fin janvier 2027 ; Édouard Philippe refuse.",
       mesures: [
         ["Nouvelle Constitution par référendum", "Plafonds d'immigration, nationalité plus difficile à obtenir, et plus de référendums.", ["ret_const"], "ret-constitution"],
@@ -83,6 +105,10 @@ window.PRESI_FICHES = {
     },
     "lisnard": {
       qui: "Maire de Cannes, président de Nouvelle Énergie ; il a quitté Les Républicains pour se présenter.",
+      wiki: "David Lisnard",
+      bio: "Né en 1969, David Lisnard est maire de Cannes depuis 2014 et président de l'Association des maires de France (AMF) depuis 2021. Longtemps membre des Républicains, il a créé le mouvement Nouvelle Énergie, puis quitté LR en mars 2026 pour se présenter. Il défend un libéralisme assumé : forte baisse de la dépense publique et des impôts, plus de libertés locales.",
+      parcours: [["2014", "Élu maire de Cannes"], ["2021", "Élu président de l'Association des maires de France"], ["2026", "Quitte Les Républicains et se déclare candidat avec Nouvelle Énergie (31 mars)"]],
+      videos: [["Entretien long format chez Guillaume Pley", "LEGEND", "2026-12-09", "LEGEND Guillaume Pley David Lisnard", ["vid_legend_lis"]]],
       mesures: [
         ["200 à 300 milliards € d'économies", "400 000 à 500 000 postes publics en moins ; moins d'impôts promis en échange.", ["lis_f24"], "lis-depense"],
         ["Retraite à 65 ans et 45 ans de cotisation", "Travailler plus longtemps, avec une part d'épargne obligatoire.", ["lis_f24"], "lis-retraite"],
@@ -93,6 +119,9 @@ window.PRESI_FICHES = {
     },
     "le-pen": {
       qui: "Présidente du groupe RN à l'Assemblée, candidate pour la quatrième fois (au second tour en 2017 et 2022).",
+      wiki: "Marine Le Pen",
+      bio: "Née en 1968, avocate, Marine Le Pen succède en 2011 à son père, Jean-Marie Le Pen, à la tête du Front national, qu'elle rebaptise Rassemblement national en 2018. Députée du Pas-de-Calais depuis 2017, elle s'est qualifiée deux fois pour le second tour, en 2017 et en 2022 (41,5 %). Condamnée dans l'affaire des assistants parlementaires européens, elle peut se présenter après la décision d'appel de 2026.",
+      parcours: [["2011", "Prend la présidence du Front national"], ["2012", "Première candidature à la présidentielle : 17,9 %"], ["2017", "Au second tour face à Emmanuel Macron (33,9 %) ; élue députée"], ["2018", "Le Front national devient le Rassemblement national"], ["2022", "De nouveau au second tour : 41,5 %"], ["2026", "Condamnée en appel ; son inéligibilité réduite lui permet de se présenter"]],
       note: "Condamnée en appel en juillet 2026, son inéligibilité a été réduite et elle peut se présenter. Jordan Bardella serait son Premier ministre.",
       mesures: [
         ["Retraite entre 60 et 62 ans", "Départ dès 60 ans si vous avez commencé à travailler jeune.", ["rn_retraites"], "rn-retraite"],
@@ -104,6 +133,9 @@ window.PRESI_FICHES = {
     },
     "villepin": {
       qui: "Ancien Premier ministre de Jacques Chirac (2005-2007). Ministre des Affaires étrangères, il a porté à l'ONU, en 2003, le « non » de la France à la guerre en Irak. Il a fondé La France humaniste.",
+      wiki: "Dominique de Villepin",
+      bio: "Né en 1953, diplomate de carrière, Dominique de Villepin a été l'un des plus proches collaborateurs de Jacques Chirac : secrétaire général de l'Élysée, ministre des Affaires étrangères, de l'Intérieur, puis Premier ministre de 2005 à 2007. En 2003, à l'ONU, il porte le refus de la France de s'engager dans la guerre en Irak. Candidat en 2012, il n'avait pas réuni ses parrainages ; il a fondé La France humaniste et s'est déclaré candidat le 20 novembre 2026.",
+      parcours: [["1995", "Secrétaire général de l'Élysée auprès de Jacques Chirac"], ["2003", "Ministre des Affaires étrangères, il porte à l'ONU le « non » à la guerre en Irak"], ["2005", "Premier ministre (jusqu'en 2007)"], ["2012", "Candidat, il ne réunit pas les 500 parrainages"], ["2026", "Candidat déclaré avec La France humaniste (20 novembre)"]],
       note: "Son programme compte 258 propositions. Il lui faut encore réunir les 500 parrainages d'élus (son équipe en revendique plus de 300).",
       mesures: [
         ["Retraite à points, âge de départ au choix", "Vous choisiriez quand partir ; la pension dépendrait des points accumulés. La réforme serait tranchée par référendum vers avril 2028.", ["vil_258"], "vil-retraite"],
@@ -114,6 +146,9 @@ window.PRESI_FICHES = {
     },
     "riner": {
       qui: "Judoka, cinq fois champion olympique. C'est sa première candidature à une élection.",
+      wiki: "Teddy Riner",
+      bio: "Né en 1989 en Guadeloupe, Teddy Riner est l'un des plus grands judokas de l'histoire : cinq titres olympiques, dont trois en individuel, et onze titres de champion du monde. Lors de l'ouverture des Jeux de Paris 2024, il a allumé la vasque olympique avec Marie-José Pérec. Sans expérience politique, il s'est déclaré candidat le 9 novembre 2026, soutenu notamment par Jean-Louis Borloo et l'ancien ministre de la Santé François Braun.",
+      parcours: [["2007", "Premier titre de champion du monde, à 18 ans"], ["2012", "Premier titre olympique individuel, à Londres"], ["2024", "Double champion olympique à Paris ; allume la vasque avec Marie-José Pérec"], ["2026", "Se déclare candidat à la présidentielle (9 novembre)"]],
       note: "Soutenu par Jean-Louis Borloo et l'ancien ministre de la Santé François Braun. Son programme, « La France qu'on veut », est en cours d'écriture. La presse décrit un début de campagne difficile (départs dans son équipe) ; il revendique une centaine de parrainages sur les 500 nécessaires.",
       mesures: [
         ["Retraites : répartition et un peu de capitalisation", "Le système actuel serait gardé mais réformé selon la démographie et la pénibilité ; une petite part d'épargne retraite n'est pas exclue.", ["rin_prog"], "rin-retraite"],
@@ -129,6 +164,9 @@ window.PRESI_FICHES = {
     },
     "zemmour": {
       qui: "Ancien journaliste, fondateur de Reconquête, candidat en 2022 (environ 7 %).",
+      wiki: "Éric Zemmour",
+      bio: "Né en 1958, Éric Zemmour a été journaliste politique, notamment au Figaro, et polémiste à la télévision, auteur d'essais à succès. Il fonde Reconquête fin 2021 et obtient 7,1 % à la présidentielle de 2022. Candidat déclaré depuis le 10 novembre 2026, il fait campagne en binôme avec l'eurodéputée Sarah Knafo.",
+      parcours: [["2021", "Fonde le parti Reconquête"], ["2022", "Candidat à la présidentielle : 7,1 %"], ["2026", "Candidat déclaré (10 novembre)"]],
       note: "Il n'a pas encore réuni ses 500 parrainages. Il annonce que c'est sa dernière campagne. Il fait campagne en binôme avec Sarah Knafo.",
       mesures: [
         ["« Remigration » et référendum sur l'immigration", "Deux millions de départs visés en cinq ans, y compris des étrangers au chômage depuis plus de six mois.", ["zem_e1"], "zem-remigration"],

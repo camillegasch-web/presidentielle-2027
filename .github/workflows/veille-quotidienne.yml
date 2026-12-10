@@ -9,6 +9,8 @@ on:
       - 'docs/index.html'
       - 'docs/data/guide.js'
       - 'docs/data/mesures.js'
+      - 'docs/data/fiches.js'
+      - 'docs/data/apercu.js'
       - 'scripts/**'
       - '.github/workflows/veille-quotidienne.yml'
 permissions:
@@ -33,11 +35,13 @@ jobs:
         run: python scripts/test_presidentielles.py
       - name: Récupérer l'actualité, les podcasts et les vidéos
         run: python scripts/update_presidentielles.py
+      - name: Récupérer les photos libres des candidats (Wikimedia Commons)
+        run: python scripts/fetch_photos.py
       - name: Sauvegarder les données actualisées
         run: |
           git config user.name "Présidentielle 2027"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs/data
+          git add docs/data docs/img
           if ! git diff --cached --quiet; then
             git commit -m "Actualisation automatique des articles"
             git fetch origin main

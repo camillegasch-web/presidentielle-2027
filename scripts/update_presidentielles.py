@@ -302,6 +302,9 @@ YOUTUBE = [
     # Chaînes qui diffusent les grandes interviews politiques.
     ("France Inter", "@franceinter"), ("LCI", "@LCI"), ("TF1 Info", "@TF1INFO"),
     ("Europe 1", "@Europe1"), ("RTL", "@RTLFrance"), ("Le Parisien", "@leparisien"),
+    # Formats longs et vulgarisation, très suivis par les jeunes.
+    ("HugoDécrypte – Grands formats", "@HugoDecrypteGrandsFormats"), ("Gaspard G", "@GaspardG"),
+    ("LEGEND", "@LEGEND"), ("Konbini", "@konbini"),
 ]
 MEDIA_DAYS = 45
 INTERVIEW_DAYS = 150  # les interviews des candidats restent visibles plus longtemps

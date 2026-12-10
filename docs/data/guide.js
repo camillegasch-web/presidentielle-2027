@@ -10,6 +10,9 @@ window.PRESI_GUIDE = {
 updated: "2026-12-10",
 
 SOURCES: {
+  vid_gaspard:{m:"France 24", t:"Vers une campagne 2027 en ligne : Gaspard G lance ses entretiens politiques", u:"https://www.france24.com/fr/info-en-continu/20260408-vers-une-campagne-2027-en-ligne-gaspard-g-lance-ses-entretiens-politiques"},
+  vid_gaspard_of:{m:"Ouest-France", t:"La présidentielle 2027 se jouera-t-elle sur les réseaux sociaux ? Le Youtubeur Gaspard G lance ses entretiens politiques", u:"https://www.ouest-france.fr/politique/la-presidentielle-2027-se-jouera-t-elle-sur-les-reseaux-sociaux-le-youtubeur-gaspard-g-lance-ses-entretiens-politiques-c30f00ae-340c-11f1-8a5e-b6af9f9ac015"},
+  vid_legend_lis:{m:"France 24", t:"Présidentielle : Lisnard promet de « continuer à déranger » le microcosme politique", u:"https://www.france24.com/fr/info-en-continu/20261209-pr%C3%A9sidentielle-lisnard-promet-de-continuer-%C3%A0-d%C3%A9ranger-le-microcosme-politique"},
   rin_decl:{m:"France 24", t:"Présidentielle : le champion olympique de judo Teddy Riner annonce sa candidature", u:"https://www.france24.com/fr/france/20261109-le-champion-olympique-de-judo-teddy-riner-annonce-sa-candidature-%C3%A0-l-%C3%A9lection-pr%C3%A9sidentielle"},
   rin_prog:{m:"Ouest-France", t:"Présidentielle 2027 : pourquoi le judoka Teddy Riner se présente, avec quel programme et qui sont ses soutiens ?", u:"https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-pourquoi-le-judoka-teddy-riner-se-presente-avec-quel-programme-et-qui-sont-ses-soutiens-257f7704-dc5b-11f1-81f5-8e32b0872d76"},
   rin_ps:{m:"Public Sénat", t:"Présidentielle 2027 : le judoka Teddy Riner se lance dans la course à l'Élysée, au milieu d'une multitude de candidats", u:"https://www.publicsenat.fr/actualites/politique/presidentielle-2027-le-judoka-teddy-riner-se-lance-dans-la-course-a-lelysee-au-milieu-dune-multitude-de-candidats"},
