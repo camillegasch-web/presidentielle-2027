@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T08:43:31.560762+00:00",
+ "updated_at": "2026-12-10T08:55:15.551728+00:00",
  "method": "Nombre de titres d'articles collectés citant la personnalité. Mesure d'exposition dans les titres collectés, pas une intention de vote.",
  "people": [
   {
@@ -8,7 +8,7 @@
    "family": "Lutte ouvrière",
    "bord": "revolutionnaire",
    "d7": 6,
-   "d30": 31,
+   "d30": 32,
    "daily30": [
     0,
     2,
@@ -23,7 +23,7 @@
     0,
     0,
     0,
-    2,
+    3,
     1,
     1,
     1,
@@ -68,7 +68,7 @@
    "family": "Révolution permanente",
    "bord": "revolutionnaire",
    "d7": 3,
-   "d30": 7,
+   "d30": 8,
    "daily30": [
     0,
     0,
@@ -87,7 +87,7 @@
     0,
     0,
     0,
-    0,
+    1,
     0,
     0,
     0,
@@ -128,7 +128,7 @@
    "family": "La France insoumise",
    "bord": "gauche-radicale",
    "d7": 65,
-   "d30": 199,
+   "d30": 200,
    "daily30": [
     2,
     5,
@@ -152,7 +152,7 @@
     9,
     8,
     9,
-    6,
+    7,
     8,
     9,
     18,
@@ -307,8 +307,8 @@
    "name": "Raphaël Glucksmann",
    "family": "Place publique / PS",
    "bord": "sociale-democratie",
-   "d7": 56,
-   "d30": 99,
+   "d7": 57,
+   "d30": 100,
    "daily30": [
     1,
     0,
@@ -335,7 +335,7 @@
     3,
     7,
     8,
-    2,
+    3,
     20,
     7,
     5,
@@ -394,8 +394,8 @@
     0,
     1,
     3,
-    4,
-    2,
+    5,
+    1,
     2,
     1,
     2,
@@ -427,7 +427,7 @@
    "name": "Gabriel Attal",
    "family": "Renaissance",
    "bord": "centre",
-   "d7": 32,
+   "d7": 31,
    "d30": 77,
    "daily30": [
     2,
@@ -452,14 +452,14 @@
     1,
     1,
     3,
-    11,
-    1,
+    12,
+    0,
     4,
     4,
     7,
     3,
-    2,
-    11
+    3,
+    10
    ],
    "latest": [
     {
@@ -487,8 +487,8 @@
    "name": "Édouard Philippe",
    "family": "Horizons",
    "bord": "centre",
-   "d7": 49,
-   "d30": 144,
+   "d7": 50,
+   "d30": 146,
    "daily30": [
     3,
     7,
@@ -497,7 +497,7 @@
     7,
     3,
     0,
-    13,
+    14,
     2,
     5,
     0,
@@ -519,9 +519,15 @@
     4,
     7,
     13,
-    16
+    17
    ],
    "latest": [
+    {
+     "title": "Présidentielle 2027 : les Écologistes votent sur la coalition avec LFI ; Édouard Philippe en Allemagne",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOOV9MbFdNTDBYZlpMYWwwcGp2LUt1dEE1YkdKR280akVBbGVrZHVjZ2IweEFVSFVJTU5WYkR6djZVWk1PRUdraFNWdXhFSXhPWnZCZWdENUt1MXhyQnA4Ml9IeDVsak5vZHZjWHF6d3l0UExpZTJJekJGNDM4dDNSZnEwS016X010MXo4SjhGRmR2dllDUmhfYVJBN2xtcmxhZTV2ZkFhLTFNZkZhUDE1V2ExUkFVWFhDc2RYYmNyQXdMaGJs",
+     "source": "La Croix",
+     "date": "2026-12-10T08:54:04+00:00"
+    },
     {
      "title": "Présidentielle 2027: Édouard Philippe en déplacement en Allemagne et va rencontrer le chancelier Merz",
      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNRWRINmtoWWgwZDZWS3ZidjhoUmhZVTgwVXh6SWJ0aHJLZDRnOTIxc0s1ZGdBaFdWNFpPWVNPa2I0R2pFbWVoV1N4RW5WRjBSU3B0TXBySjA3Um4wM0RWbHJHbnpubVlmYmp5LWo2NWpZOU16bUhzMGZXRF8xN2d2cHFROFN2YjBXbUROS2hTTlplalFUWXB2Q3VKZ0pqbV9qRWRybVFGLTZqRmV6SWlwbVV6SnljaE8wdzkxV3dVV2dSakVCeVUyVFBHcWJ0YlFjQTZDWVNwMTJYZVRRcUJnUi1ZTTNSQzJ3OUQtQVZHcmpHR2ptMU1mRGtERjhrcGhSTUc2WXZoTUVFUQ",
@@ -533,12 +539,6 @@
      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOV184VnJLV2RVOGgwM1N0VnV1c0JLOTJGX2k0eTlmbVlNTGJuOWU5Y3EwbWx2eC1QdklRc0dLdlIxYzEzZ0pLdERnWEpVVVZtZ0xJT0hab2t3VGJNRE91TmtBajRkYTY2VnZ5ekFSRlhuRWZLT2ZkeUNXRFZHUUFZMWNXTWwtVEdNQ2ExNjRWaTQ0RnNadENyb09abGRZVjlCa2MtaXdwRVp0MW0zRFFDNkx0VlhrSHJjb29hNF9VZXJBUGppaUQ5eHpMSC1EdGtVaXZ3TDR0QzVtY01FSlA2VEg5YW9pWGx6S0NzS0ppY3Q2VzlGNktwX3FSRVRaNlgyeU9LTTJQUkk",
      "source": "Le Figaro",
      "date": "2026-12-10T07:00:08+00:00"
-    },
-    {
-     "title": "Présidentielle 2027. Édouard Philippe sort un livre-programme tandis que David Lisnard affronte une séquence médiatique à haut risque",
-     "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxNLTZSZVV6YVZYeV9pVEtMQW5rSVBKZzEyR05LWUxSOWd1VU1KQjR5aFpxNTVwMXVrVWNvdDJybHE2NjVha19nTUpnRkR6dTY1blVpYm5MY3ZoeWwyYU9OSTJsekZtX1lWUzNJNm9uV1dWN0pXTllMbDR2aDNORzA2UjRJUnVjOGhLNjBWc3paSG5LMXptcXpUdEFMYkp2dzk0ZGRVd0M2dENzVDJXUWFteXBFWDBNTlVLZXpBWHBHWks2NkhBTVVhYU13Ym9HZmppR0tPZmRKS2NWYklVZmI4OXpLd2ZLZzNhR1F2Si1DYkkzc0s0am8zTENHc1lsclFrYzFITnJnWlBoX2YyTmJwR3RPb0lid2JfNFhMTTJ3clBUQVVELVZMVm1XLTlvcWNfcWRRbE9tRUhWVDRZRS1FWjhGSU0",
-     "source": "Ouest-France",
-     "date": "2026-12-10T06:00:42+00:00"
     }
    ]
   },
@@ -574,8 +574,8 @@
     2,
     5,
     4,
-    10,
-    16,
+    11,
+    15,
     4,
     3,
     6,
@@ -607,10 +607,10 @@
    "name": "David Lisnard",
    "family": "Nouvelle Énergie",
    "bord": "droite",
-   "d7": 110,
-   "d30": 238,
+   "d7": 112,
+   "d30": 241,
    "daily30": [
-    2,
+    3,
     3,
     3,
     2,
@@ -633,15 +633,21 @@
     7,
     9,
     9,
-    11,
+    12,
     7,
-    14,
+    13,
     20,
     25,
-    12,
-    21
+    13,
+    22
    ],
    "latest": [
+    {
+     "title": "Présidentielle 2027 : qui se cache derrière Grogneur, l'ours en peluche généré par IA fan de David Lisnard sur les réseaux sociaux ?",
+     "url": "https://www.franceinfo.fr/internet/reseaux-sociaux/presidentielle-2027-qui-se-cache-derriere-grogneur-l-ours-en-peluche-genere-par-ia-fan-de-david-lisnard-sur-les-reseaux-sociaux_8322327.html#xtor=RSS-3-%5Bpolitique%5D",
+     "source": "franceinfo",
+     "date": "2026-12-10T08:43:34+00:00"
+    },
     {
      "title": "Stature présidentielle : David Lisnard renforce sa position au détriment d’Édouard Philippe et de Marine Le Pen",
      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOV184VnJLV2RVOGgwM1N0VnV1c0JLOTJGX2k0eTlmbVlNTGJuOWU5Y3EwbWx2eC1QdklRc0dLdlIxYzEzZ0pLdERnWEpVVVZtZ0xJT0hab2t3VGJNRE91TmtBajRkYTY2VnZ5ekFSRlhuRWZLT2ZkeUNXRFZHUUFZMWNXTWwtVEdNQ2ExNjRWaTQ0RnNadENyb09abGRZVjlCa2MtaXdwRVp0MW0zRFFDNkx0VlhrSHJjb29hNF9VZXJBUGppaUQ5eHpMSC1EdGtVaXZ3TDR0QzVtY01FSlA2VEg5YW9pWGx6S0NzS0ppY3Q2VzlGNktwX3FSRVRaNlgyeU9LTTJQUkk",
@@ -653,12 +659,6 @@
      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPeWI1TjQ2bmFLMm9taF9vVFU5STlsVkFVdEMxQlpacDFEVEtFd3YxZldvTERxNm52YXNISF8xUnJERmo2Ty1sLUY4X2loeXdpNmxucHdGODFpU19QR290Rnd4QURFOGRFT09ZblFYRmhFbHNuTFA5bHVicWZRbFNSZXJUX21XMmU1ZnNWV2g2Y0xQOEJ2Ykh4NXZJaUpPRmRwTHVQanZmck1WaVRFanJZdGtjQ3VQZ2FrQmFKVVlxOUdaOEJkYmpaaE1oYl8zSEFKY01fMTloYVNiMUtaR0hObEFnOXJaSXRnOEVn",
      "source": "Le Figaro",
      "date": "2026-12-10T06:54:19+00:00"
-    },
-    {
-     "title": "2027 : David Lisnard, le candidat qui veut \"déranger\" - L’édito politique - 10/12",
-     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNQkxCcjdIVGtleDk0cHNoeTE4QTctUFJ3aDBzc0RyUE9zdE9QODdYenQyYWhqeWpzRzBlb0ZfTDBMUXhndmYxektnamJjeW5RUzBET25TOWJlTGlrdmRVWEdwb1V2Uy1yMEhXU0o4ZkIyYzNORmtFejZqSXQyY0s1N0tES1VfWUZaNnNDbVFubDRPNWhqMm9rUDI2SHd3NTQ0RExEYXEzSm54aFFNVERCeGJlTmcxX0NZaEdhX0FnTHg5aVpIQWt2VVZtWEJJdmhiWHNnWF8xUExkNFRyTmpmbXdvTU5rdw",
-     "source": "BFM",
-     "date": "2026-12-10T06:17:01+00:00"
     }
    ]
   },
@@ -728,12 +728,12 @@
    "family": "Rassemblement national",
    "bord": "extreme-droite",
    "d7": 98,
-   "d30": 197,
+   "d30": 198,
    "daily30": [
     1,
     3,
     1,
-    4,
+    5,
     4,
     4,
     6,
@@ -787,7 +787,7 @@
    "name": "Jordan Bardella",
    "family": "Rassemblement national",
    "bord": "extreme-droite",
-   "d7": 15,
+   "d7": 14,
    "d30": 31,
    "daily30": [
     0,
@@ -811,11 +811,11 @@
     0,
     4,
     0,
-    3,
     4,
-    7,
-    5,
-    1,
+    4,
+    6,
+    6,
+    0,
     0,
     1,
     0,
@@ -848,7 +848,7 @@
    "family": "Reconquête",
    "bord": "extreme-droite",
    "d7": 6,
-   "d30": 35,
+   "d30": 37,
    "daily30": [
     3,
     1,
@@ -861,12 +861,12 @@
     1,
     0,
     2,
-    5,
+    6,
     4,
     1,
     0,
     5,
-    3,
+    4,
     1,
     1,
     0,
