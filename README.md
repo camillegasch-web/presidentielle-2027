@@ -6,9 +6,9 @@ Site : https://camillegasch-web.github.io/presidentielle-2027/
 
 ## Rubriques
 Cinq onglets, chacun découpé en sous-onglets courts :
+- **Le guide** (page d'accueil) : un parcours en 6 étapes courtes pour partir de zéro : comment on vote, gauche et droite, les forces en présence, les candidats sur une ligne, qui veut quoi, à vous de jouer. Chaque étape finit par un encadré « À retenir » ; la progression est gardée dans le navigateur. Le paysage politique détaillé (camps, carte) s'ouvre depuis le guide.
 - **Les candidats** : une fiche par candidat ; sous-onglets « Où en est la course », « À venir », « Se faire son avis ». Chaque fiche : chaque grande mesure dit ce qu'elle changerait pour vous ; en un clic, le détail : difficulté à l'appliquer (selon le chemin juridique), étapes, ce qui peut bloquer, effets concrets, arguments pour et contre.
-- **Le paysage politique** : gauche/droite expliqué simplement, les forces en 2027, la carte des 9 camps, puis chaque camp en détail (concrètement, partisans et critiques, mesures de ses candidats).
-- **Comparer** : tous les candidats sujet par sujet (« de quoi parle-t-on ? », qui propose quoi), ou deux candidats côte à côte.
+- **Comparer** : « En un coup d'œil » (tableau des principaux candidats sur 8 grandes questions, une réponse courte et sourcée par case, `docs/data/apercu.js`), « Sujet par sujet », ou deux candidats côte à côte.
 - **Actu & interviews** : les candidats en interview, l'actu de la semaine, les podcasts et émissions conseillés.
 - **Comprendre l'élection** : le vote, les pouvoirs du président, le calendrier, le lexique, où s'informer.
 
