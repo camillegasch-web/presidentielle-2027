@@ -898,6 +898,67 @@ footer.foot{background:#000}
 .foot-wm b{color:#fff;border-bottom-color:var(--sun)}
 .foot-wm em{font:400 16px var(--text);color:#b9bdc8;font-style:normal}
 :root[data-theme=dark] .bulletin,:root[data-theme=dark] .fh-bulletin{filter:brightness(.92)}
+
+/* ===================== DA v4.1 : le bureau de vote, en couleur ===================== */
+:root{
+ --bg:light-dark(#eef0f7,#0f1118);
+ --env:light-dark(#dfe5fb,#1b2140);
+ --navy:#14163a;
+ --accent:light-dark(#2433d6,#97a2ff);
+ --accent-soft:light-dark(#e4e7fd,#22284a);
+ --sun:#ffe066}
+/* bandeau bleu nuit, « 2027 » surligné */
+.masthead{background:var(--navy);border-bottom:0}
+.masthead .brand,.brand .wm{color:#fff}
+.brand .wm b,.foot-wm b{background:var(--sun);color:var(--navy);border:0;border-radius:6px;padding:0 7px 1px;margin-left:4px}
+.brand .tagline{color:#b9bdf0}
+.mast-date{color:#c9ccf5}
+.masthead .nb-link{color:#fff;border-color:#ffffff40}
+.masthead .nb-link:hover{background:#ffffff14;color:#fff}
+/* onglets et boutons en bleu */
+.tabs-in button.active,nav.tabs .tabs-in button.active{background:var(--accent);color:#fff}
+.btn.main{background:var(--accent);border-color:var(--accent);color:#fff}
+.btn.main:hover{background:var(--navy);border-color:var(--navy)}
+.qv-q.on{background:var(--accent)}
+.search input{border-color:var(--navy)}
+.search input:focus{outline-color:color-mix(in srgb,var(--accent) 35%,transparent)}
+/* les bulletins posés sur une table bleu nuit */
+.table-b{background:var(--navy);border-radius:18px;padding:18px 22px 14px;color:#fff}
+.tb-axis{color:#c9ccf5;border-bottom-color:#ffffff55}
+.tb-off p{color:#c9ccf5}
+.tb-row{scrollbar-color:#ffffff55 transparent}
+.bulletin{border-color:#d8dbe4;box-shadow:3px 3px 0 #fff,4px 4px 0 #b9bdd0,6px 6px 0 #fff,7px 7px 0 #b9bdd0}
+.bulletin:hover,.bulletin:focus-visible{box-shadow:3px 3px 0 #fff,4px 4px 0 #b9bdd0,6px 6px 0 #fff,7px 7px 0 #b9bdd0,10px 16px 24px rgb(0 0 0/.35);outline-color:var(--sun)}
+/* calendrier : touches de bleu et de jaune */
+.camp-tl{border:0;box-shadow:inset 4px 0 0 var(--accent)}
+.tl-j b{color:var(--accent)}
+.camp-tl li.key:before{background:var(--sun);border-color:var(--navy)}
+.camp-tl li:before{border-color:var(--accent)}
+.camp-tl ol:before{background:var(--accent-soft)}
+/* cette semaine */
+.weeks{background:var(--env)}
+.week{box-shadow:inset 0 4px 0 var(--sun)}
+.mesw{box-shadow:inset 0 4px 0 var(--accent)}
+.week-k{color:var(--accent)}
+/* tuiles : pictogrammes en couleur */
+.qt .qi{background:var(--accent-soft)}.qt .qi svg{stroke:var(--accent)}
+button.qt:hover{box-shadow:inset 0 0 0 2px var(--accent)}
+button.qt:hover .qi{background:var(--accent)}button.qt:hover .qi svg{stroke:#fff}
+/* candidats et fiches */
+.camp-tag{background:var(--accent-soft);border-color:transparent;color:var(--accent)}
+.cgrp-h,.qv-grp h3{border-bottom-color:var(--accent)}
+.kick{border-top-color:var(--navy)}
+.ccard:hover{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent)}
+.cgo{color:var(--accent)}
+.fiche-hero{background:var(--env)}
+.fh-photo img,.fh-mono{box-shadow:8px 8px 0 color-mix(in srgb,var(--accent) 22%,transparent)}
+.kmes>li:before{background:var(--accent);color:#fff}
+.ptl li:last-child:before{background:var(--sun);border-color:var(--navy)}
+.qv-ev{background:var(--env)}
+.qr-mes{box-shadow:inset 4px 0 0 var(--accent)}
+/* pied de page */
+footer.foot{background:var(--navy)}
+@media (max-width:440px){.brand .wm{font-size:19px}.masthead .nb-link{padding:6px 10px;font-size:13px}.table-b{padding:14px 12px 10px}}
 </style>
 </head>
 <body>
