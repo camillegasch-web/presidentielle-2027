@@ -11,6 +11,7 @@ on:
       - 'docs/data/mesures.js'
       - 'docs/data/fiches.js'
       - 'docs/data/apercu.js'
+      - 'docs/data/programme.js'
       - 'scripts/**'
       - '.github/workflows/veille-quotidienne.yml'
 permissions:
