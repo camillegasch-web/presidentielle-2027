@@ -7,7 +7,7 @@ Site : https://camillegasch-web.github.io/presidentielle-2027/
 ## Rubriques
 - **L'essentiel** : comment marche l'élection, les camps en une phrase, l'âge de départ à la retraite proposé par chaque candidat, l'état de la course, les prochaines dates.
 - **Les camps** : de l'extrême gauche aux souverainistes : l'idée, les conséquences concrètes, ce qu'en disent partisans et critiques, les mesures sourcées de chaque candidat.
-- **Ce qui changerait** : les grandes mesures une par une : comment elles seraient mises en place (décret, loi, budget, référendum, Constitution, Europe), ce qu'elles changeraient au quotidien, pourquoi elles font débat.
+- **Mesures & mise en place** : les grandes mesures une par une : difficulté à les appliquer (selon le chemin juridique), étapes concrètes, ce qui peut bloquer, effets au quotidien et débat.
 - **Les grandes questions** : comparaison des candidats sur 9 thèmes.
 - **Écouter & regarder**, **L'actu**, **Mon carnet**, **Lexique & calendrier**, **Baromètre médiatique**, **Méthode**.
 
