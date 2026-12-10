@@ -1,91 +1,15 @@
 {
- "updated_at": "2026-12-10T13:31:17.428572+00:00",
- "sources_ok": 58,
+ "updated_at": "2026-12-10T13:43:14.893420+00:00",
+ "sources_ok": 85,
  "sources_total": 86,
- "new_count": 7,
+ "new_count": 14,
  "source_errors": [
   {
-   "source": "présidentielle 2027 candidat déclaré",
-   "error": "HTTP Error 429: Too Many Requests"
-  },
-  {
-   "source": "présidentielle 2027 parrainages",
-   "error": "HTTP Error 429: Too Many Requests"
-  },
-  {
-   "source": "présidentielle 2027 programme",
-   "error": "HTTP Error 429: Too Many Requests"
-  },
-  {
-   "source": "présidentielle 2027 propositions",
-   "error": "HTTP Error 429: Too Many Requests"
-  },
-  {
-   "source": "présidentielle 2027 pouvoir d'achat",
-   "error": "HTTP Error 429: Too Many Requests"
-  },
-  {
-   "source": "présidentielle 2027 immigration",
-   "error": "HTTP Error 429: Too Many Requests"
-  },
-  {
-   "source": "Conseil constitutionnel présidentielle 2027",
-   "error": "HTTP Error 429: Too Many Requests"
-  },
-  {
-   "source": "CNCCFP comptes de campagne présidentielle",
-   "error": "HTTP Error 429: Too Many Requests"
-  },
-  {
-   "source": "inscription listes électorales 2027",
-   "error": "HTTP Error 429: Too Many Requests"
-  },
-  {
-   "source": "présidentielle 2027 vrai ou faux",
-   "error": "HTTP Error 429: Too Many Requests"
-  },
-  {
-   "source": "présidentielle 2027 analyse",
-   "error": "HTTP Error 429: Too Many Requests"
-  },
-  {
-   "source": "présidentielle 2027 entretien",
-   "error": "HTTP Error 429: Too Many Requests"
-  },
-  {
-   "source": "\"Anasse Kazib\" présidentielle",
-   "error": "HTTP Error 429: Too Many Requests"
-  },
-  {
-   "source": "\"Fabien Roussel\" présidentielle",
-   "error": "HTTP Error 429: Too Many Requests"
-  },
-  {
-   "source": "\"Marine Tondelier\" présidentielle",
-   "error": "HTTP Error 429: Too Many Requests"
-  },
-  {
-   "source": "\"Gabriel Attal\" présidentielle",
-   "error": "HTTP Error 429: Too Many Requests"
-  },
-  {
-   "source": "\"Bruno Retailleau\" présidentielle",
-   "error": "HTTP Error 429: Too Many Requests"
-  },
-  {
-   "source": "\"Nicolas Dupont-Aignan\" présidentielle",
-   "error": "HTTP Error 429: Too Many Requests"
-  },
-  {
-   "source": "\"Florian Philippot\" présidentielle",
-   "error": "HTTP Error 429: Too Many Requests"
-  },
-  {
-   "source": "\"François Asselineau\" présidentielle",
-   "error": "HTTP Error 429: Too Many Requests"
+   "source": "Public Sénat",
+   "error": "HTTP Error 404: Not Found"
   }
  ],
- "source_count": 222,
+ "source_count": 223,
  "sections": [
   "Candidatures",
   "Sondages",
@@ -228,6 +152,70 @@
    "score": 54
   },
   {
+   "title": "EN DIRECT, présidentielle 2027 : s’allier à Jean-Luc Mélenchon ou garder une candidature autonome ? Les adhérents écologiste doivent voter jusqu’à dimanche",
+   "url": "https://www.lemonde.fr/politique/live/2026/12/10/en-direct-presidentielle-2027-les-adherents-ecologistes-votent-jusqu-a-dimanche-sur-l-accord-de-coalition-avec-lfi_6819389_823448.html",
+   "source": "Le Monde",
+   "date": "2026-12-10T13:29:19+00:00",
+   "hint": "Analyses & débats",
+   "query": "Flux Le Monde",
+   "channel": "RSS direct",
+   "sections": [
+    "Candidatures",
+    "Programmes",
+    "Partis & alliances"
+   ],
+   "section": "Candidatures",
+   "people": [
+    "melenchon"
+   ],
+   "bords": [
+    "gauche-radicale"
+   ],
+   "score": 78
+  },
+  {
+   "title": "Les révélations de Mediapart sur Mélenchon replongent LFI dans les soupçons d’antisémitisme juste avant 2027",
+   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNZXNFTmZyM08yOE9aUzVyWThxT3dFWE1QamZkYXFIOGVHYUV2dFBjSENEMzdZbk4wa3lieW9VV2x0NHhOYVpoNkJ3OWJYMlJ4S1ZoTXprY2plcFNrRTJfRm5DS3V3S2FyU29HVldrcG5YbTRQMHEzMTRCYUgtbXdPSlpzb2x4d2RHa1l0R25JTzMyb1BVbFZrblg1MjVsRlpaa3ZSNzg5U0pEVVFHYkpxejZraHRRaE9zMDk2aHZZNGp4YlJZazUybjhHcFZpQ3RWb1NibWlLUTNIdHBaRWdSVHA2NVpjS3Y0QzR1eU9VRWNQMGxiUGFvTVF0ei0",
+   "source": "Le HuffPost",
+   "date": "2026-12-10T13:13:06+00:00",
+   "hint": "Personnalités",
+   "query": "\"François Asselineau\" présidentielle",
+   "channel": "Google Actualités",
+   "sections": [
+    "Partis & alliances"
+   ],
+   "section": "Partis & alliances",
+   "people": [
+    "melenchon"
+   ],
+   "bords": [
+    "gauche-radicale"
+   ],
+   "score": 48
+  },
+  {
+   "title": "Sondage présidentielle 2027 : le potentiel électoral de David Lisnard continue de grimper, celui de Marine Le Pen en baisse",
+   "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPcDFaQVNRdTVlWGJpX0ppRGJQcm54TW1UcVV1NXBCZWFQWE4ydWcyLXZXYmVlVFVuZGJuZlFaWXI5bHMtSnBPWDU0RnAwNFFaNDRYOUFZei1oOUg1cUpmUlFDNWZrNkEzeGVQUk9jQk5CV0Q3SXJjTGRhYmJIMWN5SkQtSjdMSXFxX3M0dklRT2h0NDZaU1pTWEQ3dlN3eWRkbGM0d2Z5V2g5Z0JTbHFUOFhyMk5aQU16VDdQVThmbnBJbW9qRE0xVU91cllxVjkxMExwUGJjZ0NxdThCYU42X3daMUMyZ1Fod0tPTGh4bzR2cmdCWkp4bllwaVl5aHdnUHdtMWlNZFNQUDR2MnpnRmVJbXNFTW51aXIwdDk2SjNNSkdHc28ya3FLbDBfMU9WSGZJeUNGUlI",
+   "source": "Le Parisien",
+   "date": "2026-12-10T13:10:08+00:00",
+   "hint": "Analyses & débats",
+   "query": "site:leparisien.fr présidentielle 2027",
+   "channel": "Google Actualités",
+   "sections": [
+    "Sondages"
+   ],
+   "section": "Sondages",
+   "people": [
+    "lisnard",
+    "le-pen"
+   ],
+   "bords": [
+    "droite",
+    "extreme-droite"
+   ],
+   "score": 62
+  },
+  {
    "title": "Présidentielle 2027 : posez vos questions à Marine Tondelier, invitée du Grand Jury RTL avec Ouest-France ce dimanche",
    "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNYTNNQWxBOE14MDlXOXJQQ0xuRndYN2tKa1JtZ0dKdjJHZlRkeUhDa1NoX05jeGRvMUhXYk5panFxNUxEakRhMy1rdkdyUGd0QWVFRzU1UkRYbnI2NUVMUWVmZVhna0dnWjllVHZldk9FZTBnRzdpYlQ0ckhUa2xua3V5WE9YQ1pkQ0h2Q2VyVDF0a1A4eXF0aWpPLWpleUJiWFEtRFZnZTByMGxmQURVcDlIYjRjRkZ0Sm54Vnc2SzBEeUlteWtuU1dHS0Jvbk1kVXRUcHBabHNlVHV1VmNIenpSMVVnaUdoTnQ3YTZZTFYzR1VWb2xtdFZXcHNFUjFfdXV5WTgtM0RCVFJoczBLdm9sOXhjRnFyNXpjUEludUZTM1JDWGxhblhZS2c",
    "source": "Ouest-France",
@@ -246,6 +234,23 @@
     "ecologistes"
    ],
    "score": 48
+  },
+  {
+   "title": "Présidentielle 2027 : neuf propositions et un grand oral pour pousser les candidats à s’engager sur la cybersécurité",
+   "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPb2tPeC15anZURnl6NDZTdlR2N3BscTdCeVprWDE2QWpqd01MaWowdThsWXZRcFc4c2FXR3hFS3lYYlQ5UDBxZDBKRXZsUXlDXzBCVDh3RjBxOER0R1Q5WmktT3FIeVltQkRsMWdtOWpuNmZzSXZiMXMyTU9MRXhnMHI4cWtxMzBUSFJZT0ZTOG4tY3ZOVGttNXNXNzRDUDVYVGowSmNzQy1leWxKUDVneDBmU2lJRk5BekFvbjE0ekc4SzlDYVZKX1VrdDRtSVJ6OUxCU3ZHMWFOYkpSdnZ4VU0yV080RnFvZW9aRTdGak03dzl2cGNiY0RCa1RXd0xNVk5Kcko4R0gyRU1JSV9mLVV0VWlQUnB2czRjSHNlSE1UcV93SlkzQS05MXY",
+   "source": "L'Usine Digitale",
+   "date": "2026-12-10T13:00:00+00:00",
+   "hint": "Programmes",
+   "query": "présidentielle 2027 propositions",
+   "channel": "Google Actualités",
+   "sections": [
+    "Candidatures",
+    "Programmes"
+   ],
+   "section": "Programmes",
+   "people": [],
+   "bords": [],
+   "score": 72
   },
   {
    "title": "ÉDITO. Présidentielle 2027 : voter le 2 mai, est-ce bien raisonnable dans le climat de tension actuel ?",
@@ -271,6 +276,38 @@
    "hint": "Analyses & débats",
    "query": "Flux franceinfo",
    "channel": "RSS direct",
+   "sections": [
+    "Analyses & débats"
+   ],
+   "section": "Analyses & débats",
+   "people": [],
+   "bords": [],
+   "score": 42
+  },
+  {
+   "title": "Barly (80600) - Résultats de l'élection présidentielle 2027",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRXgtS0lpOWNlbUoxbXhxWFlnN0k1a2dIb2xmcHI5Q29XRzN2eFdkUlU4RDVIQUFuTVZRM2lxM18zaHZOcDNtN3FmMDNUYzdPaTVYLU9vUlgyS1FpTDRkeWJ1OHlRLVJ1SzUwUW5Va0tGSmtIRzZmS2NkN3BwTjhfRkk2OXdWMEdSS3B5WXlfcERBZEFOU1M5NDhYTUZkVkk",
+   "source": "Le Figaro",
+   "date": "2026-12-10T12:19:54+00:00",
+   "hint": "Analyses & débats",
+   "query": "site:lefigaro.fr présidentielle 2027",
+   "channel": "Google Actualités",
+   "sections": [
+    "Analyses & débats"
+   ],
+   "section": "Analyses & débats",
+   "people": [],
+   "bords": [],
+   "score": 42
+  },
+  {
+   "title": "Dates de la présidentielle : le difficile arbitrage entre deux mauvais choix",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZlNUZ2hMeDE0WVZETURWelJ1eTdndVdpZjJCUGxXZ20xRDZ2NFdYblZLUkVjTUE3eXFhY01sMzExSmx0ZWUzTlRHWktfakxuTUlfeEcxc2JDS0FTaDVseEN1TmZ1SkpmZG5qU0VrMHVSei05cTdkcWJERXNzM051SVJtQnJOWldybVB2NXQwNjVsN2haSkY3TjQ5eGQxWkFxeVJZVDB6RndZRVN1Vm92Y1lKMGtjSHVXbk9Hd1BLcnZDbEw3azZEYzlHd2dZY01WMTR1dzNEMmJaYXgydkVWYQ",
+   "source": "Libération",
+   "date": "2026-12-10T12:13:00+00:00",
+   "hint": "Analyses & débats",
+   "query": "site:liberation.fr présidentielle 2027",
+   "channel": "Google Actualités",
    "sections": [
     "Analyses & débats"
    ],
@@ -344,6 +381,22 @@
    "date": "2026-12-10T11:49:50+00:00",
    "hint": "Analyses & débats",
    "query": "site:bfmtv.com présidentielle 2027",
+   "channel": "Google Actualités",
+   "sections": [
+    "Analyses & débats"
+   ],
+   "section": "Analyses & débats",
+   "people": [],
+   "bords": [],
+   "score": 42
+  },
+  {
+   "title": "Châteaudouble (26120) - Résultats de l'élection présidentielle 2027",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMTRIVjhkdmNySU1WUWthbFM3amFadk02UEVvX255Zk81LVdSZk8xU2xvZ2FBM0JLOTRaWnV4STVuMWdEVTQyQTduZWtYLTh4Ylo5ZU1CclRjblFUc0liTTlFc21vWnhsMHJjVHYwdlgtWGZabHhvdk9YR0ljbnhjMUVZUkhPcVRZNTNKMTFWUE5MbHYycUhJemFjSWdYT0lWOUZpVThzV2JOREVaWk1UWg",
+   "source": "Le Figaro",
+   "date": "2026-12-10T11:43:30+00:00",
+   "hint": "Analyses & débats",
+   "query": "site:lefigaro.fr présidentielle 2027",
    "channel": "Google Actualités",
    "sections": [
     "Analyses & débats"
@@ -522,6 +575,23 @@
    "people": [],
    "bords": [],
    "score": 42
+  },
+  {
+   "title": "Cerfa d’inscription sur les listes électorales : comment remplir le formulaire 12669 pour la présidentielle 2027",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVUR1TUh5SlJCbXpiN1ZQYThxQVYtQi1pMWVlb0ppUGlSRnZNNENqY0gwbWwtWWFIV1F6d00ydTRZTTdjUDdXUXk2U3JCTVltME1ZM21MbjFab3BnM1RPeHAtLWVYTUNTZ3VDb1VQbGpHNDJ3VVQ2M25rYkd2NVFPWVJ1cXdqZE9SbmcwUEtLVTdHeU9ybkw2b3JHbWJjdw",
+   "source": "Hassan KOHEN",
+   "date": "2026-12-10T11:18:00+00:00",
+   "hint": "Règles & calendrier",
+   "query": "inscription listes électorales 2027",
+   "channel": "Google Actualités",
+   "sections": [
+    "Règles & calendrier",
+    "Analyses & débats"
+   ],
+   "section": "Règles & calendrier",
+   "people": [],
+   "bords": [],
+   "score": 56
   },
   {
    "title": "La Tour-du-Pin (38110) - Résultats de l'élection présidentielle 2027",
@@ -1115,6 +1185,38 @@
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTUJPSkhqdE1UMjBmUGhyLU1rWkotR0VnZFdpTVd0WjkzR2FRNnRlSnhXUkc3aEE2MnFqRUFNSWlMS0ZvNk5zQnR5cHZHZ0c4YWRnbEFuenhTMzVsQUN1akhUeS1TdkJMLVNORFlzOTJzZ2Zwa2QwUVBVQzNNdWxKQg",
    "source": "Le Parisien",
    "date": "2026-12-10T08:50:03+00:00",
+   "hint": "Analyses & débats",
+   "query": "site:leparisien.fr présidentielle 2027",
+   "channel": "Google Actualités",
+   "sections": [
+    "Analyses & débats"
+   ],
+   "section": "Analyses & débats",
+   "people": [],
+   "bords": [],
+   "score": 42
+  },
+  {
+   "title": "Résultats élection présidentielle 2027 à Sarrola-Carcopino (20167)",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWTNLV09uRjdpUjlQZG9rS0xJVEhwdTQwNmhHaXd4aVF6ZzFqdU1XSzNFeXBoSG4wa2p0cHpsTTMwV25aZzRHaFFpeHhkMFF1NUxmZWRIXzV4NHRQN1l5ckVsQnhDWjB6dFB5djFwQTlfWHliVldkZWZ2alFmRWs1WFFBbm5aZFJXTXpaeTAzNGUyV3ZDX3c",
+   "source": "Le Parisien",
+   "date": "2026-12-10T08:49:45+00:00",
+   "hint": "Analyses & débats",
+   "query": "site:leparisien.fr présidentielle 2027",
+   "channel": "Google Actualités",
+   "sections": [
+    "Analyses & débats"
+   ],
+   "section": "Analyses & débats",
+   "people": [],
+   "bords": [],
+   "score": 42
+  },
+  {
+   "title": "Résultats élection présidentielle 2027 à Mâcon (71000)",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbjdvcjlCcVlNSmJJZHdLSnhBbUlDRE1XQzNxc3oyTkZEMjRXcG5ucE15Z3dHMXlVcnpDOWxIdE55TXlSM1hVcy1rcjVjb200RzJWZHphWURkTTNkVWlSd3A2UGd3cmNsaHoyYTFkaGpiY0Y0aVQxWEhJd3o1aG5VQ3ZkbmhuR1Z4",
+   "source": "Le Parisien",
+   "date": "2026-12-10T08:49:23+00:00",
    "hint": "Analyses & débats",
    "query": "site:leparisien.fr présidentielle 2027",
    "channel": "Google Actualités",
@@ -2640,6 +2742,22 @@
    "date": "2026-12-09T18:21:40+00:00",
    "hint": "Analyses & débats",
    "query": "site:la-croix.com présidentielle 2027",
+   "channel": "Google Actualités",
+   "sections": [
+    "Programmes"
+   ],
+   "section": "Programmes",
+   "people": [],
+   "bords": [],
+   "score": 54
+  },
+  {
+   "title": "Le Sénat adopte en première lecture le projet de budget de l'État pour 2027",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOdDdJNmh0SXVjOUJJeG4xekRaQU4zaTA0UWh6ZkRoS1pkeU14YlNSa1ZyTFFxMWp0eFB6VU9IVDY4dlc4N256M0prbnIyaUZ5YzRCYXR0NlNTQ0ZmTGtlZGNQaEFkdGIzZk1WTnZmTHRFUktQOVRLN2FFZGhqTld2TnhoSmF4b3g0MjV0NmpTWmI5RU5YWERfOHl0TXE4a1VUNzlCQUdWaVZqUDhVcDNmSmVULWFsX21tNzZxRW1LNnhNOHRDZFppYjlOcndBQXRtcVE5aFdhclBNdmtqYTdMcw",
+   "source": "BFM",
+   "date": "2026-12-09T18:17:58+00:00",
+   "hint": "Analyses & débats",
+   "query": "site:bfmtv.com présidentielle 2027",
    "channel": "Google Actualités",
    "sections": [
     "Programmes"
@@ -4760,7 +4878,8 @@
    "query": "présidentielle 2027 calendrier date premier tour",
    "channel": "RSS direct",
    "sections": [
-    "Règles & calendrier"
+    "Règles & calendrier",
+    "Analyses & débats"
    ],
    "section": "Règles & calendrier",
    "people": [],
@@ -5059,7 +5178,8 @@
    "query": "présidentielle 2027 calendrier date premier tour",
    "channel": "Google Actualités",
    "sections": [
-    "Règles & calendrier"
+    "Règles & calendrier",
+    "Analyses & débats"
    ],
    "section": "Règles & calendrier",
    "people": [],
@@ -5925,6 +6045,22 @@
    "date": "2026-12-09T07:04:03+00:00",
    "hint": "Analyses & débats",
    "query": "site:contexte.com présidentielle 2027",
+   "channel": "Google Actualités",
+   "sections": [
+    "Analyses & débats"
+   ],
+   "section": "Analyses & débats",
+   "people": [],
+   "bords": [],
+   "score": 42
+  },
+  {
+   "title": "Résultats élection présidentielle 2027 à Calvi (20260)",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRVBIWnp4Qkg5RVBwTUw2bDk3Y0hJTHVYVkFQSmptSUZNWEhNeDl0M2dodjM4Qy1aY0xNYW9sWjZFcWY1dUxlbjNkZ0x6V0lLVkNKOHdMbnhJcndRUThJamdDRW4zenRyZGZXYXB6cVVPLWFoOG5JU20zMkRyNFN4U2ZZN28",
+   "source": "Le Parisien",
+   "date": "2026-12-09T07:03:55+00:00",
+   "hint": "Analyses & débats",
+   "query": "site:leparisien.fr présidentielle 2027",
    "channel": "Google Actualités",
    "sections": [
     "Analyses & débats"
@@ -7041,7 +7177,8 @@
    "query": "sondage Ipsos présidentielle",
    "channel": "Google Actualités",
    "sections": [
-    "Sondages"
+    "Sondages",
+    "Analyses & débats"
    ],
    "section": "Sondages",
    "people": [
@@ -8477,7 +8614,8 @@
    "query": "sondage présidentielle 2027",
    "channel": "Google Actualités",
    "sections": [
-    "Sondages"
+    "Sondages",
+    "Fact-checking"
    ],
    "section": "Sondages",
    "people": [
@@ -8488,7 +8626,7 @@
     "droite",
     "extreme-droite"
    ],
-   "score": 56
+   "score": 68
   },
   {
    "title": "Que disent les derniers sondages à quatre mois du premier tour ?",
@@ -8821,7 +8959,8 @@
    "query": "intentions de vote présidentielle 2027",
    "channel": "Google Actualités",
    "sections": [
-    "Sondages"
+    "Sondages",
+    "Règles & calendrier"
    ],
    "section": "Sondages",
    "people": [
@@ -8834,7 +8973,7 @@
     "droite",
     "extreme-droite"
    ],
-   "score": 56
+   "score": 70
   },
   {
    "title": "Faux-Vésigneul (51) : élection présidentielle 2027 - mesinfos",
@@ -11945,7 +12084,8 @@
    "query": "sondage présidentielle 2027",
    "channel": "Google Actualités",
    "sections": [
-    "Sondages"
+    "Sondages",
+    "Règles & calendrier"
    ],
    "section": "Sondages",
    "people": [
@@ -11956,7 +12096,7 @@
     "droite",
     "extreme-droite"
    ],
-   "score": 56
+   "score": 70
   },
   {
    "title": "Présidentielle 2017 : Emmanuel Macron favori pour le second tour",
@@ -16354,6 +16494,22 @@
    "score": 48
   },
   {
+   "title": "Gagner la présidentielle ? L’essentiel, c’est d’y croire",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMUR6MnNCSkZCeEdpRWJIYWxrQ1ZkSjRjWW1KbHZMQndvek5yM1Jud2RXWGkwNTZUMXhaeWVWSjVlTVpzY1k2WUw3QzRZb2gtU3ItNWQ2eGpBWTlrQlpUeVJJVm1PUXhicWtPcVdZNzktclVBcXdwNzlmZ0pGTEFXTFBRQzlaaE9LbzFERjRGWWN2Q2pXVnc",
+   "source": "La Croix",
+   "date": "2026-12-04T03:01:08+00:00",
+   "hint": "Analyses & débats",
+   "query": "site:la-croix.com présidentielle 2027",
+   "channel": "Google Actualités",
+   "sections": [
+    "Analyses & débats"
+   ],
+   "section": "Analyses & débats",
+   "people": [],
+   "bords": [],
+   "score": 36
+  },
+  {
    "title": "2027 : et si Mélenchon prenait (enfin ?) la mesure du danger ?",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOLU9xOVZQRHAzai1wcFVNZ2UwTkI5U3A4SDh0SlFSLXFiNXJNYkZfcFBiWEdKNXNTR0ZwSmJ2cDhkTTkydVN6clRjRTVTUVQwblA2MTVjbjVrRzdKbE11VDJDY2k4anhWaVd0UFV2SW1ZQmF0Zks1c3BieEduQlJfWm1scVkxYkFteS01RlhoNVpVWl9fZUhMZEFKcUV0aV9oWXZjclVFYzh5dw",
    "source": "Le Club de Mediapart",
@@ -17285,7 +17441,7 @@
    "bords": [
     "extreme-droite"
    ],
-   "score": 42
+   "score": 36
   },
   {
    "title": "Les taux français reculent avec la percée de David Lisnard à la présidentielle 2027",
@@ -17305,7 +17461,7 @@
    "bords": [
     "droite"
    ],
-   "score": 54
+   "score": 48
   },
   {
    "title": "Présidentielle 2027: \"Je suis dans la compétition maintenant\", déclare David Lisnard, candidat Nouvelle Énergie à l'élection, concernant des sondages favorables",
@@ -17987,12 +18143,13 @@
    "channel": "Google Actualités",
    "sections": [
     "Candidatures",
+    "Règles & calendrier",
     "Fact-checking"
    ],
    "section": "Candidatures",
    "people": [],
    "bords": [],
-   "score": 60
+   "score": 74
   },
   {
    "title": "Présidentielle 2027: la liste des candidats déclarés et potentiels",
@@ -18003,12 +18160,13 @@
    "query": "présidentielle 2027 candidature",
    "channel": "Google Actualités",
    "sections": [
-    "Candidatures"
+    "Candidatures",
+    "Règles & calendrier"
    ],
    "section": "Candidatures",
    "people": [],
    "bords": [],
-   "score": 48
+   "score": 62
   },
   {
    "title": "Écologie et environnement : les propositions des candidats à la présidentielle 2027",
@@ -18429,12 +18587,13 @@
    "query": "sondage présidentielle 2027",
    "channel": "Google Actualités",
    "sections": [
-    "Sondages"
+    "Sondages",
+    "Fact-checking"
    ],
    "section": "Sondages",
    "people": [],
    "bords": [],
-   "score": 44
+   "score": 56
   },
   {
    "title": "Présidentielle : sur l’international, Edouard Philippe dans les pas de Macron… sauf sur l’Algérie",
@@ -22553,12 +22712,13 @@
    "query": "présidentielle 2027 candidature",
    "channel": "Google Actualités",
    "sections": [
-    "Candidatures"
+    "Candidatures",
+    "Règles & calendrier"
    ],
    "section": "Candidatures",
    "people": [],
    "bords": [],
-   "score": 48
+   "score": 62
   },
   {
    "title": "Gabriel Attal accuse Édouard Philippe de « torpiller » la primaire",
@@ -25822,12 +25982,13 @@
    "query": "présidentielle 2027 candidature",
    "channel": "Google Actualités",
    "sections": [
-    "Candidatures"
+    "Candidatures",
+    "Fact-checking"
    ],
    "section": "Candidatures",
    "people": [],
    "bords": [],
-   "score": 48
+   "score": 60
   },
   {
    "title": "Présidentielle 2027 : la campagne parallèle de François Hollande qui mise sur l'effondrement du centre",
@@ -28295,12 +28456,13 @@
    "channel": "Google Actualités",
    "sections": [
     "Programmes",
-    "Analyses & débats"
+    "Analyses & débats",
+    "Règles & calendrier"
    ],
    "section": "Programmes",
    "people": [],
    "bords": [],
-   "score": 42
+   "score": 56
   },
   {
    "title": "Commission mixte paritaire, 49.3 ou ordonnances... Semaine décisive pour le budget 2027 de la Sécurité sociale",
@@ -28864,6 +29026,22 @@
    "people": [],
    "bords": [],
    "score": 42
+  },
+  {
+   "title": "Présidentielle 2027 : la FFB met les candidats au défi de relancer le bâtiment",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVFVwSU9NRHZsTUtCTkZOc3dKcVN0Wi15cDV2WGJfTklSbndtOFhKRGwzSW5zUmFQWUFkWjFNdFlGS0NTX3ZPNnBfSFJRUTNLSnZpQkpCaHgwalpobS1IM3JiRklJMUEtcE5OX3VuVURWX0pxU3p5ZUQxLWwybmZuOElUY0NtTHRJMTM3V2U4cVhRVFByRXF3SzJfOE4yVnkzM0UydnlDajF3NXEyR2c",
+   "source": "Batirama",
+   "date": "2026-11-23T08:00:00+00:00",
+   "hint": "Programmes",
+   "query": "présidentielle 2027 propositions",
+   "channel": "Google Actualités",
+   "sections": [
+    "Candidatures"
+   ],
+   "section": "Candidatures",
+   "people": [],
+   "bords": [],
+   "score": 48
   },
   {
    "title": "Présidentielle 2027 : Balle au Centre",
@@ -29657,12 +29835,13 @@
    "query": "présidentielle 2027 parrainages",
    "channel": "Google Actualités",
    "sections": [
-    "Candidatures"
+    "Candidatures",
+    "Règles & calendrier"
    ],
    "section": "Candidatures",
    "people": [],
    "bords": [],
-   "score": 48
+   "score": 62
   },
   {
    "title": "Présidentielle 2027 : près d’un maire sur deux refuse de parrainer un candidat",
@@ -30208,12 +30387,13 @@
    "query": "présidentielle 2027 candidat déclaré",
    "channel": "Google Actualités",
    "sections": [
-    "Candidatures"
+    "Candidatures",
+    "Règles & calendrier"
    ],
    "section": "Candidatures",
    "people": [],
    "bords": [],
-   "score": 48
+   "score": 62
   },
   {
    "title": "Présidentielle 2027: Dominique de Villepin sur le point d'officialiser sa candidature à l'Élysée",

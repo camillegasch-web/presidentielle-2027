@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T13:31:17.428572+00:00",
+ "updated_at": "2026-12-10T13:43:14.893420+00:00",
  "method": "Nombre de titres d'articles collectés citant la personnalité. Mesure d'exposition dans les titres collectés, pas une intention de vote.",
  "people": [
   {
@@ -127,8 +127,8 @@
    "name": "Jean-Luc Mélenchon",
    "family": "La France insoumise",
    "bord": "gauche-radicale",
-   "d7": 71,
-   "d30": 213,
+   "d7": 73,
+   "d30": 215,
    "daily30": [
     2,
     6,
@@ -159,26 +159,26 @@
     9,
     11,
     3,
-    11
+    13
    ],
    "latest": [
+    {
+     "title": "EN DIRECT, présidentielle 2027 : s’allier à Jean-Luc Mélenchon ou garder une candidature autonome ? Les adhérents écologiste doivent voter jusqu’à dimanche",
+     "url": "https://www.lemonde.fr/politique/live/2026/12/10/en-direct-presidentielle-2027-les-adherents-ecologistes-votent-jusqu-a-dimanche-sur-l-accord-de-coalition-avec-lfi_6819389_823448.html",
+     "source": "Le Monde",
+     "date": "2026-12-10T13:29:19+00:00"
+    },
+    {
+     "title": "Les révélations de Mediapart sur Mélenchon replongent LFI dans les soupçons d’antisémitisme juste avant 2027",
+     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNZXNFTmZyM08yOE9aUzVyWThxT3dFWE1QamZkYXFIOGVHYUV2dFBjSENEMzdZbk4wa3lieW9VV2x0NHhOYVpoNkJ3OWJYMlJ4S1ZoTXprY2plcFNrRTJfRm5DS3V3S2FyU29HVldrcG5YbTRQMHEzMTRCYUgtbXdPSlpzb2x4d2RHa1l0R25JTzMyb1BVbFZrblg1MjVsRlpaa3ZSNzg5U0pEVVFHYkpxejZraHRRaE9zMDk2aHZZNGp4YlJZazUybjhHcFZpQ3RWb1NibWlLUTNIdHBaRWdSVHA2NVpjS3Y0QzR1eU9VRWNQMGxiUGFvTVF0ei0",
+     "source": "Le HuffPost",
+     "date": "2026-12-10T13:13:06+00:00"
+    },
     {
      "title": "Présidentielle : Jean-Luc Mélenchon révèle toucher «plus de 4 000 euros de retraite»",
      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNaVUxM01YYURSc055X2VwUTZKOFNzQXlEYWxNSUFCeXBZRGZ3WlFUSHFhT2JyVmdhRVVNWW52RlZQcTdFWXhnelI1NE1NNDBLNjFBZWFYVENpZ0FpVVBoTzcyMDB3STJ5TmJZVzZmUWZGOTFjbVJYeDh1Y1A0ZDdMdW1RNU5UOGZmZ0JKSXV6cTZZTzdUUDZwU1dKQnlhZjFTVE1HZENGRkZMOXVxYVgxQmdET3BXY1ZnV1E",
      "source": "lejdd.fr",
      "date": "2026-12-10T10:40:18+00:00"
-    },
-    {
-     "title": "Stature présidentielle: Marine Le Pen en léger recul, Édouard Philippe devancé par David Lisnard, Jean-Luc Mélenchon en progression, selon un baromètre",
-     "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxNMWNJdkl5VG5pUllTNTdic2ZGRkdNM3Rab3AxbHExN2c3YnFCN0VNUUVyUEEzbnE0MUVrbFc1MTc2M19IWnJfb1Q3WHdFd2lKUUkzS2xnMEQ4dF9qNUxLTWRpeHY5UFBOdFFUUnV1UVRzTXEtTDRNaXhTbmpBZmZyLVVoT3U2aVhncVJrZFVNWTBPQXdobVVFMXpmcjNoWDNrNWFyempjalBETG5reWM2Zy1KakJQMHR2cXVDSjhhSDk4MVpOb1I3RVdvMFZTY2dkeFpQNEJTWEpkeTNGNWFIOHZISUh1eW8tSDl0VmxMcGVZVFNWNDJCRjRhVzRpTnZlMjVXTGlzN21SN3Fhb2x1SE8zejY5QlZjRzhqQ2NPNFF5eFNzcS1XTllwaUJMbHNicmdKajMtZ0dWeFQzZWJtTHNGa2FNV0x3",
-     "source": "BFM",
-     "date": "2026-12-10T10:27:00+00:00"
-    },
-    {
-     "title": "Mediapart accuse Jean-Luc Mélenchon d’avoir diffusé des messages antisémites sur Facebook, le candidat à l’élection présidentielle se défend",
-     "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxQUG9GRjRtVVVjR1dJQmI2QVBkcFBub05XR3NldGU1Q1NFd1gydU8yckN4bGgxUFdfejRmTG5LZFAwdGhMNktfT1ZPdFVUNkpMQ0d3b2VVRDdKU0VERm9ic0lSWkwxWW5BQUxDdzEwd1ptV2ZJSVhKQmg3ZVpNMVFtWV9vRmg3QU9haklvSkNBenRSRFdlS1NEemY1M1k5N2JkeUFVZWtJbGJfMkNOV2MxXzdfUHI3WGdtZWQ2dnJqNS1QVkVVRzlaUmpoN3RXMlBEUVN5S0tBZWJIV0xtalY4ZmwzVE5wTDBySWZwWTJsVG9iRkNmVXdURjBfLVZVeEpud3ljOHdpaE5YemZLXzV2akJyTUVwTXBNWjBPVkZoN2pLVlplVnRQOS1ObklpN2pFODFjSV9sYTJhZWJXUF9jdUY4dW9jTGhBbVJhLVZ1b3I",
-     "source": "Ouest-France",
-     "date": "2026-12-10T09:05:23+00:00"
     }
    ]
   },
@@ -451,8 +451,8 @@
     2,
     1,
     2,
-    5,
-    10,
+    6,
+    9,
     1,
     3,
     7,
@@ -608,7 +608,7 @@
    "family": "Nouvelle Énergie",
    "bord": "droite",
    "d7": 123,
-   "d30": 260,
+   "d30": 261,
    "daily30": [
     3,
     3,
@@ -632,16 +632,22 @@
     7,
     6,
     11,
-    11,
-    15,
+    12,
+    14,
     4,
     15,
     19,
     30,
     21,
-    19
+    20
    ],
    "latest": [
+    {
+     "title": "Sondage présidentielle 2027 : le potentiel électoral de David Lisnard continue de grimper, celui de Marine Le Pen en baisse",
+     "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPcDFaQVNRdTVlWGJpX0ppRGJQcm54TW1UcVV1NXBCZWFQWE4ydWcyLXZXYmVlVFVuZGJuZlFaWXI5bHMtSnBPWDU0RnAwNFFaNDRYOUFZei1oOUg1cUpmUlFDNWZrNkEzeGVQUk9jQk5CV0Q3SXJjTGRhYmJIMWN5SkQtSjdMSXFxX3M0dklRT2h0NDZaU1pTWEQ3dlN3eWRkbGM0d2Z5V2g5Z0JTbHFUOFhyMk5aQU16VDdQVThmbnBJbW9qRE0xVU91cllxVjkxMExwUGJjZ0NxdThCYU42X3daMUMyZ1Fod0tPTGh4bzR2cmdCWkp4bllwaVl5aHdnUHdtMWlNZFNQUDR2MnpnRmVJbXNFTW51aXIwdDk2SjNNSkdHc28ya3FLbDBfMU9WSGZJeUNGUlI",
+     "source": "Le Parisien",
+     "date": "2026-12-10T13:10:08+00:00"
+    },
     {
      "title": "Présidentielle 2027 : « il pourrait être mon Premier ministre », Bruno Retailleau pas contre un « tandem » avec David Lisnard",
      "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxQeVd0ZER1MDkzZEVtRVVwZGtVazhJcjdoem94Tmx5MVlqSGdNRzV1ZFdnRlFsTzUyemRBdzNBLWxLOWlNLWJsNjdpaFZlWjJ2TWV0T3Q3QWpXRWFBV2ktVVVaRkM2dXN6WDRQcm5aeGpXWXBIbi1uNmRDVFpISGtQcnFNaGZwZnJ4YkdEVnc5ck9jNWpqc1JLNE1lSkJhdEZzRlRTUXZFaUtsX2U1MlVEQWdzUE9KbzBoVl9XZWxub0NTdExzbXJkYjJJZzY0NDhGNVpvQ1dqczRlRUotR1p0cWd0QW1VN2E4UjVEVThTUk9IZ1VXck5uQXF1QktGUTNzb3JSZFNMd0FKWW5JUDIzemNTbmY5ejBDaFc2VzFWX3pmZ18yeWdya19vcHpGQXd4",
@@ -653,12 +659,6 @@
      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWGZCTWZrV0ZaTktGUlBUb3RSaGZEMXRzTHpHYjVmckg3c2JaSEpBdFJSWmhYa0thbzQtTHdkdHVBc0NpVDVrblZGRGJZVFZGVmJkazRVaFd2c0pBSXFsSlpFUUVzb1RlTF9zUVRUNFk2YkpnbnExSGwzVlhxRTZpVkdNWElUMXU1WDRVeE8yOFFjb0dGU3VzaGRqem5fY0x2RF9oaUxnc0dGc2FWUHlaMkdJclBHUQ",
      "source": "l'Opinion",
      "date": "2026-12-10T10:51:05+00:00"
-    },
-    {
-     "title": "Présidentielle 2027. « Le seul ultralibéral qui souhaite augmenter les impôts » : face à David Lisnard qui escalade, le RN cherche la parade",
-     "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxQRmVPVnEzZXVJUHVKcUlwZE9yOFBLbzFpSWIyU085VkRQVEkwQm9DRFNYZkhFVkUwWEx3V2g1SGxtUlVBaW8zNEVUU3lQbGgwX0Q5WUZ5OHhRZk9TRERtXzZBZmkwbzFQUnZlRnlKckRWNG1tM0MxcVZuTk9kaVdFU3FROWQwNE85T2w5a2xUTEpYWndSUm1EcUhHMjF2ZTYyZ3hUNktmLW02Xzg2cnR5WVRSYVB3Q1VtWFB2dnU5YXB2RlNyZDdFSENwaHcxcXNmczM5bmtsMEFYVjY0V2w2eS1hNlhOMVo3aHI3OVJBckZUcHAwU2N0dGlVOFF6QXdvX19XTlM0cC1YZDJRamFxUl9fSnVLWHJpT05ma0J4NEdrQ2c3WHc4UV9WUnpRTTYyekw5b0V3R3dQVVJ1bktzNUd4c0k",
-     "source": "Ouest-France",
-     "date": "2026-12-10T10:47:33+00:00"
     }
    ]
   },
@@ -728,7 +728,7 @@
    "family": "Rassemblement national",
    "bord": "extreme-droite",
    "d7": 106,
-   "d30": 214,
+   "d30": 215,
    "daily30": [
     1,
     3,
@@ -752,16 +752,22 @@
     4,
     4,
     5,
-    7,
-    11,
+    8,
+    10,
     6,
     14,
     17,
     29,
     17,
-    12
+    13
    ],
    "latest": [
+    {
+     "title": "Sondage présidentielle 2027 : le potentiel électoral de David Lisnard continue de grimper, celui de Marine Le Pen en baisse",
+     "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPcDFaQVNRdTVlWGJpX0ppRGJQcm54TW1UcVV1NXBCZWFQWE4ydWcyLXZXYmVlVFVuZGJuZlFaWXI5bHMtSnBPWDU0RnAwNFFaNDRYOUFZei1oOUg1cUpmUlFDNWZrNkEzeGVQUk9jQk5CV0Q3SXJjTGRhYmJIMWN5SkQtSjdMSXFxX3M0dklRT2h0NDZaU1pTWEQ3dlN3eWRkbGM0d2Z5V2g5Z0JTbHFUOFhyMk5aQU16VDdQVThmbnBJbW9qRE0xVU91cllxVjkxMExwUGJjZ0NxdThCYU42X3daMUMyZ1Fod0tPTGh4bzR2cmdCWkp4bllwaVl5aHdnUHdtMWlNZFNQUDR2MnpnRmVJbXNFTW51aXIwdDk2SjNNSkdHc28ya3FLbDBfMU9WSGZJeUNGUlI",
+     "source": "Le Parisien",
+     "date": "2026-12-10T13:10:08+00:00"
+    },
     {
      "title": "DÉCRYPTAGE. Présidentielle 2027 : en cas d’élection de Marine Le Pen, y a-t-il un risque d’une dérive autoritaire à la hongroise",
      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNZlRNTHZDekxPTU9NVHg3MDJBT2xvTXpJRWpLR1ZXel9pbEt3d1E5VEVCNFg3di1wcUVWa3ExeV9uejdiNE94enVQc1I5aDVTYlhHdHlrLWI2eEk1Tl9CdURKa2daTWlXclRfY3l2RTdFVmlEdC1KN1ZuTzE5U2hVbnBvSlM2eGpzN0ZyeFc3N0tXTHhkMDFsUEE1aVlCMVY3UGhHYjVxTjBKa1pmaF8wVXFINDR1VVhKVDFXbjc2enNGLTJ1MUJOSE9neFo0OGxlbW5vaFVMTkxTODkybFhFYWpjb3JqNEZVeHNIc3E3SHlwbWxiQ2ZYYnVHODlKYkRH",
@@ -773,12 +779,6 @@
      "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxNMWNJdkl5VG5pUllTNTdic2ZGRkdNM3Rab3AxbHExN2c3YnFCN0VNUUVyUEEzbnE0MUVrbFc1MTc2M19IWnJfb1Q3WHdFd2lKUUkzS2xnMEQ4dF9qNUxLTWRpeHY5UFBOdFFUUnV1UVRzTXEtTDRNaXhTbmpBZmZyLVVoT3U2aVhncVJrZFVNWTBPQXdobVVFMXpmcjNoWDNrNWFyempjalBETG5reWM2Zy1KakJQMHR2cXVDSjhhSDk4MVpOb1I3RVdvMFZTY2dkeFpQNEJTWEpkeTNGNWFIOHZISUh1eW8tSDl0VmxMcGVZVFNWNDJCRjRhVzRpTnZlMjVXTGlzN21SN3Fhb2x1SE8zejY5QlZjRzhqQ2NPNFF5eFNzcS1XTllwaUJMbHNicmdKajMtZ0dWeFQzZWJtTHNGa2FNV0x3",
      "source": "BFM",
      "date": "2026-12-10T10:27:00+00:00"
-    },
-    {
-     "title": "Présidentielle 2027. Marine Le Pen toujours pour le « référendum d’initiative populaire », mais à partir de 2 millions de signatures",
-     "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxQWGs3LUEyY2xxSVNyWFFIVV9iNVRhcU1NQXhJcXM2LUVCOXdoLVFrR05Pdm9ld3hFSGZtaEZQVDRBOWlEOWRteW5ERTZhbDQ1ZmUzTWNHRWVnWHNNdk5COW16X0VsQWFXOXNJZUVBQ3BJVDlKZ0hzNDUzdnRKRFN3WVE4TUlYSktLT2RzNnI3aXE0QmV4cEVMMjdYMEcycDREYkExZ1RtWXVmWjV6YXVxNzByb3hTOU5hOGw4Rk50VklnM2k0dy1SbWVuVGI5U05ybkFaQ3FubnlYQVRzbWlJRGtZdV9WMGxiN0g4YUUzcVNVX29vSU5SN19EVUdZZVg4eF9fdlpFNFNJdWJ0c3V5S1NvcndZQ2IybGJmcTFDWXRlVUxwMlpFelJwRTY2RGpMaVNCdEM4cy1jaUE",
-     "source": "Ouest-France",
-     "date": "2026-12-10T09:49:37+00:00"
     }
    ]
   },
@@ -935,8 +935,8 @@
     0,
     0,
     0,
-    0,
     1,
+    0,
     0,
     1,
     0
