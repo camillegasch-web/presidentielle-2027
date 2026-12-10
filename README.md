@@ -11,7 +11,7 @@ Six onglets, pensés comme les questions qu'on se pose (avec un fil d'Ariane en 
 - **Qui veut quoi ?** : une question à la fois, la réponse de chaque candidat en une ligne puis expliquée en deux phrases (`docs/data/apercu.js`) ; un sujet en détail ; deux candidats face à face.
 - **L'actu de la campagne** : cette semaine (info et mesure de la semaine), où en est la course, les interviews, l'actu, les podcasts.
 - **Comprendre l'élection** : gauche et droite, le vote, les pouvoirs du président, le calendrier, le lexique (105 mots classés par thème), où s'informer.
-- **Devenir incollable** : un programme de révision en 9 étapes (quoi lire, regarder, écouter, faire, et un « Testez-vous » à chaque étape), avec la progression gardée sur l'appareil (`docs/data/reviser.js`).
+- **Le programme** : une thématique par semaine jusqu'au vote (20 semaines, du 14 décembre 2026 au 2 mai 2027), calée sur le calendrier : chaque semaine, ce qu'on saura à la fin, quoi lire, regarder, écouter, faire, et un « Testez-vous ». La progression est gardée sur l'appareil (`docs/data/programme.js`). Le thème de la semaine apparaît aussi sur l'accueil.
 
 Partout, les sigles et mots techniques sont soulignés en pointillé : on les touche pour avoir l'explication du lexique.
 

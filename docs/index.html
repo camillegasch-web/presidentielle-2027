@@ -692,8 +692,8 @@ a.chip{text-decoration:none;color:var(--ink)}
 .rv-steps{list-style:none;margin:34px 0 0;padding:0;display:grid;gap:12px}
 .rv-step>details{background:var(--card);border:1px solid var(--line);border-radius:18px}
 .rv-step.cur>details{border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
-.rv-step summary{list-style:none;display:grid;grid-template-columns:48px minmax(0,1fr) auto;gap:14px;align-items:center;padding:16px 20px;cursor:pointer}
-.rv-step summary::-webkit-details-marker{display:none}
+.rv-step>details>summary{list-style:none;display:grid;grid-template-columns:48px minmax(0,1fr) auto;gap:14px;align-items:center;padding:16px 20px;cursor:pointer}
+.rv-step>details>summary::-webkit-details-marker{display:none}
 .rv-n{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--accent-soft);color:var(--accent);font:600 20px/1 Fraunces,Georgia,serif}
 .rv-step.ok .rv-n{background:var(--accent);color:#fff}
 .rv-h b{display:block;font:600 21px/1.2 Fraunces,Georgia,serif}
@@ -716,12 +716,33 @@ a.chip{text-decoration:none;color:var(--ink)}
 .rv-q summary{cursor:pointer;font-weight:650}
 .rv-q p{margin:6px 0 0;color:var(--ink)}
 @media (max-width:900px){.rv-hero{grid-template-columns:1fr}}
-@media (max-width:700px){.rv-step summary{grid-template-columns:40px minmax(0,1fr);padding:14px}.rv-c{grid-column:2}.rv-n{width:38px;height:38px;font-size:17px}.rv-h b{font-size:18px}.rv-body{padding:4px 14px 16px}}
+@media (max-width:700px){.rv-step>details>summary{grid-template-columns:40px minmax(0,1fr);padding:14px}.rv-c{grid-column:2}.rv-n{width:38px;height:38px;font-size:17px}.rv-h b{font-size:18px}.rv-body{padding:4px 14px 16px}}
 /* onglets : accueil en icône sur mobile, défilement si besoin */
 .ti{display:none}
 .tabs-in.more{-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);mask-image:linear-gradient(90deg,#000 88%,transparent)}
 .home-ic{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;vertical-align:-4px}
-@media (max-width:560px){.tabs-in button{padding:8px 6px;font-size:12.5px}}
+@media (max-width:560px){.tabs-in button{padding:8px 5px;font-size:12.2px}.tabs-in{gap:1px}}
+
+/* le programme */
+.pg-now{margin:0 0 14px;font:600 30px/1.1 Fraunces,Georgia,serif;color:var(--sun)}
+.pg-now span{display:block;font:600 14px/1.4 "Public Sans",sans-serif;color:var(--on-ink);margin-top:6px}
+.pg-cur .pg-w>details{border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
+.pg-d{display:block;font-size:12.5px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--muted);margin:0 0 3px!important}
+.pg-st{font-size:12.5px;font-weight:700;border-radius:999px;padding:4px 10px;white-space:nowrap;background:var(--band);color:var(--muted)}
+.pg-st.st-cur{background:var(--accent);color:#fff}.pg-st.st-ok{background:var(--accent-soft);color:var(--accent)}.pg-st.st-late{background:var(--hl);color:#5a4310}
+.pg-w.ok .rv-n{background:var(--accent);color:#fff}
+.pg-why{font-size:17px;margin:0 0 12px;max-width:70ch}
+.pg-saurez{background:var(--band);border-radius:12px;padding:12px 16px;margin:0 0 12px;font-size:15.5px}
+.pg-saurez ul{margin:6px 0 0;padding-left:20px}
+.pg-banner{display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:16px;align-items:center;width:100%;margin-top:18px;text-align:left;font-size:inherit;color:var(--ink);background:var(--card);border:1.5px solid var(--ink);border-radius:20px;padding:18px 22px}
+.pg-banner:hover{background:var(--band)}
+.pg-banner .qi{width:44px;height:44px;border-radius:12px;background:var(--accent-soft);display:grid;place-items:center}
+.pg-banner .qi svg{width:24px;height:24px;fill:none;stroke:var(--accent);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.pg-banner b{display:block;font:600 24px/1.2 Fraunces,Georgia,serif;margin:2px 0}
+.pg-banner small{display:block;color:var(--muted);font-size:15px}
+.pg-k{font-size:12.5px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--accent)}
+.pg-banner>i{font-style:normal;font-size:22px;color:var(--accent)}
+@media (max-width:700px){.pg-banner{grid-template-columns:40px minmax(0,1fr);padding:16px}.pg-banner>i{display:none}.pg-banner b{font-size:20px}.pg-st{grid-column:2;justify-self:start}}
 </style>
 </head>
 <body>
@@ -739,7 +760,7 @@ a.chip{text-decoration:none;color:var(--ink)}
 <footer class="foot"><div class="wrap foot-in">
   <div><p class="foot-wm">Présidentielle <b>2027</b> <em>enfin claire</em></p>
   <p>Un site indépendant et non partisan, sans consigne de vote. Les fiches sont rédigées à partir de la presse nationale, chaque mesure avec sa source ; l'actualité est collectée automatiquement chaque jour. Vérifiez toujours à la source.</p></div>
-  <nav aria-label="Rubriques"><h4>Rubriques</h4><a href="#accueil">Accueil</a><a href="#candidats">Les candidats</a><a href="#comparer">Qui veut quoi ?</a><a href="#semaine">L'actu de la campagne</a><a href="#comprendre">Comprendre l'élection</a><a href="#reviser">Devenir incollable</a></nav>
+  <nav aria-label="Rubriques"><h4>Rubriques</h4><a href="#accueil">Accueil</a><a href="#candidats">Les candidats</a><a href="#comparer">Qui veut quoi ?</a><a href="#semaine">L'actu de la campagne</a><a href="#comprendre">Comprendre l'élection</a><a href="#programme">Le programme</a></nav>
   <nav aria-label="À propos"><h4>À propos</h4><a href="#methode">Méthode et sources</a><a href="#barometre">Baromètre médiatique</a><a href="#carnet">Mon carnet</a></nav>
 </div></footer>
 
@@ -751,7 +772,7 @@ a.chip{text-decoration:none;color:var(--ink)}
 <script src="data/fiches.js"></script>
 <script src="data/apercu.js"></script>
 <script src="data/photos.js"></script>
-<script src="data/reviser.js"></script>
+<script src="data/programme.js"></script>
 <script>
 {
 const G = window.PRESI_GUIDE || {SOURCES:{},THEMES:[],FAMILIES:[],RACE:{points:[]},CALENDAR:[],STEPS:[],GLOSSARY:[],MEDIA_GUIDE:[],LISTEN:[],RETRAITE_AGES:[]};
@@ -770,7 +791,7 @@ const MES_BY_ID = Object.fromEntries(MES.map(m=>[m.id,m]));
 const FI = window.PRESI_FICHES || {PRINCIPAUX:[],FICHES:{},COMPARE_DEFAUT:[]};
 const AP = window.PRESI_APERCU || {QUESTIONS:[],CELLS:{}};
 const PH = window.PRESI_PHOTOS || {};
-const RV = window.PRESI_REVISER || {STEPS:[]};
+const PG = window.PRESI_PROGRAMME || {WEEKS:[]};
 const FICHE = id => (FI.FICHES||{})[id] || {qui:"",mesures:[]};
 const PRINC = (FI.PRINCIPAUX||[]).filter(id=>CAND[id]);
 const AUTRES = G.FAMILIES.flatMap(f=>f.candidates.map(c=>c.id)).filter(id=>!PRINC.includes(id));
@@ -834,7 +855,7 @@ const TABS = [
   ["comparer","Qui veut quoi ?",renderCompare,"Qui veut quoi"],
   ["semaine","L'actu de la campagne",renderSemaine,"Actu"],
   ["comprendre","Comprendre l'élection",renderComprendre,"Élection"],
-  ["reviser","Devenir incollable",renderReviser,"Réviser"],
+  ["programme","Le programme",renderProgramme,"Programme"],
 ];
 const HIDDEN = {course:renderCourse, interviews:renderInterviews, paysage:renderPaysage, actu:renderActus, ecouter:renderListen, carnet:renderNotebook, barometre:renderBarometre, methode:renderMethod};
 const SUIVRE = [["semaine","Cette semaine"],["course","Où en est la course"],["interviews","Interviews"],["actu","L'actu de la semaine"],["ecouter","Podcasts & émissions"]];
@@ -842,7 +863,7 @@ const CANDNAV = [["candidats","Les candidats"],["paysage","Les camps politiques"
 const routeNav = (list,a) => `<div class="subnav" style="margin-top:20px">${list.map(([id,l])=>`<button class="chip big ${id===a?"on":""}" data-tab="${id}" aria-pressed="${id===a}">${l}</button>`).join("")}</div>`;
 const subnav = a => `<div class="subnav">${SUIVRE.map(([id,l])=>`<button class="chip big ${id===a?"on":""}" data-tab="${id}">${l}</button>`).join("")}</div>`;
 const TAB_LIST = TABS;
-const OLD = {guide:"accueil",start:"candidats",essentiel:"candidats",bords:"paysage",camps:"paysage",questions:"comparer",actus:"actu",mesures:"candidats"};
+const OLD = {reviser:"programme",guide:"accueil",start:"candidats",essentiel:"candidats",bords:"paysage",camps:"paysage",questions:"comparer",actus:"actu",mesures:"candidats"};
 const state = {sq:"", theme:"retraites", q:"", sec:"", person:"", bord:"", source:"", period:"30", limit:24, window:"d7", mtype:"", mbord:"", mlimit:18, gq:"", mcand:"", mtheme:"", icand:"", cmode:"apercu", aq:"retraite", sub:{}, pcamp:"",
   cmpA:(FI.COMPARE_DEFAUT||[])[0]||PRINC[0]||"", cmpB:(FI.COMPARE_DEFAUT||[])[1]||PRINC[1]||""};
 const valid = id => TAB_LIST.some(t=>t[0]===id) || HIDDEN[id] || FAM[id] || (id.startsWith("c-") && CAND[id.slice(2)]);
@@ -882,7 +903,7 @@ function crumbs(){
     else L.push([null,"Les camps politiques"]); }
   else if(id==="comparer"){ const m=CMODES.find(x=>x[0]===state.cmode)||CMODES[0]; L.push(['data-cmode="apercu"',T("comparer")],[null,m[1]]); }
   else if(SUIVRE.some(x=>x[0]===id)) L.push(['data-tab="semaine"',T("semaine")],[null,SUIVRE.find(x=>x[0]===id)[1]]);
-  else if(id==="reviser") L.push([null,"Devenir incollable"]);
+  else if(id==="programme") L.push([null,"Le programme"]);
   else if(id==="comprendre") L.push([`data-anchor-go="${SUBS.comprendre[0][0]}"`,T("comprendre")],[null,subLabel("comprendre")]);
   else L.push([null,{carnet:"Mon carnet",methode:"Méthode et sources",barometre:"Baromètre médiatique"}[id]||id]);
   ol.innerHTML = L.map(([a,l],i)=> i===L.length-1||!a ? `<li aria-current="page">${esc(l)}</li>` : `<li><button class="cr" ${a}>${esc(l)}</button></li>`).join("");
@@ -998,6 +1019,7 @@ function renderAccueil(){
 
     <div class="kick"><h2>Cette semaine</h2><span>Mis à jour le ${esc((G.WEEK||{}).date||G.RACE.date)}</span></div>
     <div class="weeks">${weekHtml(false)}${mesWeekHtml(false)}</div>
+    ${pgBanner()}
 
     <div class="kick"><h2>Trouver une réponse</h2><span>Choisissez une question</span></div>
     <div class="qgrid">
@@ -1012,7 +1034,7 @@ function renderAccueil(){
       ${qt("course","course","Où en est la course ?",`Sondages, alliances et prochaines dates. Mis à jour le ${esc(G.RACE.date)}.`)}
       ${qt("comprendre","comprendre","Comment marche l'élection ?","Gauche et droite, le vote, les pouvoirs du président, le calendrier, les mots compliqués.")}
       ${qt("interviews","interviews","Les entendre eux-mêmes","Leurs interviews récentes à la radio et à la télé.")}
-      ${qt("reviser","reviser","Devenir incollable","Le programme de révision, étape par étape : quoi lire, regarder, écouter, et un test à chaque étape.")}
+      ${qt("programme","reviser","Le programme, semaine après semaine","Un thème par semaine jusqu'au vote : quoi lire, regarder, écouter, et un petit test.")}
     </div>
   </section>`;
   const inp=$("#s-q"); inp.addEventListener("input",e=>{state.sq=e.target.value;searchRender()});
@@ -1038,7 +1060,7 @@ function searchIndex(){
    ["Comment on vote","Les deux tours, l'inscription sur les listes","data-anchor-go=\"c-vote\"","voter inscription inscrire tour bureau"],
    ["Le calendrier","Toutes les dates jusqu'au 2 mai 2027","data-anchor-go=\"c-cal\"","dates quand avril mai"],
    ["Un président ne décide pas seul","Ses pouvoirs, l'Assemblée, le Conseil constitutionnel","data-anchor-go=\"c-pouvoir\"","pouvoirs president assemblee loi"],
-   ["Devenir incollable","Le programme de révision étape par étape","data-tab=\"reviser\"","reviser programme apprendre etapes incollable quiz test"],
+   ["Le programme","Une thématique par semaine jusqu'au vote","data-tab=\"programme\"","programme semaine theme apprendre reviser incollable quiz test"],
    ["Où en est la course","Sondages, alliances, primaires","data-tab=\"course\"","sondage sondages primaire alliance favori"],
    ["Interviews des candidats","Radio et télé, repérées chaque matin","data-tab=\"interviews\"","interview emission radio tele video"],
    ["Podcasts & émissions","Pour approfondir","data-tab=\"ecouter\"","podcast ecouter"],
@@ -1096,42 +1118,55 @@ function mesWeekHtml(full){
   </article>`;
 }
 
-/* ---------- Devenir incollable : le programme de révision ---------- */
-const RKIND = {site:["Sur le site","comprendre"],lire:["À lire","comprendre"],regarder:["À regarder","interviews"],ecouter:["À écouter","interviews"],faire:["À faire","candidats"]};
-let rvDone = store.get("reviser",{});
-const rvKey = (st,i) => st.id+":"+i;
-const rvStepDone = st => st.items.every((_,i)=>rvDone[rvKey(st,i)]);
-function renderReviser(){
-  const S=RV.STEPS, total=S.reduce((a,st)=>a+st.items.length,0), done=S.reduce((a,st)=>a+st.items.filter((_,i)=>rvDone[rvKey(st,i)]).length,0);
-  const cur=S.findIndex(st=>!rvStepDone(st)), pct=total?Math.round(done/total*100):0, mins=S.reduce((a,st)=>a+st.min,0);
+/* ---------- Le programme : une thématique par semaine jusqu'au vote ---------- */
+const RKIND = {site:"Sur le site",lire:"À lire",regarder:"À regarder",ecouter:"À écouter",faire:"À faire"};
+let pgDone = store.get("programme",{});
+const pgKey = (w,i) => w.d+":"+i;
+const pgCount = w => w.items.filter((_,i)=>pgDone[pgKey(w,i)]).length;
+const pgDay = d => { const [y,m,j]=d.split("-").map(Number); return new Date(y,m-1,j); };
+function pgRange(w){ const a=pgDay(w.d), b=new Date(a); b.setDate(a.getDate()+6);
+  const f=(x,o)=>x.toLocaleDateString("fr-FR",o); return a.getMonth()===b.getMonth() ? `du ${a.getDate()} au ${f(b,{day:"numeric",month:"long"})}` : `du ${f(a,{day:"numeric",month:"long"})} au ${f(b,{day:"numeric",month:"long"})}`; }
+function pgCurrent(){ const t=todayStr(), W=PG.WEEKS; let k=0; W.forEach((w,i)=>{ if(w.d<=t) k=i; }); return k; }
+function pgBanner(){
+  const W=PG.WEEKS; if(!W.length) return ""; const k=pgCurrent(), w=W[k], started=w.d<=todayStr();
+  return `<button class="pg-banner" data-tab="programme">${ticon("reviser")}<span><span class="pg-k">Le thème de la semaine · semaine ${k+1} sur ${W.length}${started?"":` · commence le ${fmtShort(w.d)}`}</span><b>${esc(w.t)}</b><small>${esc(w.pourquoi)}</small></span><i aria-hidden="true">→</i></button>`;
+}
+function pgWeek(w,n,open){
+  const c=pgCount(w), all=c===w.items.length, t=todayStr(), past=n<pgCurrent(), cur=n===pgCurrent();
+  const state = all?"Fait":cur?(w.d<=t?"Cette semaine":"À partir de lundi"):past?"À rattraper":"À venir";
+  return `<li class="rv-step pg-w ${all?"ok":""} ${cur?"cur":""}" id="pg-${n+1}"><details ${open?"open":""}>
+    <summary><span class="rv-n">${all?"✓":n+1}</span><span class="rv-h"><small class="pg-d">Semaine ${n+1} · ${pgRange(w)}</small><b>${esc(w.t)}</b></span><span class="pg-st st-${all?"ok":cur?"cur":past?"late":"next"}">${state}${c&&!all?` · ${c}/${w.items.length}`:""}</span></summary>
+    <div class="rv-body">
+      <p class="pg-why">${esc(w.pourquoi)}</p>
+      ${(w.saurez||[]).length?`<div class="pg-saurez"><b>À la fin de la semaine, vous saurez :</b><ul>${w.saurez.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div>`:""}
+      <ul class="rv-items">${w.items.map((it,i)=>{ const k=pgKey(w,i), on=!!pgDone[k];
+        const act = it.u ? `<a class="btn sm" href="${esc(safeUrl(it.u))}" target="_blank" rel="noopener">Ouvrir sur ${esc(it.m||"le site")} ↗</a>` : it.go ? `<button class="btn sm" ${it.go}>Y aller →</button>` : "";
+        return `<li class="rv-it ${on?"on":""}"><button class="rv-check" data-pg="${esc(k)}" aria-pressed="${on}" aria-label="${on?"Marquer comme non fait":"Marquer comme fait"} : ${esc(it.t)}">${on?"✓":""}</button>
+          <div><span class="rv-k k-${esc(it.k)}">${RKIND[it.k]||""}</span><b>${esc(it.t)}</b><p>${esc(it.d)}${it.src?" "+srcLinks(it.src):""}</p>${act}</div></li>`; }).join("")}</ul>
+      ${(w.quiz||[]).length?`<div class="rv-quiz"><h3>Testez-vous</h3>${w.quiz.map(([q,a])=>`<details class="rv-q"><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join("")}</div>`:""}
+    </div></details></li>`;
+}
+function renderProgramme(){
+  const W=PG.WEEKS, k=pgCurrent(), w=W[k], tot=W.reduce((a,x)=>a+x.items.length,0), done=W.reduce((a,x)=>a+pgCount(x),0), pct=tot?Math.round(done/tot*100):0;
+  const late=W.slice(0,k).filter(x=>pgCount(x)<x.items.length).length;
   $("#main").innerHTML = `
   <section class="wrap page-top rv">
     <div class="rv-hero"><div>
-      <p class="label">Le programme de révision</p>
-      <h1 class="page-title">Devenir incollable sur la présidentielle</h1>
-      <p class="lede">${S.length} étapes courtes, dans l'ordre : quoi lire, quoi regarder, quoi écouter, et un petit test à la fin de chaque étape. Une étape par jour, et vous êtes prêt·e en moins de deux semaines. Vos cases cochées restent sur votre appareil.</p>
+      <p class="label">Le programme</p>
+      <h1 class="page-title">Une thématique par semaine, jusqu'au vote</h1>
+      <p class="lede">Chaque lundi, un nouveau thème : environ une heure dans la semaine pour lire, regarder, écouter et vous tester. ${W.length} semaines, des règles du jeu jusqu'au second tour, pour arriver au vote en sachant tout. Vos cases cochées restent sur votre appareil.</p>
     </div>
     <div class="rv-prog" aria-label="Votre progression">
-      <p class="rv-pct"><b>${pct} %</b><span>${done} activité${done>1?"s":""} sur ${total}</span></p>
+      <p class="pg-now">Semaine ${k+1} sur ${W.length}<span>${w.d<=todayStr()?pgRange(w):"commence le lundi "+fmtShort(w.d)}</span></p>
       <div class="rv-bar"><i style="width:${pct}%"></i></div>
-      <p class="rv-meta">${S.filter(rvStepDone).length} étape${S.filter(rvStepDone).length>1?"s":""} terminée${S.filter(rvStepDone).length>1?"s":""} sur ${S.length} · environ ${Math.floor(mins/60)} h ${String(mins%60).padStart(2,"0")} au total</p>
-      ${cur>=0?`<button class="btn main" data-anchor="rv-${esc(S[cur].id)}">${done?"Reprendre":"Commencer"} : étape ${cur+1} →</button>`:`<p class="rv-win">Bravo, vous êtes incollable ! Revenez chaque semaine pour l'info et la mesure de la semaine.</p>`}
+      <p class="rv-meta">${pct} % du programme fait${late?` · ${late} semaine${late>1?"s":""} à rattraper`:""}</p>
+      <button class="btn main" data-anchor="pg-${k+1}">Le thème de la semaine →</button>
     </div></div>
-    <ol class="rv-steps">${S.map((st,n)=>{ const ok=rvStepDone(st), nd=st.items.filter((_,i)=>rvDone[rvKey(st,i)]).length;
-      return `<li class="rv-step ${ok?"ok":""} ${n===cur?"cur":""}" id="rv-${esc(st.id)}">
-      <details ${n===cur?"open":""}>
-        <summary><span class="rv-n">${ok?"✓":n+1}</span><span class="rv-h"><b>${esc(st.t)}</b><small>${esc(st.but)}</small></span><span class="rv-c">${nd}/${st.items.length} · ${st.min} min</span></summary>
-        <div class="rv-body">
-          <ul class="rv-items">${st.items.map((it,i)=>{ const k=rvKey(st,i), on=!!rvDone[k], kind=RKIND[it.k]||["",""];
-            const act = it.u ? `<a class="btn sm" href="${esc(safeUrl(it.u))}" target="_blank" rel="noopener">Ouvrir sur ${esc(it.m||"le site")} ↗</a>` : it.go ? `<button class="btn sm" ${it.go}>Y aller →</button>` : "";
-            return `<li class="rv-it ${on?"on":""}">
-              <button class="rv-check" data-rv="${esc(k)}" aria-pressed="${on}" aria-label="${on?"Marquer comme non fait":"Marquer comme fait"} : ${esc(it.t)}">${on?"✓":""}</button>
-              <div><span class="rv-k k-${esc(it.k)}">${kind[0]}</span><b>${esc(it.t)}</b><p>${esc(it.d)}${it.src?" "+srcLinks(it.src):""}</p>${act}</div></li>`; }).join("")}</ul>
-          ${(st.quiz||[]).length?`<div class="rv-quiz"><h3>Testez-vous</h3>${st.quiz.map(([q,a])=>`<details class="rv-q"><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join("")}</div>`:""}
-          ${n<S.length-1?`<p style="margin:16px 0 0"><button class="linkish" data-anchor="rv-${esc(S[n+1].id)}">Étape suivante : ${esc(S[n+1].t)} →</button></p>`:""}
-        </div>
-      </details></li>`; }).join("")}</ol>
-    <p class="aside read" style="margin-top:22px">Le programme s'appuie sur les rubriques du site et sur des sources publiques (service-public.gouv.fr, vie-publique.fr, presse nationale). Il ne donne aucune consigne de vote.</p>
+    <div class="kick"><h2>Cette semaine</h2><span>Semaine ${k+1} · ${pgRange(w)}</span></div>
+    <ol class="rv-steps pg-cur">${pgWeek(w,k,true)}</ol>
+    <div class="kick"><h2>Tout le programme</h2><span>Ouvrez une semaine pour la voir ou la rattraper</span></div>
+    <ol class="rv-steps">${W.map((x,n)=>n===k?"":pgWeek(x,n,false)).join("")}</ol>
+    <p class="aside read" style="margin-top:22px">Le programme s'appuie sur les rubriques du site et sur des sources publiques (service-public.gouv.fr, vie-publique.fr, presse nationale). Il est mis à jour chaque lundi et ne donne aucune consigne de vote.</p>
   </section>`;
 }
 
@@ -1743,10 +1778,10 @@ function renderMethod(){
 /* ---------- Événements ---------- */
 document.addEventListener("click",e=>{
   const tb=e.target.closest(".term"); if(tb){ e.preventDefault(); return showTerm(tb); }
-  const rc=e.target.closest("[data-rv]");
-  if(rc){ const k=rc.dataset.rv; if(rvDone[k]) delete rvDone[k]; else rvDone[k]=1; store.set("reviser",rvDone);
-    const open=[...document.querySelectorAll(".rv-step details")].map(d=>d.open), y=scrollY; renderReviser();
-    document.querySelectorAll(".rv-step details").forEach((d,i)=>{ if(open[i]) d.open=true; }); scrollTo({top:y}); return; }
+  const rc=e.target.closest("[data-pg]");
+  if(rc){ const k=rc.dataset.pg; if(pgDone[k]) delete pgDone[k]; else pgDone[k]=1; store.set("programme",pgDone);
+    const sel=".pg-w>details", open=[...document.querySelectorAll(sel)].map(d=>d.open), y=scrollY; renderProgramme();
+    document.querySelectorAll(sel).forEach((d,i)=>{ d.open=!!open[i]; }); scrollTo({top:y}); return; }
   const gc=e.target.closest("[data-gcatgo]");
   if(gc){ Object.assign(state,{gq:"",gcat:gc.dataset.gcatgo}); state.sub.comprendre="c-lex"; return go("comprendre"); }
   if(!e.target.closest("#gtip")) hideTerm();
