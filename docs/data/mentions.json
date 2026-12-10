@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T14:48:07.970998+00:00",
+ "updated_at": "2026-12-10T15:01:25.929727+00:00",
  "method": "Nombre de titres d'articles collectés citant la personnalité. Mesure d'exposition dans les titres collectés, pas une intention de vote.",
  "people": [
   {
@@ -29,8 +29,8 @@
     1,
     3,
     1,
-    0,
     1,
+    0,
     0,
     2,
     0,
@@ -150,16 +150,16 @@
     3,
     2,
     9,
-    12,
-    11,
+    13,
+    10,
     4,
     9,
-    10,
-    19,
+    11,
+    18,
     9,
     10,
-    3,
-    16
+    4,
+    15
    ],
    "latest": [
     {
@@ -213,8 +213,8 @@
     2,
     1,
     1,
-    6,
-    2,
+    7,
+    1,
     4,
     19,
     2,
@@ -270,8 +270,8 @@
     0,
     0,
     7,
-    10,
-    3,
+    11,
+    2,
     1,
     0,
     1,
@@ -335,8 +335,8 @@
     8,
     4,
     9,
-    4,
-    23,
+    5,
+    22,
     4,
     7,
     6
@@ -368,7 +368,7 @@
    "family": "Parti socialiste",
    "bord": "sociale-democratie",
    "d7": 16,
-   "d30": 50,
+   "d30": 51,
    "daily30": [
     0,
     0,
@@ -392,16 +392,22 @@
     6,
     3,
     0,
-    2,
-    2,
-    5,
-    2,
-    2,
-    0,
     3,
+    2,
+    4,
+    3,
+    1,
+    0,
+    4,
     2
    ],
    "latest": [
+    {
+     "title": "Présidentielle 2027 : Chirac, Sarkozy, Hollande, Mitterand… Quel était le niveau d’anglais des anciens locataires de l’Élysée",
+     "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxOSVd4MGQ3Ty1jVTlmYXVtSERfOUstR211bXRWRDViMm5fX0hxN2VYYkxGWVdRVlRyMEpTZDNwQWgxdFZTdDBFMGpRUzBUNU9zQk5LWFNjTXdPbWtPMDVza1JvNThaSUgzZ1FYb2dTX1dPX2tGV2p6VS1yMDdxQVhacklaTU9NWXZ5WUQzSF9DRWR3RUhackZpaHJDWWpJM1lQb2pXVHJ2QkJIZEJZQjZYNHBMNHRJRHNuenZIOGF2anhmM2RKaVE2NmJfNFUtZXBBMFVoN3pxV0NzT0VmTFVZY0FWT1ZjcHdIc25KaTVJZkd4YWJzNGRsdkxsYlY5bmRpSVdfYTY1RGJEc19tMF9hYllUU2lUVTVmQTV6b2dua1BpQWtLbzJJZVdtbENjSllxRTl1VQ",
+     "source": "Le Parisien",
+     "date": "2026-12-10T14:42:04+00:00"
+    },
     {
      "title": "\"Je suis candidat… à la dictée\" : à Dijon, François Hollande laisse encore planer des doutes sur sa candidature à la présidentielle",
      "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPNER5SUJ2MkJ2LTYyU0xVRlhMVGsxM1pId2IzaEdNMWtHcmVKSDFBVU9kRGhXUFBoU25CX1NXQmFvakFJa2RTYjU4dWFjMkV5N1VxTTVDUFRKc0FhdHR1cUJaNF9sQThuZEZkM2p6UUJTWElxRllFd2VaT051NWlUaFZFZTB1ZHV6MmNvWks4ZlhxcDZWOHJrbENwZGlYcUF3bmtQSWVkU3ktZmlENGUtY2tsOFJhVWF1VE1Ddzl3Nk51T1pXeVRiQzlzUDlrOWFkOUZvRFQ2dHp2WEwtTjFMNWw5TVF4TmZWN1ZOa0MzX3NQY1U5OHlyNjlsVmhVTkt4NnkyWTJ3akNBTzF6bS1EbzRuRXVDbnB0REE0dk1yeHA1ZkJ2ZUJCcXo3QTU",
@@ -413,12 +419,6 @@
      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPLXF6SFNFMWF0a2pPa3dkX0RFdDAwU3p5c0syd3dRVngtUzk1YWJ0YW9scnhYV2JDNHhaNVA4NUoxUDNMV1BkaDVmdHFDeW85UUJyNk1xMjYyUTQxUno2a0tyQ1ZmaEh1Sm9qc0dPZ1d6UW1fQ21CeUE4MUU0aE1BejNJNHc4bWRUZXkyRVMzOVpudkR2OHhQdkJWNUZtN3pIb1QzYTNjdXNnN0ZDVUh3NlJkbUtFY1ZhdFI2QUh2cEVDVWhSTWtRbUdqc19sY09ERWpYTG92bGUwNnJ1eGc",
      "source": "Le Point",
      "date": "2026-12-09T15:00:31+00:00"
-    },
-    {
-     "title": "Jean-Pierre Sueur : « Si la candidature Glucksmann prospère, François Hollande le soutiendra »",
-     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPLTFYZ2VhZ1UyR05mR0lmWGxVUXItSnhxR2VSNVhSTWZoazcyWlAwdkxMTng2d1k3V2dpYkVjbi1uSG5ndWc1RWZjWGN1NUdtejRtTlVDMTNqd09Gc3V5Y1JRWjBUVUhSUFRXQnJkNWVzWUdGMUo2YjJGcm9tV3RfTEEtV1pmay1OcVg0WHMxbWpFRDRsRXQweGlWRnQyZGxreXhnbjNIelgwTTNJNHhaaFVna3VERTZlUWk5cm9TdlBLclVOellWOHEwTzJJSjZjWWRhZTVwRG13aUE0R29Hd0JB",
-     "source": "Le Point",
-     "date": "2026-12-09T14:30:00+00:00"
     }
    ]
   },
@@ -727,8 +727,8 @@
    "name": "Marine Le Pen",
    "family": "Rassemblement national",
    "bord": "extreme-droite",
-   "d7": 107,
-   "d30": 218,
+   "d7": 108,
+   "d30": 219,
    "daily30": [
     1,
     3,
@@ -759,9 +759,15 @@
     15,
     30,
     16,
-    13
+    14
    ],
    "latest": [
+    {
+     "title": "La question du jour. Présidentielle 2027 : Marine Le Pen refuse d’apprendre l’anglais, un chef de l’État français doit-il savoir le parler ?",
+     "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxObDJ3T3lKbjBHR2VMUldDVGRwV0VZN1pUQ1MzRXB4N2ZkWFROaVR1X25TX2JaX21XR3FFSTNLdEJIa0JnVzZsYTU4anNMTnAwUWJRXzIxVWljOUxhTm4xV1p6ZjNjckM5Qk5XaWtVb2NUV3VrMm9OTnhyalhUV2JMUGVfckxHdk9UYjd3bktfZktEQjdSSnF6NzA1YUNXX3g4N282YTNXMGxyc3UwV1Rjc3hGVE9CUDIzMDBfcXQwYkkwWmtocC1sbll1ckRjVTZnY0Q1dGo3TGdSNXJQV3JWaDFnNDNJb0t1Sms3SDdQbjZTUy1uZ2tUWWxaYUJLV0RpZkptblRYa0Rla08tcGY5aE5zZWJUdkttZWI4blpodUp5UjFNMjQ1X1VvckFlR2h0V2FzMk5VT1RVb2FLYTExdld1cw",
+     "source": "Ouest-France",
+     "date": "2026-12-10T14:54:52+00:00"
+    },
     {
      "title": "Sondage présidentielle 2027 : le potentiel électoral de David Lisnard continue de grimper, celui de Marine Le Pen en baisse",
      "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPcDFaQVNRdTVlWGJpX0ppRGJQcm54TW1UcVV1NXBCZWFQWE4ydWcyLXZXYmVlVFVuZGJuZlFaWXI5bHMtSnBPWDU0RnAwNFFaNDRYOUFZei1oOUg1cUpmUlFDNWZrNkEzeGVQUk9jQk5CV0Q3SXJjTGRhYmJIMWN5SkQtSjdMSXFxX3M0dklRT2h0NDZaU1pTWEQ3dlN3eWRkbGM0d2Z5V2g5Z0JTbHFUOFhyMk5aQU16VDdQVThmbnBJbW9qRE0xVU91cllxVjkxMExwUGJjZ0NxdThCYU42X3daMUMyZ1Fod0tPTGh4bzR2cmdCWkp4bllwaVl5aHdnUHdtMWlNZFNQUDR2MnpnRmVJbXNFTW51aXIwdDk2SjNNSkdHc28ya3FLbDBfMU9WSGZJeUNGUlI",
@@ -773,12 +779,6 @@
      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNZlRNTHZDekxPTU9NVHg3MDJBT2xvTXpJRWpLR1ZXel9pbEt3d1E5VEVCNFg3di1wcUVWa3ExeV9uejdiNE94enVQc1I5aDVTYlhHdHlrLWI2eEk1Tl9CdURKa2daTWlXclRfY3l2RTdFVmlEdC1KN1ZuTzE5U2hVbnBvSlM2eGpzN0ZyeFc3N0tXTHhkMDFsUEE1aVlCMVY3UGhHYjVxTjBKa1pmaF8wVXFINDR1VVhKVDFXbjc2enNGLTJ1MUJOSE9neFo0OGxlbW5vaFVMTkxTODkybFhFYWpjb3JqNEZVeHNIc3E3SHlwbWxiQ2ZYYnVHODlKYkRH",
      "source": "ladepeche.fr",
      "date": "2026-12-10T10:31:00+00:00"
-    },
-    {
-     "title": "Stature présidentielle: Marine Le Pen en léger recul, Édouard Philippe devancé par David Lisnard, Jean-Luc Mélenchon en progression, selon un baromètre",
-     "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxNMWNJdkl5VG5pUllTNTdic2ZGRkdNM3Rab3AxbHExN2c3YnFCN0VNUUVyUEEzbnE0MUVrbFc1MTc2M19IWnJfb1Q3WHdFd2lKUUkzS2xnMEQ4dF9qNUxLTWRpeHY5UFBOdFFUUnV1UVRzTXEtTDRNaXhTbmpBZmZyLVVoT3U2aVhncVJrZFVNWTBPQXdobVVFMXpmcjNoWDNrNWFyempjalBETG5reWM2Zy1KakJQMHR2cXVDSjhhSDk4MVpOb1I3RVdvMFZTY2dkeFpQNEJTWEpkeTNGNWFIOHZISUh1eW8tSDl0VmxMcGVZVFNWNDJCRjRhVzRpTnZlMjVXTGlzN21SN3Fhb2x1SE8zejY5QlZjRzhqQ2NPNFF5eFNzcS1XTllwaUJMbHNicmdKajMtZ0dWeFQzZWJtTHNGa2FNV0x3",
-     "source": "BFM",
-     "date": "2026-12-10T10:27:00+00:00"
     }
    ]
   },
