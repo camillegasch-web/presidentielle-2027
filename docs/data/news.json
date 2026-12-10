@@ -1,15 +1,11 @@
 {
- "updated_at": "2026-12-10T11:17:57.111364+00:00",
- "sources_ok": 83,
+ "updated_at": "2026-12-10T11:22:51.926567+00:00",
+ "sources_ok": 84,
  "sources_total": 86,
- "new_count": 53,
+ "new_count": 12,
  "source_errors": [
   {
-   "source": "présidentielle 2027 sécurité",
-   "error": "HTTP Error 429: Too Many Requests"
-  },
-  {
-   "source": "franceinfo",
+   "source": "présidentielle 2027 propositions",
    "error": "HTTP Error 429: Too Many Requests"
   },
   {
@@ -17,7 +13,7 @@
    "error": "HTTP Error 404: Not Found"
   }
  ],
- "source_count": 215,
+ "source_count": 217,
  "sections": [
   "Candidatures",
   "Sondages",
@@ -588,6 +584,22 @@
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSXVhcVMwcXc5YXFvbVZjWWRNZU9oWWhWbURRTEdXSmp1ajEtbkxMQnhmZVFtaEhNcXBqdkZnNjNOTFdOR2hXVGRfY3FiNFlKR2t4VDdJd2hHWGx1Tng3ZEFWYVl1WjF3SkI5VVJJY29DaW1HajhiZW9vVC01Uzg1SlNQUUJHZEtmaEZyR0RkMlM",
    "source": "Le Parisien",
    "date": "2026-12-10T08:51:17+00:00",
+   "hint": "Analyses & débats",
+   "query": "site:leparisien.fr présidentielle 2027",
+   "channel": "Google Actualités",
+   "sections": [
+    "Analyses & débats"
+   ],
+   "section": "Analyses & débats",
+   "people": [],
+   "bords": [],
+   "score": 42
+  },
+  {
+   "title": "Résultats élection présidentielle 2027 à Cherbourg-en-Cotentin (50100)",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVEFhWjFvcEJPeHNqM1JHS3BtQ09relAxM2ZYakFYblQ4UzRwNllLUUZ5VkFMTmJZbXFaaVZWdkhoQlFJNE1ueGI1VjNPblN2Q29ncnlkQUxTNEJwNVRuMzVpYTdYMGJpNWRwNlJBbjRQTWlMYmsxd2s2SDhOdjZ4SGdmRFdXS1RROGJkc1oxZnVSajQ",
+   "source": "Le Parisien",
+   "date": "2026-12-10T08:51:11+00:00",
    "hint": "Analyses & débats",
    "query": "site:leparisien.fr présidentielle 2027",
    "channel": "Google Actualités",
@@ -1495,6 +1507,24 @@
     "droite"
    ],
    "score": 48
+  },
+  {
+   "title": "Présidentielle 2027. Un Français sur quatre pourrait demander à l’IA de choisir son candidat, selon un sondage",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVngyUWR0aU1PQ1c5bXRoWDZHOFR1dXNXY3dvd2lycEFrRVNtUm1sVFQyVTk2b19hOGRrQ0JnUUpnTzZsRlpIaFpYeDk5N0VBcmxYSXAyQXM5TjJDWGFBY0ZiLVhGQTNGY09KcmdBRTN4enNzTnE3a2E3VS12QlFZM25MdW9Wc1F0NTJlVEFCVkdHaFJTQVlpUzQtNWpmRW5LZTB1OWVnRjdCbEpEdncyMzUxOFZpWjFJdDVmN3cybnZVaEpXOTlWeGRCS0NWRmtRZXc",
+   "source": "Le Bien Public",
+   "date": "2026-12-10T04:01:14+00:00",
+   "hint": "Fact-checking",
+   "query": "présidentielle 2027 vrai ou faux",
+   "channel": "Google Actualités",
+   "sections": [
+    "Sondages",
+    "Candidatures",
+    "Fact-checking"
+   ],
+   "section": "Fact-checking",
+   "people": [],
+   "bords": [],
+   "score": 86
   },
   {
    "title": "Trampot (88350) - Résultats de l'élection présidentielle 2027",
@@ -6765,7 +6795,7 @@
    "bords": [
     "droite"
    ],
-   "score": 60
+   "score": 54
   },
   {
    "title": "VIDÉO. Présidentielle 2027 : faut-il redécouper la carte de France ?",
@@ -7488,6 +7518,28 @@
    "score": 42
   },
   {
+   "title": "Présidentielle : David Lisnard donné vainqueur au second tour face à Marine Le Pen, selon un sondage Odoxa",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQQ0pDUnEteUtMNlhTSTZNNDdnNmcwR2RwZU5oMWJyT082cFhYQkJja1JOWHk0RmxxNGtGN3dlc3E1MURWOWlVVWhJR2VMUTNsMGlBYy0ycTlMRURMSUpIbGdtVzIyUVQzYzh6ZVkyZUpQMjMzSXp6SFMwY3B5TkxrVkJWYm1xS3NMcVE5bjZBRE5fbmo0OTVka2E2bWJmRkJNbWdfTHRHTmhsSXFrMWZCVmwzVUJBNmdBTFQtMEo4UDFXSnZSbUFXUVFubWRxYWE4VmdMczVneWN2RE40Y29NR0l5dnd3R09NcF8yR2Vkc2Y",
+   "source": "lanouvellerepublique.fr",
+   "date": "2026-12-08T06:44:26+00:00",
+   "hint": "Personnalités",
+   "query": "\"Nicolas Dupont-Aignan\" présidentielle",
+   "channel": "Google Actualités",
+   "sections": [
+    "Sondages"
+   ],
+   "section": "Sondages",
+   "people": [
+    "lisnard",
+    "le-pen"
+   ],
+   "bords": [
+    "droite",
+    "extreme-droite"
+   ],
+   "score": 56
+  },
+  {
    "title": "Présidentielle 2027 : Lisnard vainqueur dans un sondage… Le résumé de ce mardi 8 décembre",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQXRBdnBwMVY1by10QlcybXBsMDJyVVRFc3V1UEMySTRpOEMySDltUHJhQnJGS1g3LU9mQUg3UlcxaThsWWs2QkhvaVJndmFGLU4wV0MxWmdPUThRTU5rMFp4bHFYX212STF3Mm9yWERVNjVPNHdaUGw3WlRUTm00NEY4ZGdGZU9BalBXTXM0UzJvSGM5UmxJOGZwcDhFSVNKQmdBXzJJWm5JVUtjM1VnNlZ6SERwZHE3M1FF",
    "source": "La Croix",
@@ -7544,6 +7596,28 @@
    ],
    "bords": [
     "sociale-democratie"
+   ],
+   "score": 54
+  },
+  {
+   "title": "Budget 2027 : Marine Le Pen annonce que le RN déposera \"deux amendements\", dont un pour \"rétablir totalement\" l'abattement fiscal des retraités",
+   "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNRV9TSVQ2RG8xUWFJLVhxWk9vRFpQUnNObjdtWUVpeWF0b0l3UzJSNHhlVEtvczl4N29WNkJwM3BHZlRFeGhzTEJnby1PeHBmQXBXRkR4VVBUYXFSUU01S01hemZDLWNYakFCNFBPcEc0SElfekhfbTRhVTNjUVBlTFJjQ3JKdldYdWcxZHd3UUNMeV9JV3ZCNThXN1UzYjIxR1dWOVFhQnk1VDFhRm9taENUdnU4S21WbHlsZlYta0hSeWRabWh1VUhVWDhONzZaYXRBY2dCWGsxY1Jyak5GdmtBOFdONUNObXBudG12U09DVURyMkJreE5IY2RvYVZhazVKZjJKTUZrZVhfVlhtcHVGM0xEczFfNkNCUHhPRmFtUDQ",
+   "source": "franceinfo",
+   "date": "2026-12-08T06:17:28+00:00",
+   "hint": "Programmes",
+   "query": "présidentielle 2027 sécurité",
+   "channel": "Google Actualités",
+   "sections": [
+    "Programmes",
+    "Partis & alliances",
+    "Analyses & débats"
+   ],
+   "section": "Programmes",
+   "people": [
+    "le-pen"
+   ],
+   "bords": [
+    "extreme-droite"
    ],
    "score": 54
   },
@@ -9101,6 +9175,23 @@
    "people": [],
    "bords": [],
    "score": 48
+  },
+  {
+   "title": "Présidentielle 2027 : que proposent les candidats pour l’agriculture ?",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOEJaZUl4akZtOTdDVFBsLVAydWZ2OHpkOUVmdjhyNE50SUQzRXlUVDBzcTBNOGJUNnExODZscjVhc0pMbmEyQW1JM1podFlIRkxZckhBUENDdE44WDB3UDJNNnBTYW94Z0huM2FtQTItNU9ZaXoyWWRZdFlrbk5jUHNyUVZXdHdKNmY2blM1RDdKeU1FeHZuRU93UnpXVjJnZnlhOGlHSVlpWnYzTFdEZUNFU0dPQQ",
+   "source": "La Vie.fr",
+   "date": "2026-12-07T14:22:00+00:00",
+   "hint": "Programmes",
+   "query": "présidentielle 2027 programme",
+   "channel": "Google Actualités",
+   "sections": [
+    "Candidatures",
+    "Programmes"
+   ],
+   "section": "Programmes",
+   "people": [],
+   "bords": [],
+   "score": 66
   },
   {
    "title": "QUIZ - Miss France 2027 : quelle note obtenez-vous au test de culture générale ?",
@@ -10735,6 +10826,27 @@
    "people": [],
    "bords": [],
    "score": 48
+  },
+  {
+   "title": "\"On ira jusqu'au bout\" : au meeting de Fabien Roussel, les communistes derrière leur candidat",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPb0oyMS02MTlFTTNoOU84MURuZUQzekpaZU5qRks5bVVTVGxPa3J6T0Y5ZFg5TGRPV2d5dFM1QXpTcjEyaDdBVmtwYUxMeHg1VjB1TGw1U3RWZXQzemJKZXNNVVdHQjVfUDZNOHFzdUNMY1BQN1RBMDNLZDdjdmtESl9KZnVld3lta1ZWaWhFWUp3YndlN3B6dFZ1ZC1vanozOTNyWkFDRGVRdTUzWUtGX3NXZTJSZ0JXNzdwaTZiVi05M3UxMjhBZC1kQ1VrZ1pPQ1hkS0s2OA",
+   "source": "France 24",
+   "date": "2026-12-06T18:48:34+00:00",
+   "hint": "Personnalités",
+   "query": "\"Fabien Roussel\" présidentielle",
+   "channel": "Google Actualités",
+   "sections": [
+    "Candidatures",
+    "Partis & alliances"
+   ],
+   "section": "Candidatures",
+   "people": [
+    "roussel"
+   ],
+   "bords": [
+    "communiste"
+   ],
+   "score": 54
   },
   {
    "title": "« On ira jusqu’au bout » : Fabien Roussel, le candidat communiste à la présidentielle de 2027, balaie l’idée d’une alliance avec LFI",
@@ -14348,6 +14460,28 @@
    "people": [],
    "bords": [],
    "score": 48
+  },
+  {
+   "title": "Présidentielle 2027 : les tensions internes chez les Écologistes pourraient-elles faire capoter l’accord entre le parti de Marine Tondelier et LFI",
+   "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPNzZiTkdhcEo3TUJfbFNzYWx1WF9CLWhZemZiREd6aDM2a0NWbUVxeFhDUEhmQ3JzNC10ZlRGWkRIV3oxM3BVWDNEd2pfb0lLY29JaDE5dkFOTnZPTmhwWnVnaGluQXFMVVFKWG5CdDlMQWRFbUhXMDRRWEJkSmlwaVJ2d2U1OGE3ZmxaZExoUEtGb3RJV2RkdFBtd2l0Ung1YWUyUzg1REFRYnNqWUJnRjFqeFNHV0RnNXd0cE9BY3UxWmdncVFZZV80dGFtVUp3RkNIN01nQkNnUkw3N1JRVkhKV1gzdEhkaDJWMG1QeHNCN0lURnNkeTFIdEtBVmczVHBKQzJJOG9zTjZFM21OWUU0VWEtWkVjSnYwag",
+   "source": "ladepeche.fr",
+   "date": "2026-12-04T16:16:00+00:00",
+   "hint": "Personnalités",
+   "query": "\"Marine Tondelier\" présidentielle",
+   "channel": "Google Actualités",
+   "sections": [
+    "Programmes",
+    "Partis & alliances"
+   ],
+   "section": "Programmes",
+   "people": [
+    "tondelier"
+   ],
+   "bords": [
+    "ecologistes",
+    "gauche-radicale"
+   ],
+   "score": 54
   },
   {
    "title": "IA: le débat présidentiel (Le Pen, Retailleau, Attal, Philippe, Glucksmann) en intégralité",
@@ -18431,6 +18565,27 @@
    "people": [],
    "bords": [],
    "score": 30
+  },
+  {
+   "title": "Face à face - Élection présidentielle 2027 : la primaire dans l'impasse, David Lisnard perce dans les sondages",
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOTEN5M3FRSlFEYjFUM3JoenR3OGp6d1F1NFVwRGxpV2JPOHdXcEVNZ19ZQ1pVVHdyZkU3LUZKVElrbGpIUDZYTXdwejlHa3hMOHNlV1hRZE0xN1ZCTkVWWVN1VmlvNkdLQUJQNzIyeFp1ZmgzeWxCUW40cENONVpnbDlzTWZPamdrc2k1MW1RTlI3eUdfb01iMjN0OUJscHpyVTloS2hRbFJsOFFuQjlPQmhzT3pQRzlDaXQ0ajVRaDdZYnMxVGVuVkZnb3BQMTdlTWNNOFljZWtMZEZUZko0dVdWc2RBT1pLTVRodHVRcWpPT3F3YnZXeEhId3p3UkxPN0E",
+   "source": "France 24",
+   "date": "2026-12-02T08:00:00+00:00",
+   "hint": "Candidatures",
+   "query": "présidentielle 2027 primaire",
+   "channel": "Google Actualités",
+   "sections": [
+    "Sondages",
+    "Candidatures"
+   ],
+   "section": "Candidatures",
+   "people": [
+    "lisnard"
+   ],
+   "bords": [
+    "droite"
+   ],
+   "score": 68
   },
   {
    "title": "Grand oral de l’eau : une loi de programmation pluriannuelle pour l’eau gagne des adeptes chez les candidats",
@@ -27616,6 +27771,23 @@
    "score": 48
   },
   {
+   "title": "Logement et crédit immobilier : les programmes de 5 candidats aux présidentielles 2027",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaGpFSGU2NURUS29UcHlFUGJvSmhxbUhZb3pXYUFHczJrMl9nMDFVRzBXUTRzQUw1OEd1WmlwSmd0blN6WXJLSzBHUnhYMG85TUxvaG94a21vdnhiUzBzOXFUQURLazd2VjhMS21POXpBODMyWFJCcjFDRWN5eGhoQUEtaXd4S2tQa1hkQzFaOXVIbzVEczZqN3BUWUZaQ19SMWVxbTFSaUs4Zw",
+   "source": "Magnolia.fr",
+   "date": "2026-11-23T08:00:00+00:00",
+   "hint": "Programmes",
+   "query": "présidentielle 2027 programme",
+   "channel": "Google Actualités",
+   "sections": [
+    "Candidatures",
+    "Programmes"
+   ],
+   "section": "Programmes",
+   "people": [],
+   "bords": [],
+   "score": 60
+  },
+  {
    "title": "Présidentielle 2027 : Balle au Centre",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZFdKMzFFbVF0M1FReVFDY2U0bDNSS08xX1N1aGYzWnBxZ3dTdDVBTTVIb2tQM1doMjRVQXNGZ1pfNjNzSGVCUlI5RzZKWmtBNFVCN2xtbFRHZU5WMHdVVnZwT0ZQMlI2UXVfYTgxcTNJYWtvRkw2aVZPYU1paDh3RFV3N245ZDhvT2tQcTFMNFFTazYxR2p5ajFTRmpvQQ",
    "source": "Le Club de Mediapart",
@@ -30136,6 +30308,22 @@
    ],
    "bords": [],
    "score": 68
+  },
+  {
+   "title": "Présidentielle : l'Arcom va veiller au principe d'équité pour les créateurs de contenu",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPcWVGODZFNWNORmdnSjZnOWFrZEg5THNWaXQxUTliQzY4ZGxXd2dhVGRkUndGUnJGdVVPU3dSTHFJR3RmRndhaFhnWjBOVU1oQjlYM0QtcWFKcmhSOWtnNWRVUEJhRDU3amRIY0RXTk5kcGdVVGg1ekJTVnRmUXdpNVNheUV2Tzl0b2ZPSHdlNkVVdDFvRVpSZFZuRXc1MlNYRnF3SVo0RVFUTTF2ZmZiT0QxVkFaaWVCdzh5b2EyNTJGa3dvN2Uyd2J6LTVMYjdVVm52Z3A5ckNNdENB",
+   "source": "Stratégies",
+   "date": "2026-11-20T08:00:00+00:00",
+   "hint": "Règles & calendrier",
+   "query": "Arcom temps de parole présidentielle",
+   "channel": "Google Actualités",
+   "sections": [
+    "Règles & calendrier"
+   ],
+   "section": "Règles & calendrier",
+   "people": [],
+   "bords": [],
+   "score": 44
   },
   {
    "title": "Anasse 2027 : 28 heures sans baisse de salaire, travailler moins et travailler tous",
@@ -34183,6 +34371,26 @@
    "score": 26
   },
   {
+   "title": "« Fractures françaises » : Marine Le Pen et les limites de la « dédiabolisation » du RN à l’approche de l’élection présidentielle",
+   "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQZXVjaTR0TF9Jb3R2c3cwRXpmVTc1SGdRdlZQMkdrcDVoRE5qME9GMEx5MjJvemFSU3BpVl9BSVlXbzh5dy0wLWtsN1M2QWs5eG5PeFVWQlRweHlJQzUtSnRZX0tObVBWMU9IdGRNTEI2NW9qTXNlWFROWmRoMFNHaHJ6YVpBMVhWaXByb09ESlRPTnQ1NllwZXdpWmV0UHRaZDJRVXJULXR4dlpkd2Y2RWN5M20tOXlET2ZqX3JFa0ZGLTlPWndhR3N6MXVYM3hXN0VrT0ZlR3haZ1p6Y2d6NjJicTF3UE0ySW0zU0c4Q1ZoSUxLVDlaQlVWeGhtdkQ5YnlnVXU1clRZT095RHp2TUxDbHFaYXZfbGtZ",
+   "source": "Le Monde.fr",
+   "date": "2026-11-16T08:00:00+00:00",
+   "hint": "Personnalités",
+   "query": "\"Marine Le Pen\" présidentielle",
+   "channel": "Google Actualités",
+   "sections": [
+    "Partis & alliances"
+   ],
+   "section": "Partis & alliances",
+   "people": [
+    "le-pen"
+   ],
+   "bords": [
+    "extreme-droite"
+   ],
+   "score": 32
+  },
+  {
    "title": "Le congrès du MoDem reporté à l’après-présidentielle, François Bayrou ne renonce pas à l’idée d’une primaire ouverte",
    "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOenFfdU5Ob1FJNkEyOFM4SXpXT0FuaG9URlFmNTN2N19EbG54NjktSVVCV2NlRVhjTDRORVBiTUxPOERSUTFqZkFhaEFBanZRS2NlNUxiQjBVQjNUTG9nUnhWSEJ4TzFVR2c5R2pRLVJSX1pENkxHTjRiTVVGdU9yckRLLTBYSDlkYUt2dHZlVl84NjBaRkJNcXRDMDFkOUptZEt3M2t4cjdWM0hnUV9Bay1kbU9Ka1dmN2prNEFTTHJEcWJiNDVfMmpoOGlKUGRlclJxZlRkMm9xNmxtVE5RNlppenNlalZ2T0x2WnF5VTlXYkcwWEZibXFn",
    "source": "Contexte",
@@ -34718,6 +34926,26 @@
    "people": [],
    "bords": [],
    "score": 40
+  },
+  {
+   "title": "Permis gratuit, APL, climatisation des écoles: Marine Le Pen passe son \"Brevet présidentiel\"",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVHloX2RBU041R2QzVW9DclNnbEhWRi1DQkxFQTc1ZHBWeE1uMV9aTkpZMDlSU3BTaEQ3azh1dlZNbUhzZG1HSl9ILTkxTjJGZ0JjVXBrTXN1clNvTnh3OWdtNXQ2cGxkNWZ1eDF3OURzNUdweUY5U1Jjb1lydGxIdFdYT3FYM1FqX016UW5zREdKUklxVGZqNThoYUJYbFBxbE9la0pzRW5jLU5yTFRNaFpVRQ",
+   "source": "LCP-Assemblée nationale",
+   "date": "2026-11-15T08:00:00+00:00",
+   "hint": "Personnalités",
+   "query": "\"Marine Le Pen\" présidentielle",
+   "channel": "Google Actualités",
+   "sections": [
+    "Programmes"
+   ],
+   "section": "Programmes",
+   "people": [
+    "le-pen"
+   ],
+   "bords": [
+    "extreme-droite"
+   ],
+   "score": 44
   },
   {
    "title": "Présidentielle : il manque encore 100 parrainages à Marine Le Pen, où en sont ses concurrents ?",
