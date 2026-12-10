@@ -33,7 +33,9 @@ window.PRESI_FICHES = {
       mesures: [
         ["2 000 centres de santé d'ici 2030", "Des médecins salariés plus près de chez vous, sans dépassements d'honoraires.", ["eco_sante"], "eco-sante"],
         ["Sortir du pétrole, du gaz et du charbon", "Des aides pour changer de chauffage, plus de trains et de transports en commun.", ["eco_f24"], "eco-fossiles"],
-        ["Une « République écologique et citoyenne »", "Moins de pouvoir concentré dans les mains du président.", ["eco_f24"], "eco-republique"]
+        ["Une « République écologique et citoyenne »", "Moins de pouvoir concentré dans les mains du président.", ["eco_f24"], "eco-republique"],
+        ["SMIC à 2 000 € bruts dès 2027", "Environ 7 % de plus pour un salarié au SMIC.", ["tond_mif", "ps_salaires"], "eco-smic"],
+        ["Retraite à 62 ans, 60 ans pour les métiers pénibles", "Retour sur la réforme de 2023, avec un départ plus tôt pour les métiers durs.", ["retraites_cmp"], "eco-retraite"]
       ]
     },
     "glucksmann": {
@@ -54,7 +56,8 @@ window.PRESI_FICHES = {
         ["Chômage : 12 mois maximum avant 50 ans", "Si vous perdez votre emploi avant 50 ans, 12 mois d'indemnisation au lieu de 18 en général aujourd'hui.", ["debat_medef"], "attal-chomage"],
         ["Profs : +200 à 500 € nets par mois", "Une hausse de salaire pour les enseignants.", ["attal_ecole"], "attal-profs"],
         ["Budget à l'équilibre en dix ans", "Moins de dépenses publiques, dont 100 000 départs volontaires de fonctionnaires.", ["attal_fp"], "attal-budget"],
-        ["Partager le pouvoir avec les régions et les villes", "Plus de décisions prises au niveau local.", ["attal_const"], "attal-decentralisation"]
+        ["Partager le pouvoir avec les régions et les villes", "Plus de décisions prises au niveau local.", ["attal_const"], "attal-decentralisation"],
+        ["Retraite : fin de l'âge légal", "Vous partiriez quand vous voulez : moins de pension si vous partez tôt, plus si vous partez tard.", ["attal_ret"], "attal-retraite"]
       ]
     },
     "philippe": {
@@ -101,9 +104,12 @@ window.PRESI_FICHES = {
     },
     "zemmour": {
       qui: "Ancien journaliste, fondateur de Reconquête, candidat en 2022 (environ 7 %).",
-      note: "Il n'a pas encore réuni ses 500 parrainages. Il annonce que c'est sa dernière campagne.",
+      note: "Il n'a pas encore réuni ses 500 parrainages. Il annonce que c'est sa dernière campagne. Il fait campagne en binôme avec Sarah Knafo.",
       mesures: [
-        ["Une campagne centrée sur l'immigration et l'identité", "Son programme détaillé pour 2027 n'est pas encore publié.", ["zem_f24"]],
+        ["« Remigration » et référendum sur l'immigration", "Deux millions de départs visés en cinq ans, y compris des étrangers au chômage depuis plus de six mois.", ["zem_e1"], "zem-remigration"],
+        ["Suppression de la CSG sur les salaires", "Environ 10 % de salaire net en plus, selon lui, financé par des économies.", ["zem_fisc"], "zem-csg"],
+        ["Retraite par capitalisation", "Votre retraite dépendrait de plus en plus de votre épargne placée, sur 20 à 30 ans ; départ à 64 puis 65 ans.", ["zem_ret"], "zem-retraite"],
+        ["Fin du collège unique", "Orientation vers l'enseignement professionnel possible dès la 4e.", ["ecole_ps"]],
         ["L'union des droites", "Il se présente comme le seul à vouloir rassembler toute la droite.", ["zem_union"]]
       ]
     },
