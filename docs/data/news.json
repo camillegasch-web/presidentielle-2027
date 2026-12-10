@@ -1,9 +1,17 @@
 {
- "updated_at": "2026-12-10T13:55:28.864965+00:00",
- "sources_ok": 85,
+ "updated_at": "2026-12-10T13:56:10.653070+00:00",
+ "sources_ok": 83,
  "sources_total": 86,
  "new_count": 3,
  "source_errors": [
+  {
+   "source": "\"Fabien Roussel\" présidentielle",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "source": "Ouest-France",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
   {
    "source": "Public Sénat",
    "error": "HTTP Error 404: Not Found"
@@ -4010,8 +4018,7 @@
    "query": "présidentielle 2027 calendrier date premier tour",
    "channel": "Google Actualités",
    "sections": [
-    "Règles & calendrier",
-    "Analyses & débats"
+    "Règles & calendrier"
    ],
    "section": "Règles & calendrier",
    "people": [],
@@ -5811,8 +5818,7 @@
    "query": "inscription listes électorales 2027",
    "channel": "Google Actualités",
    "sections": [
-    "Règles & calendrier",
-    "Analyses & débats"
+    "Règles & calendrier"
    ],
    "section": "Règles & calendrier",
    "people": [

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T13:55:28.864965+00:00",
+ "updated_at": "2026-12-10T13:56:10.653070+00:00",
  "items": [
   {
    "title": "Présidentielle 2027 : David Lisnard peut-il vraiment devenir président ?",
@@ -265,6 +265,15 @@
    "bords": []
   },
   {
+   "title": "Voici les nouvelles pièces de 1, 2 et 5 centimes qui arriveront début 2027",
+   "url": "https://www.youtube.com/shorts/fvwyp2BzXuk",
+   "date": "2026-12-09T17:43:42+00:00",
+   "type": "video",
+   "show": "HugoDécrypte",
+   "people": [],
+   "bords": []
+  },
+  {
    "title": "Présidentielle 2027 : la percée de David Lisnard sur les réseaux sociaux est-elle authentique ?",
    "url": "https://www.youtube.com/shorts/ACFJs1N53Gk",
    "date": "2026-12-09T17:08:54+00:00",
@@ -336,6 +345,19 @@
    ]
   },
   {
+   "title": "La candidature de Marine Le Pen est-elle menacée ?",
+   "url": "https://www.youtube.com/watch?v=P9IZWFZ7WgM",
+   "date": "2026-12-08T19:03:10+00:00",
+   "type": "video",
+   "show": "HugoDécrypte",
+   "people": [
+    "le-pen"
+   ],
+   "bords": [
+    "extreme-droite"
+   ]
+  },
+  {
    "title": "«David Lisnard a un problème : il a un déficit de notoriété sur son programme et ses idées",
    "url": "https://www.youtube.com/shorts/IDR1R8QivQ0",
    "date": "2026-12-08T18:51:23+00:00",
@@ -373,6 +395,15 @@
    "bords": [
     "droite"
    ]
+  },
+  {
+   "title": "Le gouvernement souhaite octroyer le statut de boursier à 100 000 nouveaux étudiants dès 2027.",
+   "url": "https://www.youtube.com/shorts/_Agw6zoQ__U",
+   "date": "2026-12-07T15:34:30+00:00",
+   "type": "video",
+   "show": "HugoDécrypte",
+   "people": [],
+   "bords": []
   },
   {
    "title": "Présidentielle 2027 : les effets de l’émiettement des candidatures et des mouvements sociaux observés dans la grande enquête électorale du « Monde »",
@@ -882,8 +913,8 @@
   },
   {
    "name": "HugoDécrypte",
-   "url": null,
-   "ok": false
+   "url": "https://www.youtube.com/@hugodecrypteactus",
+   "ok": true
   },
   {
    "name": "Le Monde",
@@ -998,10 +1029,6 @@
   },
   {
    "source": "LCP",
-   "error": "HTTP Error 404: Not Found"
-  },
-  {
-   "source": "HugoDécrypte",
    "error": "HTTP Error 404: Not Found"
   },
   {
