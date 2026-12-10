@@ -1327,7 +1327,6 @@ function mesWeekHtml(full){
     <h2>${esc(m.titre)}</h2>
     <p class="mesw-who">${mono(m.cand)}<span><b>${esc(c.name)}</b> · ${esc(c.party)} · <button class="linkish" data-cand="${esc(m.cand)}">sa fiche</button></span></p>
     <div class="week-grid"><div><h4>La mesure en une phrase</h4><p>${esc(m.quoi)}</p></div><div><h4>Pourquoi cette semaine</h4><p>${esc(mw.pourquoi)}</p></div></div>
-    ${mesWhy(m)}
     ${mesBlock(m).replace('<details class="more-d mes-d">','<details class="more-d mes-d" open>')}
     ${others.length?`<h4 style="margin-top:24px">Les autres candidats sur la même question : « ${esc(q.q)} »</h4>
       <div class="mesw-oth">${others.map(id=>`<button class="mo" data-cand="${esc(id)}"><b>${esc(CAND[id].name)}</b><span>${esc(AP.CELLS[id][q.id][0])}</span></button>`).join("")}</div>
@@ -1492,11 +1491,11 @@ function renderFiche(id){
         <h2 class="fsec-t">${ms.length>1?`Ses ${ms.length} mesures clés`:"Ses mesures"}</h2>
         ${ms.length?`<ol class="kmes">${ms.map(([t,pv,src,mid])=>{ const m=mid&&MES_BY_ID[mid]; return `<li>
           <h3>${esc(t)}</h3>
-          ${m?mesHead(m):""}
+          ${m?mesHead(m,true):""}
           <p class="pv"><b>Pour vous :</b> ${esc(pv)}</p>
           ${m&&(m.quotidien||[]).length?`<ul class="mq-list">${m.quotidien.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`:""}
           <p class="srcl">${srcLinks(src)}</p>
-          ${m?mesBlock(m,true):""}
+          ${m?mesBlock(m,true,true):""}
         </li>`; }).join("")}</ol>`:empty("Son programme 2027 n'est pas encore détaillé dans la presse nationale. La fiche sera complétée dès qu'il sera publié.")}
       </section>
       ${th.length?`<section id="f-props" class="fsec">
@@ -1527,17 +1526,17 @@ function mesWhy(m){
   return `<div class="mwhy"><div class="mw-pro"><h4>Son raisonnement</h4><p>${esc(m.pourquoi)}</p></div>
     <div class="mw-con"><h4>Ce que lui opposent ses critiques</h4><ul>${(m.contre||[]).map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div></div>`;
 }
-function mesHead(m){
+function mesHead(m,why=false){
   const n=niveau(m), [lab]=(M.NIVEAUX||{})[n]||[""], v=[...(m.voies||[])].sort((a,b)=>((M.NIVEAU_VOIE||{})[b]||1)-((M.NIVEAU_VOIE||{})[a]||1))[0];
   return `<p class="mq">${esc(m.quoi)}</p>
-    ${mesWhy(m)}
+    ${why?mesWhy(m):""}
     <div class="mep-facts mfacts"><div><span class="k">Difficulté à appliquer</span>${meter(n)} <b>${esc(lab)}</b></div><div><span class="k">Délai probable</span><b>${esc(m.quand)}</b></div>${v&&M.VOIES[v]?`<div><span class="k">Qui décide</span><b>${esc(M.VOIES[v].qui)}</b></div>`:""}</div>`;
 }
-function mesBlock(m,inline=false){
+function mesBlock(m,inline=false,why=false){
   const n=niveau(m), [lab]=(M.NIVEAUX||{})[n]||[""];
   const hard=[...(m.voies||[])].sort((a,b)=>((M.NIVEAU_VOIE||{})[b]||1)-((M.NIVEAU_VOIE||{})[a]||1)).find(v=>(M.ETAPES||{})[v]);
   const li = a => a.map(x=>`<li>${esc(x)}</li>`).join("");
-  return `<details class="more-d mes-d"><summary>${inline?"Comment ce serait appliqué, et ce qui peut bloquer":"Le détail : comment, ce qui peut bloquer, le débat"}</summary><div class="more-b">
+  return `<details class="more-d mes-d"><summary>${why?"Comment ce serait appliqué, et ce qui peut bloquer":inline?"Comment ce serait appliqué, ce qui peut bloquer, ce que ça changerait, le débat":"Le détail : comment, ce qui peut bloquer, le débat"}</summary><div class="more-b">
     ${inline?"":`<p class="mep-quoi">${esc(m.quoi)}</p>`}
     <div class="mep-facts" ${inline?"hidden":""}><div><span class="k">Difficulté à appliquer</span>${meter(n)} <b>${esc(lab)}</b></div><div><span class="k">Délai probable</span><b>${esc(m.quand)}</b></div></div>
     <h4 class="mep-h">Comment ce serait appliqué</h4>
@@ -1545,7 +1544,7 @@ function mesBlock(m,inline=false){
     ${hard?`<p class="meta" style="margin:0 0 8px">Les étapes (${esc(M.VOIES[hard].nom)})</p><ol class="stepper">${li(M.ETAPES[hard])}</ol>`:""}
     <h4 class="mep-h">Ce qui peut bloquer</h4><ul class="blocks">${li(m.obstacles||[])}</ul>
     <h4 class="mep-h">Ce que ça changerait concrètement</h4><ul class="blocks">${li(m.quotidien||[])}</ul>
-    ${inline&&m.pourquoi?"":`<h4 class="mep-h">Pourquoi ça fait débat</h4>
+    ${why&&m.pourquoi?"":`<h4 class="mep-h">Pourquoi ça fait débat</h4>
     <div class="two" style="margin:0">
       <div class="box"><h4>Ce que disent ses défenseurs</h4><ul>${li(m.pour)}</ul></div>
       <div class="box"><h4>Ce que disent ses opposants</h4><ul>${li(m.contre)}</ul></div>
