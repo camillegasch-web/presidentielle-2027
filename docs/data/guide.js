@@ -10,6 +10,11 @@ window.PRESI_GUIDE = {
 updated: "2026-12-10",
 
 SOURCES: {
+  lfi_contre:{m:"LCP", t:"Contre-budget : LFI propose 106,4 milliards d'euros de recettes supplémentaires et 81,7 milliards de dépenses nouvelles", u:"https://lcp.fr/actualites/contre-budget-lfi-propose-1064-milliards-d-euros-de-recettes-supplementaires-et-817"},
+  lfi_ps_eco:{m:"Public Sénat", t:"Avec la « Nouvelle France », Jean-Luc Mélenchon fait de l'écologie la clé de voûte de son programme", u:"https://www.publicsenat.fr/actualites/politique/presidentielle-2027-avec-la-nouvelle-france-jean-luc-melenchon-fait-de-lecologie-la-cle-de-voute-de-son-programme"},
+  rn_ret_f24:{m:"France 24", t:"Réforme des retraites de Marine Le Pen : départ à 60 ou 62 ans, capitalisation et conditions durcies", u:"https://www.france24.com/fr/france/20261117-france-presidentielle-2027-reforme-des-retraites-marine-le-pen-depart-a-60-ou-62-ans-capitalisation-conditions-durcies"},
+  eco_accord_f24:{m:"France 24", t:"Les Écologistes annoncent avoir conclu un projet d'accord avec LFI", u:"https://www.france24.com/fr/france/20261130-presidentielle-fran%C3%A7aise-2027-ecologistes-annoncent-avoir-conclu-projet-accord-avec-france-insoumise-lfi"},
+  eco_accord_lcp:{m:"LCP", t:"Marine Tondelier annonce un accord avec LFI pour faire gagner Jean-Luc Mélenchon", u:"https://lcp.fr/actualites/presidentielle-2027-marine-tondelier-annonce-un-accord-avec-lfi-pour-faire-gagner-jean"},
   vid_gaspard:{m:"France 24", t:"Vers une campagne 2027 en ligne : Gaspard G lance ses entretiens politiques", u:"https://www.france24.com/fr/info-en-continu/20260408-vers-une-campagne-2027-en-ligne-gaspard-g-lance-ses-entretiens-politiques"},
   vid_gaspard_of:{m:"Ouest-France", t:"La présidentielle 2027 se jouera-t-elle sur les réseaux sociaux ? Le Youtubeur Gaspard G lance ses entretiens politiques", u:"https://www.ouest-france.fr/politique/la-presidentielle-2027-se-jouera-t-elle-sur-les-reseaux-sociaux-le-youtubeur-gaspard-g-lance-ses-entretiens-politiques-c30f00ae-340c-11f1-8a5e-b6af9f9ac015"},
   vid_legend_lis:{m:"France 24", t:"Présidentielle : Lisnard promet de « continuer à déranger » le microcosme politique", u:"https://www.france24.com/fr/info-en-continu/20261209-pr%C3%A9sidentielle-lisnard-promet-de-continuer-%C3%A0-d%C3%A9ranger-le-microcosme-politique"},

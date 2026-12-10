@@ -969,6 +969,52 @@ footer.foot{background:var(--navy)}
 .mw-pro p{margin:0;font-size:16px;line-height:1.6}
 .mw-con ul{margin:0;padding-left:18px;font-size:15px}.mw-con li{margin-bottom:5px}
 @media (max-width:760px){.mwhy{grid-template-columns:1fr}}
+
+/* débattre */
+.db-coeur{margin-top:18px;background:var(--navy);color:#fff;border-radius:16px;padding:22px 26px}
+.db-coeur h2{color:#fff;display:flex;align-items:center;gap:10px;font-size:clamp(24px,2.6vw,30px);font-weight:800;font-variation-settings:"wdth" 108}
+.db-coeur h2 .ic{stroke:var(--sun)}
+.db-coeur p{margin:10px 0 0;font-size:clamp(18px,1.8vw,21px);line-height:1.5;max-width:70ch;color:#e8eaff}
+.db-camps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:12px}
+.db-camp{background:var(--card);border-radius:12px;padding:16px 18px;border-top:4px solid var(--accent)}
+.db-camp h3{font-size:20px;font-weight:800;font-variation-settings:"wdth" 104;margin:0 0 8px}
+.db-camp ul{margin:0;padding-left:18px;font-size:15.5px}.db-camp li{margin-bottom:7px}
+.db-qs{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.db-qs li{background:var(--card);border-radius:12px;padding:14px 18px;display:grid;gap:4px;border-left:4px solid var(--sun)}
+.db-qs span{font-size:14px;font-weight:700;color:var(--muted)}
+.db-qs b{font:700 18px/1.4 var(--display);font-variation-settings:"wdth" 100;color:var(--ink)}
+.db-two{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:22px}
+.db-box{background:var(--env);border-radius:12px;padding:16px 18px}
+.db-box h3{font-size:19px;font-weight:800;margin:0 0 8px}
+.db-box ul{margin:0;padding-left:18px;font-size:15.5px}.db-box li{margin-bottom:6px}
+.db-warn{background:var(--hl)}
+@media (max-width:760px){.db-two{grid-template-columns:1fr}}
+/* combien ça coûte */
+.ct-list{margin-top:22px;display:grid;gap:10px}
+.ct-row{display:grid;grid-template-columns:230px minmax(0,1fr) minmax(0,1fr);gap:18px;background:var(--card);border-radius:12px;padding:16px 18px;align-items:start}
+.ct-row h4{font:700 14px/1.2 var(--text);color:var(--muted);margin:0 0 6px}
+.ct-row p{margin:0 0 6px;font-size:16px}
+.ct-presse{font-style:italic;color:var(--muted)}
+@media (max-width:900px){.ct-row{grid-template-columns:1fr}}
+/* ce qui a changé */
+.chs{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:12px}
+.ch{display:grid;grid-template-columns:170px minmax(0,1fr);gap:18px;background:var(--card);border-radius:12px;padding:16px 18px}
+.ch-d{font:700 15px/1.3 var(--display);color:var(--ink)}
+.ch-meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:0 0 6px}
+.ch-type{font-size:13px;font-weight:700;border-radius:999px;padding:3px 10px;background:var(--bg);color:var(--muted)}
+.ch-position .ch-type{background:var(--hl);color:#5a4310}
+.ch-programme .ch-type{background:var(--accent-soft);color:var(--accent)}
+.ch-alliance .ch-type{background:var(--navy);color:#fff}
+.ch-who{display:inline-flex;align-items:center;gap:8px;background:none;border:0;padding:0;color:var(--ink);font-size:15px}
+.ch-who .mono{width:28px;height:28px;font-size:11px}
+.ch h3{font-size:20px;font-weight:800;font-variation-settings:"wdth" 102;margin:0 0 6px}
+.ch-ba{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:8px 0}
+.ch-ba>div{border-radius:10px;padding:10px 12px;background:var(--bg)}
+.ch-ba>div:last-child{background:var(--accent-soft)}
+.ch-ba h4{font:700 13px var(--text);margin:0 0 4px;color:var(--muted)}
+.ch-ba p{margin:0;font-size:15.5px}
+.ch-b>p{margin:0 0 6px}
+@media (max-width:700px){.ch{grid-template-columns:1fr;gap:6px}.ch-ba{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -998,6 +1044,7 @@ footer.foot{background:var(--navy)}
 <script src="data/fiches.js"></script>
 <script src="data/apercu.js"></script>
 <script src="data/photos.js"></script>
+<script src="data/debat.js"></script>
 <script>
 {
 const G = window.PRESI_GUIDE || {SOURCES:{},THEMES:[],FAMILIES:[],RACE:{points:[]},CALENDAR:[],STEPS:[],GLOSSARY:[],MEDIA_GUIDE:[],LISTEN:[],RETRAITE_AGES:[]};
@@ -1016,6 +1063,7 @@ const MES_BY_ID = Object.fromEntries(MES.map(m=>[m.id,m]));
 const FI = window.PRESI_FICHES || {PRINCIPAUX:[],FICHES:{},COMPARE_DEFAUT:[]};
 const AP = window.PRESI_APERCU || {QUESTIONS:[],CELLS:{}};
 const PH = window.PRESI_PHOTOS || {};
+const DB = window.PRESI_DEBAT || {DEBATS:{},COUTS:{},INDEP:[],CHANGES:[]};
 const PG = window.PRESI_PROGRAMME || {WEEKS:[]};
 const FICHE = id => (FI.FICHES||{})[id] || {qui:"",mesures:[]};
 const PRINC = (FI.PRINCIPAUX||[]).filter(id=>CAND[id]);
@@ -1081,8 +1129,8 @@ const TABS = [
   ["semaine","L'actu de la campagne",renderSemaine,"Actu"],
   ["comprendre","Comprendre l'élection",renderComprendre,"Élection"],
 ];
-const HIDDEN = {course:renderCourse, interviews:renderInterviews, paysage:renderPaysage, actu:renderActus, ecouter:renderListen, carnet:renderNotebook, barometre:renderBarometre, methode:renderMethod};
-const SUIVRE = [["semaine","Cette semaine"],["course","Où en est la course"],["interviews","Interviews"],["actu","L'actu de la semaine"],["ecouter","Podcasts & émissions"]];
+const HIDDEN = {course:renderCourse, changements:renderChanges, interviews:renderInterviews, paysage:renderPaysage, actu:renderActus, ecouter:renderListen, carnet:renderNotebook, barometre:renderBarometre, methode:renderMethod};
+const SUIVRE = [["semaine","Cette semaine"],["course","Où en est la course"],["changements","Ce qui a changé"],["interviews","Interviews"],["actu","L'actu de la semaine"],["ecouter","Podcasts & émissions"]];
 const CANDNAV = [["candidats","Les candidats"],["paysage","Les camps politiques"]];
 const routeNav = (list,a) => `<div class="subnav" style="margin-top:20px">${list.map(([id,l])=>`<button class="chip big ${id===a?"on":""}" data-tab="${id}" aria-pressed="${id===a}">${l}</button>`).join("")}</div>`;
 const subnav = a => `<div class="subnav">${SUIVRE.map(([id,l])=>`<button class="chip big ${id===a?"on":""}" data-tab="${id}">${l}</button>`).join("")}</div>`;
@@ -1095,7 +1143,7 @@ let current = location.hash.slice(1); current = OLD[current] || current;
 if(!valid(current)) current = "accueil";
 const initial = current;
 function renderTabs(){
-  const nf = Object.keys(favs).length, GROUP = {paysage:"candidats", course:"semaine", interviews:"semaine", actu:"semaine", ecouter:"semaine"}, act = current.startsWith("c-") ? "candidats" : GROUP[current] || current;
+  const nf = Object.keys(favs).length, GROUP = {paysage:"candidats", course:"semaine", changements:"semaine", interviews:"semaine", actu:"semaine", ecouter:"semaine"}, act = current.startsWith("c-") ? "candidats" : GROUP[current] || current;
   $("#tabs").innerHTML = TABS.map(t=> `<button role="tab" aria-selected="${t[0]===act}" class="${t[0]===act?"active":""}" data-tab="${t[0]}"${t[3]==="⌂"?' aria-label="Accueil"':""}>${t[3]?`<span class="tl">${t[1]}</span><span class="ts"${t[3]==="⌂"?' aria-hidden="true"':""}>${t[3]==="⌂"?'<svg viewBox="0 0 24 24" class="home-ic"><path d="M4 11l8-7 8 7M6 9.5V20h4.5v-6h3v6H18V9.5"/></svg>':t[3]}</span>`:t[1]}</button>`).join("");
   $("#nbc").textContent = nf ? ` · ${nf}` : "";
   const tb=$("#tabs"), ta=tb.querySelector(".active"); if(ta && tb.scrollWidth>tb.clientWidth) tb.scrollLeft = Math.max(0, ta.offsetLeft - tb.offsetLeft - (tb.clientWidth-ta.offsetWidth)/2);
@@ -1278,6 +1326,9 @@ function searchIndex(){
    ["Comment on vote","Les deux tours, l'inscription sur les listes","data-anchor-go=\"c-vote\"","voter inscription inscrire tour bureau"],
    ["Le calendrier","Toutes les dates jusqu'au 2 mai 2027","data-anchor-go=\"c-cal\"","dates quand avril mai"],
    ["Un président ne décide pas seul","Ses pouvoirs, l'Assemblée, le Conseil constitutionnel","data-anchor-go=\"c-pouvoir\"","pouvoirs president assemblee loi"],
+   ["Débattre","Les arguments de chaque camp et les questions à poser","data-cmode=\"debat\"","debat debattre arguments questions famille amis discussion"],
+   ["Combien ça coûte ?","Ce que chaque candidat annonce, et qui paierait","data-cmode=\"cout\"","cout couts chiffrage financement budget milliards"],
+   ["Ce qui a changé","Le journal de la campagne : positions, programmes, candidatures","data-tab=\"changements\"","changement change revirement historique journal"],
    ["Où en est la course","Sondages, alliances, primaires","data-tab=\"course\"","sondage sondages primaire alliance favori"],
    ["Interviews des candidats","Radio et télé, repérées chaque matin","data-tab=\"interviews\"","interview emission radio tele video"],
    ["Podcasts & émissions","Pour approfondir","data-tab=\"ecouter\"","podcast ecouter"],
@@ -1446,12 +1497,75 @@ function showTerm(b){
 }
 function hideTerm(){ const g=$("#gtip"); if(g){ g.hidden=true; g.dataset.for=""; } }
 
+/* ---------- Débattre ---------- */
+function renderDebat(){
+  const th = G.THEMES.find(t=>t.id===state.theme) || G.THEMES[0], d = DB.DEBATS[th.id] || {camps:[],questions:[],chiffres:[],pieges:[]};
+  $("#main").innerHTML = `
+  <section class="wrap page-top">
+    ${cmpnav("debat")}
+    <h1 class="page-title">Débattre</h1>
+    <p class="lede">Pour une discussion entre amis ou en famille : sur chaque sujet, le cœur du désaccord, les meilleurs arguments de chaque camp, les questions à poser à chacun, et les pièges à éviter.</p>
+    <div class="chips" style="margin:22px 0 8px">${G.THEMES.map(t=>`<button class="chip big ${t.id===th.id?"on":""}" data-dtheme="${esc(t.id)}">${icon(t.id)}${esc(t.label)}</button>`).join("")}</div>
+    <div class="db-coeur"><h2>${icon(th.id)}${esc(th.label)}</h2><p>${esc(d.coeur||th.enjeu)}</p></div>
+    <div class="kick"><h2>Les meilleurs arguments de chaque camp</h2><span>De la gauche à la droite</span></div>
+    <div class="db-camps">${d.camps.map(c=>`<section class="db-camp"><h3>${esc(c.b)}</h3><ul>${c.args.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></section>`).join("")}</div>
+    <div class="kick"><h2>Les questions à poser</h2><span>Une question difficile pour chaque position</span></div>
+    <ul class="db-qs">${d.questions.map(([a,q])=>`<li><span>${esc(a)}</span><b>${esc(q)}</b></li>`).join("")}</ul>
+    <div class="db-two">
+      <div class="db-box"><h3>Les chiffres à avoir en tête</h3><ul>${d.chiffres.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div>
+      <div class="db-box db-warn"><h3>Les pièges à éviter</h3><ul>${d.pieges.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div>
+    </div>
+    <p class="aside read" style="margin-top:18px">Les arguments reprennent les positions sourcées des candidats ; ils sont présentés pour comprendre chaque camp, pas pour le défendre. <button class="linkish" data-theme="${esc(th.id)}">Voir ce sujet en détail</button></p>
+  </section>`;
+}
+
+/* ---------- Combien ça coûte ? ---------- */
+function renderCout(){
+  const ids=PRINC.filter(id=>DB.COUTS[id]);
+  $("#main").innerHTML = `
+  <section class="wrap page-top">
+    ${cmpnav("cout")}
+    <h1 class="page-title">Combien ça coûte ?</h1>
+    <p class="lede">Ce que chaque candidat annonce pour ses finances, et qui paierait. Ce sont les chiffres des candidats eux-mêmes : ils ne sont pas vérifiés.</p>
+    <div class="note blue read" style="margin-top:18px"><b>Les chiffrages indépendants.</b> ${(DB.INDEP||[]).length?"":"Aucun organisme indépendant n'a encore publié de chiffrage complet des programmes 2027. Ces instituts publient en général leurs estimations dans les semaines qui précèdent le vote : elles seront ajoutées ici dès leur parution, à côté des chiffres des candidats."}</div>
+    ${(DB.INDEP||[]).length?`<ul class="db-indep">${DB.INDEP.map(x=>`<li><b>${esc(x.t)}</b> ${esc(x.d)} ${srcLinks(x.src)}</li>`).join("")}</ul>`:""}
+    <div class="ct-list">${ids.map(id=>{ const c=DB.COUTS[id]; return `<div class="ct-row">
+      <button class="qv-who" data-cand="${esc(id)}">${mono(id)}<span><b>${nameHtml(id)}</b><small>${esc(CAND[id].party)}</small></span></button>
+      <div><h4>Ce qui est annoncé</h4><p>${esc(c.annonce)}</p></div>
+      <div><h4>Qui paierait, d'après le candidat</h4><p>${esc(c.paie)}</p>${c.presse?`<p class="ct-presse">${esc(c.presse)}</p>`:""}${srcLinks(c.src)}</div>
+    </div>`; }).join("")}</div>
+  </section>`;
+}
+
+/* ---------- Ce qui a changé ---------- */
+const CHTYPES = {position:"Changement de position",programme:"Programme",candidature:"Candidature",alliance:"Alliance"};
+function changeHtml(c,withWho=true){
+  const who = c.cand&&CAND[c.cand] ? `<button class="ch-who" data-cand="${esc(c.cand)}">${mono(c.cand)}<b>${esc(CAND[c.cand].name)}</b></button>` : (c.nom?`<span class="ch-who"><b>${esc(c.nom)}</b></span>`:"");
+  return `<li class="ch ch-${esc(c.type)}"><div class="ch-d">${fmtDay(c.d)}</div><div class="ch-b">
+    <p class="ch-meta"><span class="ch-type">${esc(CHTYPES[c.type]||c.type)}</span>${withWho?who:""}</p>
+    <h3>${esc(c.t)}</h3>
+    ${c.avant?`<div class="ch-ba"><div><h4>Avant</h4><p>${esc(c.avant)}</p></div><div><h4>Maintenant</h4><p>${esc(c.apres||"")}</p></div></div>`:(c.apres?`<p>${esc(c.apres)}</p>`:"")}
+    ${srcLinks(c.src)}</div></li>`;
+}
+function renderChanges(){
+  const f=state.chtype||"", L=(DB.CHANGES||[]).filter(c=>!f||c.type===f).sort((a,b)=>b.d.localeCompare(a.d));
+  $("#main").innerHTML = `
+  <section class="wrap page-top">
+    ${subnav("changements")}
+    <h1 class="page-title" style="margin-top:22px">Ce qui a changé</h1>
+    <p class="lede">Le journal de la campagne : les candidatures et les retraits, les programmes publiés, les alliances, et surtout les candidats qui changent de position. Mis à jour chaque semaine, avec les sources.</p>
+    <div class="chips" style="margin:20px 0 6px"><button class="chip big ${f?"":"on"}" data-chtype="">Tout</button>${Object.entries(CHTYPES).map(([k,l])=>`<button class="chip big ${f===k?"on":""}" data-chtype="${k}">${l}</button>`).join("")}</div>
+    ${L.length?`<ol class="chs">${L.map(c=>changeHtml(c)).join("")}</ol>`:empty("Rien dans cette catégorie pour l'instant.")}
+  </section>`;
+}
+
 /* ---------- Fiche candidat ---------- */
 function renderFiche(id){
   const c=CAND[id], f=FICHE(id), ms=f.mesures||[], P=c.positions||{}, th=G.THEMES.filter(t=>(P[t.id]||[]).length);
   const nPos=th.reduce((a,t)=>a+P[t.id].length,0), itw=interviewsOf(id).slice(0,6), vids=f.videos||[];
   const i=PRINC.indexOf(id), prev=i>0?PRINC[i-1]:null, next=i>=0&&i<PRINC.length-1?PRINC[i+1]:null;
-  const toc=[["f-parcours","Son parcours",!!(f.bio||(f.parcours||[]).length)],["f-mesures","Ses mesures clés",ms.length],["f-props","Toutes ses propositions",th.length],["f-videos","Ses vidéos",true],["f-camp","Son camp",true]].filter(x=>x[2]);
+  const chg=(DB.CHANGES||[]).filter(c=>c.cand===id).sort((a,b)=>b.d.localeCompare(a.d));
+  const toc=[["f-parcours","Son parcours",!!(f.bio||(f.parcours||[]).length)],["f-changes","Ce qui a changé",chg.length],["f-mesures","Ses mesures clés",ms.length],["f-props","Toutes ses propositions",th.length],["f-videos","Ses vidéos",true],["f-camp","Son camp",true]].filter(x=>x[2]);
   const big = PH[id] ? `<img src="${esc(PH[id].src)}" alt="${esc(c.name)}">` : `<span class="fh-mono" aria-hidden="true">${esc(initials(c.name))}</span>`;
   $("#main").innerHTML = `
   <section class="fiche-hero"><div class="wrap fh">
@@ -1487,6 +1601,7 @@ function renderFiche(id){
         ${(f.parcours||[]).length?`<ol class="ptl">${f.parcours.map(([y,t])=>`<li><span class="y">${esc(y)}</span><span class="t">${esc(t)}</span></li>`).join("")}</ol>`:""}
         ${f.wiki?`<p class="aside" style="margin-top:12px">Faits publics de sa carrière. Pour aller plus loin : <a href="https://fr.wikipedia.org/wiki/${encodeURIComponent(f.wiki.replace(/ /g,"_"))}" target="_blank" rel="noopener">sa page Wikipédia ↗</a></p>`:""}
       </section>`:""}
+      ${chg.length?`<section id="f-changes" class="fsec"><h2 class="fsec-t">Ce qui a changé</h2><ol class="chs">${chg.map(c=>changeHtml(c,false)).join("")}</ol><p style="margin:10px 0 0"><button class="linkish" data-tab="changements">Tous les changements de la campagne</button></p></section>`:""}
       <section id="f-mesures" class="fsec">
         <h2 class="fsec-t">${ms.length>1?`Ses ${ms.length} mesures clés`:"Ses mesures"}</h2>
         ${ms.length?`<ol class="kmes">${ms.map(([t,pv,src,mid])=>{ const m=mid&&MES_BY_ID[mid]; return `<li>
@@ -1575,9 +1690,9 @@ function retraiteFig(){
   </figure>`;
 }
 
-const CMODES = [["apercu","Le tableau"],["sujet","Un sujet en détail"],["duel","Deux candidats face à face"]];
+const CMODES = [["apercu","Le tableau"],["sujet","Un sujet en détail"],["duel","Deux candidats face à face"],["debat","Débattre"],["cout","Combien ça coûte ?"]];
 const cmpnav = a => `<div class="subnav">${CMODES.map(([id,l])=>`<button class="chip big ${id===a?"on":""}" data-cmode="${id}">${l}</button>`).join("")}</div>`;
-function renderCompare(){ return state.cmode==="duel" ? renderDuel() : state.cmode==="sujet" ? renderQuestions() : renderApercu(); }
+function renderCompare(){ return state.cmode==="duel" ? renderDuel() : state.cmode==="sujet" ? renderQuestions() : state.cmode==="debat" ? renderDebat() : state.cmode==="cout" ? renderCout() : renderApercu(); }
 function renderQuestions(){
   const th = G.THEMES.find(t=>t.id===state.theme) || G.THEMES[0];
   const rows=[], without=[];
@@ -2020,6 +2135,8 @@ document.addEventListener("click",e=>{
   const gc=e.target.closest("[data-gcatgo]");
   if(gc){ Object.assign(state,{gq:"",gcat:gc.dataset.gcatgo}); state.sub.comprendre="c-lex"; return go("comprendre"); }
   if(!e.target.closest("#gtip")) hideTerm();
+  const dt=e.target.closest("[data-dtheme]"); if(dt){ state.theme=dt.dataset.dtheme; const y=scrollY; renderDebat(); annotate($("#main")); scrollTo({top:y}); return; }
+  const ct=e.target.closest("[data-chtype]"); if(ct){ state.chtype=ct.dataset.chtype; renderChanges(); annotate($("#main")); return; }
   const gA=e.target.closest("[data-goanchor]");
   if(gA){ const [pg,an]=gA.dataset.goanchor.split("|"); go(pg); const el=document.getElementById(an); if(el) el.scrollIntoView(); return; }
   const ag=e.target.closest("[data-aqgo],[data-gloss]");
