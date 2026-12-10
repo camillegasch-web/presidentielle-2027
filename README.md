@@ -5,12 +5,14 @@ Guide non partisan de l'élection présidentielle française de 2027, écrit sim
 Site : https://camillegasch-web.github.io/presidentielle-2027/
 
 ## Rubriques
-Cinq onglets, chacun découpé en sous-onglets courts :
-- **Le guide** (page d'accueil) : un parcours en 6 étapes courtes pour partir de zéro : comment on vote, gauche et droite, les forces en présence, les candidats sur une ligne, qui veut quoi, à vous de jouer. Chaque étape finit par un encadré « À retenir » ; la progression est gardée dans le navigateur. Le paysage politique détaillé (camps, carte) s'ouvre depuis le guide.
-- **Les candidats** : une fiche par candidat ; sous-onglets « Où en est la course », « À venir », « Se faire son avis ». Chaque fiche : chaque grande mesure dit ce qu'elle changerait pour vous ; en un clic, le détail : difficulté à l'appliquer (selon le chemin juridique), étapes, ce qui peut bloquer, effets concrets, arguments pour et contre.
-- **Comparer** : « En un coup d'œil » (tableau des principaux candidats sur 8 grandes questions, une réponse courte et sourcée par case, `docs/data/apercu.js`), « Sujet par sujet », ou deux candidats côte à côte.
-- **Actu & interviews** : les candidats en interview, l'actu de la semaine, les podcasts et émissions conseillés.
-- **Comprendre l'élection** : le vote, les pouvoirs du président, le calendrier, le lexique, où s'informer.
+Cinq onglets, pensés comme les questions qu'on se pose :
+- **Accueil** : « Que voulez-vous savoir ? ». Une recherche (un nom, un sujet, un mot : « Attal », « retraite », « 49.3 ») et des entrées par question : je pars de zéro, qui sont les candidats, que propose un candidat, qui propose quoi sur un sujet, où en est la course, comment marche l'élection.
+- **Les candidats** : une fiche par candidat, et « Les camps politiques » (la carte des camps, puis chaque camp en détail). Chaque fiche : chaque grande mesure dit ce qu'elle changerait pour vous ; en un clic, le détail : difficulté à l'appliquer, étapes, ce qui peut bloquer, effets concrets, arguments pour et contre.
+- **Qui veut quoi ?** : le tableau des principaux candidats sur 8 grandes questions (`docs/data/apercu.js`), un sujet en détail, ou deux candidats face à face.
+- **L'actu de la campagne** : où en est la course (sondages, alliances, prochaines dates), les interviews, l'actu de la semaine, les podcasts.
+- **Comprendre l'élection** : le guide pas à pas (6 étapes, l'essentiel en tête de chaque étape), le vote, les pouvoirs du président, le calendrier, le lexique, où s'informer.
+
+Partout, les sigles et mots techniques (RN, LFI, primaire, 49.3, CSG…) sont soulignés en pointillé : on les touche pour avoir l'explication.
 
 Et aussi **Mon carnet** (en haut à droite), le **Baromètre médiatique** et la **Méthode** (en bas de page).
 
