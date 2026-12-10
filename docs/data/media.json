@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T13:06:28.901657+00:00",
+ "updated_at": "2026-12-10T13:31:17.428572+00:00",
  "items": [
   {
    "title": "Mélenchon accusé d'antisémitisme après avoir relayé des messages polémiques sur ses réseaux sociaux",
@@ -12,6 +12,19 @@
    ],
    "bords": [
     "gauche-radicale"
+   ]
+  },
+  {
+   "title": "Edouard Philippe, peut-il rebondir ?",
+   "url": "https://www.youtube.com/watch?v=IRqxCQzEkY4",
+   "date": "2026-12-10T12:58:24+00:00",
+   "type": "video",
+   "show": "Public Sénat",
+   "people": [
+    "philippe"
+   ],
+   "bords": [
+    "centre"
    ]
   },
   {

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T13:06:28.901657+00:00",
+ "updated_at": "2026-12-10T13:31:17.428572+00:00",
  "method": "Nombre de titres d'articles collectés citant la personnalité. Mesure d'exposition dans les titres collectés, pas une intention de vote.",
  "people": [
   {
@@ -127,8 +127,8 @@
    "name": "Jean-Luc Mélenchon",
    "family": "La France insoumise",
    "bord": "gauche-radicale",
-   "d7": 73,
-   "d30": 212,
+   "d7": 71,
+   "d30": 213,
    "daily30": [
     2,
     6,
@@ -150,10 +150,10 @@
     3,
     2,
     9,
-    10,
     11,
-    3,
-    11,
+    12,
+    4,
+    9,
     8,
     20,
     9,
@@ -451,8 +451,8 @@
     2,
     1,
     2,
-    4,
-    11,
+    5,
+    10,
     1,
     3,
     7,
@@ -487,8 +487,8 @@
    "name": "Édouard Philippe",
    "family": "Horizons",
    "bord": "centre",
-   "d7": 54,
-   "d30": 154,
+   "d7": 55,
+   "d30": 155,
    "daily30": [
     3,
     7,
@@ -519,7 +519,7 @@
     6,
     5,
     16,
-    17
+    18
    ],
    "latest": [
     {
@@ -574,11 +574,11 @@
     3,
     4,
     6,
-    18,
-    8,
+    19,
+    7,
+    4,
     4,
     3,
-    4,
     6
    ],
    "latest": [
@@ -607,7 +607,7 @@
    "name": "David Lisnard",
    "family": "Nouvelle Énergie",
    "bord": "droite",
-   "d7": 124,
+   "d7": 123,
    "d30": 260,
    "daily30": [
     3,
@@ -632,13 +632,13 @@
     7,
     6,
     11,
-    10,
+    11,
     15,
-    5,
-    14,
-    20,
-    29,
-    22,
+    4,
+    15,
+    19,
+    30,
+    21,
     19
    ],
    "latest": [
@@ -727,7 +727,7 @@
    "name": "Marine Le Pen",
    "family": "Rassemblement national",
    "bord": "extreme-droite",
-   "d7": 108,
+   "d7": 106,
    "d30": 214,
    "daily30": [
     1,
@@ -752,13 +752,13 @@
     4,
     4,
     5,
-    5,
-    13,
+    7,
+    11,
     6,
-    13,
-    18,
-    28,
-    18,
+    14,
+    17,
+    29,
+    17,
     12
    ],
    "latest": [
@@ -811,8 +811,8 @@
     0,
     4,
     2,
-    2,
-    5,
+    3,
+    4,
     6,
     7,
     0,

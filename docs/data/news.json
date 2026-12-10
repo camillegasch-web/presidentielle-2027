@@ -1,12 +1,88 @@
 {
- "updated_at": "2026-12-10T13:06:28.901657+00:00",
- "sources_ok": 85,
+ "updated_at": "2026-12-10T13:31:17.428572+00:00",
+ "sources_ok": 58,
  "sources_total": 86,
  "new_count": 7,
  "source_errors": [
   {
-   "source": "Public Sénat",
-   "error": "HTTP Error 404: Not Found"
+   "source": "présidentielle 2027 candidat déclaré",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "source": "présidentielle 2027 parrainages",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "source": "présidentielle 2027 programme",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "source": "présidentielle 2027 propositions",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "source": "présidentielle 2027 pouvoir d'achat",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "source": "présidentielle 2027 immigration",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "source": "Conseil constitutionnel présidentielle 2027",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "source": "CNCCFP comptes de campagne présidentielle",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "source": "inscription listes électorales 2027",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "source": "présidentielle 2027 vrai ou faux",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "source": "présidentielle 2027 analyse",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "source": "présidentielle 2027 entretien",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "source": "\"Anasse Kazib\" présidentielle",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "source": "\"Fabien Roussel\" présidentielle",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "source": "\"Marine Tondelier\" présidentielle",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "source": "\"Gabriel Attal\" présidentielle",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "source": "\"Bruno Retailleau\" présidentielle",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "source": "\"Nicolas Dupont-Aignan\" présidentielle",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "source": "\"Florian Philippot\" présidentielle",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "source": "\"François Asselineau\" présidentielle",
+   "error": "HTTP Error 429: Too Many Requests"
   }
  ],
  "source_count": 222,
@@ -131,6 +207,26 @@
  ],
  "method": "Classement automatique sur le titre, la source et la date ; aucune lecture du texte intégral.",
  "articles": [
+  {
+   "title": "EN DIRECT, présidentielle 2027 : les adhérents écologistes votent jusqu’à dimanche sur l’accord de coalition avec LFI",
+   "url": "https://www.lemonde.fr/politique/live/2026/12/10/en-direct-presidentielle-2027-les-adherents-ecologistes-votent-jusqu-a-dimanche-sur-l-accord-de-coalition-avec-lfi_6819389_823448.html",
+   "source": "Le Monde",
+   "date": "2026-12-10T13:29:26+00:00",
+   "hint": "Analyses & débats",
+   "query": "Flux Le Monde",
+   "channel": "RSS direct",
+   "sections": [
+    "Programmes",
+    "Partis & alliances"
+   ],
+   "section": "Programmes",
+   "people": [],
+   "bords": [
+    "gauche-radicale",
+    "ecologistes"
+   ],
+   "score": 54
+  },
   {
    "title": "Présidentielle 2027 : posez vos questions à Marine Tondelier, invitée du Grand Jury RTL avec Ouest-France ce dimanche",
    "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNYTNNQWxBOE14MDlXOXJQQ0xuRndYN2tKa1JtZ0dKdjJHZlRkeUhDa1NoX05jeGRvMUhXYk5panFxNUxEakRhMy1rdkdyUGd0QWVFRzU1UkRYbnI2NUVMUWVmZVhna0dnWjllVHZldk9FZTBnRzdpYlQ0ckhUa2xua3V5WE9YQ1pkQ0h2Q2VyVDF0a1A4eXF0aWpPLWpleUJiWFEtRFZnZTByMGxmQURVcDlIYjRjRkZ0Sm54Vnc2SzBEeUlteWtuU1dHS0Jvbk1kVXRUcHBabHNlVHV1VmNIenpSMVVnaUdoTnQ3YTZZTFYzR1VWb2xtdFZXcHNFUjFfdXV5WTgtM0RCVFJoczBLdm9sOXhjRnFyNXpjUEludUZTM1JDWGxhblhZS2c",
@@ -313,6 +409,22 @@
   },
   {
    "title": "Présidentielle 2027 : près d’un Français sur deux pourrait utiliser l’IA pour choisir leur candidat, les jeunes en tête",
+   "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNRXBCQld1a3VMQ05ZQVMwTVl2OVZyeEhXeS1tWE9iWVpva2FNS0c3enpVcE1wNzZfbmVxY1U2VUdDSHJYdTRuVXpockZGVnVsd2kzN3FxOHBvWThlaFVUSmtnNFBSRmpRSkRmeWZIMTU1RW5PMV9FcWlhVEN6M3dQUVpLUmlFc1ZsZzlBSDVkckVYRDlZQVlsVTVVcnRpTmM4Z3ItaGR1aTNOaGJMS0doMGtzaC1aT2JpUEQwajdMdlVraFNvZlJ6WHMwcUlYNkRCNEdmcFhkNHk0VWhHQmxmRzFOMC00ZkZEejgydERoYjYzRzNaX1M1alVxY0xKQzg2NnlKTUZDY21fdGE3T2JPREFINnhvclUwRW83YnNWOGNFNUd2OTZBdW1pU2Q",
+   "source": "Ouest-France",
+   "date": "2026-12-10T11:37:45+00:00",
+   "hint": "Analyses & débats",
+   "query": "site:ouest-france.fr présidentielle 2027",
+   "channel": "Google Actualités",
+   "sections": [
+    "Candidatures"
+   ],
+   "section": "Candidatures",
+   "people": [],
+   "bords": [],
+   "score": 60
+  },
+  {
+   "title": "Présidentielle 2027 : près d’un Français sur deux pourrait utiliser l’IA pour choisir son candidat, les jeunes en tête",
    "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNRXBCQld1a3VMQ05ZQVMwTVl2OVZyeEhXeS1tWE9iWVpva2FNS0c3enpVcE1wNzZfbmVxY1U2VUdDSHJYdTRuVXpockZGVnVsd2kzN3FxOHBvWThlaFVUSmtnNFBSRmpRSkRmeWZIMTU1RW5PMV9FcWlhVEN6M3dQUVpLUmlFc1ZsZzlBSDVkckVYRDlZQVlsVTVVcnRpTmM4Z3ItaGR1aTNOaGJMS0doMGtzaC1aT2JpUEQwajdMdlVraFNvZlJ6WHMwcUlYNkRCNEdmcFhkNHk0VWhHQmxmRzFOMC00ZkZEejgydERoYjYzRzNaX1M1alVxY0xKQzg2NnlKTUZDY21fdGE3T2JPREFINnhvclUwRW83YnNWOGNFNUd2OTZBdW1pU2Q",
    "source": "Ouest-France",
    "date": "2026-12-10T11:37:45+00:00",
@@ -945,6 +1057,26 @@
     "ecologistes"
    ],
    "score": 60
+  },
+  {
+   "title": "Présidentielle 2027 : Poutine prêt à « rétablir des relations » avec la France ; Édouard Philippe à Berlin",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOOV9MbFdNTDBYZlpMYWwwcGp2LUt1dEE1YkdKR280akVBbGVrZHVjZ2IweEFVSFVJTU5WYkR6djZVWk1PRUdraFNWdXhFSXhPWnZCZWdENUt1MXhyQnA4Ml9IeDVsak5vZHZjWHF6d3l0UExpZTJJekJGNDM4dDNSZnEwS016X010MXo4SjhGRmR2dllDUmhfYVJBN2xtcmxhZTV2ZkFhLTFNZkZhUDE1V2ExUkFVWFhDc2RYYmNyQXdMaGJs",
+   "source": "La Croix",
+   "date": "2026-12-10T08:54:04+00:00",
+   "hint": "Analyses & débats",
+   "query": "site:la-croix.com présidentielle 2027",
+   "channel": "Google Actualités",
+   "sections": [
+    "Analyses & débats"
+   ],
+   "section": "Analyses & débats",
+   "people": [
+    "philippe"
+   ],
+   "bords": [
+    "centre"
+   ],
+   "score": 48
   },
   {
    "title": "Résultats élection présidentielle 2027 à Saint-Brieuc (22000)",
@@ -1957,6 +2089,22 @@
    "people": [],
    "bords": [],
    "score": 42
+  },
+  {
+   "title": "Climat : 2027 sera \"très probablement\" l'année la plus chaude sur la planète, selon la météo britannique",
+   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNWTVOcWlLb2RPemE1alBhQ1FWWGJEcDQ2MlFhRWl0bEYwRng5cXlOS3BoakVPWGJtcnlpODFZNWVkOVNKWHZvazYtcW5mZnpPLUlpY0JLZ3hRZmZKcFdNRmtZUHR0TXFUUVlLcmxiM1ptSVZueU95cG5wajFPdkxiRFpPYmlwTWpzVHBuaDRQdzd3MFoxVm5GSFplSFpPOXc3UGdfVW5sOFkzQjVaWHlEcEpranA5cEtWeHUwRGJ3NWJhTG9fWk04M08xdXRBSjVhQ3BNYWhFU1hRZWZrMWdOS0NNdTZON1Nkb2ZvYlBCYmdybjdlb0U1NmRoMkVNVWUycmVlVDY2NnM",
+   "source": "France 24",
+   "date": "2026-12-10T03:25:45+00:00",
+   "hint": "Analyses & débats",
+   "query": "site:france24.com présidentielle 2027",
+   "channel": "Google Actualités",
+   "sections": [
+    "Programmes"
+   ],
+   "section": "Programmes",
+   "people": [],
+   "bords": [],
+   "score": 54
   },
   {
    "title": "Résultats élection présidentielle 2027 à Saint-Vert (43440)",
@@ -4612,8 +4760,7 @@
    "query": "présidentielle 2027 calendrier date premier tour",
    "channel": "RSS direct",
    "sections": [
-    "Règles & calendrier",
-    "Analyses & débats"
+    "Règles & calendrier"
    ],
    "section": "Règles & calendrier",
    "people": [],
@@ -4912,8 +5059,7 @@
    "query": "présidentielle 2027 calendrier date premier tour",
    "channel": "Google Actualités",
    "sections": [
-    "Règles & calendrier",
-    "Analyses & débats"
+    "Règles & calendrier"
    ],
    "section": "Règles & calendrier",
    "people": [],
@@ -6251,6 +6397,25 @@
    "score": 54
   },
   {
+   "title": "Budget 2027: \"Ça suffit de faire peur aux Français, ça ne va pas être le chaos si demain il y a une censure ou que le budget n'est pas voté\", explique Sabrina Sebaihi, députée Les Écologistes",
+   "url": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxPLXdXbGt1M2Z6U2RKMHpycDlNNll5M1JmUm5ZNnZaOFh6Sm1IdjlIc0dzSlc0VFBQcURpNzgzWDV2QTQzX28yRm9BODE2SFpjdzN4a01odWRuNVA4SkJOU3RFLUdxQmxiSmRtVmo3U2lHTVVGd3VXaU5XRlRMYVBsZTlOR1VGdUVpUF9WSUpwZXFPcWdmQVhEV1BEdWlLaEljUkF1NlNfbUlObWJoTHRGMVNoNFZiQXBCNkZzemotU3hfdFQ3bUZQUDI4ZXB4dUhpODVvUTJxcktzc1VfbXdiTmZmSzZZQjk4NXRYd1M0bjdFR1F2UlVESHBCTDBKbVQwUzdka0ZJdlZoQ18xeUFEOWhKNlhXbkxJUlRRbzlfcXllSmc4WDE2SmZTWjRjRU55UTAwdm9qc0liUGM0bk15NHc4UEVaNV93Vi1WZUUwM3JKLVVYdWlWZ0pxNFFOdGVocnc",
+   "source": "BFM",
+   "date": "2026-12-08T22:47:36+00:00",
+   "hint": "Analyses & débats",
+   "query": "site:bfmtv.com présidentielle 2027",
+   "channel": "Google Actualités",
+   "sections": [
+    "Programmes",
+    "Partis & alliances"
+   ],
+   "section": "Programmes",
+   "people": [],
+   "bords": [
+    "ecologistes"
+   ],
+   "score": 54
+  },
+  {
    "title": "Budget 2027, 49.3: \"Tout faire porter sur la fiscalité c'est mentir\", estime Guillaume Lacroix, président du Parti radical de gauche",
    "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQZldSM2hva2hNNVNJdHBLbk5Bc2VlaTlKa3BiRU5pZGw0ZGRHUG92Unc3amlibmpJSEttYnFtaGtVWEQ5ajRydG0tU3JFZ0Jhek0teVNHU1ZGRDdTdnIyTnhVemliRHdGd3FEdHBTV05na0piNGRkS2t5R0xTZGhaUGZaZUhsTnlqWDIybGUtZmpFNVVnaFp2RWpfZEhNckxTS214ZFRTM0k0Z2xOUGVVckEyZm9Cc1lNYUxlaVR0U1dJOVJPUkZVRF8xQ25ZdmtKbF96ckg4bEdQTndEYXdySlRyT2tJdV91TnhsYW5VUS1fdmo5LXZaZ1VDUndseTdNYWJMeHNLdDl1blo2OGFlbzY2TQ",
    "source": "BFM",
@@ -7154,7 +7319,7 @@
    "section": "Programmes",
    "people": [],
    "bords": [],
-   "score": 72
+   "score": 66
   },
   {
    "title": "Présidentielle 2027. « Les banques auront l’obligation de rémunérer les comptes courants », selon le programme de Marine Le Pen",
@@ -7174,7 +7339,7 @@
    "bords": [
     "extreme-droite"
    ],
-   "score": 60
+   "score": 54
   },
   {
    "title": "David Lisnard donné gagnant au second tour de la présidentielle selon un sondage: \"Pour l'instant, personne n'est qualifié\" au premier tour, rappelle Céline Imart, porte-parole de Bruno Retailleau",
@@ -7195,7 +7360,7 @@
    "bords": [
     "droite"
    ],
-   "score": 62
+   "score": 56
   },
   {
    "title": "Calendrier RH 2027 : dates clés, échéances et jours fériés",
@@ -7211,7 +7376,7 @@
    "section": "Règles & calendrier",
    "people": [],
    "bords": [],
-   "score": 56
+   "score": 50
   },
   {
    "title": "« Nous ne réclamons pas de budget pharaonique » : Pour la présidentielle de 2027, la filière cyber veut que l’État applique ses propres règles de sécurité",
@@ -8312,8 +8477,7 @@
    "query": "sondage présidentielle 2027",
    "channel": "Google Actualités",
    "sections": [
-    "Sondages",
-    "Fact-checking"
+    "Sondages"
    ],
    "section": "Sondages",
    "people": [
@@ -8324,7 +8488,7 @@
     "droite",
     "extreme-droite"
    ],
-   "score": 68
+   "score": 56
   },
   {
    "title": "Que disent les derniers sondages à quatre mois du premier tour ?",
@@ -8657,8 +8821,7 @@
    "query": "intentions de vote présidentielle 2027",
    "channel": "Google Actualités",
    "sections": [
-    "Sondages",
-    "Règles & calendrier"
+    "Sondages"
    ],
    "section": "Sondages",
    "people": [
@@ -8671,7 +8834,7 @@
     "droite",
     "extreme-droite"
    ],
-   "score": 70
+   "score": 56
   },
   {
    "title": "Faux-Vésigneul (51) : élection présidentielle 2027 - mesinfos",
@@ -11782,8 +11945,7 @@
    "query": "sondage présidentielle 2027",
    "channel": "Google Actualités",
    "sections": [
-    "Sondages",
-    "Règles & calendrier"
+    "Sondages"
    ],
    "section": "Sondages",
    "people": [
@@ -11794,7 +11956,7 @@
     "droite",
     "extreme-droite"
    ],
-   "score": 70
+   "score": 56
   },
   {
    "title": "Présidentielle 2017 : Emmanuel Macron favori pour le second tour",
@@ -14735,6 +14897,23 @@
    "score": 36
   },
   {
+   "title": "En 2027, les choix sur l’Ukraine pèseront sur la sécurité, les alliances de la France et la place de Paris en Europe",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPUThYNzFLbmI5VzB6TjFGeHR0dVN4T0N5OEkzeHlyejRGVUczZGNSQXF2MGw4RlVjekZHY0dKMTBkZzBKam5JcHItd2J5YUl5MVAyZTBHZ3NkSmZ5Q2VTbXNhSjBZcUZwWjAyc1ZVaDR3ZC1LTnFPZGNhemNvX29PYjlHVkRUNGRGM0lZWDhmWGI4N3pyWE10R1dsSlFJcnBiZHRFTk1uSlFyVDdKOEc5R0xJWVhTN1dSZlRPamwyZjBWaHl4enVnTVotWVRVems2MjIyMEoyRkU4MEZ3ZkdEczByMS1XQzloWGdCM2lxSHVmZ3FWVkE",
+   "source": "https://www.parlons-politique.fr/",
+   "date": "2026-12-04T19:50:17+00:00",
+   "hint": "Programmes",
+   "query": "présidentielle 2027 sécurité",
+   "channel": "Google Actualités",
+   "sections": [
+    "Programmes",
+    "Partis & alliances"
+   ],
+   "section": "Programmes",
+   "people": [],
+   "bords": [],
+   "score": 48
+  },
+  {
    "title": "Présidentielle 2027 : Edouard Philippe doit « sortir ses tripes » dans sa campagne, exhorte Gérald Darmanin",
    "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOSzFIaml2dGV3WU1aOTRrYkppeC15cTU5LVJkRFltczY3MlZuRnhkb0daQ2kySWhfVHFmemNxa05nVlJHaVh2TDFSbjBiNFljTnlPM3hVVTQ4dU5fRlBXcFNsOVY0X0ZEUEJrUXFkLWJSMkNqdjBZQ2hsWEhSRlVBNUxEZVRPWTJBTWR3T1lfZmwxVV9NZjBwcEF6NTlVa0h4dGs4VHJROFY3eTJwa1NnZEtiVjkwcXRxRlJHUWtobUZGVVhzaW9ySnVEbkVxa2ZJMXNoUThKd0p6ckJEWnJTVE9PN3E3c0I4Z1ZsSVBqUWVSb1psa0t3T0NwRGEtS0ZwaGc",
    "source": "Le Monde.fr",
@@ -17147,7 +17326,7 @@
    "bords": [
     "droite"
    ],
-   "score": 74
+   "score": 68
   },
   {
    "title": "Présidentielle 2027 : « Notre devoir, c’est d’éliminer Mélenchon au premier tour et Marine Le Pen au second », martèle Valérie Pécresse",
@@ -17158,8 +17337,7 @@
    "query": "intentions de vote présidentielle 2027",
    "channel": "Google Actualités",
    "sections": [
-    "Sondages",
-    "Analyses & débats"
+    "Sondages"
    ],
    "section": "Sondages",
    "people": [
@@ -17170,7 +17348,7 @@
     "gauche-radicale",
     "extreme-droite"
    ],
-   "score": 56
+   "score": 50
   },
   {
    "title": "Primaire de la droite et du centre : « Si en février nous avons plus d’un candidat, alors on pourrait voir s’installer le duel entre Madame Le Pen et Monsieur Mélenchon », prévient Gérard Larcher",
@@ -17193,7 +17371,7 @@
     "gauche-radicale",
     "extreme-droite"
    ],
-   "score": 54
+   "score": 48
   },
   {
    "title": "Présidentielle 2027 : les nouvelles convergences des électorats de droite et du RN",
@@ -17809,13 +17987,12 @@
    "channel": "Google Actualités",
    "sections": [
     "Candidatures",
-    "Règles & calendrier",
     "Fact-checking"
    ],
    "section": "Candidatures",
    "people": [],
    "bords": [],
-   "score": 74
+   "score": 60
   },
   {
    "title": "Présidentielle 2027: la liste des candidats déclarés et potentiels",
@@ -17826,13 +18003,12 @@
    "query": "présidentielle 2027 candidature",
    "channel": "Google Actualités",
    "sections": [
-    "Candidatures",
-    "Règles & calendrier"
+    "Candidatures"
    ],
    "section": "Candidatures",
    "people": [],
    "bords": [],
-   "score": 62
+   "score": 48
   },
   {
    "title": "Écologie et environnement : les propositions des candidats à la présidentielle 2027",
@@ -18253,13 +18429,12 @@
    "query": "sondage présidentielle 2027",
    "channel": "Google Actualités",
    "sections": [
-    "Sondages",
-    "Fact-checking"
+    "Sondages"
    ],
    "section": "Sondages",
    "people": [],
    "bords": [],
-   "score": 56
+   "score": 44
   },
   {
    "title": "Présidentielle : sur l’international, Edouard Philippe dans les pas de Macron… sauf sur l’Algérie",
@@ -19975,6 +20150,26 @@
     "centre"
    ],
    "score": 42
+  },
+  {
+   "title": "Jean-Luc Mélenchon peut-il gagner la présidentielle",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSW0wMElPU1ZFNWdVZEg1dTdVckVrMFJxNzJCeVkwdy1OVzZiWnVRSEdvMkY4aFdQZ08zeWtHb3dod21vazdJVERIRlF5OE5jc1JFRS01dU15V21nNzRVNV9TSzJDdlg2RHluVmREMEQ4VnJYUmpIVG9ta1lDVk1XZ0E3MlIyRDJ1SkJDUG5PREN4WkdjOVB2eVVFaFJHeUZ1SkQ4bnJLVnhfcUFicnJZamlVMHh0bUE",
+   "source": "TF1 Info",
+   "date": "2026-12-01T13:30:09+00:00",
+   "hint": "Personnalités",
+   "query": "\"Jean-Luc Mélenchon\" présidentielle",
+   "channel": "Google Actualités",
+   "sections": [
+    "Analyses & débats"
+   ],
+   "section": "Analyses & débats",
+   "people": [
+    "melenchon"
+   ],
+   "bords": [
+    "gauche-radicale"
+   ],
+   "score": 36
   },
   {
    "title": "Présidentielle 2027 : les dessous de l'accord de coalition entre Marine Tondelier et Jean-Luc Mélenchon",
@@ -22358,13 +22553,12 @@
    "query": "présidentielle 2027 candidature",
    "channel": "Google Actualités",
    "sections": [
-    "Candidatures",
-    "Règles & calendrier"
+    "Candidatures"
    ],
    "section": "Candidatures",
    "people": [],
    "bords": [],
-   "score": 62
+   "score": 48
   },
   {
    "title": "Gabriel Attal accuse Édouard Philippe de « torpiller » la primaire",
@@ -25628,13 +25822,12 @@
    "query": "présidentielle 2027 candidature",
    "channel": "Google Actualités",
    "sections": [
-    "Candidatures",
-    "Fact-checking"
+    "Candidatures"
    ],
    "section": "Candidatures",
    "people": [],
    "bords": [],
-   "score": 60
+   "score": 48
   },
   {
    "title": "Présidentielle 2027 : la campagne parallèle de François Hollande qui mise sur l'effondrement du centre",
@@ -28102,13 +28295,12 @@
    "channel": "Google Actualités",
    "sections": [
     "Programmes",
-    "Analyses & débats",
-    "Règles & calendrier"
+    "Analyses & débats"
    ],
    "section": "Programmes",
    "people": [],
    "bords": [],
-   "score": 56
+   "score": 42
   },
   {
    "title": "Commission mixte paritaire, 49.3 ou ordonnances... Semaine décisive pour le budget 2027 de la Sécurité sociale",
@@ -29465,13 +29657,12 @@
    "query": "présidentielle 2027 parrainages",
    "channel": "Google Actualités",
    "sections": [
-    "Candidatures",
-    "Règles & calendrier"
+    "Candidatures"
    ],
    "section": "Candidatures",
    "people": [],
    "bords": [],
-   "score": 62
+   "score": 48
   },
   {
    "title": "Présidentielle 2027 : près d’un maire sur deux refuse de parrainer un candidat",
@@ -32589,13 +32780,12 @@
    "query": "intentions de vote présidentielle 2027",
    "channel": "Google Actualités",
    "sections": [
-    "Sondages",
-    "Règles & calendrier"
+    "Sondages"
    ],
    "section": "Sondages",
    "people": [],
    "bords": [],
-   "score": 54
+   "score": 40
   },
   {
    "title": "Présidentielle 2027 : un second tour Mélenchon-Le Pen ferait-il fuir les électeurs ? Ce que révèle un nouveau sondage",
