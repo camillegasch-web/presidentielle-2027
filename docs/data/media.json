@@ -1,6 +1,525 @@
 {
- "updated_at": "2026-12-12T23:03:14.133286+00:00",
+ "updated_at": "2026-12-13T22:48:46.293039+00:00",
  "items": [
+  {
+   "title": "Meeting de David Lisnard : \"Un mélange de Bernard Tapie et d'Emmanuel Macron\" (Yaël Goosz)",
+   "url": "https://www.youtube.com/watch?v=vlLHIijccsg",
+   "date": "2026-12-13T22:11:04+00:00",
+   "type": "video",
+   "show": "franceinfo",
+   "people": [
+    "lisnard"
+   ],
+   "bords": [
+    "droite"
+   ]
+  },
+  {
+   "title": "Face à une situation sécuritaire «catastrophique», Marine Le Pen promet une «tolérance zéro»",
+   "url": "https://www.youtube.com/watch?v=bP1DFXZuecM",
+   "date": "2026-12-13T22:01:32+00:00",
+   "type": "video",
+   "show": "Europe 1",
+   "people": [
+    "le-pen"
+   ],
+   "bords": [
+    "extreme-droite"
+   ],
+   "speakers": [
+    "le-pen"
+   ]
+  },
+  {
+   "title": "«Un espoir» : à Paris, les militants de David Lisnard se sentent confortés dans leur choix",
+   "url": "https://www.youtube.com/watch?v=keQF7RfYWTo",
+   "date": "2026-12-13T21:58:00+00:00",
+   "type": "video",
+   "show": "Europe 1",
+   "people": [
+    "lisnard"
+   ],
+   "bords": [
+    "droite"
+   ]
+  },
+  {
+   "title": "Présidentielle 2027 : LFI est-elle en avance dans la campagne ?",
+   "url": "https://www.youtube.com/watch?v=aZfGKW5d8tY",
+   "date": "2026-12-13T21:15:35+00:00",
+   "type": "video",
+   "show": "franceinfo",
+   "people": [],
+   "bords": [
+    "gauche-radicale"
+   ]
+  },
+  {
+   "title": "Présidentielle: Michel Cymes, médecin et auteur, ne votera \"jamais extrême gauche et extrême droite\"",
+   "url": "https://www.youtube.com/shorts/Sev9JDGF10M",
+   "date": "2026-12-13T21:03:12+00:00",
+   "type": "video",
+   "show": "BFMTV",
+   "people": [],
+   "bords": []
+  },
+  {
+   "title": "David Lisnard : Le modèle suisse peut-il vraiment remplacer le Code du travail français ?",
+   "url": "https://www.youtube.com/watch?v=nmO8B-8S8-8",
+   "date": "2026-12-13T20:45:04+00:00",
+   "type": "video",
+   "show": "franceinfo",
+   "people": [
+    "lisnard"
+   ],
+   "bords": [
+    "droite"
+   ]
+  },
+  {
+   "title": "Meeting de David Lisnard : \"Le charisme n’est pas forcément là\" (Rokhaya Diallo)",
+   "url": "https://www.youtube.com/watch?v=RNWsJ3E_PA4",
+   "date": "2026-12-13T19:57:24+00:00",
+   "type": "video",
+   "show": "franceinfo",
+   "people": [
+    "lisnard"
+   ],
+   "bords": [
+    "droite"
+   ]
+  },
+  {
+   "title": "Présidentielle 2027 : Que vont devenir les fonctionnaires après l'élection ?",
+   "url": "https://www.youtube.com/watch?v=jM66H2pMb-A",
+   "date": "2026-12-13T19:38:36+00:00",
+   "type": "video",
+   "show": "franceinfo",
+   "people": [],
+   "bords": []
+  },
+  {
+   "title": "Présidentielle 2027 : L’intelligence artificielle peut-elle faire gagner un candidat ?",
+   "url": "https://www.youtube.com/watch?v=TnZZ847--pg",
+   "date": "2026-12-13T19:36:27+00:00",
+   "type": "video",
+   "show": "franceinfo",
+   "people": [],
+   "bords": []
+  },
+  {
+   "title": "Présidentielle 2027 : Premier grand meeting de David Lisnard à Lyon",
+   "url": "https://www.youtube.com/watch?v=JlC552AchRA",
+   "date": "2026-12-13T19:33:50+00:00",
+   "type": "video",
+   "show": "franceinfo",
+   "people": [
+    "lisnard"
+   ],
+   "bords": [
+    "droite"
+   ]
+  },
+  {
+   "title": "Miss France 2027 : « Je ne me sentais plus à l’aise dans ma vie », confie Shana Mendes",
+   "url": "https://www.youtube.com/watch?v=M4RR0tZGDNM",
+   "date": "2026-12-13T18:50:35+00:00",
+   "type": "video",
+   "show": "Le Parisien",
+   "people": [],
+   "bords": []
+  },
+  {
+   "title": "Coalition Les Écologistes et LFI: la réaction de Yannick Jadot, soutien de Raphaël Glucksmann",
+   "url": "https://www.youtube.com/watch?v=e2quvdIuZUU",
+   "date": "2026-12-13T18:39:11+00:00",
+   "type": "video",
+   "show": "BFMTV",
+   "people": [
+    "glucksmann"
+   ],
+   "bords": [
+    "sociale-democratie",
+    "gauche-radicale",
+    "ecologistes"
+   ]
+  },
+  {
+   "title": "David Lisnard : à son premier meeting, il fustige la violence \"portée par l'extrême gauche\"",
+   "url": "https://www.youtube.com/shorts/o1sT4_JubKg",
+   "date": "2026-12-13T18:27:53+00:00",
+   "type": "video",
+   "show": "France 24",
+   "people": [
+    "lisnard"
+   ],
+   "bords": [
+    "droite"
+   ]
+  },
+  {
+   "title": "Miss France 2027 : les confidences de Shana Mendes couronnée à 19 ans",
+   "url": "https://www.youtube.com/shorts/KtSsrv9Da1M",
+   "date": "2026-12-13T18:13:03+00:00",
+   "type": "video",
+   "show": "Le Parisien",
+   "people": [],
+   "bords": []
+  },
+  {
+   "title": "REPLAY - Premier meeting de David Lisnard : \"Un vent d'espoir se lève\" • FRANCE 24",
+   "url": "https://www.youtube.com/watch?v=VnJSTZ0iCiM",
+   "date": "2026-12-13T17:55:52+00:00",
+   "type": "video",
+   "show": "France 24",
+   "people": [
+    "lisnard"
+   ],
+   "bords": [
+    "droite"
+   ]
+  },
+  {
+   "title": "Le premier meeting de David Lisnard, candidat Nouvelle Énergie à la présidentielle",
+   "url": "https://www.youtube.com/watch?v=j6AsqJDVFQk",
+   "date": "2026-12-13T17:15:44+00:00",
+   "type": "video",
+   "show": "BFMTV",
+   "people": [
+    "lisnard"
+   ],
+   "bords": [
+    "droite"
+   ]
+  },
+  {
+   "title": "Pour son premier grand meeting, David Lisnard salue un \"vent de liberté\" sur sa candidature",
+   "url": "https://www.youtube.com/watch?v=7RzsSUu_WXw",
+   "date": "2026-12-13T17:09:38+00:00",
+   "type": "video",
+   "show": "Europe 1",
+   "people": [
+    "lisnard"
+   ],
+   "bords": [
+    "droite"
+   ]
+  },
+  {
+   "title": "David Lisnard : \"Le prochain chef de l'État devra beaucoup moins cheffer la société\"",
+   "url": "https://www.youtube.com/shorts/HUwkrI6cEuU",
+   "date": "2026-12-13T17:06:03+00:00",
+   "type": "video",
+   "show": "TF1 Info",
+   "people": [
+    "lisnard"
+   ],
+   "bords": [
+    "droite"
+   ],
+   "speakers": [
+    "lisnard"
+   ]
+  },
+  {
+   "title": "\"Ils ne m'ont pas vu venir\", assure David Lisnard lors de son meeting de campagne à Lyon",
+   "url": "https://www.youtube.com/shorts/FDBiP7Vow9Y",
+   "date": "2026-12-13T17:02:46+00:00",
+   "type": "video",
+   "show": "BFMTV",
+   "people": [
+    "lisnard"
+   ],
+   "bords": [
+    "droite"
+   ],
+   "speakers": [
+    "lisnard"
+   ]
+  },
+  {
+   "title": "DAVID LISNARD, son premier grand meeting : \"Faire triompher la grande France\"｜LCI",
+   "url": "https://www.youtube.com/watch?v=BLZxFX2By2k",
+   "date": "2026-12-13T16:57:25+00:00",
+   "type": "video",
+   "show": "LCI",
+   "people": [
+    "lisnard"
+   ],
+   "bords": [
+    "droite"
+   ]
+  },
+  {
+   "title": "DIRECT. Présidentielle : suivez le premier grand meeting de David Lisnard à Lyon",
+   "url": "https://www.youtube.com/watch?v=KzaHYrLBZJU",
+   "date": "2026-12-13T16:45:12+00:00",
+   "type": "video",
+   "show": "Le Parisien",
+   "people": [
+    "lisnard"
+   ],
+   "bords": [
+    "droite"
+   ]
+  },
+  {
+   "title": "Présidentielle française 2027 : focus sur le phénomène David Lisnard • FRANCE 24",
+   "url": "https://www.youtube.com/watch?v=IcE_bKWwQXo",
+   "date": "2026-12-13T15:38:33+00:00",
+   "type": "video",
+   "show": "France 24",
+   "people": [
+    "lisnard"
+   ],
+   "bords": [
+    "droite"
+   ]
+  },
+  {
+   "title": "Premier meeting de David Lisnard : \"Il veut être le patron de l'État français\" • FRANCE 24",
+   "url": "https://www.youtube.com/watch?v=Kc8NS-IEZg0",
+   "date": "2026-12-13T15:23:55+00:00",
+   "type": "video",
+   "show": "France 24",
+   "people": [
+    "lisnard"
+   ],
+   "bords": [
+    "droite"
+   ]
+  },
+  {
+   "title": "Miss France 2027 : les parents de Shana Mendes réagissent à son sacre",
+   "url": "https://www.youtube.com/shorts/xSCqsrdeCBk",
+   "date": "2026-12-13T14:36:10+00:00",
+   "type": "video",
+   "show": "TF1 Info",
+   "people": [],
+   "bords": []
+  },
+  {
+   "title": "MISS FRANCE 2027 \"Une grande fierté pour moi\", déclare Shana Mendes au 13H de TF1",
+   "url": "https://www.youtube.com/watch?v=fgox58pyptw",
+   "date": "2026-12-13T13:35:35+00:00",
+   "type": "video",
+   "show": "TF1 Info",
+   "people": [],
+   "bords": []
+  },
+  {
+   "title": "Présidentielle : François-Xavier Bellamy (LR) maintient son soutien à Bruno Retailleau",
+   "url": "https://www.youtube.com/watch?v=Zy9WfLXbjXk",
+   "date": "2026-12-13T12:14:42+00:00",
+   "type": "video",
+   "show": "BFMTV",
+   "people": [
+    "retailleau"
+   ],
+   "bords": [
+    "droite"
+   ]
+  },
+  {
+   "title": "Jean-Luc Mélenchon: \"Sa stratégie est d'être le candidat de l’antisystème\" (Arthur de Watrigant)",
+   "url": "https://www.youtube.com/watch?v=mC6ZPr2SWZ4",
+   "date": "2026-12-13T12:10:11+00:00",
+   "type": "video",
+   "show": "Europe 1",
+   "people": [
+    "melenchon"
+   ],
+   "bords": [
+    "gauche-radicale"
+   ],
+   "speakers": [
+    "melenchon"
+   ]
+  },
+  {
+   "title": "Jean-Luc Mélenchon : Veut-il dénaturer l'identité française ?",
+   "url": "https://www.youtube.com/watch?v=7urztnQbuSI",
+   "date": "2026-12-13T12:10:10+00:00",
+   "type": "video",
+   "show": "Europe 1",
+   "people": [
+    "melenchon"
+   ],
+   "bords": [
+    "gauche-radicale"
+   ]
+  },
+  {
+   "title": "Marine Le Pen: \"Elle a un côté rassurant alors qu’elle est en prise avec notre juridiction\"",
+   "url": "https://www.youtube.com/watch?v=F7QDoghMlNg",
+   "date": "2026-12-13T12:09:17+00:00",
+   "type": "video",
+   "show": "Europe 1",
+   "people": [
+    "le-pen"
+   ],
+   "bords": [
+    "extreme-droite"
+   ],
+   "speakers": [
+    "le-pen"
+   ]
+  },
+  {
+   "title": "Présidentielle 2027 : Si Mélenchon ne gagne pas, \"je crains qu’il y ait des drames\" (un auditeur)",
+   "url": "https://www.youtube.com/watch?v=1SQlZbp7H0I",
+   "date": "2026-12-13T12:08:33+00:00",
+   "type": "video",
+   "show": "Europe 1",
+   "people": [
+    "melenchon"
+   ],
+   "bords": [
+    "gauche-radicale"
+   ]
+  },
+  {
+   "title": "David Lisnard : \"Il porte un discours courageux qu’on n'a pas l’habitude d’entendre\" (un auditeur)",
+   "url": "https://www.youtube.com/watch?v=IFbFelMbK8I",
+   "date": "2026-12-13T12:08:00+00:00",
+   "type": "video",
+   "show": "Europe 1",
+   "people": [
+    "lisnard"
+   ],
+   "bords": [
+    "droite"
+   ],
+   "speakers": [
+    "lisnard"
+   ]
+  },
+  {
+   "title": "#Direct 🔴 Marine Tondelier, secrétaire nationale des Ecologistes, invitée du Grand Jury",
+   "url": "https://www.youtube.com/watch?v=-OZ0ct4GFBQ",
+   "date": "2026-12-13T12:04:18+00:00",
+   "type": "video",
+   "show": "Public Sénat",
+   "people": [
+    "tondelier"
+   ],
+   "bords": [
+    "ecologistes"
+   ],
+   "speakers": [
+    "tondelier"
+   ]
+  },
+  {
+   "title": "Marine Tondelier annonce le retrait de sa candidature à l’élection présidentielle",
+   "url": "https://www.youtube.com/shorts/2bPAGKfButY",
+   "date": "2026-12-13T11:14:22+00:00",
+   "type": "video",
+   "show": "Le Monde",
+   "people": [
+    "tondelier"
+   ],
+   "bords": [
+    "ecologistes"
+   ]
+  },
+  {
+   "title": "Miss France 2027 : qui est Shana Mendes, la nouvelle reine de beauté ?",
+   "url": "https://www.youtube.com/shorts/1ns4YVmTryk",
+   "date": "2026-12-13T11:08:06+00:00",
+   "type": "video",
+   "show": "Le Parisien",
+   "people": [],
+   "bords": []
+  },
+  {
+   "title": "Marine Tondelier, invitée du Grand Jury",
+   "url": "https://shows.acast.com/le-grand-jury-rtl-le-figaro-public-senat-m6/episodes/6b1e927dc339fc03009c7baa",
+   "date": "2026-12-13T10:54:10+00:00",
+   "type": "podcast",
+   "show": "Le Grand Jury",
+   "people": [
+    "tondelier"
+   ],
+   "bords": [
+    "ecologistes"
+   ],
+   "speakers": [
+    "tondelier"
+   ]
+  },
+  {
+   "title": "🔴🇫🇷 Présidentielle 2027 : accord Écolos-LFI, Marine Tondelier \"quitte la course à l'Élysée\"｜LCI",
+   "url": "https://www.youtube.com/watch?v=ILCaMtxqnhc",
+   "date": "2026-12-13T09:52:47+00:00",
+   "type": "video",
+   "show": "LCI",
+   "people": [
+    "tondelier"
+   ],
+   "bords": [
+    "ecologistes",
+    "gauche-radicale"
+   ]
+  },
+  {
+   "title": "Présidentielle: les adhérents écologistes ont approuvé l'accord avec LFI",
+   "url": "https://www.youtube.com/shorts/sdCH9rtt3vY",
+   "date": "2026-12-13T09:44:23+00:00",
+   "type": "video",
+   "show": "BFMTV",
+   "people": [],
+   "bords": [
+    "gauche-radicale",
+    "ecologistes"
+   ]
+  },
+  {
+   "title": "Présidentielle: les militants écologistes valident l'accord avec LFI",
+   "url": "https://www.youtube.com/watch?v=70z_J7eII_Q",
+   "date": "2026-12-13T09:42:58+00:00",
+   "type": "video",
+   "show": "BFMTV",
+   "people": [],
+   "bords": [
+    "gauche-radicale",
+    "ecologistes"
+   ]
+  },
+  {
+   "title": "\"Kyiv 2027\" : quand la guerre en Ukraine devient un jeu vidéo｜TF1 INFO",
+   "url": "https://www.youtube.com/shorts/MfcazZslSfc",
+   "date": "2026-12-13T09:00:17+00:00",
+   "type": "video",
+   "show": "TF1 Info",
+   "people": [],
+   "bords": []
+  },
+  {
+   "title": "Shana Mendes, 19 ans, sacrée Miss France 2027 : ses premiers mots sur LCI !",
+   "url": "https://www.youtube.com/shorts/uMyFOcBomqc",
+   "date": "2026-12-13T08:45:14+00:00",
+   "type": "video",
+   "show": "LCI",
+   "people": [],
+   "bords": []
+  },
+  {
+   "title": "Les Français face aux révélations de Médiapart sur Jordan Bardella",
+   "url": "https://www.youtube.com/shorts/NzdWT4ciutc",
+   "date": "2026-12-13T07:01:14+00:00",
+   "type": "video",
+   "show": "Public Sénat",
+   "people": [
+    "bardella"
+   ],
+   "bords": [
+    "extreme-droite"
+   ],
+   "speakers": [
+    "bardella"
+   ]
+  },
   {
    "title": "Accord entre Les Écologistes et LFI: Sandrine Rousseau députée, \"salue le choix\" de Marine Tondelier",
    "url": "https://www.youtube.com/watch?v=zXdtHaWsHcE",
@@ -87,6 +606,15 @@
    "bords": [
     "communiste"
    ]
+  },
+  {
+   "title": "Cap sur l'Elysée, épisode 2 : A qui profite la colère ?",
+   "url": "https://www.youtube.com/watch?v=yqYH0iiH9xc",
+   "date": "2026-12-12T20:00:24+00:00",
+   "type": "video",
+   "show": "Public Sénat",
+   "people": [],
+   "bords": []
   },
   {
    "title": "Jean-Luc Mélenchon reçoit un accueil chaleureux aux Antilles",
