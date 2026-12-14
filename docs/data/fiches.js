@@ -3,7 +3,7 @@
    Les mesures reprennent celles de guide.js (positions), avec les mêmes sources. */
 window.PRESI_FICHES = {
   updated: "2026-12-10",
-  PRINCIPAUX: ["melenchon","roussel","tondelier","glucksmann","attal","philippe","retailleau","lisnard","le-pen","zemmour","villepin","riner"],
+  PRINCIPAUX: ["melenchon","roussel","glucksmann","attal","philippe","retailleau","lisnard","le-pen","zemmour","villepin","riner"],
   COMPARE_DEFAUT: ["melenchon","le-pen"],
   COMPARE_NOTE: "Par défaut : les deux premiers des sondages au 10 décembre 2026. Choisissez qui vous voulez.",
   FICHES: {
@@ -37,9 +37,9 @@ window.PRESI_FICHES = {
     "tondelier": {
       qui: "Secrétaire nationale des Écologistes depuis 2022.",
       wiki: "Marine Tondelier",
-      bio: "Née en 1986 dans le Pas-de-Calais, Marine Tondelier siège depuis 2014 comme élue d'opposition à Hénin-Beaumont, ville dirigée par le Rassemblement national. Secrétaire nationale des Écologistes (ex-EELV) depuis fin 2022, elle a été l'une des figures du Nouveau Front populaire aux législatives de 2024. C'est sa première candidature à la présidentielle ; les adhérents votent en décembre 2026 sur un soutien à Jean-Luc Mélenchon.",
-      parcours: [["2014", "Élue conseillère municipale d'opposition à Hénin-Beaumont"], ["2022", "Élue secrétaire nationale d'EELV, devenu Les Écologistes"], ["2024", "Figure du Nouveau Front populaire aux législatives"], ["2026", "Investie candidate ; vote des adhérents sur un ralliement à Mélenchon (10-13 décembre)"]],
-      note: "Les adhérents écologistes votent du 10 au 13 décembre sur un soutien à Jean-Luc Mélenchon : elle pourrait se retirer.",
+      bio: "Née en 1986 dans le Pas-de-Calais, Marine Tondelier siège depuis 2014 comme élue d'opposition à Hénin-Beaumont, ville dirigée par le Rassemblement national. Secrétaire nationale des Écologistes (ex-EELV) depuis fin 2022, elle a été l'une des figures du Nouveau Front populaire aux législatives de 2024. C'était sa première candidature à la présidentielle : elle l'a retirée le 13 décembre 2026 pour soutenir Jean-Luc Mélenchon, après le vote des adhérents de son parti.",
+      parcours: [["2014", "Élue conseillère municipale d'opposition à Hénin-Beaumont"], ["2022", "Élue secrétaire nationale d'EELV, devenu Les Écologistes"], ["2024", "Figure du Nouveau Front populaire aux législatives"], ["2026", "Investie candidate, puis retire sa candidature le 13 décembre pour soutenir Jean-Luc Mélenchon"]],
+      note: "Marine Tondelier n'est plus candidate : le 13 décembre 2026, 67 % des adhérents des Écologistes ont approuvé l'accord avec La France insoumise, et elle soutient désormais Jean-Luc Mélenchon. Ses propositions de campagne restent ici pour mémoire.",
       mesures: [
         ["2 000 centres de santé d'ici 2030", "Des médecins salariés plus près de chez vous, sans dépassements d'honoraires.", ["eco_sante"], "eco-sante"],
         ["Sortir du pétrole, du gaz et du charbon", "Des aides pour changer de chauffage, plus de trains et de transports en commun.", ["eco_f24"], "eco-fossiles"],

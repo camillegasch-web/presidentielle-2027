@@ -241,7 +241,7 @@ window.PRESI_APERCU = {
      "Ajouter une part de capitalisation (une épargne placée sur les marchés), ou rester en répartition ?",
      "Garder un âge légal unique, ou raisonner en durée de cotisation et en pénibilité ?"
     ],
-    "ev": "De 60 ans (Jean-Luc Mélenchon, Fabien Roussel) à 65 ans (Édouard Philippe, David Lisnard, et Éric Zemmour à partir de 2032), en passant par 62 ans (Marine Tondelier), 60 à 62 ans selon l'âge de début de carrière (Marine Le Pen) ou 63 ans au minimum (Bruno Retailleau). D'autres veulent supprimer l'âge légal (Gabriel Attal) ou passer à la retraite à points (Dominique de Villepin).",
+    "ev": "De 60 ans (Jean-Luc Mélenchon, Fabien Roussel) à 65 ans (Édouard Philippe, David Lisnard, et Éric Zemmour à partir de 2032), en passant par 60 à 62 ans selon l'âge de début de carrière (Marine Le Pen) ou 63 ans au minimum (Bruno Retailleau). D'autres veulent supprimer l'âge légal (Gabriel Attal) ou passer à la retraite à points (Dominique de Villepin).",
     "mots": [
      "Répartition et capitalisation",
      "Âge légal et durée de cotisation",
@@ -262,7 +262,7 @@ window.PRESI_APERCU = {
      "Baisser la CSG ou les cotisations : qui compense le manque à gagner pour la Sécurité sociale ?",
      "Baisser la TVA sur certains produits, ou garder cette recette ?"
     ],
-    "ev": "D'un côté, une forte hausse du SMIC (1 700 € nets pour Jean-Luc Mélenchon, 2 200 € bruts pour Fabien Roussel, 2 000 € bruts pour Marine Tondelier) et des salaires qui suivent les prix. De l'autre, plus de salaire net grâce à moins de prélèvements : baisse de la CSG (Raphaël Glucksmann, Éric Zemmour) ou des cotisations (Gabriel Attal, David Lisnard, Teddy Riner). Marine Le Pen mise surtout sur la baisse de la TVA sur l'énergie, et Édouard Philippe propose de supprimer les 35 heures.",
+    "ev": "D'un côté, une forte hausse du SMIC (1 700 € nets pour Jean-Luc Mélenchon et 2 200 € bruts pour Fabien Roussel) et des salaires qui suivent les prix. De l'autre, plus de salaire net grâce à moins de prélèvements : baisse de la CSG (Raphaël Glucksmann, Éric Zemmour) ou des cotisations (Gabriel Attal, David Lisnard, Teddy Riner). Marine Le Pen mise surtout sur la baisse de la TVA sur l'énergie, et Édouard Philippe propose de supprimer les 35 heures.",
     "mots": [
      "SMIC, brut et net",
      "Cotisations sociales",
@@ -307,7 +307,7 @@ window.PRESI_APERCU = {
      "Développer l'éolien et le solaire, ou freiner l'éolien ?",
      "Planifier et investir massivement par l'État, ou laisser plus de place au marché ?"
     ],
-    "ev": "À gauche, sortie du nucléaire et des énergies fossiles (Jean-Luc Mélenchon, Marine Tondelier), mais relance du nucléaire chez Fabien Roussel, et 200 milliards d'investissements pour l'écologie chez Raphaël Glucksmann. Au centre, nucléaire et renouvelables (Gabriel Attal). À droite et à l'extrême droite, priorité au nucléaire et opposition à l'éolien (David Lisnard, Marine Le Pen), jusqu'à 14 nouveaux réacteurs d'ici 2045 (Éric Zemmour).",
+    "ev": "À gauche, sortie du nucléaire et des énergies fossiles (Jean-Luc Mélenchon), mais relance du nucléaire chez Fabien Roussel, et 200 milliards d'investissements pour l'écologie chez Raphaël Glucksmann. Au centre, nucléaire et renouvelables (Gabriel Attal). À droite et à l'extrême droite, priorité au nucléaire et opposition à l'éolien (David Lisnard, Marine Le Pen), jusqu'à 14 nouveaux réacteurs d'ici 2045 (Éric Zemmour).",
     "mots": [
      "Nucléaire et EPR",
      "Énergies renouvelables",
@@ -372,7 +372,7 @@ window.PRESI_APERCU = {
      "Garder le collège unique, ou orienter plus tôt vers la voie professionnelle ?",
      "Plus d'autonomie et de liberté de choix pour les familles, ou le même cadre partout ?"
     ],
-    "ev": "À gauche, l'école gratuite (Jean-Luc Mélenchon), 90 000 enseignants en plus (Fabien Roussel), des classes de 19 élèves (Marine Tondelier), des profs augmentés de 10 à 25 % (Raphaël Glucksmann). Au centre et à droite, un examen à l'entrée en 6e (Gabriel Attal, Bruno Retailleau) et le brevet obligatoire pour aller au lycée (Gabriel Attal), des profs augmentés de 20 % et des écoles plus autonomes (Édouard Philippe), un chèque-éducation à la place de la carte scolaire (David Lisnard). À l'extrême droite, le retour des séries au bac (Marine Le Pen) et la fin du collège unique (Éric Zemmour).",
+    "ev": "À gauche, l'école gratuite (Jean-Luc Mélenchon), 90 000 enseignants en plus (Fabien Roussel), des profs augmentés de 10 à 25 % (Raphaël Glucksmann). Au centre et à droite, un examen à l'entrée en 6e (Gabriel Attal, Bruno Retailleau) et le brevet obligatoire pour aller au lycée (Gabriel Attal), des profs augmentés de 20 % et des écoles plus autonomes (Édouard Philippe), un chèque-éducation à la place de la carte scolaire (David Lisnard). À l'extrême droite, le retour des séries au bac (Marine Le Pen) et la fin du collège unique (Éric Zemmour).",
     "mots": [
      "Collège unique",
      "Carte scolaire",
@@ -392,7 +392,7 @@ window.PRESI_APERCU = {
      "La proportionnelle, pour des assemblées plus fidèles aux votes, au risque de coalitions plus fréquentes ?",
      "Quelle place pour le Conseil constitutionnel et le droit européen face à la volonté populaire ?"
     ],
-    "ev": "Une nouvelle Constitution (VIe République) pour Jean-Luc Mélenchon, une « République écologique » moins présidentielle pour Marine Tondelier, la proportionnelle et la fin du 49.3 pour Raphaël Glucksmann ; plus de pouvoir aux collectivités pour Gabriel Attal, une « règle d'or » budgétaire votée par référendum pour Édouard Philippe ; des référendums élargis à tout le domaine de la loi pour Bruno Retailleau, des « provinces » à la place des régions et des départements pour David Lisnard ; des référendums réguliers et le vote à 16 ans pour Dominique de Villepin.",
+    "ev": "Une nouvelle Constitution (VIe République) pour Jean-Luc Mélenchon, la proportionnelle et la fin du 49.3 pour Raphaël Glucksmann ; plus de pouvoir aux collectivités pour Gabriel Attal, une « règle d'or » budgétaire votée par référendum pour Édouard Philippe ; des référendums élargis à tout le domaine de la loi pour Bruno Retailleau, des « provinces » à la place des régions et des départements pour David Lisnard ; des référendums réguliers et le vote à 16 ans pour Dominique de Villepin.",
     "mots": [
      "Constitution, Ve République",
      "VIe République",
@@ -402,6 +402,6 @@ window.PRESI_APERCU = {
      "49.3"
     ]
    },
-   "social": {"quoi": "Ce sujet regroupe ce qui touche le quotidien : l'accès aux soins (médecins, hôpital, déserts médicaux), le logement (construction, loyers, logement social) et la présence des services publics près de chez soi. Une grande partie se joue dans le budget de la Sécurité sociale et avec les collectivités locales.", "auj": ["La santé et les retraites sont financées par le budget de la Sécurité sociale (PLFSS), voté chaque automne par le Parlement.", "Dans les grandes agglomérations, de nombreuses communes doivent compter au moins 20 à 25 % de logements sociaux (loi SRU), sous peine de pénalités.", "Les services publics de proximité dépendent à la fois de l'État et des collectivités (communes, départements, régions)."], "div": ["Plus de fonctionnaires et de services publics, ou plus d'efficacité et de concurrence ?", "Construire massivement : par l'État, par les communes, ou en assouplissant les règles ?", "Garder l'assurance maladie publique unique, ou l'ouvrir à la concurrence ?"], "ev": "À gauche, plus de services publics : 500 000 postes de fonctionnaires, dont 90 000 enseignants (Fabien Roussel), 2 000 centres de santé d'ici 2030 (Marine Tondelier). Au centre, 4 millions de logements en dix ans et plus de frais de notaire avant 35 ans (Édouard Philippe). À droite, la mise en concurrence de l'assurance maladie et la fin des quotas de logements sociaux (David Lisnard). Hors des grands blocs, Teddy Riner veut mettre la santé au centre des priorités.", "mots": ["Budget de l'État et de la Sécu (PLF, PLFSS)", "Collectivités territoriales", "AME", "Cotisations sociales"]}
+   "social": {"quoi": "Ce sujet regroupe ce qui touche le quotidien : l'accès aux soins (médecins, hôpital, déserts médicaux), le logement (construction, loyers, logement social) et la présence des services publics près de chez soi. Une grande partie se joue dans le budget de la Sécurité sociale et avec les collectivités locales.", "auj": ["La santé et les retraites sont financées par le budget de la Sécurité sociale (PLFSS), voté chaque automne par le Parlement.", "Dans les grandes agglomérations, de nombreuses communes doivent compter au moins 20 à 25 % de logements sociaux (loi SRU), sous peine de pénalités.", "Les services publics de proximité dépendent à la fois de l'État et des collectivités (communes, départements, régions)."], "div": ["Plus de fonctionnaires et de services publics, ou plus d'efficacité et de concurrence ?", "Construire massivement : par l'État, par les communes, ou en assouplissant les règles ?", "Garder l'assurance maladie publique unique, ou l'ouvrir à la concurrence ?"], "ev": "À gauche, plus de services publics : 500 000 postes de fonctionnaires, dont 90 000 enseignants (Fabien Roussel). Au centre, 4 millions de logements en dix ans et plus de frais de notaire avant 35 ans (Édouard Philippe). À droite, la mise en concurrence de l'assurance maladie et la fin des quotas de logements sociaux (David Lisnard). Hors des grands blocs, Teddy Riner veut mettre la santé au centre des priorités.", "mots": ["Budget de l'État et de la Sécu (PLF, PLFSS)", "Collectivités territoriales", "AME", "Cotisations sociales"]}
   },
 };

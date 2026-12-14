@@ -1056,6 +1056,8 @@ const PEOPLE = DATA.people || [];
 const PEOPLE_BY_ID = Object.fromEntries(PEOPLE.map(p=>[p.id,p]));
 const FAM = Object.fromEntries(G.FAMILIES.map(f=>[f.id,f]));
 const CAND = {}; G.FAMILIES.forEach(f=>f.candidates.forEach(c=>CAND[c.id]={...c,fam:f}));
+/* Candidats qui se sont retirés : fiche conservée, mais absents des comparaisons. */
+const OUT = new Set(Object.values(CAND).filter(c=>c.retire).map(c=>c.id));
 const RET = G.RETRAITE_AGES || [];
 const M = window.PRESI_MESURES || {MESURES:[],VOIES:{},VOUS:{},PRINCIPES:[]};
 const MES = M.MESURES || [];
@@ -1066,8 +1068,8 @@ const PH = window.PRESI_PHOTOS || {};
 const DB = window.PRESI_DEBAT || {DEBATS:{},COUTS:{},INDEP:[],CHANGES:[]};
 const PG = window.PRESI_PROGRAMME || {WEEKS:[]};
 const FICHE = id => (FI.FICHES||{})[id] || {qui:"",mesures:[]};
-const PRINC = (FI.PRINCIPAUX||[]).filter(id=>CAND[id]);
-const AUTRES = G.FAMILIES.flatMap(f=>f.candidates.map(c=>c.id)).filter(id=>!PRINC.includes(id));
+const PRINC = (FI.PRINCIPAUX||[]).filter(id=>CAND[id]&&!OUT.has(id));
+const AUTRES = G.FAMILIES.flatMap(f=>f.candidates.map(c=>c.id)).filter(id=>!PRINC.includes(id)&&!OUT.has(id));
 const SECTIONS = DATA.sections && DATA.sections.length ? DATA.sections : ["Candidatures","Sondages","Programmes","Partis & alliances","Règles & calendrier","Fact-checking","Analyses & débats"];
 const store = {get(k,d){try{return JSON.parse(localStorage.getItem("presi2027:"+k))??d}catch(e){return d}}, set(k,v){try{localStorage.setItem("presi2027:"+k,JSON.stringify(v))}catch(e){}}};
 let favs = store.get("favoris",{}), notes = store.get("notes",{});
@@ -1673,20 +1675,20 @@ function mesBlock(m,inline=false,why=false){
 function retraiteFig(){
   const min=58, max=67, x=v=>(v-min)/(max-min)*100;
   const rows = RET.map(r=>{
-    const c=CAND[r.id]; if(!c) return "";
+    const c=CAND[r.id]; if(!c||OUT.has(r.id)) return "";
     const lab = r.from===r.to ? `${r.from} ans` : `${r.from} à ${r.to} ans`;
     return `<div class="rrow"><div class="rname">${esc(c.name)}<small>${esc(c.fam.short)}</small></div>
       <div class="rscale"><div class="base"></div><div class="now" style="left:${x(64).toFixed(2)}%"></div>
         <div class="seg" style="left:calc(${x(r.from).toFixed(2)}% - 7px);width:calc(${(x(r.to)-x(r.from)).toFixed(2)}% + 14px)"></div>
         ${r.to>=64?`<span class="lab" style="left:calc(${x(r.from).toFixed(2)}% - 14px);transform:translateX(-100%)">${lab}</span>`:`<span class="lab" style="left:calc(${x(r.to).toFixed(2)}% + 14px)">${lab}</span>`}</div></div>`;
   }).join("");
-  const missing = G.FAMILIES.flatMap(f=>f.candidates.filter(c=>c.positions && c.positions.retraites && !RET.some(r=>r.id===c.id)).map(c=>c.name));
+  const missing = G.FAMILIES.flatMap(f=>f.candidates.filter(c=>!OUT.has(c.id) && c.positions && c.positions.retraites && !RET.some(r=>r.id===c.id)).map(c=>c.name));
   return `<figure class="fig-ret">
     <h3>Âge de départ proposé, par candidat</h3><p class="muted small" style="margin:0 0 14px">Ligne pointillée : l'âge légal actuel, 64 ans (réforme de 2023).</p>
     ${rows}
     <div class="raxis"><div></div><div class="ticks">${[58,60,62,64,66].map(v=>`<span style="left:${x(v).toFixed(2)}%">${v}</span>`).join("")}</div></div>
     ${missing.length?`<p class="rnote">Proposent des changements sans âge précis dans nos sources : ${esc(missing.join(", "))}.</p>`:""}
-    <details class="rnote"><summary>Détails et sources</summary><ul>${RET.map(r=>`<li>${esc((CAND[r.id]||{}).name)} : ${esc(r.note)} ${srcLinks(r.src)}</li>`).join("")}</ul></details>
+    <details class="rnote"><summary>Détails et sources</summary><ul>${RET.filter(r=>!OUT.has(r.id)).map(r=>`<li>${esc((CAND[r.id]||{}).name)} : ${esc(r.note)} ${srcLinks(r.src)}</li>`).join("")}</ul></details>
   </figure>`;
 }
 
@@ -1696,9 +1698,9 @@ function renderCompare(){ return state.cmode==="duel" ? renderDuel() : state.cmo
 function renderQuestions(){
   const th = G.THEMES.find(t=>t.id===state.theme) || G.THEMES[0];
   const rows=[], without=[];
-  G.FAMILIES.forEach(f=>f.candidates.forEach(c=>{ const p=(c.positions||{})[th.id]||[], ms=MES.filter(m=>m.cand===c.id&&m.theme===th.id); if(p.length||ms.length) rows.push([f,c,p,ms]); else if(c.positions) without.push(c.name); }));
+  G.FAMILIES.forEach(f=>f.candidates.forEach(c=>{ if(OUT.has(c.id)) return; const p=(c.positions||{})[th.id]||[], ms=MES.filter(m=>m.cand===c.id&&m.theme===th.id); if(p.length||ms.length) rows.push([f,c,p,ms]); else if(c.positions) without.push(c.name); }));
   const cmp = ({retraites:["retraites_cmp"], ecologie:["nucleaire_cmp"], ecole:["ecole_ps"], immigration:["immig_f24"]}[th.id]||[]).filter(id=>G.SOURCES[id]);
-  const det = MES.filter(m=>m.theme===th.id).sort((a,b)=>PRINC.indexOf(a.cand)-PRINC.indexOf(b.cand));
+  const det = MES.filter(m=>m.theme===th.id&&!OUT.has(m.cand)).sort((a,b)=>PRINC.indexOf(a.cand)-PRINC.indexOf(b.cand));
   const QID = {retraites:"retraite",salaires:"salaire",finances:"budget",immigration:"immigration",securite:"securite",ecole:"ecole",ecologie:"energie",institutions:"institutions",social:"social"}[th.id];
   const it = (AP.INTROS||{})[QID], DT = id => ((AP.DETAILS||{})[id]||{})[QID];
   $("#main").innerHTML = `

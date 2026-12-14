@@ -4,7 +4,7 @@
    COUTS : ce que chaque candidat annonce et qui paie, selon lui ; les chiffrages indépendants seront ajoutés dès leur publication.
    CHANGES : le journal des changements (candidatures, programmes, positions, alliances), du plus récent au plus ancien. À compléter chaque lundi. */
 window.PRESI_DEBAT = {
- "updated": "2026-12-10",
+ "updated": "2026-12-14",
  "DEBATS": {
   "retraites": {
    "coeur": "Faut-il partir plus tôt, au même âge ou plus tard, et qui paie l'équilibre du système : les actifs (par leurs cotisations), les retraités (par leurs pensions) ou l'ensemble des contribuables ?",
@@ -352,9 +352,9 @@ window.PRESI_DEBAT = {
     {
      "b": "Gauche",
      "args": [
-      "Le réchauffement coûte déjà cher : sortir vite des énergies fossiles (Marine Tondelier), avec une planification par l'État (Jean-Luc Mélenchon).",
+      "Le réchauffement coûte déjà cher : il faut une planification écologique conduite par l'État (Jean-Luc Mélenchon).",
       "Investir massivement maintenant coûte moins cher que réparer demain (200 milliards pour Raphaël Glucksmann).",
-      "La gauche est divisée sur le nucléaire : sortie pour LFI et les Écologistes, relance pour Fabien Roussel."
+      "La gauche est divisée sur le nucléaire : sortie pour LFI (désormais soutenue par les Écologistes), relance pour Fabien Roussel."
      ]
     },
     {
@@ -413,7 +413,7 @@ window.PRESI_DEBAT = {
     {
      "b": "Gauche",
      "args": [
-      "Plus de moyens : des classes de 19 élèves (Marine Tondelier), 90 000 enseignants de plus (Fabien Roussel).",
+      "Plus de moyens : 90 000 enseignants de plus (Fabien Roussel).",
       "Mieux payer les profs : de 10 à 25 % de plus (Raphaël Glucksmann).",
       "Une école entièrement gratuite pour réduire les inégalités (Jean-Luc Mélenchon)."
      ]
@@ -474,7 +474,7 @@ window.PRESI_DEBAT = {
     {
      "b": "Gauche",
      "args": [
-      "Le pouvoir est trop concentré : une nouvelle Constitution (Jean-Luc Mélenchon), une « République écologique » (Marine Tondelier).",
+      "Le pouvoir est trop concentré : il faut une nouvelle Constitution, la VIe République (Jean-Luc Mélenchon).",
       "La proportionnelle et la fin du 49.3 obligeraient les partis à négocier (Raphaël Glucksmann)."
      ]
     },
@@ -539,8 +539,7 @@ window.PRESI_DEBAT = {
     {
      "b": "Gauche",
      "args": [
-      "Recruter massivement dans les services publics (500 000 fonctionnaires pour Fabien Roussel).",
-      "Ouvrir des centres de santé avec des médecins salariés contre les déserts médicaux (Marine Tondelier)."
+      "Recruter massivement dans les services publics (500 000 fonctionnaires pour Fabien Roussel)."
      ]
     },
     {
@@ -687,6 +686,52 @@ window.PRESI_DEBAT = {
  },
  "INDEP": [],
  "CHANGES": [
+  {
+   "d": "2026-12-13",
+   "cand": "tondelier",
+   "type": "candidature",
+   "t": "Marine Tondelier retire sa candidature",
+   "avant": "Candidate des Écologistes, elle avait conclu le 30 novembre un accord avec LFI, soumis au vote des adhérents.",
+   "apres": "67 % des adhérents (75 % de participation) approuvent l'accord : elle se retire et fera campagne pour Jean-Luc Mélenchon, autour d'un programme commun.",
+   "src": [
+    "eco_67_lcp",
+    "eco_67_ps"
+   ]
+  },
+  {
+   "d": "2026-12-13",
+   "cand": "melenchon",
+   "type": "alliance",
+   "t": "Les Écologistes rejoignent la campagne de Jean-Luc Mélenchon",
+   "apres": "Après le vote des adhérents écologistes, LFI et Les Écologistes feront campagne ensemble. En échange, les Écologistes auraient 95 circonscriptions aux prochaines élections législatives.",
+   "src": [
+    "eco_67_ps",
+    "eco_accord_ps"
+   ]
+  },
+  {
+   "d": "2026-12-13",
+   "cand": "lisnard",
+   "type": "programme",
+   "t": "David Lisnard détaille son projet lors de son premier grand meeting",
+   "apres": "Près de Lyon : 80 milliards d'euros d'économies dès la première année, fin du droit du sol « automatique », subsidiarité inscrite dans la Constitution, référendums possibles sur l'immigration ou la justice des mineurs.",
+   "src": [
+    "lis_lyon_f24",
+    "lis_lyon_lcp",
+    "lis_lyon_of"
+   ]
+  },
+  {
+   "d": "2026-12-10",
+   "cand": "le-pen",
+   "type": "position",
+   "t": "Référendum d'initiative populaire : Marine Le Pen relève le seuil",
+   "avant": "Depuis 2012, elle proposait un référendum d'initiative populaire déclenché par 500 000 signatures de citoyens.",
+   "apres": "Elle garde l'idée, mais à partir de 2 millions de signatures (environ 5 % des électeurs), et sans possibilité de modifier la Constitution par cette voie.",
+   "src": [
+    "lp_rip_of"
+   ]
+  },
   {
    "d": "2026-12-05",
    "cand": "le-pen",

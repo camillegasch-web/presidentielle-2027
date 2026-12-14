@@ -222,7 +222,7 @@ window.PRESI_MESURES = {
      quotidien:["Moins d'impôts et de charges promis en contrepartie.","Moins d'agents dans certains services publics : il faudrait choisir lesquels.","80 milliards la première année, c'est un effort très rapide, sans précédent récent."],
      pour:["La dette et les impôts français sont parmi les plus élevés d'Europe.","Un État plus léger laisserait plus d'argent aux ménages et aux entreprises."],
      contre:["Des services publics (hôpital, école) déjà sous tension.","Une baisse brutale des dépenses peut freiner l'activité économique."],
-     src:["lis_f24"]},
+     src:["lis_f24","lis_e1_rupture"]},
     {id:"lis-secu", cand:"lisnard", theme:"social",
      titre:"Mettre l'assurance maladie en concurrence",
      quoi:"S'inspirer du modèle néerlandais : plusieurs organismes en concurrence pour assurer la santé, avec un panier de soins minimum fixé par l'État.",
