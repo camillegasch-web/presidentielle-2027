@@ -1,6 +1,129 @@
 {
- "updated_at": "2026-12-13T22:48:46.293039+00:00",
+ "updated_at": "2026-12-14T08:00:52.185570+00:00",
  "items": [
+  {
+   "title": "\"Lisnard est un concurrent, je soutiens Le Pen de toutes mes forces\" (Éric Ciotti)",
+   "url": "https://www.youtube.com/watch?v=fh78PKj4pco",
+   "date": "2026-12-14T07:37:52+00:00",
+   "type": "video",
+   "show": "franceinfo",
+   "people": [
+    "lisnard",
+    "le-pen"
+   ],
+   "bords": [
+    "droite",
+    "extreme-droite"
+   ]
+  },
+  {
+   "title": "“J’ai été surprise” : David Lisnard a-t-il réussi son premier meeting ?",
+   "url": "https://www.youtube.com/watch?v=kRK5wmCe94E",
+   "date": "2026-12-14T07:29:43+00:00",
+   "type": "video",
+   "show": "franceinfo",
+   "people": [
+    "lisnard"
+   ],
+   "bords": [
+    "droite"
+   ],
+   "speakers": [
+    "lisnard"
+   ]
+  },
+  {
+   "title": "Hervé Marseille : Si David Lisnard veut l'emporter, \"il faut un rassemblement maintenant\"｜TF1 INFO",
+   "url": "https://www.youtube.com/watch?v=HeP9p789a2k",
+   "date": "2026-12-14T07:13:30+00:00",
+   "type": "video",
+   "show": "TF1 Info",
+   "people": [
+    "lisnard"
+   ],
+   "bords": [
+    "droite"
+   ]
+  },
+  {
+   "title": "Le Pen-Lisnard : Qui prendra la vague électorale ?",
+   "url": "https://www.youtube.com/watch?v=OiRem7kVGEA",
+   "date": "2026-12-14T07:11:54+00:00",
+   "type": "video",
+   "show": "Europe 1",
+   "people": [
+    "lisnard",
+    "le-pen"
+   ],
+   "bords": [
+    "droite",
+    "extreme-droite"
+   ]
+  },
+  {
+   "title": "Présidentielle 2027 - \"Route nationale\" avec Fabien Roussel dans LE20H｜TF1 INFO",
+   "url": "https://www.youtube.com/watch?v=VBx_ufzl42c",
+   "date": "2026-12-14T07:00:14+00:00",
+   "type": "video",
+   "show": "TF1 Info",
+   "people": [
+    "roussel"
+   ],
+   "bords": [
+    "communiste"
+   ]
+  },
+  {
+   "title": "Budget 2027 : Sébastien Lecornu doit affronter 4 motions de censure de la gauche lundi",
+   "url": "https://www.youtube.com/watch?v=YwfWGZj8D1Y",
+   "date": "2026-12-14T06:52:10+00:00",
+   "type": "video",
+   "show": "franceinfo",
+   "people": [],
+   "bords": []
+  },
+  {
+   "title": "Le chanteur Yanns assume sa rencontre avec Jordan Bardella et répond à l’extrême gauche",
+   "url": "https://www.youtube.com/watch?v=X7VrlrNIPeU",
+   "date": "2026-12-14T06:46:28+00:00",
+   "type": "video",
+   "show": "Europe 1",
+   "people": [
+    "bardella"
+   ],
+   "bords": [
+    "extreme-droite"
+   ],
+   "speakers": [
+    "bardella"
+   ]
+  },
+  {
+   "title": "\"David Lisnard essaie de reprendre le discours de droite d'autorité et de liberté\", note Luc Gras",
+   "url": "https://www.youtube.com/watch?v=iLDYoT7ZgIg",
+   "date": "2026-12-14T06:29:33+00:00",
+   "type": "video",
+   "show": "Europe 1",
+   "people": [
+    "lisnard"
+   ],
+   "bords": [
+    "droite"
+   ]
+  },
+  {
+   "title": "Présidentielle 2027 : \"Pour l'instant David Lisnard a tout intérêt à rester flou\" • FRANCE 24",
+   "url": "https://www.youtube.com/watch?v=LSen3opaYe8",
+   "date": "2026-12-13T23:21:59+00:00",
+   "type": "video",
+   "show": "France 24",
+   "people": [
+    "lisnard"
+   ],
+   "bords": [
+    "droite"
+   ]
+  },
   {
    "title": "Meeting de David Lisnard : \"Un mélange de Bernard Tapie et d'Emmanuel Macron\" (Yaël Goosz)",
    "url": "https://www.youtube.com/watch?v=vlLHIijccsg",
