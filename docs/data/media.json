@@ -1,6 +1,304 @@
 {
- "updated_at": "2026-12-14T08:00:52.185570+00:00",
+ "updated_at": "2026-12-15T03:32:48.435407+00:00",
  "items": [
+  {
+   "title": "L'interview en intégralité de Fabien Roussel, candidat PCF à la présidentielle de 2027",
+   "url": "https://www.youtube.com/watch?v=IRedsTpf738",
+   "date": "2026-12-14T21:20:48+00:00",
+   "type": "video",
+   "show": "BFMTV",
+   "people": [
+    "roussel"
+   ],
+   "bords": [
+    "communiste"
+   ],
+   "speakers": [
+    "roussel"
+   ]
+  },
+  {
+   "title": "Fabien Roussel, candidat PCF à la présidentielle, \"préfère la France du travail\"",
+   "url": "https://www.youtube.com/shorts/efulbqLcFDs",
+   "date": "2026-12-14T21:05:42+00:00",
+   "type": "video",
+   "show": "BFMTV",
+   "people": [
+    "roussel"
+   ],
+   "bords": [
+    "communiste"
+   ]
+  },
+  {
+   "title": "David Lisnard utilise-t-il des bots sur les réseaux sociaux ? «Pas plus que les autres",
+   "url": "https://www.youtube.com/shorts/DgYl9qqk_KQ",
+   "date": "2026-12-14T20:49:34+00:00",
+   "type": "video",
+   "show": "Le Figaro",
+   "people": [
+    "lisnard"
+   ],
+   "bords": [
+    "droite"
+   ]
+  },
+  {
+   "title": "Master Poulet, Marine Tondelier, LFI: l'interview en intégralité de Karim Bouamrane",
+   "url": "https://www.youtube.com/watch?v=sB3uC36GkQI",
+   "date": "2026-12-14T20:36:22+00:00",
+   "type": "video",
+   "show": "BFMTV",
+   "people": [
+    "tondelier"
+   ],
+   "bords": [
+    "ecologistes",
+    "gauche-radicale"
+   ],
+   "speakers": [
+    "tondelier"
+   ]
+  },
+  {
+   "title": "David Lisnard, le trouble-fête ? • FRANCE 24",
+   "url": "https://www.youtube.com/watch?v=GxdB-9h6zLw",
+   "date": "2026-12-14T19:57:11+00:00",
+   "type": "video",
+   "show": "France 24",
+   "people": [
+    "lisnard"
+   ],
+   "bords": [
+    "droite"
+   ]
+  },
+  {
+   "title": "David Lisnard: Éric Ciotti tend la main au maire de Cannes pour une alliance",
+   "url": "https://www.youtube.com/watch?v=jHTdHw4kVWc",
+   "date": "2026-12-14T19:54:49+00:00",
+   "type": "video",
+   "show": "BFMTV",
+   "people": [
+    "lisnard"
+   ],
+   "bords": [
+    "droite"
+   ]
+  },
+  {
+   "title": "2027 : La fiscalité et les prélèvements obligatoires au cœur des attentes des Français",
+   "url": "https://www.youtube.com/watch?v=pCQBSwRxBUo",
+   "date": "2026-12-14T19:47:22+00:00",
+   "type": "video",
+   "show": "franceinfo",
+   "people": [],
+   "bords": []
+  },
+  {
+   "title": "«Il y a du Nicolas Sarkozy 2007 dans le David Lisnard 2027», estime Yves Thréard dans Le Club Le",
+   "url": "https://www.youtube.com/shorts/55DJcgkjSKs",
+   "date": "2026-12-14T19:45:55+00:00",
+   "type": "video",
+   "show": "Le Figaro",
+   "people": [
+    "lisnard"
+   ],
+   "bords": [
+    "droite"
+   ]
+  },
+  {
+   "title": "Entre David Lisnard et Jean-Luc Mélenchon, le match pour le second tour est lancé",
+   "url": "https://www.youtube.com/watch?v=TcOjmImLxsM",
+   "date": "2026-12-14T19:35:49+00:00",
+   "type": "video",
+   "show": "franceinfo",
+   "people": [
+    "melenchon",
+    "lisnard"
+   ],
+   "bords": [
+    "gauche-radicale",
+    "droite"
+   ]
+  },
+  {
+   "title": "Lisnard, Mélenchon : le match de la deuxième place fait rage",
+   "url": "https://www.youtube.com/watch?v=GjVfGuUevxI",
+   "date": "2026-12-14T19:00:22+00:00",
+   "type": "video",
+   "show": "Le Figaro",
+   "people": [
+    "melenchon",
+    "lisnard"
+   ],
+   "bords": [
+    "gauche-radicale",
+    "droite"
+   ]
+  },
+  {
+   "title": "David Lisnard : \"C’est la revanche du projet que portait François Fillon\", avance Georges Fenech",
+   "url": "https://www.youtube.com/watch?v=emfPMLyhQk0",
+   "date": "2026-12-14T18:51:15+00:00",
+   "type": "video",
+   "show": "Europe 1",
+   "people": [
+    "lisnard"
+   ],
+   "bords": [
+    "droite"
+   ],
+   "speakers": [
+    "lisnard"
+   ]
+  },
+  {
+   "title": "Primaire de la droite et du centre : \"Le périmètre était impossible à déterminer\" (Georges Fenech)",
+   "url": "https://www.youtube.com/watch?v=6dOV90gvVo0",
+   "date": "2026-12-14T18:48:29+00:00",
+   "type": "video",
+   "show": "Europe 1",
+   "people": [],
+   "bords": []
+  },
+  {
+   "title": "Budget 2027 : \"On ne peut pas se satisfaire d’un budget avec 5% de déficit\", lance Marc Ferracci",
+   "url": "https://www.youtube.com/watch?v=PiJSwbanBpE",
+   "date": "2026-12-14T18:47:44+00:00",
+   "type": "video",
+   "show": "Europe 1",
+   "people": [],
+   "bords": []
+  },
+  {
+   "title": "\"Le 20.27\" - Marine Le Pen à La Réunion pour en découdre avec ses opposants à la présidentielle",
+   "url": "https://www.youtube.com/watch?v=1amam6jo8mY",
+   "date": "2026-12-14T17:57:59+00:00",
+   "type": "video",
+   "show": "BFMTV",
+   "people": [
+    "le-pen"
+   ],
+   "bords": [
+    "extreme-droite"
+   ],
+   "speakers": [
+    "le-pen"
+   ]
+  },
+  {
+   "title": "David Lisnard : pourquoi les attaques des figures du macronisme pourraient lui profiter",
+   "url": "https://www.youtube.com/watch?v=kmQ3HcHYytM",
+   "date": "2026-12-14T17:53:16+00:00",
+   "type": "video",
+   "show": "Europe 1",
+   "people": [
+    "lisnard"
+   ],
+   "bords": [
+    "droite"
+   ]
+  },
+  {
+   "title": "Le rappeur Yanns répond après s'être affiché avec Jordan Bardella lors d'une séance de dédicaces",
+   "url": "https://www.youtube.com/shorts/5KDuhDk7HMQ",
+   "date": "2026-12-14T17:52:55+00:00",
+   "type": "video",
+   "show": "BFMTV",
+   "people": [
+    "bardella"
+   ],
+   "bords": [
+    "extreme-droite"
+   ],
+   "speakers": [
+    "bardella"
+   ]
+  },
+  {
+   "title": "\"Deux choses rendent l’hypothèse David Lisnard possible…\" : Bruno Jeanbart à Pascal Praud",
+   "url": "https://www.youtube.com/watch?v=A92ts__SDok",
+   "date": "2026-12-14T16:05:12+00:00",
+   "type": "video",
+   "show": "Europe 1",
+   "people": [
+    "lisnard"
+   ],
+   "bords": [
+    "droite"
+   ]
+  },
+  {
+   "title": "Présidentielle 27 : l’assemblée citoyenne, \"une formidable aide à la démocratie\" pour Jancovici",
+   "url": "https://www.youtube.com/watch?v=9q9DRZIN_60",
+   "date": "2026-12-14T15:34:50+00:00",
+   "type": "video",
+   "show": "France Inter",
+   "people": [],
+   "bords": []
+  },
+  {
+   "title": "Présidentielle 2027 : comment les réseaux sociaux ont propulsé Lisnard",
+   "url": "https://www.youtube.com/watch?v=NKZlen--nv4",
+   "date": "2026-12-14T14:07:12+00:00",
+   "type": "video",
+   "show": "Le Figaro",
+   "people": [
+    "lisnard"
+   ],
+   "bords": [
+    "droite"
+   ]
+  },
+  {
+   "title": "Présidentielle : David Lisnard \"un candidat qui cède au populisme\", Dominique de Villepin",
+   "url": "https://www.youtube.com/shorts/UT93aMA7JD4",
+   "date": "2026-12-14T10:35:29+00:00",
+   "type": "video",
+   "show": "TF1 Info",
+   "people": [
+    "lisnard",
+    "villepin"
+   ],
+   "bords": [
+    "droite"
+   ],
+   "speakers": [
+    "villepin"
+   ]
+  },
+  {
+   "title": "Qui a vu venir David Lisnard ?",
+   "url": "https://www.youtube.com/watch?v=AcNtXQ8se3I",
+   "date": "2026-12-14T10:20:21+00:00",
+   "type": "video",
+   "show": "Public Sénat",
+   "people": [
+    "lisnard"
+   ],
+   "bords": [
+    "droite"
+   ]
+  },
+  {
+   "title": "Présidentielle : David Lisnard \"un candidat qui cède au populisme\", Dominique de Villepin｜LCI",
+   "url": "https://www.youtube.com/watch?v=jBycSXT-UC0",
+   "date": "2026-12-14T08:35:13+00:00",
+   "type": "video",
+   "show": "LCI",
+   "people": [
+    "lisnard",
+    "villepin"
+   ],
+   "bords": [
+    "droite"
+   ],
+   "speakers": [
+    "villepin"
+   ]
+  },
   {
    "title": "\"Lisnard est un concurrent, je soutiens Le Pen de toutes mes forces\" (Éric Ciotti)",
    "url": "https://www.youtube.com/watch?v=fh78PKj4pco",
