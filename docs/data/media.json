@@ -1,6 +1,238 @@
 {
- "updated_at": "2026-12-15T03:32:48.435407+00:00",
+ "updated_at": "2026-12-16T02:55:41.857590+00:00",
  "items": [
+  {
+   "title": "Taxes, retraites, Lisnard... Sarah Knafo est l'invitée de LCI",
+   "url": "https://www.youtube.com/watch?v=2UiwLZDCYmw",
+   "date": "2026-12-15T22:45:25+00:00",
+   "type": "video",
+   "show": "LCI",
+   "people": [
+    "lisnard"
+   ],
+   "bords": [
+    "droite"
+   ],
+   "speakers": [
+    "lisnard"
+   ]
+  },
+  {
+   "title": "\"Ce qui est fait est fait\": Shana Mendes, Miss France 2027, assume d'anciens messages contre le RN",
+   "url": "https://www.youtube.com/shorts/HmNrSPpYvZ4",
+   "date": "2026-12-15T21:42:14+00:00",
+   "type": "video",
+   "show": "BFMTV",
+   "people": [],
+   "bords": [
+    "extreme-droite"
+   ]
+  },
+  {
+   "title": "“David Lisnard a su profiter d'un effet de contexte incroyable”",
+   "url": "https://www.youtube.com/shorts/N5Ve7TXv5fA",
+   "date": "2026-12-15T21:30:04+00:00",
+   "type": "video",
+   "show": "France Inter",
+   "people": [
+    "lisnard"
+   ],
+   "bords": [
+    "droite"
+   ]
+  },
+  {
+   "title": "Édouard Philippe réagit à la présence du RN à l'hommage national pour Ginette Kolinka",
+   "url": "https://www.youtube.com/shorts/s5N5Cc44WfM",
+   "date": "2026-12-15T21:29:47+00:00",
+   "type": "video",
+   "show": "BFMTV",
+   "people": [
+    "philippe"
+   ],
+   "bords": [
+    "centre",
+    "extreme-droite"
+   ]
+  },
+  {
+   "title": "\"Marine Le Pen fait de cet évènement une question de principe\" (A. Stephan)",
+   "url": "https://www.youtube.com/watch?v=wjAhflCdmb0",
+   "date": "2026-12-15T21:06:04+00:00",
+   "type": "video",
+   "show": "franceinfo",
+   "people": [
+    "le-pen"
+   ],
+   "bords": [
+    "extreme-droite"
+   ]
+  },
+  {
+   "title": "Son sacre, sa nouvelle vie, ses ambitions... Shana Mendes, Miss France 2027, se confie",
+   "url": "https://www.youtube.com/watch?v=dW3sUqfhZiI",
+   "date": "2026-12-15T20:23:17+00:00",
+   "type": "video",
+   "show": "BFMTV",
+   "people": [],
+   "bords": []
+  },
+  {
+   "title": "Crise, David Lisnard… L'interview d'Édouard Philippe, candidat Horizon à l'élection présidentielle",
+   "url": "https://www.youtube.com/watch?v=ZdgBdbhKZrU",
+   "date": "2026-12-15T19:52:33+00:00",
+   "type": "video",
+   "show": "BFMTV",
+   "people": [
+    "philippe",
+    "lisnard"
+   ],
+   "bords": [
+    "centre",
+    "droite"
+   ]
+  },
+  {
+   "title": "Marine Le Pen sur D. Lisnard : «Elle essaie de montrer qu'elle est moins radicale», analyse E. Revel",
+   "url": "https://www.youtube.com/watch?v=-F7-T9MjcRo",
+   "date": "2026-12-15T19:45:34+00:00",
+   "type": "video",
+   "show": "Europe 1",
+   "people": [
+    "lisnard",
+    "le-pen"
+   ],
+   "bords": [
+    "droite",
+    "extreme-droite"
+   ]
+  },
+  {
+   "title": "Budget 2027 : «Il n'y a plus un rond, donc on essaie de prendre partout» alerte J-M. Salvator",
+   "url": "https://www.youtube.com/watch?v=RHG1XacDQyE",
+   "date": "2026-12-15T19:43:06+00:00",
+   "type": "video",
+   "show": "Europe 1",
+   "people": [],
+   "bords": []
+  },
+  {
+   "title": "Après le G20 de Miami, quel monde nous attend en 2027 ?",
+   "url": "https://www.youtube.com/watch?v=NAP3CrHUccA",
+   "date": "2026-12-15T19:00:21+00:00",
+   "type": "video",
+   "show": "Le Figaro",
+   "people": [],
+   "bords": []
+  },
+  {
+   "title": "Présidentielle : Pierre Gattaz juge «catastrophique» la perspective d'un 2nd tour Mélenchon-Le Pen",
+   "url": "https://www.youtube.com/watch?v=_17jhkXsK50",
+   "date": "2026-12-15T18:49:56+00:00",
+   "type": "video",
+   "show": "Europe 1",
+   "people": [
+    "melenchon",
+    "le-pen"
+   ],
+   "bords": [
+    "gauche-radicale",
+    "extreme-droite"
+   ]
+  },
+  {
+   "title": "Présidentielle : les candidats à contretemps des Français",
+   "url": "https://www.youtube.com/watch?v=_OsFikT14Uc",
+   "date": "2026-12-15T18:37:30+00:00",
+   "type": "video",
+   "show": "Public Sénat",
+   "people": [],
+   "bords": []
+  },
+  {
+   "title": "\"Il n'y a pas grand chose qui sépare\" David Lisnard et Marine Le Pen",
+   "url": "https://www.youtube.com/shorts/UM4IMRJIsdw",
+   "date": "2026-12-15T16:45:21+00:00",
+   "type": "video",
+   "show": "France Inter",
+   "people": [
+    "lisnard",
+    "le-pen"
+   ],
+   "bords": [
+    "droite",
+    "extreme-droite"
+   ],
+   "speakers": [
+    "lisnard"
+   ]
+  },
+  {
+   "title": "#Direct 🔴 Présidentielle : les candidats à contretemps des Français",
+   "url": "https://www.youtube.com/watch?v=REvjgUaRNKI",
+   "date": "2026-12-15T16:30:03+00:00",
+   "type": "video",
+   "show": "Public Sénat",
+   "people": [],
+   "bords": []
+  },
+  {
+   "title": "David Lisnard : ce que son discours raconte de sa stratégie",
+   "url": "https://www.youtube.com/watch?v=RZf2giMTKBw",
+   "date": "2026-12-15T16:00:24+00:00",
+   "type": "video",
+   "show": "Le Monde",
+   "people": [
+    "lisnard"
+   ],
+   "bords": [
+    "droite"
+   ]
+  },
+  {
+   "title": "« Le phénomène de cette campagne » : comment David Lisnard s'est imposé dans la course à l'Elysée",
+   "url": "https://shows.acast.com/la-story/episodes/le-phenomene-de-cette-campagne-comment-david-lisnard-sest-i",
+   "date": "2026-12-15T15:50:00+00:00",
+   "type": "podcast",
+   "show": "La Story",
+   "people": [
+    "lisnard"
+   ],
+   "bords": [
+    "droite"
+   ]
+  },
+  {
+   "title": "Pourquoi rien n'est vraiment acquis pour David Lisnard après son meeting",
+   "url": "https://www.youtube.com/watch?v=b_VbdoqChis",
+   "date": "2026-12-15T15:32:45+00:00",
+   "type": "video",
+   "show": "Le Parisien",
+   "people": [
+    "lisnard"
+   ],
+   "bords": [
+    "droite"
+   ]
+  },
+  {
+   "title": "Budget 2027 : Mathieu Darnaud reproche au premier ministre de « rompre la confiance avec le Sénat »",
+   "url": "https://www.youtube.com/watch?v=-9gOkjvTDvY",
+   "date": "2026-12-15T14:17:41+00:00",
+   "type": "video",
+   "show": "Public Sénat",
+   "people": [],
+   "bords": []
+  },
+  {
+   "title": "Quels candidats parlent vraiment aux Français ?",
+   "url": "https://www.youtube.com/watch?v=CxhNjP_iP6o",
+   "date": "2026-12-15T10:13:59+00:00",
+   "type": "video",
+   "show": "Public Sénat",
+   "people": [],
+   "bords": []
+  },
   {
    "title": "L'interview en intégralité de Fabien Roussel, candidat PCF à la présidentielle de 2027",
    "url": "https://www.youtube.com/watch?v=IRedsTpf738",
