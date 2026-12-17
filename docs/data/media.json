@@ -1,6 +1,114 @@
 {
- "updated_at": "2026-12-17T14:17:41.565722+00:00",
+ "updated_at": "2026-12-17T17:46:07.689838+00:00",
  "items": [
+  {
+   "title": "Marine le Pen, \"extrêmement zen\" ? \"On/Off\", épisode 14",
+   "url": "https://www.youtube.com/watch?v=fzANv1AX7rA",
+   "date": "2026-12-17T17:38:52+00:00",
+   "type": "video",
+   "show": "franceinfo",
+   "people": [
+    "le-pen"
+   ],
+   "bords": [
+    "extreme-droite"
+   ],
+   "speakers": [
+    "le-pen"
+   ]
+  },
+  {
+   "title": "France : la Cour de cassation rejette la question prioritaire de constitutionnalité de Marine Le Pen",
+   "url": "https://www.youtube.com/watch?v=Lhje6SDPvpk",
+   "date": "2026-12-17T17:31:15+00:00",
+   "type": "video",
+   "show": "France 24",
+   "people": [
+    "le-pen"
+   ],
+   "bords": [
+    "extreme-droite"
+   ]
+  },
+  {
+   "title": "Marine le Pen, \"extrêmement zen\" ?",
+   "url": "https://www.youtube.com/shorts/iSk2Gw6KZJM",
+   "date": "2026-12-17T17:01:44+00:00",
+   "type": "video",
+   "show": "franceinfo",
+   "people": [
+    "le-pen"
+   ],
+   "bords": [
+    "extreme-droite"
+   ],
+   "speakers": [
+    "le-pen"
+   ]
+  },
+  {
+   "title": "#Direct 🔴 Marine le Pen : une fin de campagne sous bracelet électronique ?",
+   "url": "https://www.youtube.com/watch?v=GoOcCUBcwd0",
+   "date": "2026-12-17T16:30:02+00:00",
+   "type": "video",
+   "show": "Public Sénat",
+   "people": [
+    "le-pen"
+   ],
+   "bords": [
+    "extreme-droite"
+   ]
+  },
+  {
+   "title": "Présidentielle française 2027 : quel temps de parole pour les candidats sur France 24 ?",
+   "url": "https://www.youtube.com/watch?v=76J4odDua5w",
+   "date": "2026-12-17T15:37:40+00:00",
+   "type": "video",
+   "show": "France 24",
+   "people": [],
+   "bords": []
+  },
+  {
+   "title": "Cauet sur Europe 1 : Procès de Marine Le Pen et le plus beau chat de France I 17/12",
+   "url": "https://www.youtube.com/watch?v=AQcRPTj9PRQ",
+   "date": "2026-12-17T15:24:49+00:00",
+   "type": "video",
+   "show": "Europe 1",
+   "people": [
+    "le-pen"
+   ],
+   "bords": [
+    "extreme-droite"
+   ]
+  },
+  {
+   "title": "La Cour de cassation rejette les QPC de Marine Le Pen • FRANCE 24",
+   "url": "https://www.youtube.com/watch?v=pWac0Ly_QD8",
+   "date": "2026-12-17T15:23:57+00:00",
+   "type": "video",
+   "show": "France 24",
+   "people": [
+    "le-pen"
+   ],
+   "bords": [
+    "extreme-droite"
+   ]
+  },
+  {
+   "title": "Attal, Retailleau, Philippe : \"Les trois doivent arrêter cette campagne\", estime Jules Torres",
+   "url": "https://www.youtube.com/watch?v=pk-_huXvLCk",
+   "date": "2026-12-17T15:00:53+00:00",
+   "type": "video",
+   "show": "Europe 1",
+   "people": [
+    "attal",
+    "retailleau"
+   ],
+   "bords": [
+    "centre",
+    "droite"
+   ]
+  },
   {
    "title": "QPC de Marine Le Pen rejetée : Pourquoi la candidate pourrait retirer son pourvoi en cassation ?",
    "url": "https://www.youtube.com/watch?v=j-dpKj7x5pc",
@@ -140,6 +248,15 @@
    "date": "2026-12-17T08:29:02+00:00",
    "type": "video",
    "show": "TF1 Info",
+   "people": [],
+   "bords": []
+  },
+  {
+   "title": "\"Werwulf : La Bête maudite\" sort le 6 janvier 2027, voici deux bonnes raisons de le voir ! | Desk",
+   "url": "https://www.youtube.com/shorts/0hiojsI4EWM",
+   "date": "2026-12-17T08:00:10+00:00",
+   "type": "video",
+   "show": "Konbini",
    "people": [],
    "bords": []
   },
@@ -3229,8 +3346,8 @@
   },
   {
    "name": "Konbini",
-   "url": null,
-   "ok": false
+   "url": "https://www.youtube.com/@konbini",
+   "ok": true
   }
  ],
  "errors": [
@@ -3264,10 +3381,6 @@
   },
   {
    "source": "RTL",
-   "error": "HTTP Error 404: Not Found"
-  },
-  {
-   "source": "Konbini",
    "error": "HTTP Error 404: Not Found"
   }
  ],
