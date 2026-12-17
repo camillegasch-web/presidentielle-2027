@@ -877,6 +877,18 @@ window.PRESI_DEBAT = {
    "src": [
     "lis_cand"
    ]
+  },
+  {
+   "d": "2026-12-02",
+   "cand": "attal",
+   "type": "programme",
+   "t": "Gabriel Attal présente son livret de 74 propositions",
+   "apres": "« Prenons un temps d'avance » : quatre chantiers prioritaires (école, salaires, frontières, intelligence artificielle) et deux dettes à résorber, financière et écologique ; 150 milliards d'euros d'économies sur cinq ans et suppression de la CSG.",
+   "src": [
+    "attal_livret_lcp",
+    "attal_livret_f24",
+    "attal_vision_f24"
+   ]
   }
  ]
 };

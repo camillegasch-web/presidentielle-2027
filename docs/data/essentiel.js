@@ -1035,12 +1035,18 @@ window.PRESI_ESSENTIEL = {
   },
   "lisnard": {
    "eco": {
-    "t": "Il donne la priorité au nucléaire ; le reste de son projet écologique (renouvelables, climat) n'est pas détaillé dans la presse nationale à ce jour.",
+    "t": "Il donne la priorité au nucléaire et veut alléger les règles environnementales sur la construction ; sa position sur les renouvelables et le climat n'est pas détaillée dans la presse nationale à ce jour.",
     "pts": [
      [
       "Priorité au nucléaire",
       [
        "lis_f24"
+      ]
+     ],
+     [
+      "Supprimer l'objectif « zéro artificialisation nette » (ZAN), qui limite la construction sur les terres agricoles et naturelles",
+      [
+       "lis_ret_lcp"
       ]
      ],
      [

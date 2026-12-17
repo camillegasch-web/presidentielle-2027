@@ -10,6 +10,11 @@ window.PRESI_GUIDE = {
 updated: "2026-12-10",
 
 SOURCES: {
+  gl_prog_lcp:{m:"LCP", d:"2026", t:"Présidentielle : Raphaël Glucksmann dévoile les premières lignes de son possible programme", u:"https://lcp.fr/actualites/presidentielle-raphael-glucksmann-devoile-les-premieres-lignes-de-son-possible-programme"},
+  gl_euro24_ps:{m:"Public Sénat", d:"2024", t:"Européennes 2024 : Raphaël Glucksmann prône dans son programme une « révolution écologique »", u:"https://www.publicsenat.fr/actualites/politique/europeennes-2024-raphael-glucksmann-prone-dans-son-programme-une-revolution-ecologique"},
+  gl_sursaut_f24:{m:"France 24", d:"2025-03-20", t:"L'Europe est dans une phase « de colère et de sursaut » qu'il faut « cultiver », selon Raphaël Glucksmann", u:"https://www.france24.com/fr/info-en-continu/20250320-l-europe-est-dans-une-phase-de-col%C3%A8re-et-de-sursaut-qu-il-faut-cultiver-selon-rapha%C3%ABl-gluksmann"},
+  attal_livret_lcp:{m:"LCP", d:"2026-12", t:"Présidentielle : Gabriel Attal veut un rassemblement « des sociaux-démocrates jusqu'à la droite républicaine »", u:"https://lcp.fr/actualites/jusqu-a-noel-pour-decider-gabriel-attal-fixe-une-echeance-pour-la-primaire-et-donne"},
+  attal_livret_f24:{m:"France 24", d:"2026-12-02", t:"Présidentielle : Attal veut donner « un temps d'avance » à la France", u:"https://www.france24.com/fr/info-en-continu/20261202-pr%C3%A9sidentielle-les-dilemmes-de-gabriel-attal"},
   restos_ps:{m:"Public Sénat", d:"2026-11-16", t:"Pauvreté, pouvoir d'achat, logement… Le Pen, Mélenchon, Glucksmann, Retailleau, Attal confrontent leurs visions de la solidarité aux Restos du Cœur", u:"https://www.publicsenat.fr/actualites/politique/presidentielle-2027-pauvrete-pouvoir-dachat-logement-le-pen-melenchon-glucksmann-retailleau-attal-confrontent-leurs-visions-de-la-solidarite-aux-restos"},
   mif_f24:{m:"France 24", d:"2026-11-12", t:"Présidentielle 2027 : le « Made in France », un enjeu devenu majeur dans la campagne", u:"https://www.france24.com/fr/france/20261112-france-presidentielle-2027-le-made-in-france-un-enjeu-devenu-majeur-dans-la-campagne"},
   lfi_106_f24:{m:"France 24", d:"2026-10-14", t:"Présidentielle : LFI promet 106 milliards de recettes supplémentaires pour 2027 et se dit « raisonnable »", u:"https://www.france24.com/fr/info-en-continu/20261014-pr%C3%A9sidentielle-lfi-promet-106-milliards-de-recettes-suppl%C3%A9mentaires-pour-2027-et-se-dit-raisonnable"},
@@ -322,7 +327,7 @@ FAMILIES: [
         salaires:[["+80 à 150 € nets par mois pour les salariés sous 4 000 €, dès septembre 2027, via une baisse de la CSG",["ps_meeting"]],["SMIC porté à 1 700 € nets", ["ps_salaires"]]],
         finances:[["Contribution sur les très grands héritages ; contribution exceptionnelle de 5 % (une seule année) sur les patrimoines de plus de 100 millions €",["ps_meeting","ps_200"]]],
         ecologie:[["« 100 premiers jours » de la révolution écologique : 200 milliards € d'investissements ; « République écologique » inscrite à l'article 1er de la Constitution",["ps_200","ps_100"]]],
-        institutions:[["Proportionnelle aux législatives puis dissolution ; suppression du 49.3 ; motion de censure « constructive »",["ps_prop"]]],
+        institutions:[["Proportionnelle aux législatives puis dissolution ; suppression du 49.3 ; motion de censure « constructive »",["ps_prop"]],["Europe : une avancée fédérale de l'Union, avec la fin du droit de veto des États au Conseil, et un emprunt européen commun de 500 milliards d'euros pour la défense (positions défendues depuis les européennes de 2024)",["gl_euro24_ps","gl_prog_lcp","gl_sursaut_f24"]]],
         ecole:[["Enseignants : au moins +10 %, jusqu'à +25 % en milieu de carrière (coût estimé 6 milliards €)",["ps_meeting"]],["Remplacer Parcoursup", ["ecole_ps"]]],
         immigration:[["Régulariser 250 000 à 300 000 travailleurs sans papiers ; convention citoyenne tirée au sort sur l'immigration ; contrôle de l'immigration irrégulière et application des OQTF",["ps_immig","ps_primaire_of"]]],
         retraites:[["Ne pas faire de l'âge légal « le totem absolu » : priorité à la durée de cotisation et à la pénibilité", ["retraites_cmp", "e1_ret_cmp"]]],
@@ -340,7 +345,7 @@ FAMILIES: [
    status_note:"Deux anciens Premiers ministres sont candidats. Gabriel Attal plaide pour une « primaire des démocrates » ; Édouard Philippe refuse la primaire proposée par Bruno Retailleau.",
    status_src:["attal_primaire","ret_primaire"],
    candidates:[
-     {id:"attal", name:"Gabriel Attal", party:"Renaissance", status:"Candidat déclaré (22 mai 2026)", src:["attal_decl"], site:"https://parti-renaissance.fr/",
+     {id:"attal", name:"Gabriel Attal", party:"Renaissance", status:"Candidat — livret de 74 propositions présenté le 2 décembre 2026", src:["attal_decl","attal_livret_lcp"], site:"https://parti-renaissance.fr/",
       positions:{
         finances:[["Retour à l'équilibre budgétaire en dix ans, 100 000 départs volontaires de fonctionnaires, « impunité budgétaire zéro »",["attal_fp"]],["Revenir sur les hausses du coût du travail décidées depuis 2024",["debat_medef"]]],
         salaires:[["Assurance chômage : 12 mois d'indemnisation maximum pour les moins de 50 ans (modèle allemand)",["debat_medef"]],["Augmenter le salaire net en baissant les cotisations, compensées par une TVA sociale ou des règles d'assurance chômage plus strictes", ["ps_salaires"]]],
@@ -390,7 +395,7 @@ FAMILIES: [
         social:[["Mise en concurrence de l'assurance maladie (modèle néerlandais) — ses opposants y voient une privatisation, ce qu'il conteste",["lis_secu"]],["Supprimer les quotas de logements sociaux de la loi SRU",["lis_f24"]]],
         immigration:[["Supprimer l'aide médicale d'État (AME), restreindre les aides non contributives aux étrangers",["lis_f24"]],["Ramener les entrées légales à 100 000 par an et organiser un référendum", ["lis_imm"]],["Mettre fin au droit du sol « automatique », durcir le regroupement familial (test d'assimilation) et retirer le titre de séjour après six mois de chômage", ["lis_lyon_of"]]],
         institutions:[["Supprimer départements et régions au profit de « provinces »",["lis_f24"]],["Inscrire la subsidiarité dans la Constitution (décider au plus près du terrain) ; référendums possibles sur l'immigration ou la justice pénale des mineurs", ["lis_lyon_f24","lis_lyon_lcp"]]],
-        ecologie:[["Priorité au nucléaire",["lis_f24"]]],
+        ecologie:[["Priorité au nucléaire",["lis_f24"]],["Supprimer l'objectif « zéro artificialisation nette » (ZAN), qui limite la construction sur les terres agricoles et naturelles",["lis_ret_lcp"]]],
         salaires:[["Forte baisse des cotisations salariales pour réduire l'écart entre brut et net, notamment via la CSG", ["lis_sal"]]],
         ecole:[["Supprimer la carte scolaire au profit d'un chèque-éducation ; nouveaux enseignants recrutés sous contrat", ["lis_of"]]],
         securite:[["Transférer des détenus dans des prisons de pays voisins contre compensation ; établissements disciplinaires pour jeunes délinquants", ["lis_imm"]]],
