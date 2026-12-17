@@ -1024,6 +1024,8 @@ footer.foot{background:var(--navy)}
 .es-eco{border-top-color:light-dark(#2f8f5b,#6fcf97)}
 .es-pa{border-top-color:var(--sun)}
 .es-quot{border-top-color:var(--ink)}
+.es-econ{border-top-color:light-dark(#6a4bc4,#b6a6ff)}
+.es-soc{border-top-color:light-dark(#c2410c,#fb923c)}
 .es-card h3{display:flex;align-items:center;gap:8px;font-size:21px;margin:0 0 8px}
 .es-card h3 .ic{width:22px;height:22px;flex:none}
 .es-t{font-size:17px;font-weight:600;margin:0 0 10px;line-height:1.45}
@@ -1617,10 +1619,12 @@ function essHtml(id){
   const e=(ES.C||{})[id]; if(!e) return "";
   return `<section id="f-essentiel" class="fsec">
     <h2 class="fsec-t">L'essentiel pour vous</h2>
-    <p class="es-lede">L'écologie, le pouvoir d'achat, la retraite et votre quotidien, avec les mêmes rubriques pour chaque candidat. Ce sont ses propositions et ses chiffres, pas des résultats garantis.</p>
+    <p class="es-lede">L'écologie, le pouvoir d'achat, l'économie, la justice sociale, la retraite et votre quotidien, avec les mêmes rubriques pour chaque candidat. Ce sont ses propositions et ses chiffres, pas des résultats garantis.</p>
     <div class="es-grid">
       <article class="es-card es-eco"><h3>${icon("ecologie")}L'écologie</h3><p class="es-t">${esc(e.eco.t)}</p>${essList(e.eco.pts)}<p class="es-vous"><b>Pour vous :</b> ${esc(e.eco.vous)}</p></article>
       <article class="es-card es-pa"><h3>${icon("salaires")}Le pouvoir d'achat</h3><p class="es-t">${esc(e.pa.t)}</p>${essList(e.pa.pts)}<p class="es-paie"><b>En contrepartie :</b> ${esc(e.pa.paie[0])} ${srcLinks(e.pa.paie[1])}</p></article>
+      ${e.econ?`<article class="es-card es-econ"><h3>${icon("finances")}L'économie</h3><p class="es-t">${esc(e.econ.t)}</p>${essList(e.econ.pts)}<p class="es-vous"><b>Pour vous :</b> ${esc(e.econ.vous)}</p></article>`:""}
+      ${e.soc?`<article class="es-card es-soc"><h3>${icon("social")}La justice sociale</h3><p class="es-t">${esc(e.soc.t)}</p>${essList(e.soc.pts)}<p class="es-vous"><b>Pour vous :</b> ${esc(e.soc.vous)}</p></article>`:""}
       <article class="es-card es-ret"><h3>${icon("retraites")}La retraite</h3>
         <dl class="es-facts"><div><dt>Âge de départ</dt><dd>${esc(e.ret.age)}</dd></div><div><dt>Durée de cotisation</dt><dd>${esc(e.ret.cot)}</dd></div><div><dt>Capitalisation</dt><dd><span class="capk k-${esc(e.ret.k)}">${esc(e.ret.cap)}</span></dd></div></dl>
         ${essList(e.ret.pts)}<p class="es-vous"><b>Pour vous :</b> ${esc(e.ret.vous)}</p>${retInfo()}</article>

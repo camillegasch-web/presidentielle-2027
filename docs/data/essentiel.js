@@ -1,4 +1,4 @@
-/* L'essentiel pour vous : pour chaque candidat principal, sa position sur l'écologie, le pouvoir d'achat, la retraite,
+/* L'essentiel pour vous : pour chaque candidat principal, sa position sur l'écologie, le pouvoir d'achat, l'économie, la justice sociale, la retraite,
    et ce que ses mesures changeraient au quotidien. Mêmes rubriques pour tous ; chaque point renvoie à une source de guide.js.
    k (capitalisation) : non | part | oblig | tout | nc (non précisé). Mis à jour avec le point du lundi. */
 window.PRESI_ESSENTIEL = {
@@ -78,6 +78,67 @@ window.PRESI_ESSENTIEL = {
       "lfi_of"
      ]
     ]
+   },
+   "econ": {
+    "t": "Relancer l'économie par la demande (salaires, dépenses publiques), protéger l'industrie, et financer le tout par de nouveaux impôts.",
+    "pts": [
+     [
+      "Une « politique de la demande » : relancer la consommation, notamment par les salaires",
+      [
+       "lfi_106_f24"
+      ]
+     ],
+     [
+      "Une agence de relocalisation, des plans pour les semi-conducteurs et les médicaments, et des mesures protectionnistes",
+      [
+       "mif_f24"
+      ]
+     ],
+     [
+      "Budget chiffré par LFI : 106,4 milliards d'euros de recettes en plus et 81,7 milliards de dépenses nouvelles",
+      [
+       "lfi_contre"
+      ]
+     ],
+     [
+      "Permettre à la Banque centrale européenne de financer directement la dette publique",
+      [
+       "lfi_f24"
+      ]
+     ]
+    ],
+    "vous": "Plus de dépenses publiques, financées par des impôts sur les plus aisés ; Ouest-France juge le financement d'ensemble peu précis."
+   },
+   "soc": {
+    "t": "Réduire fortement les inégalités, par l'impôt sur les plus riches et par des revenus minimums plus élevés.",
+    "pts": [
+     [
+      "Retour de l'ISF avec un volet climatique, taxe de 2 % sur les multimillionnaires, impôt sur le revenu à 14 tranches",
+      [
+       "lfi_of"
+      ]
+     ],
+     [
+      "Prendre la totalité des héritages au-delà de 12 millions d'euros",
+      [
+       "heritages_lcp"
+      ]
+     ],
+     [
+      "« Garantie d'autonomie » de 1 337 € par mois (le seuil de pauvreté) pour les jeunes détachés du foyer fiscal de leurs parents",
+      [
+       "lfi_lcp",
+       "restos_ps"
+      ]
+     ],
+     [
+      "Cantine scolaire gratuite",
+      [
+       "restos_ps"
+      ]
+     ]
+    ],
+    "vous": "Si vous êtes jeune et autonome, un revenu garanti au niveau du seuil de pauvreté ; les très grandes fortunes et les très gros héritages paieraient beaucoup plus."
    },
    "ret": {
     "age": "60 ans",
@@ -197,6 +258,54 @@ window.PRESI_ESSENTIEL = {
      ]
     ]
    },
+   "econ": {
+    "t": "Reconstruire l'industrie française grâce à une énergie bon marché et à des entreprises stratégiques contrôlées par l'État.",
+    "pts": [
+     [
+      "Faire revenir l'industrie et produire en France ce dont le pays a besoin, avec une électricité abondante, bon marché et décarbonée",
+      [
+       "roussel_ind_e1"
+      ]
+     ],
+     [
+      "Nationaliser TotalEnergies",
+      [
+       "pcf_f24"
+      ]
+     ],
+     [
+      "80 milliards d'euros de recettes publiques en plus par an",
+      [
+       "pcf_f24"
+      ]
+     ]
+    ],
+    "vous": "Plus d'emplois industriels promis, et l'État aux commandes de l'énergie."
+   },
+   "soc": {
+    "t": "Plus de services publics, et plus d'impôts sur le capital, pour réduire les inégalités.",
+    "pts": [
+     [
+      "500 000 fonctionnaires en plus, dont 90 000 enseignants",
+      [
+       "pcf_f24"
+      ]
+     ],
+     [
+      "Retour de l'ISF et fin de la « flat tax » sur les revenus du capital",
+      [
+       "pcf_f24"
+      ]
+     ],
+     [
+      "+5 % pour les salaires et pensions inférieurs à 2 500 € nets",
+      [
+       "ps_salaires"
+      ]
+     ]
+    ],
+    "vous": "Plus de personnel dans les écoles, les hôpitaux et les services publics ; +5 % si vous gagnez moins de 2 500 € nets."
+   },
    "ret": {
     "age": "60 ans",
     "cot": "Non précisée",
@@ -306,6 +415,56 @@ window.PRESI_ESSENTIEL = {
       "ps_200"
      ]
     ]
+   },
+   "econ": {
+    "t": "Investir massivement dans la transition écologique et produire en Europe les équipements verts.",
+    "pts": [
+     [
+      "200 milliards d'euros d'investissements dans la transition (logement, transports, énergie)",
+      [
+       "ps_200"
+      ]
+     ],
+     [
+      "Relocaliser la production des énergies renouvelables, notamment les panneaux solaires, tout en soutenant de nouveaux réacteurs EPR",
+      [
+       "mif_f24"
+      ]
+     ],
+     [
+      "Il promet de ne pas financer la hausse des salaires par la dette",
+      [
+       "gluck_fisc_ps"
+      ]
+     ]
+    ],
+    "vous": "Des investissements dans la rénovation, les transports et l'énergie, financés selon lui sans dette supplémentaire."
+   },
+   "soc": {
+    "t": "Taxer les plus grosses fortunes et les plus gros héritages pour financer des baisses d'impôt pour les salariés.",
+    "pts": [
+     [
+      "Taxer les 1 % des héritages les plus élevés (« 99 % des héritages ne seront pas affectés », dit-il), pour environ 15 milliards d'euros",
+      [
+       "heritages_lcp",
+       "gluck_fisc_ps"
+      ]
+     ],
+     [
+      "Réduire l'avantage fiscal pour transmettre une entreprise familiale (pacte Dutreil)",
+      [
+       "gluck_fisc_ps"
+      ]
+     ],
+     [
+      "Créer un statut pour les familles monoparentales (places en crèche prioritaires, pension alimentaire garantie)",
+      [
+       "restos_ps",
+       "gluck_fisc_ps"
+      ]
+     ]
+    ],
+    "vous": "Si vous élevez seul vos enfants, un statut et des aides dédiés ; pour 99 % des familles, pas d'impôt en plus sur l'héritage."
    },
    "ret": {
     "age": "Pas sa priorité",
@@ -417,6 +576,57 @@ window.PRESI_ESSENTIEL = {
       "attal_fp"
      ]
     ]
+   },
+   "econ": {
+    "t": "Faire de l'intelligence artificielle un moteur de croissance et de salaires, et rétablir les comptes publics.",
+    "pts": [
+     [
+      "Un « crédit d'impôt productivité » pour aider les entreprises à adopter l'IA, et une formation massive des actifs",
+      [
+       "att_ia_f24"
+      ]
+     ],
+     [
+      "150 milliards d'euros d'économies en cinq ans, déficit sous 3 % avant 2032",
+      [
+       "attal_vision_f24"
+      ]
+     ],
+     [
+      "Revenir sur les hausses du coût du travail décidées depuis 2024",
+      [
+       "debat_medef"
+      ]
+     ]
+    ],
+    "vous": "Des formations à l'IA proposées au travail, et moins de dépenses publiques."
+   },
+   "soc": {
+    "t": "Selon lui, la meilleure réponse à la pauvreté passe par le salaire et l'accès au logement.",
+    "pts": [
+     [
+      "Supprimer la CSG pour augmenter le salaire net",
+      [
+       "restos_ps",
+       "attal_vision_f24"
+      ]
+     ],
+     [
+      "Une « banque nationale pour le logement », qui financerait une partie de l'achat d'un logement, remboursée à la revente",
+      [
+       "restos_ps",
+       "att_3_ps"
+      ]
+     ],
+     [
+      "Resserrer les dépenses sociales ; chômage indemnisé 12 mois au maximum avant 50 ans",
+      [
+       "attal_vision_f24",
+       "debat_medef"
+      ]
+     ]
+    ],
+    "vous": "Une aide pour devenir propriétaire, mais une indemnisation chômage plus courte avant 50 ans."
    },
    "ret": {
     "age": "Plus d'âge légal",
@@ -534,6 +744,55 @@ window.PRESI_ESSENTIEL = {
       "phil_lcp"
      ]
     ]
+   },
+   "econ": {
+    "t": "Un « choc de compétitivité » pour les entreprises, et une forte baisse de la dépense publique.",
+    "pts": [
+     [
+      "Baisser de 50 milliards d'euros les impôts de production, en supprimant des aides aux entreprises jugées « improductives »",
+      [
+       "phil_250_ps"
+      ]
+     ],
+     [
+      "Laisser les entreprises sortir des 35 heures ; un « livret capital France » pour financer les champions technologiques",
+      [
+       "mif_f24"
+      ]
+     ],
+     [
+      "Déficit sous 2,5 % en 2032 ; 250 000 postes de fonctionnaires en moins",
+      [
+       "phil_lcp",
+       "phil_projet"
+      ]
+     ]
+    ],
+    "vous": "Votre temps de travail se négocierait davantage dans votre entreprise ; moins d'agents publics."
+   },
+   "soc": {
+    "t": "Il mise sur l'aide aux familles et sur le travail, tout en réduisant la dépense publique.",
+    "pts": [
+     [
+      "Allocation familiale unique de 350 € par mois dès le premier enfant",
+      [
+       "phil_familles_lcp"
+      ]
+     ],
+     [
+      "Opposé à une hausse des droits de succession ; plafonds de donation nettement relevés pour transmettre plus tôt",
+      [
+       "heritages_lcp"
+      ]
+     ],
+     [
+      "Chômage indemnisé 12 mois au maximum avant 50 ans",
+      [
+       "phil_lcp"
+      ]
+     ]
+    ],
+    "vous": "Si vous avez un enfant, 350 € par mois ; donner de son vivant à ses enfants deviendrait plus facile."
    },
    "ret": {
     "age": "65 ans",
@@ -655,6 +914,57 @@ window.PRESI_ESSENTIEL = {
      ]
     ]
    },
+   "econ": {
+    "t": "Travailler plus et réduire fortement la dépense publique pour relancer l'économie.",
+    "pts": [
+     [
+      "197 milliards d'euros d'économies d'ici 2032, dont 400 000 fonctionnaires partant à la retraite non remplacés",
+      [
+       "ret_197"
+      ]
+     ],
+     [
+      "Sortir des 35 heures ; plus aucune cotisation au-delà de 1 623 heures travaillées par an",
+      [
+       "ret_35h_ps",
+       "ps_salaires"
+      ]
+     ],
+     [
+      "30 milliards d'euros de baisse de charges",
+      [
+       "ret_35h_ps",
+       "ret_aides_e1"
+      ]
+     ]
+    ],
+    "vous": "Gagner plus en travaillant plus, avec moins d'agents publics."
+   },
+   "soc": {
+    "t": "Pour lui, « encore plus d'impôts ne feront pas reculer la pauvreté » : il veut qu'il soit toujours plus payant de travailler que de toucher des aides.",
+    "pts": [
+     [
+      "Plafonner l'ensemble des aides sociales à 70 % du SMIC",
+      [
+       "ret_35h_ps",
+       "ret_aides_e1"
+      ]
+     ],
+     [
+      "Baisser les droits de succession",
+      [
+       "heritages_lcp"
+      ]
+     ],
+     [
+      "Faire de l'école le premier outil contre la reproduction sociale",
+      [
+       "restos_ps"
+      ]
+     ]
+    ],
+    "vous": "Si vous cumulez plusieurs aides, leur total serait plafonné ; un héritage serait moins taxé."
+   },
    "ret": {
     "age": "63 à 65 ans",
     "cot": "Non précisée",
@@ -765,6 +1075,60 @@ window.PRESI_ESSENTIEL = {
       "lis_e1_rupture"
      ]
     ]
+   },
+   "econ": {
+    "t": "Un programme libéral : moins d'État, moins de normes, moins de prélèvements.",
+    "pts": [
+     [
+      "200 à 300 milliards d'euros d'économies sur le quinquennat, dont 80 milliards la première année",
+      [
+       "lis_f24"
+      ]
+     ],
+     [
+      "Simplification : droit à l'erreur, « silence vaut accord » de l'administration généralisé, Code du travail allégé",
+      [
+       "lis_ret_lcp"
+      ]
+     ],
+     [
+      "Aucune cotisation sociale pendant 12 mois pour les jeunes entrepreneurs",
+      [
+       "lis_ret_lcp"
+      ]
+     ]
+    ],
+    "vous": "Moins de démarches administratives promises, mais moins de services publics financés."
+   },
+   "soc": {
+    "t": "Il veut réserver davantage les aides à ceux qui travaillent ou résident depuis longtemps, et alléger les impôts sur la transmission.",
+    "pts": [
+     [
+      "Prestations sociales non contributives conditionnées à dix ans de résidence régulière pour les étrangers",
+      [
+       "lis_ret_lcp"
+      ]
+     ],
+     [
+      "Retraites au-dessus de 2 200 € moins revalorisées, de façon « partielle et provisoire »",
+      [
+       "lis_ret_lcp"
+      ]
+     ],
+     [
+      "« Libérer » les droits de succession et de donation",
+      [
+       "heritages_lcp"
+      ]
+     ],
+     [
+      "Fin des quotas de logements sociaux de la loi SRU",
+      [
+       "lis_f24"
+      ]
+     ]
+    ],
+    "vous": "Si votre retraite dépasse 2 200 €, elle suivrait moins les prix pendant un temps ; hériter coûterait moins cher."
    },
    "ret": {
     "age": "65 ans",
@@ -884,6 +1248,57 @@ window.PRESI_ESSENTIEL = {
      ]
     ]
    },
+   "econ": {
+    "t": "Des économies importantes et des baisses d'impôts, avec la production en France comme priorité.",
+    "pts": [
+     [
+      "140 milliards d'euros nets d'économies en cinq ans ; déficit sous 3 % en 2030",
+      [
+       "lp_140_f24",
+       "lp_140_e1"
+      ]
+     ],
+     [
+      "30 milliards d'euros de baisses d'impôts nettes",
+      [
+       "lp_140_e1"
+      ]
+     ],
+     [
+      "Baisser fortement les impôts de production, avec une énergie moins chère pour les entreprises qui relocalisent",
+      [
+       "mif_f24"
+      ]
+     ]
+    ],
+    "vous": "Moins d'impôts promis, financés par des économies importantes."
+   },
+   "soc": {
+    "t": "Aider en priorité les Français (« priorité nationale ») et baisser les taxes sur les produits de base.",
+    "pts": [
+     [
+      "Logements sociaux et aides au logement réservés en priorité aux Français ; une mesure qui se heurte au droit français et européen actuel, selon Europe 1",
+      [
+       "lp_logement_of",
+       "restos_ps",
+       "lp_prio_e1"
+      ]
+     ],
+     [
+      "TVA à 0 % sur les produits de première nécessité",
+      [
+       "restos_ps"
+      ]
+     ],
+     [
+      "Supprimer les droits de succession en ligne directe pour les familles modestes et la classe moyenne",
+      [
+       "heritages_lcp"
+      ]
+     ]
+    ],
+    "vous": "Si vous êtes français, un accès prioritaire au logement social ; des courses de base moins chères."
+   },
    "ret": {
     "age": "60 à 62 ans",
     "cot": "Selon l'âge de début",
@@ -980,6 +1395,42 @@ window.PRESI_ESSENTIEL = {
       "zem_fisc"
      ]
     ]
+   },
+   "econ": {
+    "t": "Baisser fortement les prélèvements sur le travail et le patrimoine, financé par des économies.",
+    "pts": [
+     [
+      "Supprimer la CSG sur les revenus d'activité (environ 90 milliards d'euros par an)",
+      [
+       "zem_fisc"
+      ]
+     ],
+     [
+      "Supprimer l'impôt sur la fortune immobilière (IFI)",
+      [
+       "zem_fisc"
+      ]
+     ],
+     [
+      "Passer progressivement de la retraite par répartition à la capitalisation",
+      [
+       "zem_ret"
+      ]
+     ]
+    ],
+    "vous": "Plus de salaire net promis ; des économies à trouver dans les dépenses publiques."
+   },
+   "soc": {
+    "t": "Pas de mesure détaillée sur la pauvreté ou les inégalités pour 2027 dans la presse nationale à ce jour.",
+    "pts": [
+     [
+      "En 2022, il proposait de réserver les aides non contributives (RSA, allocations familiales et logement) aux seuls Français ; ce n'est pas encore confirmé pour 2027",
+      [
+       "zem_2022_of"
+      ]
+     ]
+    ],
+    "vous": "À préciser quand son programme sera publié."
    },
    "ret": {
     "age": "64 puis 65 ans",
@@ -1084,6 +1535,49 @@ window.PRESI_ESSENTIEL = {
      ]
     ]
    },
+   "econ": {
+    "t": "Un « big bang » fiscal pour simplifier les impôts, et des comptes publics remis à l'équilibre.",
+    "pts": [
+     [
+      "Supprimer toutes les niches fiscales et sociales et neuf grands impôts, avec une CSG entièrement refondue",
+      [
+       "vil_fisc",
+       "vil_258"
+      ]
+     ],
+     [
+      "Déficit public ramené sous 3 % du PIB en 2031",
+      [
+       "vil_258"
+      ]
+     ]
+    ],
+    "vous": "Des impôts plus simples, mais la fin des réductions et crédits d'impôt que vous utilisez peut-être."
+   },
+   "soc": {
+    "t": "Une « nouvelle abolition des privilèges » : faire contribuer davantage les plus aisés pour corriger les inégalités.",
+    "pts": [
+     [
+      "Une grande loi pour supprimer progressivement les avantages fiscaux (« nouvelle nuit du 4 août »)",
+      [
+       "vil_fisc"
+      ]
+     ],
+     [
+      "Un impôt unique sur le patrimoine, qui devrait rapporter plus qu'aujourd'hui, et des droits de succession unifiés et renforcés",
+      [
+       "vil_fisc"
+      ]
+     ],
+     [
+      "Hausse moyenne de 200 € nets par mois pour les salariés",
+      [
+       "vil_cand_of"
+      ]
+     ]
+    ],
+    "vous": "Les plus gros patrimoines et héritages paieraient plus ; une partie de l'argent récupéré compenserait les effets sur l'emploi, selon lui."
+   },
    "ret": {
     "age": "Au choix",
     "cot": "En points",
@@ -1174,6 +1668,48 @@ window.PRESI_ESSENTIEL = {
       "rin_prog"
      ]
     ]
+   },
+   "econ": {
+    "t": "Dépenser moins et mieux, et alléger les charges pour que les entreprises embauchent.",
+    "pts": [
+     [
+      "« Dépenser moins et réinjecter mieux » l'argent public",
+      [
+       "rin_lcp"
+      ]
+     ],
+     [
+      "Alléger les charges des entreprises pour créer de l'emploi",
+      [
+       "rin_lcp"
+      ]
+     ],
+     [
+      "Permettre à ceux qui le souhaitent de travailler plus pour gagner plus, sans remettre en cause les 35 heures",
+      [
+       "rin_lcp"
+      ]
+     ]
+    ],
+    "vous": "Son programme complet n'est pas encore publié."
+   },
+   "soc": {
+    "t": "Il place la santé au centre de ses priorités ; ses mesures sociales détaillées ne sont pas encore publiées.",
+    "pts": [
+     [
+      "Replacer la santé « au cœur de nos priorités »",
+      [
+       "rin_prog"
+      ]
+     ],
+     [
+      "Garder le système de retraite « solidaire » par répartition",
+      [
+       "rin_lcp"
+      ]
+     ]
+    ],
+    "vous": "À préciser quand son programme sera publié."
    },
    "ret": {
     "age": "Non précisé",
