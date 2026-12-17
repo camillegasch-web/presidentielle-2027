@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T17:55:44.507342+00:00",
+ "updated_at": "2026-12-17T18:03:08.870485+00:00",
  "method": "Nombre de titres d'articles collectés citant la personnalité. Mesure d'exposition dans les titres collectés, pas une intention de vote.",
  "people": [
   {
@@ -127,7 +127,7 @@
    "name": "Jean-Luc Mélenchon",
    "family": "La France insoumise",
    "bord": "gauche-radicale",
-   "d7": 134,
+   "d7": 132,
    "d30": 358,
    "daily30": [
     23,
@@ -147,19 +147,19 @@
     11,
     4,
     11,
-    13,
-    18,
-    13,
+    15,
+    17,
+    12,
     9,
     5,
-    19,
-    18,
+    21,
+    16,
     11,
-    47,
-    23,
+    48,
+    22,
     11,
-    8,
-    16
+    9,
+    15
    ],
    "latest": [
     {
@@ -308,7 +308,7 @@
    "family": "Place publique / PS",
    "bord": "sociale-democratie",
    "d7": 26,
-   "d30": 151,
+   "d30": 152,
    "daily30": [
     2,
     8,
@@ -328,20 +328,26 @@
     11,
     8,
     7,
-    15,
-    23,
+    19,
+    19,
     5,
     8,
-    7,
-    6,
+    8,
+    5,
     0,
     3,
     3,
     2,
-    6,
+    7,
     6
    ],
    "latest": [
+    {
+     "title": "Présidentielle 2027 : le « saboteur » François Hollande commence à sérieusement agacer le camp Glucksmann",
+     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPS0RSelJ1UXBrajg5ZlR5bnhXM0NMcUF0QktSR2dtYThiUmJpZmpzR2R6NFJFZUdpeF9wS3JvclpSNjcyMWxNUy1RbkFSanVxcVlYRUJCVjNMaXdQTV80WU4zY0JwZGRKc0RsUGtoMFJ5T2VKV3Rkd1FlUlQ0MTBhdEF0dmhtbUpIY0NtbWQzeWFCdnNBTmJqSW1iejdVQnBtMERXUWZEbmllazN6X1A0Ymw4RmNFQm5ZZ2pubkgwN29EcTlpb1QwcWRaY0FPZ3JuQ1Rhc0pfb29OR2wzMFBzNENlTGlZWC1iMm4xRw",
+     "source": "Les Echos",
+     "date": "2026-12-17T18:01:31+00:00"
+    },
     {
      "title": "SONDAGE. Présidentielle 2027 : Lisnard recolle à Mélenchon, Glucksmann en embuscade",
      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTU4wUUxpNzYtcHhxRk1lWVQ5dHZyQmFoZm01UkVkc3pMck1oeHlyNXN1eFIzYy1rWi1GWU5McFhQT2hFZDBoNXo4cWoyanRUbmtYNkh5YVlEX1dFVjMyN3o0ZUhuN1lMaXAtbk5XUFcyMXVIODdScEF3eFhTc2I3R0ZZNzRDeDdmSlNBQ0hmOWp2VXZUbnZGMzMzVzE5TmhIdkpqSHV0Y3FpQ1BYRHl5VTRfT3Q4d2JNRFoySnBfcXVRSlJPWGdiaEVvZw",
@@ -353,12 +359,6 @@
      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQY19fR09aZGp6UUdENFp0aTJDYWVtbFgxcHhiZWhmQldFdlFTYjRiRlNfOHg0dHdSVE5PV2ZTNk9KbkZycnFBbGNXRU9xUXQ3aGdndmlkRjl4RWg4ZnJtYWZVUzg4VlFBaGc4NHFqRGQ5MXVydzFKVFpsN21NMFZoX3hBYXR2VkIwSTJZQjhKTmtDY1QyaTJFNE9mNXpJeWhWdHF5UTE0eHg3ZHpHckR6ZWplYUlDMEdabnk0MTd2a2tjWU9tSmxIS0R0dTBCZ1JJMU9ua19UNTJSUDA",
      "source": "TF1+",
      "date": "2026-12-17T08:30:08+00:00"
-    },
-    {
-     "title": "DÉCRYPTAGE. Présidentielle 2027 : David Lisnard et Raphaël Glucksmann peuvent-ils déjouer le duel annoncé entre Marine Le Pen et Jean-Luc Mélenchon",
-     "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxOWVpJMzgxZUQ5SHByLWtqRUUyQ1dLMGFfNllWLWZkdWc4dTlsUWlhb3NEWlI0VGxFYUNydnFJUmpzVGVzZGpXcTdJY0QyNnhCa256UzdVTkx5U1VYOG5KVjlUbDV4LWZlWHJER3B1UzFhOEE0dXVpRHpQeHFTLS03a292UngtUHFKeDhiN1N2VjhCcmFxSGtZRmRITXlQZF9vcVFvckl5TXlReUw3WlFWM0dQYVNnTWtJSll0SDZMM1RtUmVDdzl1ZXdZWVJ1WmYxOXhtejM5VDVNa2JGeTJHYzlqZFZwUVpjVHlSdkQ4bk1LRXJnTlF4Y3l2UUNZbFpnQ3VUTVVqaUxzdGR5TWx3NXROWnJLRVE4UXZ1U1pR",
-     "source": "ladepeche.fr",
-     "date": "2026-12-17T05:34:00+00:00"
     }
    ]
   },
@@ -367,8 +367,8 @@
    "name": "François Hollande",
    "family": "Parti socialiste",
    "bord": "sociale-democratie",
-   "d7": 13,
-   "d30": 73,
+   "d7": 14,
+   "d30": 74,
    "daily30": [
     0,
     0,
@@ -399,9 +399,15 @@
     1,
     0,
     2,
-    6
+    7
    ],
    "latest": [
+    {
+     "title": "Présidentielle 2027 : le « saboteur » François Hollande commence à sérieusement agacer le camp Glucksmann",
+     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPS0RSelJ1UXBrajg5ZlR5bnhXM0NMcUF0QktSR2dtYThiUmJpZmpzR2R6NFJFZUdpeF9wS3JvclpSNjcyMWxNUy1RbkFSanVxcVlYRUJCVjNMaXdQTV80WU4zY0JwZGRKc0RsUGtoMFJ5T2VKV3Rkd1FlUlQ0MTBhdEF0dmhtbUpIY0NtbWQzeWFCdnNBTmJqSW1iejdVQnBtMERXUWZEbmllazN6X1A0Ymw4RmNFQm5ZZ2pubkgwN29EcTlpb1QwcWRaY0FPZ3JuQ1Rhc0pfb29OR2wzMFBzNENlTGlZWC1iMm4xRw",
+     "source": "Les Echos",
+     "date": "2026-12-17T18:01:31+00:00"
+    },
     {
      "title": "Présidentielle 2027 : François Hollande, le non-candidat en campagne",
      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNekIxQlU0NTlBcFcweW8tOXAtUHBldVd2eWRuaGU5dTR0eVJWS1BGaTJyUzVsLU5lWU9xU3AzT05wZE0tOVZia2RGaG0yX3BuWU1GLXJlSmtIRjFyZV9FZEwzc0dFRDUxd0FEcG5XYUM1Qnp5c2JKWkc4VmVPSzY2VDZSdmFleWxOaVJVSk0xRFhIWk9RNktBTjZwU1RhQ3NkQ2xYNkVHS1Mzb0ZvVGc",
@@ -413,12 +419,6 @@
      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPU0o3RlJLeGJPU3RkN3lFY0t6T28wVFg5dm83VkpsQlBtT0llenl3emZZUmJsZDZnME5UZ2pBS2JKU29OeXJEeW5ic0JLNkxVM3NUdTIwcFdHZW82ZXp4WnBSREl1NU1VQ0RaUzVGbnBSeGJTaDhmSjdvdVU4S09RY0d2ZDMwY1FYWElabTVZRF9mOHliRU5Yby03NlRzbmF4WjItczEzZlBJNVg2RWhZX0NpY3VXU0JiSzMtNjA3Z2Y1YlhsbktyeVVyT1NXWHoyQUxxdXlVUWpxNDJrRk9NVTJB",
      "source": "L'Express",
      "date": "2026-12-17T15:00:00+00:00"
-    },
-    {
-     "title": "Présidentielle 2027: François Hollande persiste à répéter qu'il ne \"cherche pas\" un nouveau \"mandat\" mais donne rendez-vous \"fin janvier\"",
-     "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPWFBBelhIRlQ5MVdSLWFiMkVFNDFWd0U3ZmV3UC02dmxFcjV1SFR2U2xuMXNTNUhnb1drNmdSQkoyd1ZTaGlJNldHYUJHcXVkU19fdXJyX2hZN1hvd05Db3NmWGJpbnNnaHo4RXhNVEl3cVN4SzNZbWg3eWR4MFpWY0JDTm5QU2lSdGJUTDlGRVpfcGZsamJFTGFMdE9mRk5UVUxQRUFZdnFULTFtQ1U1NzJKWEpnX180bVdqNlFGYnAtOEd2X0xoMXMtbUw3bTJyUVNzV1JiUmRzVEdsd1BmMXFOYUsyX3BHcFBzTW9BSUFwM2U1bFktX085T2JKcVdFYmk1MlprMGkxNEdGWFE2M0JtVXR6ZWRXeUpRUUNuYw",
-     "source": "RMC",
-     "date": "2026-12-17T10:10:15+00:00"
     }
    ]
   },
@@ -444,8 +444,8 @@
     2,
     4,
     2,
-    12,
-    5,
+    13,
+    4,
     3,
     4,
     7,
@@ -456,8 +456,8 @@
     5,
     0,
     2,
-    8,
-    13,
+    9,
+    12,
     2,
     2
    ],
@@ -504,14 +504,14 @@
     2,
     5,
     4,
-    6,
-    6,
+    7,
+    5,
     6,
     1,
     6,
     6,
-    6,
-    20,
+    7,
+    19,
     15,
     7,
     7,
@@ -547,8 +547,8 @@
    "name": "Bruno Retailleau",
    "family": "Les Républicains",
    "bord": "droite",
-   "d7": 25,
-   "d30": 121,
+   "d7": 26,
+   "d30": 122,
    "daily30": [
     8,
     0,
@@ -579,9 +579,15 @@
     2,
     4,
     3,
-    3
+    4
    ],
    "latest": [
+    {
+     "title": "\"Je prendrai ma responsabilité\" - À Valence, Bruno Retailleau n'exclut pas de renoncer à la présidentielle",
+     "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQb09xS09FU2s5WWc0aC1kUFN1dHM5VDAxcXQyODhHYmV1Q28tLTFNSlduYU9JOTlfY3JOa2l2TlpYc2M1czdwSDNYc2ozazRiNUhfZGV5RGhGZnZGOEFlYThzOWJNcEpycEY2T2VPaEV5VkNWbFV1MFYwOFo0dmN6Zm5CdzJQQmlHNVJQV0lEQXhnUzNfNm5wVjlENzFnczdZMGdaR2tEWklBbG5aN1E0U3NHQXdxNWs3YmZXQ2ZLSm5jV0k3cmxvZ00wWlNJOFkxNWdqQjZ4dlJiZDZjOE1vbzZQNUY1NHA3Tm5lZGhvbzU0ZjlDN05BbDl3",
+     "source": "ici.fr",
+     "date": "2026-12-17T17:57:07+00:00"
+    },
     {
      "title": "Présidentielle 2027: Renaud Muselier demande à Bruno Retailleau et Gabriel Attal à se retirer de la course",
      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNdFBVOHEwQ1F3dF9HV3NhdjZOMkhCRk9rOTdDNE9IMmRjZTUtdnhtS3Q0TS1WNzhGVFVVQnN1WjNPOXk1TFJYcmdobUtjd19GQ3h6c1VSQjdPTS05TlNNam5pckZRQ0o2YW1hWFdZTU13MzhtYUlSdm1HcE1XQmhpNzNZWEJNeVQ1eU1ILVR6cWlxMEFzYThZLU1CcElYX3Bpd21raXpOMnpnV2ZVR0Q5UW9zaWVMQjh6TVZodllvVHVoNlBxQXY0eXBGUHpTMGdyV2t3bU1FNmNFZ1N5SG1yeGNCVThVQlNlSW4zelQ5TTN3UXZxOUpfNV9rNENUa25pMFA0",
@@ -593,12 +599,6 @@
      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNMHlRQjExRTdQY3h1R0ZrV3ZRb0RaZkVQRlBiRDhTbkdxTzQ5SlEtRTFHNTV4RUR1c256Ulo2Smh1QkVMYlFsTWpPWHI4b2VIbF9ZbE5rTE5LOUVJNnlIQnByRlIyVURnazEzMy1BTkozemJSUUo4RV84dDI0Y0gwelhLckM3MmQ1ZEJCc3lSNXpYZFh3bDNDcmdLWnpySWFhRFhheERudWZEMVNzOUxidE05cGphSmFSQjVmSlhlcDNUY1pnYmoteUxFYjAtODA",
      "source": "Echo des Tribunes",
      "date": "2026-12-17T17:02:52+00:00"
-    },
-    {
-     "title": "Présidentielle 2027 : Renaud Muselier exhorte Bruno Retailleau et Gabriel Attal à se retirer de la course",
-     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOcUZWX3pVclBKdFRhUkJtVl9zTTRoTGRHY3J6cUN2T0M5R0M2RHdFMHN0cU1QX19tRE9PcHhPRXNMWEdMQUxFVzg2V3ppeVRsUXpXdEk5aUVnZGFrdnVubUl3cDJ0aHRxMHFndExPWU1ueDVWTGVjcW16aWNsWmk0eC1BUlE3VjB1WElYZFpTbE5zRFNaRWtOTnVVR0g4YTVha0RyZjBjSUxMZGdqOWlXdzFqOFgxUUFVZzA1RFBWWTluTnBocEMxaFZYbWxCaG5Ia0dJaUxoQ05MeVhzWVBBYUtBUTlrUVVlR2hKcHFBU3lDbEdV",
-     "source": "Le Figaro",
-     "date": "2026-12-17T11:51:58+00:00"
     }
    ]
   },
@@ -607,7 +607,7 @@
    "name": "David Lisnard",
    "family": "Nouvelle Énergie",
    "bord": "droite",
-   "d7": 262,
+   "d7": 261,
    "d30": 589,
    "daily30": [
     18,
@@ -623,23 +623,23 @@
     2,
     4,
     9,
-    12,
-    17,
+    13,
+    16,
     12,
     17,
     8,
     24,
     21,
-    37,
-    27,
-    29,
-    44,
+    38,
+    26,
+    30,
+    43,
     17,
-    70,
-    50,
+    71,
+    49,
     28,
-    23,
-    30
+    24,
+    29
    ],
    "latest": [
     {
@@ -667,7 +667,7 @@
    "name": "Dominique de Villepin",
    "family": "Divers",
    "bord": "divers",
-   "d7": 18,
+   "d7": 17,
    "d30": 85,
    "daily30": [
     1,
@@ -692,8 +692,8 @@
     1,
     6,
     0,
-    0,
-    2,
+    1,
+    1,
     6,
     2,
     5,
@@ -727,7 +727,7 @@
    "name": "Marine Le Pen",
    "family": "Rassemblement national",
    "bord": "extreme-droite",
-   "d7": 161,
+   "d7": 158,
    "d30": 393,
    "daily30": [
     12,
@@ -743,21 +743,21 @@
     2,
     2,
     5,
-    5,
-    7,
+    6,
+    6,
     7,
     14,
     6,
-    24,
-    19,
+    26,
+    18,
     32,
     19,
+    17,
+    38,
+    11,
+    22,
+    11,
     15,
-    41,
-    11,
-    21,
-    11,
-    16,
     31,
     30
    ],
@@ -803,8 +803,8 @@
     2,
     0,
     4,
-    2,
-    5,
+    3,
+    4,
     3,
     10,
     7,

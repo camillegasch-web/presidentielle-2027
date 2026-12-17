@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-17T17:55:44.507342+00:00",
+ "updated_at": "2026-12-17T18:03:08.870485+00:00",
  "sources_ok": 85,
  "sources_total": 86,
- "new_count": 16,
+ "new_count": 7,
  "source_errors": [
   {
    "source": "Public Sénat",
@@ -131,6 +131,47 @@
  ],
  "method": "Classement automatique sur le titre, la source et la date ; aucune lecture du texte intégral.",
  "articles": [
+  {
+   "title": "Présidentielle 2027 : le « saboteur » François Hollande commence à sérieusement agacer le camp Glucksmann",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPS0RSelJ1UXBrajg5ZlR5bnhXM0NMcUF0QktSR2dtYThiUmJpZmpzR2R6NFJFZUdpeF9wS3JvclpSNjcyMWxNUy1RbkFSanVxcVlYRUJCVjNMaXdQTV80WU4zY0JwZGRKc0RsUGtoMFJ5T2VKV3Rkd1FlUlQ0MTBhdEF0dmhtbUpIY0NtbWQzeWFCdnNBTmJqSW1iejdVQnBtMERXUWZEbmllazN6X1A0Ymw4RmNFQm5ZZ2pubkgwN29EcTlpb1QwcWRaY0FPZ3JuQ1Rhc0pfb29OR2wzMFBzNENlTGlZWC1iMm4xRw",
+   "source": "Les Echos",
+   "date": "2026-12-17T18:01:31+00:00",
+   "hint": "Analyses & débats",
+   "query": "site:lesechos.fr présidentielle 2027",
+   "channel": "Google Actualités",
+   "sections": [
+    "Analyses & débats"
+   ],
+   "section": "Analyses & débats",
+   "people": [
+    "glucksmann",
+    "hollande"
+   ],
+   "bords": [
+    "sociale-democratie"
+   ],
+   "score": 48
+  },
+  {
+   "title": "\"Je prendrai ma responsabilité\" - À Valence, Bruno Retailleau n'exclut pas de renoncer à la présidentielle",
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQb09xS09FU2s5WWc0aC1kUFN1dHM5VDAxcXQyODhHYmV1Q28tLTFNSlduYU9JOTlfY3JOa2l2TlpYc2M1czdwSDNYc2ozazRiNUhfZGV5RGhGZnZGOEFlYThzOWJNcEpycEY2T2VPaEV5VkNWbFV1MFYwOFo0dmN6Zm5CdzJQQmlHNVJQV0lEQXhnUzNfNm5wVjlENzFnczdZMGdaR2tEWklBbG5aN1E0U3NHQXdxNWs3YmZXQ2ZLSm5jV0k3cmxvZ00wWlNJOFkxNWdqQjZ4dlJiZDZjOE1vbzZQNUY1NHA3Tm5lZGhvbzU0ZjlDN05BbDl3",
+   "source": "ici.fr",
+   "date": "2026-12-17T17:57:07+00:00",
+   "hint": "Personnalités",
+   "query": "\"Bruno Retailleau\" présidentielle",
+   "channel": "Google Actualités",
+   "sections": [
+    "Candidatures"
+   ],
+   "section": "Candidatures",
+   "people": [
+    "retailleau"
+   ],
+   "bords": [
+    "droite"
+   ],
+   "score": 66
+  },
   {
    "title": "Présidentielle 2027: Renaud Muselier demande à Bruno Retailleau et Gabriel Attal à se retirer de la course",
    "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNdFBVOHEwQ1F3dF9HV3NhdjZOMkhCRk9rOTdDNE9IMmRjZTUtdnhtS3Q0TS1WNzhGVFVVQnN1WjNPOXk1TFJYcmdobUtjd19GQ3h6c1VSQjdPTS05TlNNam5pckZRQ0o2YW1hWFdZTU13MzhtYUlSdm1HcE1XQmhpNzNZWEJNeVQ1eU1ILVR6cWlxMEFzYThZLU1CcElYX3Bpd21raXpOMnpnV2ZVR0Q5UW9zaWVMQjh6TVZodllvVHVoNlBxQXY0eXBGUHpTMGdyV2t3bU1FNmNFZ1N5SG1yeGNCVThVQlNlSW4zelQ5TTN3UXZxOUpfNV9rNENUa25pMFA0",
@@ -563,6 +604,23 @@
     "centre"
    ],
    "score": 48
+  },
+  {
+   "title": "« On ne peut pas changer les règles » : pourquoi ce député du Maine-et-Loire saisit le Conseil constitutionnel au sujet du budget 2027",
+   "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxPaWlWNUpBZlZtQ3ozQVRhMU0tMnlZR2FXaWZxckpGOVVVZEotWXoxQTJVaGZPLVZ3eUg4b09YOHFrcHFfZDBKb3B0bnByTG16akpsTFFkX29KN3lLcWdhSzA3d2R3V2RVLWhzQXpvR3hab0F0QVl6cVpyaEdGbnhhM3hMZnNMVHNVRThRQ2ZkcWFNQ1M0S1Fvbzc1OW96V0JsUHozVW5LanY0eTJNNXdFTE1FMG45TVJyeEJqYk1lTkY0YmZtNVJvSlFTRUNjMGcybW5jU0tBV2Q2MnBsZ3hpalFWZHdSN09namJBaWJhVXlZenhZRE1LV1hIMGp1dlB1RzVFTUlQVWF3NEUxYmxjSmIzNTdwUUJRaXN6ZE8wVUpVdFdidEFFcmM2RE9kM1hiZTMtOUFpT0tQdFV2bVpySUE4ZjR1VUhk",
+   "source": "Ouest-France",
+   "date": "2026-12-17T14:56:12+00:00",
+   "hint": "Analyses & débats",
+   "query": "site:ouest-france.fr présidentielle 2027",
+   "channel": "Google Actualités",
+   "sections": [
+    "Règles & calendrier",
+    "Analyses & débats"
+   ],
+   "section": "Analyses & débats",
+   "people": [],
+   "bords": [],
+   "score": 56
   },
   {
    "title": "Budget 2027 : Paris Liberté ! propose dix mesures pour économiser 400 millions d’euros par an",
@@ -1568,6 +1626,22 @@
    "date": "2026-12-17T08:21:25+00:00",
    "hint": "Analyses & débats",
    "query": "site:ouest-france.fr présidentielle 2027",
+   "channel": "Google Actualités",
+   "sections": [
+    "Analyses & débats"
+   ],
+   "section": "Analyses & débats",
+   "people": [],
+   "bords": [],
+   "score": 42
+  },
+  {
+   "title": "Résultats Présidentielle 2027 : Fransu, 1er et 2nd tour",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVG05WV9hWmItUDA4cGlGd0x1NmdFU2tjT3V1d3lsa2FkLU01ZllldnJiRjZ5bU9Pb2V5Y0tBVTY5eWVRU3lQTm9IR1g3OHhXNjd3eWx6Z29QSS05SmpOcmk0V3NQdnB3X3kzZ253dlRJTTIwMnlRbEFNeWU4OHRNWEJYakJmMV9KcExLUUR0LUJHWEJiYXZfX1RJZ1FYUQ",
+   "source": "20 Minutes",
+   "date": "2026-12-17T08:18:20+00:00",
+   "hint": "Analyses & débats",
+   "query": "site:20minutes.fr présidentielle 2027",
    "channel": "Google Actualités",
    "sections": [
     "Analyses & débats"
@@ -4877,6 +4951,22 @@
    "score": 48
   },
   {
+   "title": "Taxe foncière 2027 : hausse de 3,1 % des bases, Lille et Avignon préparent davantage",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQejNoVXJDb2YwWDliTVlnQ2pnaklBbEdnbEhEQlZyb1ctX2FMTWZiUFF0bmVhQ3hRUTBjdUFDWlBxR0FzZjZRODZxbHdnT0tYbXhkTWlHQjlfUG1rc3NacU0yZEMzb2RoOUc0NTB2MDByUUlQXzBkaVRFN0gtZkNqS0lJTVpDNlZRUUdCZWZtX1ZRazU5Z3VpcmdQQUtDR09lWW5IdHI0VmdtbGxoWXdFenk1QkJ2R2VhdVotMnZVeG91VElaQUN3ekZvUjlMaDFoREVhSkxCcFFHeUZDX3c",
+   "source": "Le Revenu",
+   "date": "2026-12-16T10:44:00+00:00",
+   "hint": "Programmes",
+   "query": "présidentielle 2027 dette impôts",
+   "channel": "Google Actualités",
+   "sections": [
+    "Analyses & débats"
+   ],
+   "section": "Analyses & débats",
+   "people": [],
+   "bords": [],
+   "score": 42
+  },
+  {
    "title": "Marine Le Pen inéligible en 2027 ? \"Il y a un monde où le Conseil constitutionnel ne la déclare pas candidate. Ce monde-là n'est probablement pas le nôtre\", juge le constitutionnaliste Benjamin Morel",
    "url": "https://www.franceinfo.fr/politique/marine-le-pen/marine-le-pen-ineligible-en-2027-il-y-a-un-monde-ou-le-conseil-constitutionnel-ne-la-declare-pas-candidate-ce-monde-la-n-est-probablement-pas-le-notre-juge-le-constitutionnaliste-benjamin-morel_8331624.html#xtor=RSS-3-%5Bpolitique%5D",
    "source": "franceinfo",
@@ -7170,7 +7260,7 @@
    "section": "Analyses & débats",
    "people": [],
    "bords": [],
-   "score": 42
+   "score": 36
   },
   {
    "title": "Les députés Renaissance dénoncent des mesures \"rétroactives\" du budget 2027 et veulent saisir le Conseil constitutionnel",
@@ -7190,7 +7280,7 @@
    "bords": [
     "centre"
    ],
-   "score": 68
+   "score": 62
   },
   {
    "title": "Présidentielle 2027 : 25 avril ou 2 mai ? La date du second tour toujours en suspens",
@@ -7206,7 +7296,7 @@
    "section": "Règles & calendrier",
    "people": [],
    "bords": [],
-   "score": 56
+   "score": 50
   },
   {
    "title": "G20 : à quoi doit s’attendre le monde en 2027 ?",
@@ -21417,8 +21507,7 @@
    "query": "présidentielle 2027 Rassemblement national",
    "channel": "Google Actualités",
    "sections": [
-    "Candidatures",
-    "Règles & calendrier"
+    "Candidatures"
    ],
    "section": "Candidatures",
    "people": [
@@ -21427,7 +21516,7 @@
    "bords": [
     "extreme-droite"
    ],
-   "score": 74
+   "score": 60
   },
   {
    "title": "Budget 2027 : la copie finale de Sébastien Lecornu avant de faire adopter le texte par le biais du 49.3",
@@ -24981,7 +25070,7 @@
    "section": "Programmes",
    "people": [],
    "bords": [],
-   "score": 48
+   "score": 42
   },
   {
    "title": "Présidentielle 2027 : une majorité de Français ne veut pas d’un duel Le Pen-Mélenchon au second tour",
@@ -25003,7 +25092,7 @@
     "gauche-radicale",
     "extreme-droite"
    ],
-   "score": 42
+   "score": 36
   },
   {
    "title": "Présidentielle 2027. Mélenchon, Le Pen, Glucksmann, de Villepin : plusieurs candidats déclarés bientôt en visite en Outre-mer, qu'ont-ils prévu",
@@ -25028,7 +25117,7 @@
     "sociale-democratie",
     "extreme-droite"
    ],
-   "score": 60
+   "score": 54
   },
   {
    "title": "Budget 2027 : comment Lecornu tente de tenir face à Le Pen",
@@ -25048,7 +25137,7 @@
    "bords": [
     "extreme-droite"
    ],
-   "score": 42
+   "score": 36
   },
   {
    "title": "EXCLU Présidentielle 2027 : David Lisnard toujours plus haut",
@@ -25068,7 +25157,7 @@
    "bords": [
     "droite"
    ],
-   "score": 56
+   "score": 50
   },
   {
    "title": "Vladimir Poutine n’a pas de favori pour l’élection présidentielle 2027, mais…",
@@ -32652,12 +32741,13 @@
    "query": "présidentielle 2027 écologie climat",
    "channel": "Google Actualités",
    "sections": [
-    "Analyses & débats"
+    "Analyses & débats",
+    "Fact-checking"
    ],
    "section": "Analyses & débats",
    "people": [],
    "bords": [],
-   "score": 30
+   "score": 42
   },
   {
    "title": "Budget 2027 : le jeu du RN, qui fait monter la pression pour obtenir des concessions sur les retraites",
@@ -34331,7 +34421,8 @@
    "query": "sondage Ipsos présidentielle",
    "channel": "Google Actualités",
    "sections": [
-    "Sondages"
+    "Sondages",
+    "Analyses & débats"
    ],
    "section": "Sondages",
    "people": [
@@ -36778,6 +36869,22 @@
    "score": 30
   },
   {
+   "title": "Trois-Fonds (23) : élection présidentielle 2027 - mesinfos",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5MUUxJV0MtS1VfQXVPWEUtQTUxMXl6UXRKeWxUYU9mQXZfekdxa0k0ajJZeTFtRmlJaG12MGdhekJLNkd2M0ZBbWt0UUgtaWRaUndQVU5aUW1BSTZ6YnZDWVkxd1BOVFZybHhhNUF4VEhrSVg5dFFRR1U0bmNPZw",
+   "source": "mesinfos",
+   "date": "2026-12-07T20:24:12+00:00",
+   "hint": "Candidatures",
+   "query": "présidentielle 2027 candidat déclaré",
+   "channel": "Google Actualités",
+   "sections": [
+    "Analyses & débats"
+   ],
+   "section": "Analyses & débats",
+   "people": [],
+   "bords": [],
+   "score": 30
+  },
+  {
    "title": "Place des journalistes à l’Elysée, audiovisuel public, influenceurs… Les candidats à la présidentielle donnent leur vision des médias",
    "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxNcVNrb3djZ1JCVHFrU0g1dlBvV0stZmlyT0szOHloUmgwbkJFWmJ6ZXB1M25yQnZlbmpDUEdQQ3pmMEE2Ql9nTE53V2FYeG9TbXc1VG5ucFBBNEdSWGl2Y0lJZXY3bktvNFFOTzhPVTQxRHdNYk9iR2xMYUVnMnlrcTRYMHJWaWhib3dycUZzTUVnR3NrMldMRmdTTWFRVEd0dzB6a1lncFptZWY3cTZqempBZHN5aWFFMHRKbjN1bmZhQnZsYTA2Q3RWV0xrX1h3NlZta1QxSkhablJ5ODhTdkJBTWZFOFFTMl8zUjVSc2pXUWhnQWpRNENtN1hwN2VGNDB1ODZPczIxcjdwVDN2SWdvSkdpZ0hjUDhsMWxBX3ptSlJMbzJ5ckxqRmNuZGFrT3VBUFQ2bw",
    "source": "Libération",
@@ -36972,6 +37079,22 @@
    "people": [],
    "bords": [],
    "score": 44
+  },
+  {
+   "title": "Villers-sur-Saulnot (70) : élection présidentielle 2027 - mesinfos",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMXAtSlJreDVXcXZveEU2MzltNDhVX3lSZXJKU0MtdWs1RmJaMUhobkNlSUlKdVNxaTdvZ000YVNaV1dXZ0tGOFFiTkE4dFFTLXRnSkVBOWw2Skh4czVBZ0prWjU1QmFsTnQ0VXpTcldMbVRDcWIyYWVPRUN2b0JNczc4UEFHenNP",
+   "source": "mesinfos",
+   "date": "2026-12-07T18:54:26+00:00",
+   "hint": "Candidatures",
+   "query": "présidentielle 2027 candidat déclaré",
+   "channel": "Google Actualités",
+   "sections": [
+    "Analyses & débats"
+   ],
+   "section": "Analyses & débats",
+   "people": [],
+   "bords": [],
+   "score": 30
   },
   {
    "title": "Vandœuvre-lès-Nancy (54) : élection présidentielle 2027 - mesinfos",
