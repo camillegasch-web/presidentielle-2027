@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T17:46:07.689838+00:00",
+ "updated_at": "2026-12-17T17:55:44.507342+00:00",
  "method": "Nombre de titres d'articles collectés citant la personnalité. Mesure d'exposition dans les titres collectés, pas une intention de vote.",
  "people": [
   {
@@ -127,8 +127,8 @@
    "name": "Jean-Luc Mélenchon",
    "family": "La France insoumise",
    "bord": "gauche-radicale",
-   "d7": 132,
-   "d30": 356,
+   "d7": 134,
+   "d30": 358,
    "daily30": [
     23,
     19,
@@ -146,8 +146,8 @@
     14,
     11,
     4,
-    10,
-    14,
+    11,
+    13,
     18,
     13,
     9,
@@ -155,13 +155,19 @@
     19,
     18,
     11,
-    46,
+    47,
     23,
-    10,
-    9,
-    15
+    11,
+    8,
+    16
    ],
    "latest": [
+    {
+     "title": "Présidentielle 2027 : les anciens «purgés» de LFI se résignent à soutenir Mélenchon, qui les tient à distance",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRUMxSk5kY1pnQm0ybktDMFkxemZwNXJLa2pQMFoyUU1mVUJPaV9SZ2ZONHF5T0ZZYW1nQ0xQQmVZOFZFc0s5d21DcmFmejBHbVNQZnk4eTlfcXQwTXByT2F2aDVpbE0wZHBLd3lvVGpBTERsRXdmVTJGcUdweWREVHJxUV9YcldQUm5IcGQ0VlFNMWNWZGFYVUtFdHdrak5KSVdRemdJRnBIYld3Y0daR3RISFlOb1Y5QXpTRXBIZFp3TkxLWHZwdE1xQUR5aV80bFJOakNiTUdQUQ",
+     "source": "lejdd.fr",
+     "date": "2026-12-17T17:10:33+00:00"
+    },
     {
      "title": "Présidentielle 2027: \"sans taire leurs critiques\", les ex-insoumis de l’Après appellent à voter Jean-Luc Mélenchon",
      "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOUS1LMjRpdU44Y0xHbTF0dklNZU8yMzV3cmlJNjVMWWNQRVh2NW8tTmFRYnMxNHVvSHJsek8xYnVkSExWMHFjSUU2cEoxd1htN0RjcjVUWnByWmRXYV91dFRvRkNzcUtLTmVNSkViRXd0alJTMFpoUzZvclc4REx2dTdBN1Mtd0dBOGswN2REY1IzUUlUNXJlVHhaSHlZT28teG1ER3BqcVA2WUhyVDBybjdjZ1RSNm84MlRtNXBkUFJfTFpnaW1wX3llWWcwWUdneVgtOXRYUm80ZTN3RWd2WnBKYVd1RDd6cTQ3WjFFcmhGLUJqSjFwclZKU1pnQzRjaEJrdEY0SmM1dUlDaUhzUFVMNWJ1RTA",
@@ -173,12 +179,6 @@
      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOX1Y2d1RyLXRqaEI2VzZTQ3pHbi0ySHVZSVBqMXNXRi16QTlqNGNBVkFfLXZhRGNxbWtqZG5Cb3NZeHEwemF0eG80REVvNUIybWd6S1FNUDlIVWlzbWEycEtaY2JqTTNmQWpNRk1VTGNfM3hEeG9QWGtSV0pPTlBKQUlnNk0xZE02eXIxdEI0eFhLdnBwUkppcWlJNWR0MmpLaFhXNzQ4ZEMzc0JCT2w3ZDc3cnREcFo3SHp5bHdQNTlQRFBTMUUwZlE3X04zWmEyaGZWZEo5bzdPVGRvUHNUNjdHSHg",
      "source": "L'Express",
      "date": "2026-12-17T16:00:00+00:00"
-    },
-    {
-     "title": "Corbière, Autain, Garrido...d'anciens Insoumis soutiennent Jean-Luc Mélenchon pour la présidentielle 2027",
-     "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQV3llNzZDX1BwU2NZODNLbElLS1hMZzhUa0JNS3lyRGNsTDQ5YkdFLTIyMlpBeTBuT2lmQW0wNmpSU1d4LWxCVC1lWWJNNUVmVjBxSkx0VjVmUmJVWXRwYndBeGc4b245QU1hT3I0MjFLc1NIUmItaERIVGpSN0M4ZzQ5X0NJTnl2aWwxSGx0LU8wMWwwUFEwV3Z6bnNkc1VkZ3RlZDZDaGUyaU1RYmY5bjhCQU9LU0l5WDFJYk55ci1qV1ZQNExGUWpQbVl4ZTY4Q2hsMHhTMk4xWXRLeDZwT0lqelI0SDdmbWhWQmhRTmYwNVZYQ0VVdGpXOVk2Zw",
-     "source": "Le Figaro TV",
-     "date": "2026-12-17T15:37:10+00:00"
     }
    ]
   },
@@ -307,8 +307,8 @@
    "name": "Raphaël Glucksmann",
    "family": "Place publique / PS",
    "bord": "sociale-democratie",
-   "d7": 25,
-   "d30": 150,
+   "d7": 26,
+   "d30": 151,
    "daily30": [
     2,
     8,
@@ -335,7 +335,7 @@
     7,
     6,
     0,
-    2,
+    3,
     3,
     2,
     6,
@@ -427,8 +427,8 @@
    "name": "Gabriel Attal",
    "family": "Renaissance",
    "bord": "centre",
-   "d7": 31,
-   "d30": 113,
+   "d7": 32,
+   "d30": 114,
    "daily30": [
     5,
     3,
@@ -456,12 +456,18 @@
     5,
     0,
     2,
-    6,
-    15,
+    8,
+    13,
     2,
-    1
+    2
    ],
    "latest": [
+    {
+     "title": "Présidentielle 2027: Renaud Muselier demande à Bruno Retailleau et Gabriel Attal à se retirer de la course",
+     "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNdFBVOHEwQ1F3dF9HV3NhdjZOMkhCRk9rOTdDNE9IMmRjZTUtdnhtS3Q0TS1WNzhGVFVVQnN1WjNPOXk1TFJYcmdobUtjd19GQ3h6c1VSQjdPTS05TlNNam5pckZRQ0o2YW1hWFdZTU13MzhtYUlSdm1HcE1XQmhpNzNZWEJNeVQ1eU1ILVR6cWlxMEFzYThZLU1CcElYX3Bpd21raXpOMnpnV2ZVR0Q5UW9zaWVMQjh6TVZodllvVHVoNlBxQXY0eXBGUHpTMGdyV2t3bU1FNmNFZ1N5SG1yeGNCVThVQlNlSW4zelQ5TTN3UXZxOUpfNV9rNENUa25pMFA0",
+     "source": "BFM",
+     "date": "2026-12-17T17:43:03+00:00"
+    },
     {
      "title": "Présidentielle 2027 : Renaud Muselier exhorte Bruno Retailleau et Gabriel Attal à se retirer de la course",
      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOcUZWX3pVclBKdFRhUkJtVl9zTTRoTGRHY3J6cUN2T0M5R0M2RHdFMHN0cU1QX19tRE9PcHhPRXNMWEdMQUxFVzg2V3ppeVRsUXpXdEk5aUVnZGFrdnVubUl3cDJ0aHRxMHFndExPWU1ueDVWTGVjcW16aWNsWmk0eC1BUlE3VjB1WElYZFpTbE5zRFNaRWtOTnVVR0g4YTVha0RyZjBjSUxMZGdqOWlXdzFqOFgxUUFVZzA1RFBWWTluTnBocEMxaFZYbWxCaG5Ia0dJaUxoQ05MeVhzWVBBYUtBUTlrUVVlR2hKcHFBU3lDbEdV",
@@ -473,12 +479,6 @@
      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQbm9CaFdfQ01MY2JBdFFsWFdPTzNaREV2eWtVYW1KT2c3X1B1aWtaQjBRVjl5clpZb1R2ZVlHRFdwSEZNZUJNbWIydE5tdG9qT0VpckJRZGJqY25JMmU5enc5VkZvUzdNODUwa1N5RWc1Q3hIS3VCQ2dFV1ZQSGtwMDZ6UVEtNlAzZC04dU1tNXR2VXBxTS1US1Y5dlhtMjVsa25VLWpyYmpCMnozM0xwTUJOLURrQmc3ZnBIczBsaWtsX0plOHZBVU1jVkdqVllYdF9VczYyeWJhaEJTNEtRbmhKbDVNT29MRUdaZ3VvUF9yQQ",
      "source": "franceinfo",
      "date": "2026-12-16T05:01:42+00:00"
-    },
-    {
-     "title": "Présidentielle 2027 : Edouard Philippe et Gabriel Attal lestés par leur statut d’héritiers d’Emmanuel Macron",
-     "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOdGJBUWUxOTU4MzFsOU16TmFvbm9OeGZKUGV4NmZERGNtZzM1aTQ3Y2hmOGZHUVFhQmc1QnlQZndLcmM2MmNjNVl1R1ROY3pGVXRUdUIzTVAycXhKOXlQY2drWjY4Um9tUlA3cnhPbFNSX2Z2QThJZDNsdkk2NkNZUHgzLXViaU81LWQ2NFlnaE1hSFIySUFzd2ZKeXpnUGhpbG1KSHcydGxhdmUwb1BhMFJjX0E4OXVxOEFEUTV2OWJCMUViTkRIRVltRWRwWmZJNGxOOTVfR3JlNW9JQXdMc0xucVplSnEyOUF5czR0R3pycVRYcmFBWjBCdDl6QTA4WnhwMU16QnpuZw",
-     "source": "Le Monde.fr",
-     "date": "2026-12-16T04:00:08+00:00"
     }
    ]
   },
@@ -509,15 +509,15 @@
     6,
     1,
     6,
-    5,
-    7,
+    6,
+    6,
     20,
     15,
     7,
     7,
     3,
-    3,
-    5,
+    4,
+    4,
     14,
     5
    ],
@@ -547,8 +547,8 @@
    "name": "Bruno Retailleau",
    "family": "Les Républicains",
    "bord": "droite",
-   "d7": 23,
-   "d30": 119,
+   "d7": 25,
+   "d30": 121,
    "daily30": [
     8,
     0,
@@ -578,10 +578,16 @@
     3,
     2,
     4,
-    2,
-    2
+    3,
+    3
    ],
    "latest": [
+    {
+     "title": "Présidentielle 2027: Renaud Muselier demande à Bruno Retailleau et Gabriel Attal à se retirer de la course",
+     "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNdFBVOHEwQ1F3dF9HV3NhdjZOMkhCRk9rOTdDNE9IMmRjZTUtdnhtS3Q0TS1WNzhGVFVVQnN1WjNPOXk1TFJYcmdobUtjd19GQ3h6c1VSQjdPTS05TlNNam5pckZRQ0o2YW1hWFdZTU13MzhtYUlSdm1HcE1XQmhpNzNZWEJNeVQ1eU1ILVR6cWlxMEFzYThZLU1CcElYX3Bpd21raXpOMnpnV2ZVR0Q5UW9zaWVMQjh6TVZodllvVHVoNlBxQXY0eXBGUHpTMGdyV2t3bU1FNmNFZ1N5SG1yeGNCVThVQlNlSW4zelQ5TTN3UXZxOUpfNV9rNENUa25pMFA0",
+     "source": "BFM",
+     "date": "2026-12-17T17:43:03+00:00"
+    },
     {
      "title": "Présidentielle 2027 : Bruno Retailleau en campagne à Sète ce vendredi 18 décembre",
      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNMHlRQjExRTdQY3h1R0ZrV3ZRb0RaZkVQRlBiRDhTbkdxTzQ5SlEtRTFHNTV4RUR1c256Ulo2Smh1QkVMYlFsTWpPWHI4b2VIbF9ZbE5rTE5LOUVJNnlIQnByRlIyVURnazEzMy1BTkozemJSUUo4RV84dDI0Y0gwelhLckM3MmQ1ZEJCc3lSNXpYZFh3bDNDcmdLWnpySWFhRFhheERudWZEMVNzOUxidE05cGphSmFSQjVmSlhlcDNUY1pnYmoteUxFYjAtODA",
@@ -593,12 +599,6 @@
      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOcUZWX3pVclBKdFRhUkJtVl9zTTRoTGRHY3J6cUN2T0M5R0M2RHdFMHN0cU1QX19tRE9PcHhPRXNMWEdMQUxFVzg2V3ppeVRsUXpXdEk5aUVnZGFrdnVubUl3cDJ0aHRxMHFndExPWU1ueDVWTGVjcW16aWNsWmk0eC1BUlE3VjB1WElYZFpTbE5zRFNaRWtOTnVVR0g4YTVha0RyZjBjSUxMZGdqOWlXdzFqOFgxUUFVZzA1RFBWWTluTnBocEMxaFZYbWxCaG5Ia0dJaUxoQ05MeVhzWVBBYUtBUTlrUVVlR2hKcHFBU3lDbEdV",
      "source": "Le Figaro",
      "date": "2026-12-17T11:51:58+00:00"
-    },
-    {
-     "title": "Présidentielle 2027 : « Mon candidat c’est Bruno Retailleau », réaffirme Gérard Larcher face à la dynamique de David Lisnard",
-     "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxOcmtkb0ppZ0hLZklpTThiN0pteUJwdFRueVB5R19KSGNsSlNLQUtYbFJhN0hsV28yZm1nQXdNVkJHLW53LXBLQWlYUWhEX2FiQUM5bENvaGxlSW9Oa2pRcWlIZ1E0T3lDSEJjdG1NMUxqUUR0bG1OWktlYkxFSGJqOEVvTlEyMGEwbWk3U3pZV1c3c2xkZkUyNXJVdmh2dmd0REdhc0cya2lRa3V2bjRUODhtUE1kTFZxRzlzZ281ZUlJRjhaVWxqTDZmejJhUnhPQm90VWNSUTBWaFoxbWduUjBQRllUX3JEcHZSRzlvOHFSeXd1MHZrYVN2OFpGeVljQTEtTjVPamZUSlpVSUo3QWxocER1dWhLY2R2dkpodDg5T2hlRFJCem5BbnJid2JETlJZ",
-     "source": "Le Parisien",
-     "date": "2026-12-16T15:52:00+00:00"
     }
    ]
   },
@@ -607,8 +607,8 @@
    "name": "David Lisnard",
    "family": "Nouvelle Énergie",
    "bord": "droite",
-   "d7": 259,
-   "d30": 586,
+   "d7": 262,
+   "d30": 589,
    "daily30": [
     18,
     6,
@@ -624,8 +624,8 @@
     4,
     9,
     12,
-    16,
-    13,
+    17,
+    12,
     17,
     8,
     24,
@@ -633,13 +633,13 @@
     37,
     27,
     29,
-    42,
-    19,
-    69,
+    44,
+    17,
+    70,
     50,
     28,
-    22,
-    29
+    23,
+    30
    ],
    "latest": [
     {
@@ -727,8 +727,8 @@
    "name": "Marine Le Pen",
    "family": "Rassemblement national",
    "bord": "extreme-droite",
-   "d7": 159,
-   "d30": 391,
+   "d7": 161,
+   "d30": 393,
    "daily30": [
     12,
     10,
@@ -755,13 +755,19 @@
     15,
     41,
     11,
-    20,
+    21,
     11,
     16,
     31,
-    29
+    30
    ],
    "latest": [
+    {
+     "title": "Présidentielle 2027 : «Marine Le Pen sera candidate, quoi qu'il arrive», assure Jordan Bardella",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOOHFGbHBxMkZDaHZVaHcyOXBSWnhIS0tHQ3dJelYzcHE5SWoza3c5VGpwdUlfQW95RV96M1BxM1hwTWFtTnQ5OW9yenl3MW9sSUFLZGVPcjl5dXhSU282U2hlS1I4c3V3NmRTY0M5dEdGdy1mRjNJaWhxVE9sVXgwYTFPem1pOS1NMUdZdXAtMTZLa3Blb3RUMWI0bkhjdkY0RDFhWlR3MHBJTUtRdkpUNEN2dmFIZ245Y3c",
+     "source": "CNews",
+     "date": "2026-12-17T17:07:00+00:00"
+    },
     {
      "title": "Présidentielle 2027 : le député Charles de Courson, l’élu le plus ancien de l’Assemblée, soutien David Lisnard « pour battre Marine Le Pen",
      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOUC0xekEyVVJSOVRpSS0tV0p5MEVxTlFrRy1kdlNWTlRyZGdPeFp6NFFPdHdrTE5HWlcwS0RNdHZuemZZQ0pHT2NwSmJwNlJHZ2I2QjlWcjR5S091Y1pFd1MzVHlOclNMSGhhX3BVRnRhYTdxLWRpRHkwNmNnMm1wSkQ5TC0tMENQREFPVmREMWwwVGhjNkwtc0J6ZXpVRERkV2Iyd3ZfMExnY1JoYVV3bG9BdzJRYkFwcl84QjlDSWFabVU3WWJvRm1rUHlDZ0Z0NlE0UHFDXzlOUEZqUkJ6VVRJcXMxdnhnZF9VM2xURVBmbGgzWXdTcEtlRWd0dXRxSjA1RXIzSjFaTnctYlVGWA",
@@ -773,12 +779,6 @@
      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNc1pYX0lPYUtVTjFQMzJoTGdCU0U1VmFrc0RCRkRIektHSDRBUFIxOUcwWmhoTDJFVzM1R3JzX3J2YTUzNklhQTBiMU9DRlBTTjhiNmdKdUhFU2x1QmY3ZktzMGMwVFItbnNZWklBcnpVeTZ0bU9rUm9CQnBtRUE1bEpybHluVk50WEF0V0xUNlBPZzRyUjZsb3ZjQlJqc0FnMFRvRGZDOWtkSVFNOU1hVHI4M2hQeVpENlpkeWpNTzMyNzAybU9tV1hJZ0ZsRnBrdm80",
      "source": "Le Figaro TV",
      "date": "2026-12-17T13:11:33+00:00"
-    },
-    {
-     "title": "Présidentielle 2027 : la Cour de cassation rejette les onze QPC de Marine Le Pen",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNVVoyZmdmd1hlYmJCbXA2TlQ1WmJEb0NDZmVJaXBLQ3pCeklteHpRZTEzTlZfYXE3NC15NEN6ZTRObXdFaXRBN2pnZ0RCTjJJVDEzcFpGWEJyZ3loOTljQnJoTmpXenlrbGxETkxrb2xkT2F1b2VwcEhPRFFndzg3STdsWVYzZXgzYjE1YmU2MHRPb0xiNGRpOUF5b0tHT3EzRzI3WWhZT3REWE9KZjhlMHkxMlRSZEFjelFSQy1SNXowanFhcGc",
-     "source": "Le Club des Juristes",
-     "date": "2026-12-17T12:54:45+00:00"
     }
    ]
   },
@@ -787,8 +787,8 @@
    "name": "Jordan Bardella",
    "family": "Rassemblement national",
    "bord": "extreme-droite",
-   "d7": 11,
-   "d30": 54,
+   "d7": 12,
+   "d30": 55,
    "daily30": [
     0,
     0,
@@ -819,9 +819,15 @@
     1,
     2,
     0,
-    1
+    2
    ],
    "latest": [
+    {
+     "title": "Présidentielle 2027 : «Marine Le Pen sera candidate, quoi qu'il arrive», assure Jordan Bardella",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOOHFGbHBxMkZDaHZVaHcyOXBSWnhIS0tHQ3dJelYzcHE5SWoza3c5VGpwdUlfQW95RV96M1BxM1hwTWFtTnQ5OW9yenl3MW9sSUFLZGVPcjl5dXhSU282U2hlS1I4c3V3NmRTY0M5dEdGdy1mRjNJaWhxVE9sVXgwYTFPem1pOS1NMUdZdXAtMTZLa3Blb3RUMWI0bkhjdkY0RDFhWlR3MHBJTUtRdkpUNEN2dmFIZ245Y3c",
+     "source": "CNews",
+     "date": "2026-12-17T17:07:00+00:00"
+    },
     {
      "title": "Marine Le Pen \"souhaite\" que Jordan Bardella soit Premier ministre pendant cinq ans en cas de victoire à l'élection présidentielle",
      "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxQMXBkeno0SC1LYjRqR05ENEVHdWV5UXh1Z2ViRGxkM1pvakFfWkdwQ0I3SUVrX2RKQ2o4eHdMNldmZ2MwVElBZUJTUDVlWU9IX0VweVd0WjFZblVnRjZMUW0xNEFGZjhfVGxTdXh6dE5XOVRBcHRhRXc4LXVodWR1elM0M3BlbVR0VE1taExTR2JiWEdoenA5bjVlaHJ3N2dJcmU5WFFaeXQwU3lJQThiUzgzcUVTeU9HWjVRVGJnVktHdXl0Xy00S0RteDNBTTlrMlg5V2hlTml1YVE0eUgwY1ZEd00xOGw2dHIwMzVvbmJiS3BJbDBCaHUzNkVodzg0V3hOUHY2cXJVcmpUVkhxaEJTOVdjczk1by1oS1VIN2JNdzQtQ29rc29Cd2xnX0E1UVlBNDN6MA",
@@ -833,12 +839,6 @@
      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPcnZvVm04UVBuTGtwV0ZjYWItdnI5RFFYMVhpUG1wSzRPM2M1TTFIWkdJbFRaQV9OU1pLWlhwSHIyZ3pmNURoSUdHdU1obEZkVU9YSXowS1NsSW5laUhqT2pvYy1TUDdfSGotN0NqUDFfMFpQUDdKZHNXbFZyc0R4Nmh0OEdxaW0yQ1VPRHN6aVhObUxkcG85cjVxeGlaMUkydTg5eVluUmlOenRoeldMWnJCWm9vcFVMZFVEVC11WXVuUU4wV3lTZTFDNA",
      "source": "Actu.fr",
      "date": "2026-12-15T08:58:13+00:00"
-    },
-    {
-     "title": "Sondage présidentielle 2027. Lisnard talonne Le Pen et Bardella, envol de Mélenchon, Macron très impopulaire : le tour des cotes d’adhésion",
-     "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxOR2hNLVFjZFBNaXA4dThzMF9HZnlCNmIwRjFqcWlmRmFzVDZkNGxJVjdiT0xqSDJJU3dBUlVnc3NuZlVnQWRRcDg3dGRLX2hmSHJvbHdIVko4VlpJZEZXRHRqMkR3LVZjZFNSSGhVUGZWTWtnSlRnSUZEM3BRdHB3ZVRhUElaSFVyYkU2ZktoMU41YnJBNjRvcTZVZk9nZnJBeEdLQXJWcnJVaDloZ2lsZG9nSFAxLTZlZndONzl4aTVwWjMzVnpJZm9vby1zbm1Ia2l0aHUySV8wLW43VjBFeUEzR05VUkgwMXo0cFhoNlozX3pwMG9lYmM1c19XTmRWMDRCZGNSRVJtRk9kRDMxRU52R3cyTUFXdnQ1NHZrWjVkczdmVEJITVpHSzhXY1c1R28zaVVoN3dzaDc0M0pUdTU1Nm9Ddw",
-     "source": "Ouest-France",
-     "date": "2026-12-15T04:00:04+00:00"
     }
    ]
   },
