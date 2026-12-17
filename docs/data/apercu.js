@@ -233,7 +233,7 @@ window.PRESI_APERCU = {
     "quoi": "Le montant de votre pension et l'âge auquel vous pouvez partir dépendent de deux règles : l'âge légal (l'âge minimum de départ) et la durée de cotisation nécessaire pour toucher une retraite complète. Le système est financé surtout par les cotisations des actifs : quand il y a moins d'actifs pour plus de retraités, il faut soit cotiser plus, soit partir plus tard, soit baisser les pensions.",
     "auj": [
      "Le système est « par répartition » : les cotisations des actifs paient les pensions des retraités d'aujourd'hui.",
-     "La réforme de 2023 a porté progressivement l'âge légal de 62 à 64 ans, selon l'année de naissance.",
+     "La réforme de 2023 relève progressivement l'âge légal de 62 à 64 ans, selon l'année de naissance. Elle est suspendue jusqu'au 1er janvier 2028 : en attendant, l'âge de départ est gelé à 62 ans et 9 mois.",
      "Pour une retraite complète, il faut en général 43 ans de cotisation pour les personnes nées à partir de 1965."
     ],
     "div": [

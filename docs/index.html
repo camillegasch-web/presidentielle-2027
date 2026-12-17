@@ -875,6 +875,7 @@ button.qt:hover .qi{background:var(--ink)}button.qt:hover .qi svg{stroke:var(--c
 .fh-bulletin .page-title{color:#000;margin:0;font-weight:600;font-variation-settings:"wdth" 92;letter-spacing:-.01em}
 .fh-bulletin .ln{font-weight:850;font-variation-settings:"wdth" 74}
 .fh-bulletin .fh-party{color:#3d424b;font-family:var(--text);font-weight:400;margin-top:6px}
+@media (max-width:440px){.fh-bulletin{padding:14px 15px 12px;max-width:100%;box-sizing:border-box}}
 .fh-qui{font:400 clamp(19px,2vw,21px)/1.5 var(--text);color:var(--body)}
 .fh-facts div+div dd{font:800 28px/1.1 var(--display);font-variation-settings:"wdth" 100}
 .ptl .y{font:800 17px/1.5 var(--display);font-variation-settings:"wdth" 100}
@@ -1015,6 +1016,47 @@ footer.foot{background:var(--navy)}
 .ch-ba p{margin:0;font-size:15.5px}
 .ch-b>p{margin:0 0 6px}
 @media (max-width:700px){.ch{grid-template-columns:1fr;gap:6px}.ch-ba{grid-template-columns:1fr}}
+/* l'essentiel pour vous : écologie, pouvoir d'achat, retraite, quotidien */
+.es-lede{color:var(--muted);margin:-4px 0 18px;max-width:64ch}
+.es-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:16px}
+@media (min-width:1100px){.es-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.es-ret,.es-quot{grid-column:1/-1}}
+.es-card{background:var(--card);border:1px solid var(--line);border-top:5px solid var(--accent);border-radius:14px;padding:18px 20px;min-width:0}
+.es-eco{border-top-color:light-dark(#2f8f5b,#6fcf97)}
+.es-pa{border-top-color:var(--sun)}
+.es-quot{border-top-color:var(--ink)}
+.es-card h3{display:flex;align-items:center;gap:8px;font-size:21px;margin:0 0 8px}
+.es-card h3 .ic{width:22px;height:22px;flex:none}
+.es-t{font-size:17px;font-weight:600;margin:0 0 10px;line-height:1.45}
+.es-pts{margin:0;padding-left:20px;font-size:16px}.es-pts li{margin-bottom:7px}
+.es-vous,.es-paie{margin:12px 0 0;font-size:15.5px;border-radius:10px;padding:10px 14px;line-height:1.5}
+.es-vous{background:var(--accent-soft)}
+.es-paie{background:var(--bg);border:1px solid var(--line)}
+.es-facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:4px 0 14px;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.es-facts>div{padding:10px 14px;border-left:1px solid var(--line);min-width:0}.es-facts>div:first-child{border-left:0}
+.es-facts dt{font-size:13px;color:var(--muted);font-weight:600}
+.es-facts dd{margin:3px 0 0;font:700 18px/1.25 var(--display)}
+@media (max-width:560px){.es-facts{grid-template-columns:1fr}.es-facts>div{border-left:0;border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:10px}.es-facts>div:first-child{border-top:0}.es-facts dd{margin:0;text-align:right}}
+.capk{display:inline-block;font:700 14px/1.4 var(--text);border-radius:999px;padding:2px 10px;border:1px solid var(--line);white-space:nowrap}
+.k-part{background:var(--accent-soft);border-color:transparent}
+.k-oblig{background:color-mix(in srgb,var(--accent) 24%,var(--card));border-color:transparent}
+.k-tout{background:var(--accent);color:var(--bg);border-color:transparent}
+.k-nc{border-style:dashed;color:var(--muted);font-weight:600}
+.es-q{list-style:none;margin:0;padding:0}
+.es-q li{display:grid;grid-template-columns:150px minmax(0,1fr);gap:14px;padding:10px 0;border-top:1px solid var(--line);font-size:16px}
+.es-q li:first-child{border-top:0;padding-top:2px}
+.es-d{font-weight:700;font-size:14.5px}
+@media (max-width:560px){.es-q li{grid-template-columns:1fr;gap:2px}}
+.es-more{margin-top:14px;font-size:15.5px}
+.es-more summary{cursor:pointer;font-weight:600;color:var(--accent)}
+.es-more p{margin:8px 0}
+.es-rtab{margin:0 0 30px}.es-rtab h3{font-size:20px;margin:0 0 10px}
+.tscroll{overflow-x:auto;max-width:100%}
+.es-rtab table{width:100%;border-collapse:collapse;font-size:15.5px;min-width:540px}
+.es-rtab th,.es-rtab td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:middle}
+.es-rtab thead th{font-size:13px;color:var(--muted);font-weight:600}
+.es-rtab tbody th{font-weight:700}
+.es-rtab tbody th .linkish{text-align:left}
+@media (max-width:600px){.es-rtab table{min-width:0}.es-rtab thead{display:none}.es-rtab tr{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:6px 14px;padding:12px 0;border-bottom:1px solid var(--line)}.es-rtab th[scope=row]{grid-column:1/-1;border:0;padding:0}.es-rtab td{border:0;padding:0}.es-rtab td:last-child{grid-column:1/-1}.es-rtab td::before{content:attr(data-l);display:block;font-size:12.5px;color:var(--muted);font-weight:600}}
 </style>
 </head>
 <body>
@@ -1045,6 +1087,7 @@ footer.foot{background:var(--navy)}
 <script src="data/apercu.js"></script>
 <script src="data/photos.js"></script>
 <script src="data/debat.js"></script>
+<script src="data/essentiel.js"></script>
 <script>
 {
 const G = window.PRESI_GUIDE || {SOURCES:{},THEMES:[],FAMILIES:[],RACE:{points:[]},CALENDAR:[],STEPS:[],GLOSSARY:[],MEDIA_GUIDE:[],LISTEN:[],RETRAITE_AGES:[]};
@@ -1066,6 +1109,7 @@ const FI = window.PRESI_FICHES || {PRINCIPAUX:[],FICHES:{},COMPARE_DEFAUT:[]};
 const AP = window.PRESI_APERCU || {QUESTIONS:[],CELLS:{}};
 const PH = window.PRESI_PHOTOS || {};
 const DB = window.PRESI_DEBAT || {DEBATS:{},COUTS:{},INDEP:[],CHANGES:[]};
+const ES = window.PRESI_ESSENTIEL || {C:{},RET_INFO:{}};
 const PG = window.PRESI_PROGRAMME || {WEEKS:[]};
 const FICHE = id => (FI.FICHES||{})[id] || {qui:"",mesures:[]};
 const PRINC = (FI.PRINCIPAUX||[]).filter(id=>CAND[id]&&!OUT.has(id));
@@ -1561,13 +1605,47 @@ function renderChanges(){
   </section>`;
 }
 
+/* ---------- L'essentiel pour vous (fiche) ---------- */
+const essList = pts => `<ul class="es-pts">${pts.map(([t,s])=>`<li>${esc(t)} ${srcLinks(s)}</li>`).join("")}</ul>`;
+function retInfo(){
+  const R=ES.RET_INFO||{}; if(!R.rep) return "";
+  return `<details class="es-more"><summary>Répartition, capitalisation : c'est quoi ?</summary><div>
+    ${R.auj?`<p><b>Aujourd'hui.</b> ${esc(R.auj[0])} ${srcLinks(R.auj[1])}</p>`:""}
+    <p>${esc(R.rep)}</p><p>${esc(R.cap)}</p>${R.types?`<p class="muted">${esc(R.types)}</p>`:""}</div></details>`;
+}
+function essHtml(id){
+  const e=(ES.C||{})[id]; if(!e) return "";
+  return `<section id="f-essentiel" class="fsec">
+    <h2 class="fsec-t">L'essentiel pour vous</h2>
+    <p class="es-lede">L'écologie, le pouvoir d'achat, la retraite et votre quotidien, avec les mêmes rubriques pour chaque candidat. Ce sont ses propositions et ses chiffres, pas des résultats garantis.</p>
+    <div class="es-grid">
+      <article class="es-card es-eco"><h3>${icon("ecologie")}L'écologie</h3><p class="es-t">${esc(e.eco.t)}</p>${essList(e.eco.pts)}<p class="es-vous"><b>Pour vous :</b> ${esc(e.eco.vous)}</p></article>
+      <article class="es-card es-pa"><h3>${icon("salaires")}Le pouvoir d'achat</h3><p class="es-t">${esc(e.pa.t)}</p>${essList(e.pa.pts)}<p class="es-paie"><b>En contrepartie :</b> ${esc(e.pa.paie[0])} ${srcLinks(e.pa.paie[1])}</p></article>
+      <article class="es-card es-ret"><h3>${icon("retraites")}La retraite</h3>
+        <dl class="es-facts"><div><dt>Âge de départ</dt><dd>${esc(e.ret.age)}</dd></div><div><dt>Durée de cotisation</dt><dd>${esc(e.ret.cot)}</dd></div><div><dt>Capitalisation</dt><dd><span class="capk k-${esc(e.ret.k)}">${esc(e.ret.cap)}</span></dd></div></dl>
+        ${essList(e.ret.pts)}<p class="es-vous"><b>Pour vous :</b> ${esc(e.ret.vous)}</p>${retInfo()}</article>
+      <article class="es-card es-quot"><h3>Concrètement, dans votre quotidien</h3>
+        <ul class="es-q">${e.quot.map(([d,t,s])=>`<li><span class="es-d">${esc(d)}</span><span>${esc(t)} ${srcLinks(s)}</span></li>`).join("")}</ul></article>
+    </div>
+  </section>`;
+}
+function retRecap(){
+  const ids=PRINC.filter(id=>(ES.C||{})[id]); if(!ids.length) return "";
+  return `<div class="es-rtab"><h3>Âge, durée de cotisation, capitalisation : le récapitulatif</h3>
+    <div class="tscroll"><table><thead><tr><th scope="col">Candidat</th><th scope="col">Âge de départ</th><th scope="col">Durée de cotisation</th><th scope="col">Capitalisation</th></tr></thead><tbody>
+    ${ids.map(id=>{ const r=ES.C[id].ret; return `<tr><th scope="row"><button class="linkish" data-cand="${esc(id)}">${esc(CAND[id].name)}</button></th><td data-l="Âge de départ">${esc(r.age)}</td><td data-l="Durée de cotisation">${esc(r.cot)}</td><td data-l="Capitalisation"><span class="capk k-${esc(r.k)}">${esc(r.cap)}</span></td></tr>`; }).join("")}
+    </tbody></table></div>
+    <p class="aside" style="margin-top:8px">Le détail et les sources sont dans chaque fiche, rubrique « L'essentiel pour vous ».</p>
+    ${retInfo()}</div>`;
+}
+
 /* ---------- Fiche candidat ---------- */
 function renderFiche(id){
   const c=CAND[id], f=FICHE(id), ms=f.mesures||[], P=c.positions||{}, th=G.THEMES.filter(t=>(P[t.id]||[]).length);
   const nPos=th.reduce((a,t)=>a+P[t.id].length,0), itw=interviewsOf(id).slice(0,6), vids=f.videos||[];
   const i=PRINC.indexOf(id), prev=i>0?PRINC[i-1]:null, next=i>=0&&i<PRINC.length-1?PRINC[i+1]:null;
   const chg=(DB.CHANGES||[]).filter(c=>c.cand===id).sort((a,b)=>b.d.localeCompare(a.d));
-  const toc=[["f-parcours","Son parcours",!!(f.bio||(f.parcours||[]).length)],["f-changes","Ce qui a changé",chg.length],["f-mesures","Ses mesures clés",ms.length],["f-props","Toutes ses propositions",th.length],["f-videos","Ses vidéos",true],["f-camp","Son camp",true]].filter(x=>x[2]);
+  const toc=[["f-essentiel","L'essentiel pour vous",!!(ES.C||{})[id]],["f-parcours","Son parcours",!!(f.bio||(f.parcours||[]).length)],["f-changes","Ce qui a changé",chg.length],["f-mesures","Ses mesures clés",ms.length],["f-props","Toutes ses propositions",th.length],["f-videos","Ses vidéos",true],["f-camp","Son camp",true]].filter(x=>x[2]);
   const big = PH[id] ? `<img src="${esc(PH[id].src)}" alt="${esc(c.name)}">` : `<span class="fh-mono" aria-hidden="true">${esc(initials(c.name))}</span>`;
   $("#main").innerHTML = `
   <section class="fiche-hero"><div class="wrap fh">
@@ -1597,6 +1675,7 @@ function renderFiche(id){
     </aside>
     <div class="fmain">
       ${f.note?`<p class="note blue">${esc(f.note)}</p>`:""}
+      ${essHtml(id)}
       ${(f.bio||(f.parcours||[]).length)?`<section id="f-parcours" class="fsec">
         <h2 class="fsec-t">Son parcours politique</h2>
         ${f.bio?`<p class="bio">${esc(f.bio)}</p>`:""}
@@ -1684,7 +1763,7 @@ function retraiteFig(){
   }).join("");
   const missing = G.FAMILIES.flatMap(f=>f.candidates.filter(c=>!OUT.has(c.id) && c.positions && c.positions.retraites && !RET.some(r=>r.id===c.id)).map(c=>c.name));
   return `<figure class="fig-ret">
-    <h3>Âge de départ proposé, par candidat</h3><p class="muted small" style="margin:0 0 14px">Ligne pointillée : l'âge légal actuel, 64 ans (réforme de 2023).</p>
+    <h3>Âge de départ proposé, par candidat</h3><p class="muted small" style="margin:0 0 14px">Ligne pointillée : 64 ans, l'âge prévu par la réforme de 2023 (suspendue jusqu'au 1er janvier 2028 : en attendant, l'âge est gelé à 62 ans et 9 mois).</p>
     ${rows}
     <div class="raxis"><div></div><div class="ticks">${[58,60,62,64,66].map(v=>`<span style="left:${x(v).toFixed(2)}%">${v}</span>`).join("")}</div></div>
     ${missing.length?`<p class="rnote">Proposent des changements sans âge précis dans nos sources : ${esc(missing.join(", "))}.</p>`:""}
@@ -1730,6 +1809,7 @@ function renderQuestions(){
   </div></section>
   <section class="band"><div class="wrap">
     ${th.id==="retraites"&&RET.length?`<div style="margin-bottom:30px">${retraiteFig()}</div>`:""}
+    ${th.id==="retraites"?retRecap():""}
     <h2 class="sec-title">Qui propose quoi ?</h2>
     <p class="lede">Pour chaque candidat, de la gauche à la droite : sa position expliquée, ses propositions avec leur source, et ses mesures détaillées (comment les appliquer, ce qui peut bloquer, le débat). Un candidat absent n'a pas forcément rien proposé : son programme peut ne pas être encore publié.</p>
     <div style="margin-top:18px">${rows.length?rows.map(([f,c,p,ms])=>`<div class="qrow"><div><button class="linkish" data-cand="${esc(c.id)}" style="display:flex;align-items:center;gap:10px">${PRINC.includes(c.id)?mono(c.id):""}<b>${esc(c.name)}</b></button><span class="meta">${esc(c.party)}</span><div style="margin-top:6px">${posMark(f.id)}</div></div>

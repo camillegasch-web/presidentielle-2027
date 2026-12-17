@@ -82,7 +82,7 @@ window.PRESI_FICHES = {
       bio: "Né en 1970, énarque, Édouard Philippe vient de la droite (UMP, puis Les Républicains), où il était proche d'Alain Juppé. Maire du Havre, il devient en 2017 le premier Premier ministre d'Emmanuel Macron, jusqu'en 2020. Il fonde le parti Horizons en 2021 et a annoncé dès 2024 sa candidature à la présidentielle.",
       parcours: [["2010", "Devient maire du Havre"], ["2017", "Premier ministre d'Emmanuel Macron (jusqu'en 2020)"], ["2020", "De retour à la mairie du Havre"], ["2021", "Fonde le parti Horizons"], ["2024", "Annonce sa candidature à la présidentielle"], ["2026", "Présente le « volume 1 » de son programme (novembre)"]],
       mesures: [
-        ["Retraite à 65 ans, avec une part d'épargne", "Un an de travail en plus par rapport à aujourd'hui.", ["phil_lcp"], "phil-retraite"],
+        ["Retraite à 65 ans, avec une part d'épargne", "Un an de plus que les 64 ans prévus par la réforme de 2023.", ["phil_lcp"], "phil-retraite"],
         ["Fin des 35 heures", "Les heures au-delà de 35 h ne seraient plus forcément payées en heures supplémentaires.", ["phil_lcp"], "phil-35h"],
         ["Chômage : 12 mois maximum avant 50 ans", "Une durée d'indemnisation plus courte en cas de perte d'emploi.", ["phil_lcp"], "phil-chomage"],
         ["Diviser l'immigration par deux", "Deux fois moins d'étrangers admis chaque année en France.", ["phil_f24"], "phil-immigration"],

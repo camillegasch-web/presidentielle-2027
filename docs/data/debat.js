@@ -72,7 +72,7 @@ window.PRESI_DEBAT = {
     ]
    ],
    "chiffres": [
-    "La réforme de 2023 a porté progressivement l'âge légal de 62 à 64 ans.",
+    "La réforme de 2023 relève progressivement l'âge légal de 62 à 64 ans. Elle est suspendue jusqu'au 1er janvier 2028 : en attendant, l'âge de départ est gelé à 62 ans et 9 mois.",
     "Pour une retraite complète, il faut en général 43 ans de cotisation pour les personnes nées à partir de 1965.",
     "Les retraites sont la plus grosse dépense publique."
    ],
