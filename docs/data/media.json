@@ -1,6 +1,91 @@
 {
- "updated_at": "2026-12-19T13:11:59.778649+00:00",
+ "updated_at": "2026-12-20T13:14:37.307808+00:00",
  "items": [
+  {
+   "title": "Fabien Roussel (PCF) souhaite parler à \"ceux qui ne se retrouvent pas\" dans la candidature LFI ou PS",
+   "url": "https://www.youtube.com/watch?v=6b7MFbHVgEY",
+   "date": "2026-12-20T12:27:29+00:00",
+   "type": "video",
+   "show": "BFMTV",
+   "people": [
+    "roussel"
+   ],
+   "bords": [
+    "communiste",
+    "gauche-radicale",
+    "sociale-democratie"
+   ]
+  },
+  {
+   "title": "Hamza la Douane : «S'il avait manifesté hier, il aurait peut être eu un CDI à l’Élysée», Éric Revel",
+   "url": "https://www.youtube.com/watch?v=cl17RJr-tqk",
+   "date": "2026-12-20T12:08:45+00:00",
+   "type": "video",
+   "show": "Europe 1",
+   "people": [],
+   "bords": []
+  },
+  {
+   "title": "David Lisnard : «Si Bruno Retailleau lui apporte ses voix, ça change beaucoup pour le second tour»",
+   "url": "https://www.youtube.com/watch?v=ymAsFT11ynI",
+   "date": "2026-12-20T12:08:21+00:00",
+   "type": "video",
+   "show": "Europe 1",
+   "people": [
+    "retailleau",
+    "lisnard"
+   ],
+   "bords": [
+    "droite"
+   ],
+   "speakers": [
+    "lisnard"
+   ]
+  },
+  {
+   "title": "\"Bracelet électronique ou pas, rien ne changera au niveau des votes pour Marine Le Pen\" (L.Langlois)",
+   "url": "https://www.youtube.com/watch?v=ZpW-sbfCm20",
+   "date": "2026-12-20T11:06:44+00:00",
+   "type": "video",
+   "show": "franceinfo",
+   "people": [
+    "le-pen"
+   ],
+   "bords": [
+    "extreme-droite"
+   ]
+  },
+  {
+   "title": "Clash Lisnard-Bayrou : \"Quand on voit ça, on comprend pourquoi la primaire n’aura jamais lieu\"",
+   "url": "https://www.youtube.com/watch?v=XddYa4VDhh4",
+   "date": "2026-12-20T10:36:34+00:00",
+   "type": "video",
+   "show": "franceinfo",
+   "people": [
+    "lisnard"
+   ],
+   "bords": [
+    "droite"
+   ]
+  },
+  {
+   "title": "Route nationale 2027 :Anne-Claire Coudray conduit-elle vraiment la voiture ?｜TF1 INFO",
+   "url": "https://www.youtube.com/shorts/hpdkPkEd0uo",
+   "date": "2026-12-19T20:04:42+00:00",
+   "type": "video",
+   "show": "TF1 Info",
+   "people": [],
+   "bords": []
+  },
+  {
+   "title": "Présidentielle 2027, quelle place pour le sport ?",
+   "url": "https://www.youtube.com/watch?v=xAZVJ3MiG28",
+   "date": "2026-12-19T17:03:38+00:00",
+   "type": "video",
+   "show": "Public Sénat",
+   "people": [],
+   "bords": []
+  },
   {
    "title": "19 décembre : L'Élysée se barricade",
    "url": "https://www.youtube.com/shorts/GbBW4Xab3FE",
@@ -3479,19 +3564,6 @@
    "title": "Pourquoi Bruno Retailleau veut interdire le voile dans le sport, avec @TF1INFO",
    "url": "https://www.youtube.com/shorts/mCvuJYEH7yA",
    "date": "2026-11-04T16:00:34+00:00",
-   "type": "video",
-   "show": "Gaspard G",
-   "people": [
-    "retailleau"
-   ],
-   "bords": [
-    "droite"
-   ]
-  },
-  {
-   "title": "Mariage pour tous : Bruno Retailleau revient sur son opposition de 2013, avec @TF1INFO",
-   "url": "https://www.youtube.com/shorts/yVrrrYolhPE",
-   "date": "2026-11-03T16:00:01+00:00",
    "type": "video",
    "show": "Gaspard G",
    "people": [
