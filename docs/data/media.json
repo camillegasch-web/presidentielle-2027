@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T13:14:37.307808+00:00",
+ "updated_at": "2026-12-21T07:54:34.467551+00:00",
  "items": [
   {
    "title": "Fabien Roussel (PCF) souhaite parler à \"ceux qui ne se retrouvent pas\" dans la candidature LFI ou PS",
@@ -3561,19 +3561,6 @@
    "bords": []
   },
   {
-   "title": "Pourquoi Bruno Retailleau veut interdire le voile dans le sport, avec @TF1INFO",
-   "url": "https://www.youtube.com/shorts/mCvuJYEH7yA",
-   "date": "2026-11-04T16:00:34+00:00",
-   "type": "video",
-   "show": "Gaspard G",
-   "people": [
-    "retailleau"
-   ],
-   "bords": [
-    "droite"
-   ]
-  },
-  {
    "title": "Bruno Retailleau face à ses dossiers",
    "url": "https://www.youtube.com/watch?v=BruJBhcIdKI",
    "date": "2026-11-02T17:31:16+00:00",
@@ -3648,73 +3635,73 @@
   },
   {
    "name": "Public Sénat",
-   "url": "https://www.youtube.com/@publicsenat",
-   "ok": true
+   "url": null,
+   "ok": false
   },
   {
    "name": "franceinfo",
-   "url": "https://www.youtube.com/@franceinfo",
-   "ok": true
+   "url": null,
+   "ok": false
   },
   {
    "name": "HugoDécrypte",
-   "url": "https://www.youtube.com/@hugodecrypteactus",
-   "ok": true
+   "url": null,
+   "ok": false
   },
   {
    "name": "Le Monde",
-   "url": "https://www.youtube.com/@lemondefr",
-   "ok": true
+   "url": null,
+   "ok": false
   },
   {
    "name": "France 24",
-   "url": "https://www.youtube.com/@FRANCE24",
-   "ok": true
+   "url": null,
+   "ok": false
   },
   {
    "name": "ARTE",
-   "url": "https://www.youtube.com/@arte",
-   "ok": true
+   "url": null,
+   "ok": false
   },
   {
    "name": "Le Figaro",
-   "url": "https://www.youtube.com/@LeFigaro",
-   "ok": true
+   "url": null,
+   "ok": false
   },
   {
    "name": "BFMTV",
-   "url": "https://www.youtube.com/@BFMTV",
-   "ok": true
+   "url": null,
+   "ok": false
   },
   {
    "name": "Mediapart",
-   "url": "https://www.youtube.com/@Mediapart",
-   "ok": true
+   "url": null,
+   "ok": false
   },
   {
    "name": "Brut",
-   "url": "https://www.youtube.com/@brut",
-   "ok": true
+   "url": null,
+   "ok": false
   },
   {
    "name": "France Inter",
-   "url": "https://www.youtube.com/@franceinter",
-   "ok": true
+   "url": null,
+   "ok": false
   },
   {
    "name": "LCI",
-   "url": "https://www.youtube.com/@LCI",
-   "ok": true
+   "url": null,
+   "ok": false
   },
   {
    "name": "TF1 Info",
-   "url": "https://www.youtube.com/@TF1INFO",
-   "ok": true
+   "url": null,
+   "ok": false
   },
   {
    "name": "Europe 1",
-   "url": "https://www.youtube.com/@Europe1",
-   "ok": true
+   "url": null,
+   "ok": false
   },
   {
    "name": "RTL",
@@ -3723,28 +3710,28 @@
   },
   {
    "name": "Le Parisien",
-   "url": "https://www.youtube.com/@leparisien",
-   "ok": true
+   "url": null,
+   "ok": false
   },
   {
    "name": "HugoDécrypte – Grands formats",
-   "url": "https://www.youtube.com/@HugoDecrypteGrandsFormats",
-   "ok": true
+   "url": null,
+   "ok": false
   },
   {
    "name": "Gaspard G",
-   "url": "https://www.youtube.com/@GaspardG",
-   "ok": true
+   "url": null,
+   "ok": false
   },
   {
    "name": "LEGEND",
-   "url": "https://www.youtube.com/@LEGEND",
-   "ok": true
+   "url": null,
+   "ok": false
   },
   {
    "name": "Konbini",
-   "url": "https://www.youtube.com/@konbini",
-   "ok": true
+   "url": null,
+   "ok": false
   }
  ],
  "errors": [
@@ -3777,8 +3764,84 @@
    "error": "HTTP Error 404: Not Found"
   },
   {
+   "source": "Public Sénat",
+   "error": "HTTP Error 503: Service Unavailable"
+  },
+  {
+   "source": "franceinfo",
+   "error": "HTTP Error 503: Service Unavailable"
+  },
+  {
+   "source": "HugoDécrypte",
+   "error": "HTTP Error 503: Service Unavailable"
+  },
+  {
+   "source": "Le Monde",
+   "error": "HTTP Error 503: Service Unavailable"
+  },
+  {
+   "source": "France 24",
+   "error": "HTTP Error 503: Service Unavailable"
+  },
+  {
+   "source": "ARTE",
+   "error": "HTTP Error 503: Service Unavailable"
+  },
+  {
+   "source": "Le Figaro",
+   "error": "HTTP Error 503: Service Unavailable"
+  },
+  {
+   "source": "BFMTV",
+   "error": "HTTP Error 503: Service Unavailable"
+  },
+  {
+   "source": "Mediapart",
+   "error": "HTTP Error 503: Service Unavailable"
+  },
+  {
+   "source": "Brut",
+   "error": "HTTP Error 503: Service Unavailable"
+  },
+  {
+   "source": "France Inter",
+   "error": "HTTP Error 503: Service Unavailable"
+  },
+  {
+   "source": "LCI",
+   "error": "HTTP Error 503: Service Unavailable"
+  },
+  {
+   "source": "TF1 Info",
+   "error": "HTTP Error 503: Service Unavailable"
+  },
+  {
+   "source": "Europe 1",
+   "error": "HTTP Error 503: Service Unavailable"
+  },
+  {
    "source": "RTL",
    "error": "HTTP Error 404: Not Found"
+  },
+  {
+   "source": "Le Parisien",
+   "error": "HTTP Error 503: Service Unavailable"
+  },
+  {
+   "source": "HugoDécrypte – Grands formats",
+   "error": "HTTP Error 503: Service Unavailable"
+  },
+  {
+   "source": "Gaspard G",
+   "error": "HTTP Error 503: Service Unavailable"
+  },
+  {
+   "source": "LEGEND",
+   "error": "HTTP Error 503: Service Unavailable"
+  },
+  {
+   "source": "Konbini",
+   "error": "HTTP Error 503: Service Unavailable"
   }
  ],
  "method": "Derniers épisodes et vidéos dont le titre concerne la présidentielle ou cite une personnalité suivie. « speakers » : personnalités qui s'expriment elles-mêmes (interview, entretien, citation attribuée dans le titre)."
