@@ -2,7 +2,7 @@
    et ce que ses mesures changeraient au quotidien. Mêmes rubriques pour tous ; chaque point renvoie à une source de guide.js.
    k (capitalisation) : non | part | oblig | tout | nc (non précisé). Mis à jour avec le point du lundi. */
 window.PRESI_ESSENTIEL = {
- "updated": "2026-12-17",
+ "updated": "2026-12-21",
  "RET_INFO": {
   "auj": [
    "La réforme de 2023 relève progressivement l'âge légal de 62 à 64 ans. Elle est suspendue jusqu'au 1er janvier 2028 : en attendant, l'âge de départ est gelé à 62 ans et 9 mois et la durée de cotisation à 170 trimestres (42 ans et demi) pour les générations concernées. La suite dépendra des choix faits après l'élection.",
@@ -135,6 +135,12 @@ window.PRESI_ESSENTIEL = {
       "Cantine scolaire gratuite",
       [
        "restos_ps"
+      ]
+     ],
+     [
+      "Prêt à faire payer davantage les retraités les plus aisés, mais pas les petites pensions",
+      [
+       "retr_aises_lcp"
       ]
      ]
     ],
@@ -461,6 +467,12 @@ window.PRESI_ESSENTIEL = {
       [
        "restos_ps",
        "gluck_fisc_ps"
+      ]
+     ],
+     [
+      "Les retraités les plus aisés devront contribuer davantage à la solidarité nationale (seuil pas encore fixé)",
+      [
+       "retr_aises_lcp"
       ]
      ]
     ],
@@ -1300,6 +1312,12 @@ window.PRESI_ESSENTIEL = {
       "Supprimer les droits de succession en ligne directe pour les familles modestes et la classe moyenne",
       [
        "heritages_lcp"
+      ]
+     ],
+     [
+      "Rétablir entièrement l'abattement fiscal de 10 % des retraités, que le budget 2027 réduit",
+      [
+       "retr_aises_lcp"
       ]
      ]
     ],

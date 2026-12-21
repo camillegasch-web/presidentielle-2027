@@ -4,7 +4,7 @@
    COUTS : ce que chaque candidat annonce et qui paie, selon lui ; les chiffrages indépendants seront ajoutés dès leur publication.
    CHANGES : le journal des changements (candidatures, programmes, positions, alliances), du plus récent au plus ancien. À compléter chaque lundi. */
 window.PRESI_DEBAT = {
- "updated": "2026-12-14",
+ "updated": "2026-12-21",
  "DEBATS": {
   "retraites": {
    "coeur": "Faut-il partir plus tôt, au même âge ou plus tard, et qui paie l'équilibre du système : les actifs (par leurs cotisations), les retraités (par leurs pensions) ou l'ensemble des contribuables ?",
@@ -686,6 +686,53 @@ window.PRESI_DEBAT = {
  },
  "INDEP": [],
  "CHANGES": [
+  {
+   "d": "2026-12-20",
+   "cand": "",
+   "nom": "Matthieu Pigasse",
+   "type": "candidature",
+   "t": "Matthieu Pigasse renonce à se présenter",
+   "apres": "L'homme d'affaires, ancien patron du Monde, appelle à une « coalition » de la gauche autour de Jean-Luc Mélenchon.",
+   "src": [
+    "pigasse_f24",
+    "pigasse_of"
+   ]
+  },
+  {
+   "d": "2026-12-18",
+   "cand": "glucksmann",
+   "type": "alliance",
+   "t": "Bernard Cazeneuve soutient Raphaël Glucksmann",
+   "apres": "L'ancien Premier ministre officialise son soutien et l'encourage à rassembler au-delà de la gauche ; il attend son programme complet, prévu fin janvier.",
+   "src": [
+    "cazeneuve_lcp",
+    "cazeneuve_ps"
+   ]
+  },
+  {
+   "d": "2026-12-16",
+   "cand": "le-pen",
+   "type": "candidature",
+   "t": "Le pourvoi de Marine Le Pen sera examiné le 4 mars",
+   "avant": "L'examen de son pourvoi en cassation le 4 mars dépendait du sort de ses questions de constitutionnalité.",
+   "apres": "La Cour de cassation a refusé de les transmettre : l'audience aura lieu le 4 mars 2027, pour une décision environ un mois plus tard, avant le 1er tour.",
+   "src": [
+    "lp_qpc_e1",
+    "lp_qpc_ps"
+   ]
+  },
+  {
+   "d": "2026-12-14",
+   "cand": "attal",
+   "type": "candidature",
+   "t": "Gabriel Attal maintient sa candidature sans primaire",
+   "avant": "Il défendait une primaire de la droite et du centre et s'était engagé à se rallier au candidat le mieux placé en février.",
+   "apres": "Il prend acte que la primaire n'aura pas lieu, ne se sent plus lié par cet engagement et maintient sa candidature « jusqu'au bout ».",
+   "src": [
+    "attal_prim_lcp",
+    "attal_prim_e1"
+   ]
+  },
   {
    "d": "2026-12-13",
    "cand": "tondelier",
