@@ -1064,7 +1064,7 @@ footer.foot{background:var(--navy)}
 <body>
 <header class="masthead"><div class="wrap mast">
   <a class="brand" href="#accueil" aria-label="Présidentielle 2027 : accueil"><span class="wm">Présidentielle <b>2027</b></span></a>
-  <span class="mast-date">1er tour dimanche 18 avril · 2nd tour dimanche 2 mai</span>
+  <span class="mast-date">1er tour dimanche 11 avril · 2nd tour dimanche 25 avril</span>
   <a class="nb-link" href="#carnet">Mon carnet<span id="nbc"></span></a>
 </div></header>
 
@@ -1120,7 +1120,7 @@ const SECTIONS = DATA.sections && DATA.sections.length ? DATA.sections : ["Candi
 const store = {get(k,d){try{return JSON.parse(localStorage.getItem("presi2027:"+k))??d}catch(e){return d}}, set(k,v){try{localStorage.setItem("presi2027:"+k,JSON.stringify(v))}catch(e){}}};
 let favs = store.get("favoris",{}), notes = store.get("notes",{});
 
-const TOUR1 = new Date(2027,3,18,8);
+const TOUR1 = new Date(2027,3,11,8);
 const $ = (s,el=document)=>el.querySelector(s);
 const esc = s => String(s ?? "").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const fmtDate = iso => new Date(iso).toLocaleDateString("fr-FR",{day:"numeric",month:"long",year:"numeric"});
@@ -1284,7 +1284,7 @@ function renderHome(){
       return `<div class="cgrps">${gr.map(g=>{ const n=Math.min(4,g.ids.length); return `<div class="cgrp" style="--n:${n};--n2:${Math.min(2,n)}"><h3 class="cgrp-h">${esc(g.b)}<span>${g.ids.length} candidat${g.ids.length>1?"s":""}</span></h3><div class="cands">${g.ids.map(id=>ccard(id,fold(CAND[id].fam.short)!==fold(g.b))).join("")}</div></div>`; }).join("")}</div>`; })()}
     <div class="kick"><h2>Autres candidatures</h2><span>Rangées de la gauche à la droite</span></div>
     <div class="autres">${AUTRES.map(id=>{ const c=CAND[id]; return `<button class="autre" data-cand="${esc(id)}"><b>${esc(c.name)}</b><span>${esc(c.party)} · ${esc(c.fam.short)}</span><small>${esc(c.status)}</small></button>`; }).join("")}</div>
-    <div class="note read" style="margin-top:22px"><b>Pourquoi deux listes ?</b> Aucun candidat n'a encore officiellement ses 500 parrainages d'élus : ils peuvent être envoyés jusqu'au 12 mars 2027, puis le Conseil constitutionnel publie la liste officielle. En attendant, on appelle « principaux » les candidats qui ont au moins 2 % environ dans les sondages récents ou qui sont présentés par un grand parti. Les autres candidatures annoncées dans la presse nationale sont listées ici ; beaucoup risquent de ne pas réunir leurs parrainages. ${srcLinks(["liste_of","liste_ps"])}</div>
+    <div class="note read" style="margin-top:22px"><b>Pourquoi deux listes ?</b> Aucun candidat n'a encore officiellement ses 500 parrainages d'élus : ils peuvent être envoyés jusqu'au 5 mars 2027, puis le Conseil constitutionnel publie la liste officielle. En attendant, on appelle « principaux » les candidats qui ont au moins 2 % environ dans les sondages récents ou qui sont présentés par un grand parti. Les autres candidatures annoncées dans la presse nationale sont listées ici ; beaucoup risquent de ne pas réunir leurs parrainages. ${srcLinks(["liste_of","liste_ps"])}</div>
   </section>
   <section class="wrap" style="margin-top:44px">
     <div class="next3">
@@ -1312,13 +1312,12 @@ const TICON = {
 const ticon = k => `<span class="qi" aria-hidden="true"><svg viewBox="0 0 24 24">${TICON[k]||""}</svg></span>`;
 const fmtShort = d => { const [y,m,j]=d.split("-").map(Number); return new Date(y,m-1,j).toLocaleDateString("fr-FR",{day:"numeric",month:"long"}); };
 function campaignHtml(){
-  const t=todayStr(), days=Math.ceil((TOUR1-Date.now())/864e5);
-  const SHORT={"2027-03-10":"Dernier jour pour s'inscrire sur les listes (en ligne)","2027-03-12":"Fin des parrainages","2027-03-26":"Liste officielle des candidats","2027-04-18":"1er tour","2027-05-02":"2nd tour"};
-  const L=G.CALENDAR.filter(c=>SHORT[c.d]&&c.d>=t);
+  const t=todayStr(), days=Math.round((new Date(TOUR1.getFullYear(),TOUR1.getMonth(),TOUR1.getDate(),12)-new Date(t+"T12:00"))/864e5);
+  const L=G.CALENDAR.filter(c=>c.s&&c.d>=t);
   const dd = d => Math.round((new Date(d+"T12:00")-new Date(t+"T12:00"))/864e5);
   return `<aside class="camp-tl" aria-label="Les grandes dates jusqu'au vote">
     ${days>0?`<p class="tl-j">Premier tour dans <b>${days} jours</b></p>`:""}
-    <ol>${L.map(c=>`<li class="${c.key?"key":""}"><span class="d">${fmtShort(c.d)}</span><span class="t">${esc(SHORT[c.d])}</span><span class="n">${dd(c.d)<=1?"demain":`dans ${dd(c.d)} jours`}</span></li>`).join("")}</ol>
+    <ol>${L.map(c=>`<li class="${c.key?"key":""}"><span class="d">${fmtShort(c.d)}</span><span class="t">${esc(c.s)}</span><span class="n">${dd(c.d)<=1?"demain":`dans ${dd(c.d)} jours`}</span></li>`).join("")}</ol>
     <button class="linkish" data-anchor-go="c-cal">Tout le calendrier</button>
   </aside>`;
 }
@@ -1372,7 +1371,7 @@ function searchIndex(){
    ["L'info de la semaine","Le fait politique marquant, expliqué","data-tab=\"semaine\"","semaine actualite info budget censure"],
    ["La mesure de la semaine","Une proposition expliquée en détail","data-goanchor=\"semaine|mesure-semaine\"","semaine mesure detail"],
    ["Comment on vote","Les deux tours, l'inscription sur les listes","data-anchor-go=\"c-vote\"","voter inscription inscrire tour bureau"],
-   ["Le calendrier","Toutes les dates jusqu'au 2 mai 2027","data-anchor-go=\"c-cal\"","dates quand avril mai"],
+   ["Le calendrier","Toutes les dates jusqu'au 25 avril 2027","data-anchor-go=\"c-cal\"","dates quand avril mai"],
    ["Un président ne décide pas seul","Ses pouvoirs, l'Assemblée, le Conseil constitutionnel","data-anchor-go=\"c-pouvoir\"","pouvoirs president assemblee loi"],
    ["Débattre","Les arguments de chaque camp et les questions à poser","data-cmode=\"debat\"","debat debattre arguments questions famille amis discussion"],
    ["Combien ça coûte ?","Ce que chaque candidat annonce, et qui paierait","data-cmode=\"cout\"","cout couts chiffrage financement budget milliards"],
@@ -2138,8 +2137,8 @@ ${secLR()}
   </div></section>
   <section class="band" id="c-vote" style="margin-top:10px"><div class="wrap read">
     <h2 class="sec-title">L'élection en 1 minute</h2>
-    <p class="lede" style="color:var(--ink)">On élit le président pour 5 ans, en deux tours. Au premier tour (18 avril 2027), on choisit parmi tous les candidats. Seuls les deux premiers vont au second tour (2 mai 2027).</p>
-    <p class="lede">Pour être candidat, il faut 500 signatures d'élus (les « parrainages »), avant le 12 mars 2027. Pour voter, il faut être inscrit sur les listes électorales : vérifiez sur service-public.fr.</p>
+    <p class="lede" style="color:var(--ink)">On élit le président pour 5 ans, en deux tours. Au premier tour (11 avril 2027), on choisit parmi tous les candidats. Seuls les deux premiers vont au second tour (25 avril 2027).</p>
+    <p class="lede">Pour être candidat, il faut 500 signatures d'élus (les « parrainages »), avant le 5 mars 2027. Pour voter, il faut être inscrit sur les listes électorales avant le 5 mars 2027 : vérifiez sur service-public.fr.</p>
   </div></section>
   <section class="band tint" id="c-pouvoir" style="margin-top:10px"><div class="wrap">
     <h2 class="sec-title">Un président ne décide pas seul</h2>

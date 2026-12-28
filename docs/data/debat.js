@@ -4,7 +4,7 @@
    COUTS : ce que chaque candidat annonce et qui paie, selon lui ; les chiffrages indépendants seront ajoutés dès leur publication.
    CHANGES : le journal des changements (candidatures, programmes, positions, alliances), du plus récent au plus ancien. À compléter chaque lundi. */
 window.PRESI_DEBAT = {
- "updated": "2026-12-21",
+ "updated": "2026-12-28",
  "DEBATS": {
   "retraites": {
    "coeur": "Faut-il partir plus tôt, au même âge ou plus tard, et qui paie l'équilibre du système : les actifs (par leurs cotisations), les retraités (par leurs pensions) ou l'ensemble des contribuables ?",
@@ -686,6 +686,29 @@ window.PRESI_DEBAT = {
  },
  "INDEP": [],
  "CHANGES": [
+  {
+   "d": "2026-12-22",
+   "cand": "",
+   "nom": "Bruno Le Maire",
+   "type": "candidature",
+   "t": "Bruno Le Maire ne sera pas candidat",
+   "apres": "L'ancien ministre de l'Économie renonce et dit partager le « diagnostic » de David Lisnard, tout en jugant plusieurs de ses propositions inadaptées (Europe, école, Sécurité sociale).",
+   "src": [
+    "lemaire_f24",
+    "lemaire_e1"
+   ]
+  },
+  {
+   "d": "2026-12-22",
+   "cand": "glucksmann",
+   "type": "alliance",
+   "t": "Amine Kessaci rejoint Raphaël Glucksmann",
+   "apres": "Le militant marseillais contre le narcotrafic quitte Les Écologistes, dont il était porte-parole, en raison de leur accord avec LFI.",
+   "src": [
+    "kessaci_f24",
+    "kessaci_e1"
+   ]
+  },
   {
    "d": "2026-12-20",
    "cand": "",

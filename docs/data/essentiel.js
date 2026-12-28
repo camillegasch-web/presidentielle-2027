@@ -2,7 +2,7 @@
    et ce que ses mesures changeraient au quotidien. Mêmes rubriques pour tous ; chaque point renvoie à une source de guide.js.
    k (capitalisation) : non | part | oblig | tout | nc (non précisé). Mis à jour avec le point du lundi. */
 window.PRESI_ESSENTIEL = {
- "updated": "2026-12-21",
+ "updated": "2026-12-28",
  "RET_INFO": {
   "auj": [
    "La réforme de 2023 relève progressivement l'âge légal de 62 à 64 ans. Elle est suspendue jusqu'au 1er janvier 2028 : en attendant, l'âge de départ est gelé à 62 ans et 9 mois et la durée de cotisation à 170 trimestres (42 ans et demi) pour les générations concernées. La suite dépendra des choix faits après l'élection.",
@@ -104,6 +104,12 @@ window.PRESI_ESSENTIEL = {
       "Permettre à la Banque centrale européenne de financer directement la dette publique",
       [
        "lfi_f24"
+      ]
+     ],
+     [
+      "Dette : 25 milliards d'euros par an consacrés à la réduire, et « geler » la part détenue par la Banque centrale européenne",
+      [
+       "deficit_lcp"
       ]
      ]
     ],
@@ -442,6 +448,12 @@ window.PRESI_ESSENTIEL = {
       [
        "gluck_fisc_ps"
       ]
+     ],
+     [
+      "Dette : il mise d'abord sur la réindustrialisation pour réduire les déficits",
+      [
+       "deficit_lcp"
+      ]
      ]
     ],
     "vous": "Des investissements dans la rénovation, les transports et l'énergie, financés selon lui sans dette supplémentaire."
@@ -608,6 +620,12 @@ window.PRESI_ESSENTIEL = {
       "Revenir sur les hausses du coût du travail décidées depuis 2024",
       [
        "debat_medef"
+      ]
+     ],
+     [
+      "Un premier « frein d'urgence » de 20 milliards d'euros dès 2027 ; les dépenses sociales feraient les deux tiers des 150 milliards d'économies",
+      [
+       "deficit_lcp"
       ]
      ]
     ],
@@ -948,6 +966,12 @@ window.PRESI_ESSENTIEL = {
        "ret_35h_ps",
        "ret_aides_e1"
       ]
+     ],
+     [
+      "Déficit sous 3 % en 2031, puis 2,2 % en 2032",
+      [
+       "deficit_lcp"
+      ]
      ]
     ],
     "vous": "Gagner plus en travaillant plus, avec moins d'agents publics."
@@ -1287,6 +1311,12 @@ window.PRESI_ESSENTIEL = {
       [
        "mif_f24"
       ]
+     ],
+     [
+      "Une « règle d'or » budgétaire pour encadrer le déficit",
+      [
+       "deficit_lcp"
+      ]
      ]
     ],
     "vous": "Moins d'impôts promis, financés par des économies importantes."
@@ -1574,6 +1604,12 @@ window.PRESI_ESSENTIEL = {
       [
        "vil_258"
       ]
+     ],
+     [
+      "Fixer par une loi organique la trajectoire des déficits sur cinq ans (2,9 % en 2031)",
+      [
+       "deficit_lcp"
+      ]
      ]
     ],
     "vous": "Des impôts plus simples, mais la fin des réductions et crédits d'impôt que vous utilisez peut-être."
@@ -1664,16 +1700,28 @@ window.PRESI_ESSENTIEL = {
   },
   "riner": {
    "eco": {
-    "t": "Il n'a pas encore présenté de propositions précises sur l'écologie : son programme se construit par étapes.",
+    "t": "Il n'a pas encore présenté de programme écologique complet ; en Guadeloupe, il a fait de l'accès à l'eau sa priorité pour les outre-mer.",
     "pts": [
      [
-      "Programme en construction, nourri par les contributions des Français",
+      "« L'eau est un bien public, l'État doit prendre ses responsabilités » : l'accès à l'eau, priorité pour les outre-mer",
+      [
+       "riner_gp_of"
+      ]
+     ],
+     [
+      "Mieux accompagner l'indemnisation des familles touchées par la pollution au chlordécone aux Antilles",
+      [
+       "riner_gp_of"
+      ]
+     ],
+     [
+      "Programme complet en construction, nourri par les contributions des Français",
       [
        "rin_prog"
       ]
      ]
     ],
-    "vous": "Rien de précis pour l'instant."
+    "vous": "Si vous vivez en outre-mer, l'accès à l'eau serait une priorité ; pour le reste, rien de précis pour l'instant."
    },
    "pa": {
     "t": "Plus de net sur la fiche de paie en baissant les charges sociales.",
@@ -1720,6 +1768,13 @@ window.PRESI_ESSENTIEL = {
    "soc": {
     "t": "Il place la santé au centre de ses priorités ; ses mesures sociales détaillées ne sont pas encore publiées.",
     "pts": [
+     [
+      "Priorités annoncées en meeting : pouvoir d'achat, accès aux soins, insécurité et insertion professionnelle des jeunes",
+      [
+       "riner_gp_of",
+       "riner_gp_e1"
+      ]
+     ],
      [
       "Replacer la santé « au cœur de nos priorités »",
       [
