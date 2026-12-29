@@ -1,6 +1,78 @@
 {
- "updated_at": "2026-12-28T17:42:48.021532+00:00",
+ "updated_at": "2026-12-29T15:45:02.267941+00:00",
  "items": [
+  {
+   "title": "Cuba : Jean-Luc Mélenchon peut-il en faire une récupération politique ?",
+   "url": "https://www.youtube.com/watch?v=ErkP8tcvEEg",
+   "date": "2026-12-29T14:40:43+00:00",
+   "type": "video",
+   "show": "Europe 1",
+   "people": [
+    "melenchon"
+   ],
+   "bords": [
+    "gauche-radicale"
+   ]
+  },
+  {
+   "title": "Cuba : \"Une limite a été franchie\", analyse Dominique de Villepin sur LCI",
+   "url": "https://www.youtube.com/watch?v=VbYjyLt9CuM",
+   "date": "2026-12-29T11:00:38+00:00",
+   "type": "video",
+   "show": "LCI",
+   "people": [
+    "villepin"
+   ],
+   "bords": []
+  },
+  {
+   "title": "[Rediffusion] Jessé, candidat pour 2027 ?!",
+   "url": "https://www.youtube.com/shorts/NUj4CzgZ-n8",
+   "date": "2026-12-29T09:00:20+00:00",
+   "type": "video",
+   "show": "France Inter",
+   "people": [],
+   "bords": []
+  },
+  {
+   "title": "\"Il n’y a aucune raison militaire d’attaquer Cuba\", dénonce Jean-Luc Mélenchon｜TF1 INFO",
+   "url": "https://www.youtube.com/shorts/GFosb9_QS9k",
+   "date": "2026-12-28T20:47:17+00:00",
+   "type": "video",
+   "show": "TF1 Info",
+   "people": [
+    "melenchon"
+   ],
+   "bords": [
+    "gauche-radicale"
+   ]
+  },
+  {
+   "title": "Gaëtan Dussausaye sur le procès de Marine Le Pen",
+   "url": "https://www.youtube.com/shorts/WXRsLyYC4n0",
+   "date": "2026-12-28T20:00:10+00:00",
+   "type": "video",
+   "show": "France Inter",
+   "people": [
+    "le-pen"
+   ],
+   "bords": [
+    "extreme-droite"
+   ]
+  },
+  {
+   "title": "David Lisnard renonce à la privatisation de France 2",
+   "url": "https://www.youtube.com/shorts/LeCDtLW7NEo",
+   "date": "2026-12-28T19:00:06+00:00",
+   "type": "video",
+   "show": "France Inter",
+   "people": [
+    "lisnard"
+   ],
+   "bords": [
+    "droite"
+   ]
+  },
   {
    "title": "Qui seront les nouveaux hommes sexy de 2027 ? | Desk",
    "url": "https://www.youtube.com/shorts/HDUbVc2YUgg",
@@ -4261,19 +4333,6 @@
    "show": "L'Heure du Monde",
    "people": [],
    "bords": []
-  },
-  {
-   "title": "L’avenir selon La France insoumise : l’analyse du programme de Jean-Luc Mélenchon",
-   "url": "https://shows.acast.com/le-monde-heure-du-monde/episodes/lavenir-selon-la-france-insoumise-lanalyse-du-programme-de-j",
-   "date": "2026-11-13T03:00:00+00:00",
-   "type": "podcast",
-   "show": "L'Heure du Monde",
-   "people": [
-    "melenchon"
-   ],
-   "bords": [
-    "gauche-radicale"
-   ]
   },
   {
    "title": "Bruno Retailleau face à ses dossiers",
