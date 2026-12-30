@@ -1,6 +1,49 @@
 {
- "updated_at": "2026-12-29T15:45:02.267941+00:00",
+ "updated_at": "2026-12-30T15:02:44.882417+00:00",
  "items": [
+  {
+   "title": "Présidentielle : \"On estime jusqu’à 40 % d’abstention\" déclare Eliott Mamane",
+   "url": "https://www.youtube.com/watch?v=NDL3V2rJl-8",
+   "date": "2026-12-30T14:30:33+00:00",
+   "type": "video",
+   "show": "Europe 1",
+   "people": [],
+   "bords": []
+  },
+  {
+   "title": "Présidentielle, Cuba, Lisnard... Franck Allisio est l'invité de LCI",
+   "url": "https://www.youtube.com/watch?v=BdaRmwA5AZI",
+   "date": "2026-12-30T13:13:31+00:00",
+   "type": "video",
+   "show": "LCI",
+   "people": [
+    "lisnard"
+   ],
+   "bords": [
+    "droite"
+   ],
+   "speakers": [
+    "lisnard"
+   ]
+  },
+  {
+   "title": "Présidentielle 2027 : les candidats à la recherche des 500 parrainages • FRANCE 24",
+   "url": "https://www.youtube.com/watch?v=SHjkpvxz8xA",
+   "date": "2026-12-30T11:37:34+00:00",
+   "type": "video",
+   "show": "France 24",
+   "people": [],
+   "bords": []
+  },
+  {
+   "title": "La grâce présidentielle, dernière option pour libérer Christophe Gleizes de la prison en Algérie ?",
+   "url": "https://www.youtube.com/shorts/izJStttpZ88",
+   "date": "2026-12-30T10:23:32+00:00",
+   "type": "video",
+   "show": "France Inter",
+   "people": [],
+   "bords": []
+  },
   {
    "title": "Cuba : Jean-Luc Mélenchon peut-il en faire une récupération politique ?",
    "url": "https://www.youtube.com/watch?v=ErkP8tcvEEg",
@@ -4313,24 +4356,6 @@
    "date": "2026-11-18T16:51:08+00:00",
    "type": "podcast",
    "show": "Code source",
-   "people": [],
-   "bords": []
-  },
-  {
-   "title": "[BONUS] - Les mots éco. Présidentielle 2027 : C'est quoi la TVA sociale ?",
-   "url": "https://shows.acast.com/la-story/episodes/bonus-les-mots-eco-presidentielle-2027-cest-quoi-la-tva-soci",
-   "date": "2026-11-14T08:50:00+00:00",
-   "type": "podcast",
-   "show": "La Story",
-   "people": [],
-   "bords": []
-  },
-  {
-   "title": "Présidentielle 2027 : les gauches seront-elles vraiment irréconciliables ?",
-   "url": "https://shows.acast.com/le-monde-heure-du-monde/episodes/en-2027-les-gauches-seront-elles-vraiment-irreconciliables",
-   "date": "2026-11-14T03:00:00+00:00",
-   "type": "podcast",
-   "show": "L'Heure du Monde",
    "people": [],
    "bords": []
   },
