@@ -1,6 +1,261 @@
 {
- "updated_at": "2026-12-31T15:14:40.154992+00:00",
+ "updated_at": "2027-01-01T15:47:08.583255+00:00",
  "items": [
+  {
+   "title": "Le journal de 16h30 du 01/01/2027",
+   "url": "https://www.youtube.com/watch?v=22qkfp2sYys",
+   "date": "2027-01-01T15:45:57+00:00",
+   "type": "video",
+   "show": "Europe 1",
+   "people": [],
+   "bords": []
+  },
+  {
+   "title": "Y'en aura pour tout le monde - 01/01/2027 - Partie 3",
+   "url": "https://www.youtube.com/watch?v=J0O5Uletb1E",
+   "date": "2027-01-01T15:40:14+00:00",
+   "type": "video",
+   "show": "Europe 1",
+   "people": [],
+   "bords": []
+  },
+  {
+   "title": "Y'en aura pour tout le monde - 01/01/2027 - Partie 2",
+   "url": "https://www.youtube.com/watch?v=M2zCCrHYU9I",
+   "date": "2027-01-01T15:28:12+00:00",
+   "type": "video",
+   "show": "Europe 1",
+   "people": [],
+   "bords": []
+  },
+  {
+   "title": "[PODCAST] Nouvel an : pourquoi la vie de Sénèque peut nous inspirer en 2027",
+   "url": "https://www.youtube.com/watch?v=mW3uD3-8z6U",
+   "date": "2027-01-01T15:00:00+00:00",
+   "type": "video",
+   "show": "Le Parisien",
+   "people": [],
+   "bords": []
+  },
+  {
+   "title": "Présidentielle 2027 : Les échéances qui vont rythmer la campagne",
+   "url": "https://www.youtube.com/watch?v=j44b1At8Euo",
+   "date": "2027-01-01T14:30:25+00:00",
+   "type": "video",
+   "show": "franceinfo",
+   "people": [],
+   "bords": []
+  },
+  {
+   "title": "Nigéria : Lagos accueille 2027 entre festivités et enjeux électoraux • FRANCE 24",
+   "url": "https://www.youtube.com/shorts/WcApnERYgBk",
+   "date": "2027-01-01T13:54:45+00:00",
+   "type": "video",
+   "show": "France 24",
+   "people": [],
+   "bords": []
+  },
+  {
+   "title": "Nouvel an : pourquoi la vie de Sénèque peut nous inspirer en 2027",
+   "url": "https://shows.acast.com/code-source/episodes/nouvel-an-pourquoi-la-vie-de-seneque-peut-nous-inspirer-en-2",
+   "date": "2027-01-01T13:00:00+00:00",
+   "type": "podcast",
+   "show": "Code source",
+   "people": [],
+   "bords": []
+  },
+  {
+   "title": "Nouvel An 2027 : Les plus beaux moments du réveillon partout en France",
+   "url": "https://www.youtube.com/watch?v=0sNjr0nps2w",
+   "date": "2027-01-01T11:26:27+00:00",
+   "type": "video",
+   "show": "franceinfo",
+   "people": [],
+   "bords": []
+  },
+  {
+   "title": "Le journal de 12h00 du 01/01/2027",
+   "url": "https://www.youtube.com/watch?v=zkM_bAUNtUE",
+   "date": "2027-01-01T11:24:42+00:00",
+   "type": "video",
+   "show": "Europe 1",
+   "people": [],
+   "bords": []
+  },
+  {
+   "title": "Emmanuel Macron, François Hollande... Éric Coquerel (LFI) est l'invité de LCI｜LCI",
+   "url": "https://www.youtube.com/watch?v=iFgDWB_2acY",
+   "date": "2027-01-01T11:20:20+00:00",
+   "type": "video",
+   "show": "LCI",
+   "people": [
+    "hollande"
+   ],
+   "bords": [
+    "sociale-democratie",
+    "gauche-radicale"
+   ],
+   "speakers": [
+    "hollande"
+   ]
+  },
+  {
+   "title": "Le journal de 13h de France Télévisions - 1er janvier 2027",
+   "url": "https://www.youtube.com/watch?v=GR4KSsjcZrM",
+   "date": "2027-01-01T11:17:55+00:00",
+   "type": "video",
+   "show": "franceinfo",
+   "people": [],
+   "bords": []
+  },
+  {
+   "title": "⁠⁠Présidentielle : les vœux prononcés par les différents candidats",
+   "url": "https://www.youtube.com/watch?v=ruyRXeD4FEA",
+   "date": "2027-01-01T11:09:58+00:00",
+   "type": "video",
+   "show": "Europe 1",
+   "people": [],
+   "bords": []
+  },
+  {
+   "title": "⁠⁠Vœux présidentiels :«C’est Narcisse qui est prisonnier de son miroir » fustige Véronique Jacquier",
+   "url": "https://www.youtube.com/watch?v=7Djsel1eqnA",
+   "date": "2027-01-01T11:09:44+00:00",
+   "type": "video",
+   "show": "Europe 1",
+   "people": [],
+   "bords": []
+  },
+  {
+   "title": "Le monde accueille 2027, découvrez les festivités en images ! • FRANCE 24",
+   "url": "https://www.youtube.com/watch?v=nHimzbKxMqM",
+   "date": "2027-01-01T10:58:27+00:00",
+   "type": "video",
+   "show": "France 24",
+   "people": [],
+   "bords": []
+  },
+  {
+   "title": "Pour Thierry Breton, la présidentielle va être \"existentielle pour la France\"",
+   "url": "https://www.youtube.com/watch?v=XhvUYDSq-MM",
+   "date": "2027-01-01T09:22:09+00:00",
+   "type": "video",
+   "show": "BFMTV",
+   "people": [],
+   "bords": []
+  },
+  {
+   "title": "Nouvel an: le passage à l'année 2027 à travers le monde",
+   "url": "https://www.youtube.com/shorts/FLM4c-NS64g",
+   "date": "2027-01-01T09:13:17+00:00",
+   "type": "video",
+   "show": "BFMTV",
+   "people": [],
+   "bords": []
+  },
+  {
+   "title": "[Rediffusion] Bonne année 2027... dans la bienveillance !",
+   "url": "https://www.youtube.com/shorts/iR5Zx48vnrw",
+   "date": "2027-01-01T09:00:12+00:00",
+   "type": "video",
+   "show": "France Inter",
+   "people": [],
+   "bords": []
+  },
+  {
+   "title": "2027: ils ont célébré le passage à la nouvelle année sur les Champs-Élysées",
+   "url": "https://www.youtube.com/shorts/7yaHVFggB1w",
+   "date": "2027-01-01T06:19:47+00:00",
+   "type": "video",
+   "show": "BFMTV",
+   "people": [],
+   "bords": []
+  },
+  {
+   "title": "Nouvel An : le décompte sur les Champs-Elysées",
+   "url": "https://www.youtube.com/shorts/Qx7OR7Hz2Ps",
+   "date": "2026-12-31T23:50:56+00:00",
+   "type": "video",
+   "show": "Le Parisien",
+   "people": [],
+   "bords": []
+  },
+  {
+   "title": "Nouvel An sur les Champs-Élysées : 4 heures d'attente sans toilettes",
+   "url": "https://www.youtube.com/shorts/8clfSU2x954",
+   "date": "2026-12-31T23:32:34+00:00",
+   "type": "video",
+   "show": "Le Parisien",
+   "people": [],
+   "bords": []
+  },
+  {
+   "title": "Vent, pluie, neige : 2027 commence par une tempête｜TF1 INFO",
+   "url": "https://www.youtube.com/watch?v=oVmVjyLjWLE",
+   "date": "2026-12-31T20:21:16+00:00",
+   "type": "video",
+   "show": "TF1 Info",
+   "people": [],
+   "bords": []
+  },
+  {
+   "title": "Emmanuel Macron prend la parole sur la présidentielle pour ses vœux 2027",
+   "url": "https://www.youtube.com/shorts/ThvwMI042sk",
+   "date": "2026-12-31T19:55:50+00:00",
+   "type": "video",
+   "show": "HugoDécrypte",
+   "people": [],
+   "bords": []
+  },
+  {
+   "title": "Emmanuel Macron revient sur les 10 dernières années pour ses vœux 2027",
+   "url": "https://www.youtube.com/shorts/Uqx2PdNvaCk",
+   "date": "2026-12-31T19:49:19+00:00",
+   "type": "video",
+   "show": "HugoDécrypte",
+   "people": [],
+   "bords": []
+  },
+  {
+   "title": "Nouvel An : ces pays sont déjà passés en 2027",
+   "url": "https://www.youtube.com/shorts/M6mZtwASo2Q",
+   "date": "2026-12-31T19:02:34+00:00",
+   "type": "video",
+   "show": "Le Parisien",
+   "people": [],
+   "bords": []
+  },
+  {
+   "title": "[Édito] Que peut-il encore se passer à 101 jours de l'élection présidentielle ?",
+   "url": "https://www.youtube.com/shorts/ObUGKxDUDhc",
+   "date": "2026-12-31T16:45:10+00:00",
+   "type": "video",
+   "show": "France Inter",
+   "people": [],
+   "bords": []
+  },
+  {
+   "title": "Présidentielle : quel avenir judiciaire pour Marine Le Pen ?",
+   "url": "https://shows.acast.com/code-source/episodes/presidentielle-quel-avenir-judiciaire-pour-marine-le-pen",
+   "date": "2026-12-31T16:15:51+00:00",
+   "type": "podcast",
+   "show": "Code source",
+   "people": [
+    "le-pen"
+   ],
+   "bords": [
+    "extreme-droite"
+   ]
+  },
+  {
+   "title": "Gaz, santé, transports : ce qui change au 1er janvier 2027",
+   "url": "https://www.youtube.com/shorts/Q2FDHUUDdo8",
+   "date": "2026-12-31T15:34:12+00:00",
+   "type": "video",
+   "show": "Le Parisien",
+   "people": [],
+   "bords": []
+  },
   {
    "title": "\"Ça va devenir une vache à champagne\" : Vers une hausse des prix pour les automobilistes en 2027 ?",
    "url": "https://www.youtube.com/watch?v=irYG-1ERTYg",
